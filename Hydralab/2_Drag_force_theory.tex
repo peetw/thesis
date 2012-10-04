@@ -11,7 +11,7 @@ F = F_{sf} + F_{p}
 \label{eq:Total-drag}
 \end{equation}
 
-where $F$ is the total drag force, $F_{sf}$ is the drag due to skin friction and $F_{p}$ is the drag due to pressure.
+where $F$ is the total drag force; $F_{sf}$ is the drag due to skin friction; and $F_{p}$ is the drag due to pressure.
 
 The two components in Equation \ref{eq:Total-drag} that make up the total drag force can be determined analytically by integrating around the surface of the body \citep{Douglas-05}. Figure \ref{fig:Skin-friction-pressure-comps} represents the shear stress, $\tau{}_{0}$, and fluid pressure, $p_{s}$, acting on an element, d$s$, of an objects surface, $S$, with an approach velocity of $U_{0}$:
 
@@ -50,11 +50,11 @@ The relative proportion of friction and pressure drag that accounts for the tota
 Although Equations \ref{eq:Skin-friction-drag-analytical} and \ref{eq:Pressure-drag-analytical} give the analytical solutions to the two components of the total drag force, they are of little use in practice since they require detailed knowledge of the distribution of pressure and shear stress around the object. Therefore, the total drag force is usually determined experimentally and is related to certain parameters via the following expression:
 
 \begin{equation}
-F = \frac{1}{2} \rho C_{d} A u_{R}^{2}
+F = \frac{1}{2} \rho C_{d} A u^{2}
 \label{eq:Total-drag-force-classical}
 \end{equation}
 
-where $\rho$ is the density of the fluid, \Cd is the dimensionless drag coefficient, $A$ is the reference area of the body and $u_R$ is the reference velocity. In experiments with cylinders and investigations into plant drag the reference area is usually taken as the projected area, $A_{p}$, of the body perpendicular to the flow, while the reference velocity corresponds to the free stream velocity, typically denoted as $u_{m}$ or $U$. It can be seen that for cases where the reference area and drag coefficient are constant, such as a bluff inflexible body, the drag force follows a quadratic relationship with velocity.
+where $\rho$ is the density of the fluid; $C_d$ is the dimensionless drag coefficient; $A$ is the reference area of the body; and $u$ is the reference velocity. In experiments with cylinders and investigations into plant drag, the reference area is usually taken as the projected area, $A_p$, of the body perpendicular to the flow, while the reference velocity corresponds to the free stream velocity, typically denoted as $u_m$ or $U$. It can be seen that for cases where the reference area and drag coefficient are constant, such as a bluff inflexible body in a flow of relatively constant Reynolds number, the drag force follows a quadratic relationship with velocity.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -177,7 +177,7 @@ However, the determination of the velocity profile within a turbulent boundary l
 \label{eq:Power-law-distribution}
 \end{equation}
 
-where $R$ is the radius of the pipe and the exponent $n$ varies slightly with the Reynolds number, $Re$, such that $n = 6$ at a Reynolds number of $Re = 4 \times 10^{3}$ and increases to $n = 10$ when $Re = 3.2 \times 10^{6}$. The equation can be also be applied to non-pipe flow by replacing the radius, $R$, with the flow depth. In particular, a value of $n = 7$ is employed in many hydrodynamic models \citep{Chant-05} and is therefore termed the 1/7th power law velocity distribution.
+where $R$ is the radius of the pipe and the exponent $n$ varies slightly with the Reynolds number, $Re$, such that $n = 6$ at a Reynolds number of $Re = 4 \times 10^{3}$ and increases to $n = 10$ when $Re = 3.2 \times 10^{6}$. The equation can be also be applied to non-pipe flow by replacing the radius, $R$, with the flow depth. In particular, a value of $n = 7$ is employed in many hydrodynamic models \citep{Chant-05} and is therefore termed the seventh power law velocity distribution.
 
 For turbulent flows with higher Reynolds numbers ($Re > 3 \times 10^{6}$), there are two important empirical equations. Firstly, in the viscous sub-layer adjacent to the boundary, there is a relationship known as the law of the wall:
 
