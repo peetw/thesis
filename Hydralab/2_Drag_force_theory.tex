@@ -13,7 +13,7 @@ F = F_{sf} + F_{p}
 
 where $F$ is the total drag force, $F_{sf}$ is the drag due to skin friction and $F_{p}$ is the drag due to pressure.
 
-The two components in Equation \ref{eq:Total-drag} that make up the total drag force can be determined analytically by integrating around the surface of the body \citep{Douglas-05}. Figure \ref{fig:Skin-friction-pressure-comps} represents the shear stress, $\tau{}_{0}$, and fluid pressure, $p_{s}$, acting on an element, d$s$, of an objects surface, $S$:
+The two components in Equation \ref{eq:Total-drag} that make up the total drag force can be determined analytically by integrating around the surface of the body \citep{Douglas-05}. Figure \ref{fig:Skin-friction-pressure-comps} represents the shear stress, $\tau{}_{0}$, and fluid pressure, $p_{s}$, acting on an element, d$s$, of an objects surface, $S$, with an approach velocity of $U_{0}$:
 
 \begin{figure}[H]
 \centering
@@ -54,14 +54,14 @@ F = \frac{1}{2} \rho C_{d} A u_{R}^{2}
 \label{eq:Total-drag-force-classical}
 \end{equation}
 
-where $\rho$ is the density of the fluid, \Cd is the dimensionless drag coefficient, $A$ is the reference area of the body and $u_R$ is the reference velocity. In experiments with cylinders and investigations into plant drag the reference area is usually taken as the projected area, $A_{p}$, of the body perpendicular to the flow, while the reference velocity corresponds to the free stream velocity, typically denoted as $u_{m}$ or $U$. It can be seen that for cases where the reference area and drag coefficient are constant, the drag force follows a quadratic relationship with velocity.
+where $\rho$ is the density of the fluid, \Cd is the dimensionless drag coefficient, $A$ is the reference area of the body and $u_R$ is the reference velocity. In experiments with cylinders and investigations into plant drag the reference area is usually taken as the projected area, $A_{p}$, of the body perpendicular to the flow, while the reference velocity corresponds to the free stream velocity, typically denoted as $u_{m}$ or $U$. It can be seen that for cases where the reference area and drag coefficient are constant, such as a bluff inflexible body, the drag force follows a quadratic relationship with velocity.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{Skin friction}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The drag arising from skin friction is caused by the shear stress between the fluid in the boundary layer and the surface of the body over which the flow is passing. The magnitude of this drag force is related to the wetted surface area and the state of the boundary layer, \ie whether it is laminar or turbulent. The concept of the boundary layer and its importance in the process of drag was first introduced in 1904 by Ludwig Prandtl (1875-1953).
+The drag arising from skin friction is caused by the shear stress between the fluid in the boundary layer and the surface of the body over which the flow is passing. The magnitude of this drag force is related to the wetted surface area and the state of the boundary layer, \ie whether it is laminar or turbulent. The concept of the boundary layer and its importance in the process of drag was first introduced in 1904 by Ludwig Prandtl.
 
 The boundary layer is a consequence of the 'no-slip condition', which states that on the surface of a solid object the fluid has zero velocity relative to that surface. Since there cannot be a discontinuity in the velocity field, there is a region close to the surface where the fluid velocity changes rapidly from zero to that of the free stream. It is this zone of high velocity gradient that is termed the boundary layer. To illustrate the governing theory we will consider here only steady, incompressible flow over a flat plate.
 
@@ -72,7 +72,7 @@ The boundary layer is a consequence of the 'no-slip condition', which states tha
 \label{fig:Boundary-layer}
 \end{figure}
 
-Figure \ref{fig:Boundary-layer} details the key features of the boundary layer. As the flow comes into contact with the plate a laminar region is formed, which then thickens until it becomes unstable and a turbulent layer develops. The short length where the change occurs is known as the transition zone and is dependent on the Reynolds number, surface roughness and turbulence intensity of the main stream. Underneath the turbulent boundary layer there is a very thin viscous sub-layer, in which the flow is essentially laminar since the turbulent fluctuations are suppressed at the surface. The thickness of the boundary layer and the shear stress at the surface can be investigated by the application of the momentum equation.
+Figure \ref{fig:Boundary-layer} details the key features of the boundary layer, whose thickness is denoted $\delta$. As the flow comes into contact with the plate a laminar region is formed, which then thickens until it becomes unstable and a turbulent layer develops. The short length where the change occurs is known as the transition zone and is dependent on the Reynolds number, surface roughness and turbulence intensity of the main stream. Underneath the turbulent boundary layer there is a very thin viscous sub-layer, in which the flow is essentially laminar since the turbulent fluctuations are suppressed at the surface. The thickness of the boundary layer and the shear stress at the surface can be investigated by the application of the momentum equation.
 
 \begin{figure}[H]
 \centering
@@ -142,7 +142,7 @@ Finally, equating the force and the rate of change of momentum for the control v
 \label{eq:Von-Karman-momentum}
 \end{equation}
 
-Equation \ref{eq:Von-Karman-momentum} is known as the general form of the von K\'{a}rm\'{a}n momentum integral equation and it is applicable to laminar, transitional and turbulent boundary layers \citep{Schlichting-79}. However, in order for the equation to be solved, knowledge of the function describing how the velocity, $u$, varies with depth, $y$, within the boundary layer is required.
+Equation \ref{eq:Von-Karman-momentum} is known as the general form of the von K\'{a}rm\'{a}n momentum integral equation and it is applicable to laminar, transitional and turbulent boundary layers \citep{Schlichting-79}. However, in order for the equation to be solved, knowledge of the function describing how the velocity, $u$, varies with the depth within the boundary layer, $y$, is required.
 
 
 For steady flow over a flat plate, \citet{Blasius-1908} showed that for laminar boundary layers the velocity distribution could be represented via:
@@ -170,7 +170,7 @@ Equation \ref{eq:Blasius} is known as the Blasius equation and has been confirme
 \end{figure}
 
 
-The determination of the velocity profile within a turbulent boundary layer is considerably more difficult however. A popular approach based on data gained from pipe flow experiments carried out by Nikuradse is the assumption of a power law velocity distribution:
+However, the determination of the velocity profile within a turbulent boundary layer is considerably more difficult. A popular approach based on data gained from pipe flow experiments carried out by Nikuradse is the assumption of a power law velocity distribution:
 
 \begin{equation}
 \frac{u}{U} = \left( \frac{y}{R} \right)^{\frac{1}{n}}
@@ -182,16 +182,16 @@ where $R$ is the radius of the pipe and the exponent $n$ varies slightly with th
 For turbulent flows with higher Reynolds numbers ($Re > 3 \times 10^{6}$), there are two important empirical equations. Firstly, in the viscous sub-layer adjacent to the boundary, there is a relationship known as the law of the wall:
 
 \begin{equation}
-\frac{u}{u_{\tau}} = \frac{y u_{\tau}}{\nu}
+\frac{u}{u_{*}} = \frac{y u_{*}}{\nu}
 \label{eq:Law-of-the-wall}
 \end{equation}
 
-where $u_{\tau} = \sqrt{\tau_{0} / \rho}$ is known as the friction velocity \citep{Shames-03}.
+where $u_{*} = \sqrt{\tau_{0} / \rho}$ is known as the friction or shear velocity \citep{Shames-03}.
 
 Above the viscous sub-layer, the shear stress can no longer be assumed to be constant over the depth and a logarithmic velocity law applies:
 
 \begin{equation}
-\frac{u}{u_{\tau}} = \frac{1}{\alpha} \ln \left( \frac{y u_{\tau}}{\nu} \right) + B
+\frac{u}{u_{*}} = \frac{1}{\alpha} \ln \left( \frac{y u_{*}}{\nu} \right) + B
 \label{eq:Log-law}
 \end{equation}
 
@@ -251,7 +251,7 @@ For flow around a bluff body in the absence of viscosity there would be no bound
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-The equation used to determine the total drag (Eq. \ref{eq:Total-drag-force-classical}) is based on an idealized situation where the fluid comes to a complete stop over the projected area of the body and the force on the object is completely due to stagnation pressure over the whole front area. Since no real object exactly corresponds to this behaviour, a drag coefficient, \Cd, is introduced. This drag coefficient is the ratio of drag for any real object to that of the ideal object and incorporates the effects of both skin friction and pressure drag. For instance, the ideal plate shown in Figure \ref{fig:Ideal-plate} would have a drag coefficient of 1, while the actual plate, depicted in Figure \ref{fig:Real-plate}, experiences additional drag due to a suction pressure on the rear face as the fluid flows around it and subsequently has a higher drag coefficient of around 1.15 \citep{Shames-03}.
+The equation used to determine the total drag (Eq. \ref{eq:Total-drag-force-classical}) is based on an idealized situation where the fluid comes to a complete stop over the projected area of the body and the force on the rigid or bluff object is completely due to stagnation pressure over the whole front area. Since no real object exactly corresponds to this behaviour, a drag coefficient, \Cd, is introduced. This drag coefficient is the ratio of drag for any real object to that of the ideal object and incorporates the effects of both skin friction and pressure drag. For instance, the ideal plate shown in Figure \ref{fig:Ideal-plate} would have a drag coefficient of 1, while the actual plate, depicted in Figure \ref{fig:Real-plate}, experiences additional drag due to a suction pressure on the rear face as the fluid flows around it and subsequently has a higher drag coefficient of around 1.15 \citep{Shames-03}.
 
 
 \begin{figure}[H]

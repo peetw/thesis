@@ -6,7 +6,7 @@
 \label{sec:Data-analysis}
 
 
-Through Figure \ref{fig:F-vs-U}, it can be seen that the relationship between drag force and velocity deviates from the quadratic law specified in Equation \ref{eq:Total-drag-force-classical}, for both the foliated and defoliated states. Instead, the drag force exhibits an approximately linear variation with velocity due to the tree reconfiguring in the flow, causing the projected area to decrease with increasing velocity. This is illustrated in Figure \ref{fig:Salix-flexing}, which contains a selection of frames captured by a side viewing camera attached to the underside of the carriage. The reconfiguration of the specimen is an essential mechanism employed by vegetation in order to reduce the stress induced by an external flow \citep{Harder-04}.
+Through Figure \ref{fig:F-vs-U}, it can be seen that the relationship between drag force and velocity deviates from the quadratic law described by Equation \ref{eq:Total-drag-force-classical}, for both the foliated and defoliated tree states. Instead, the drag force exhibits an approximately linear variation with velocity due to the tree reconfiguring in the flow, causing the projected area to decrease with increasing velocity. This is illustrated in Figure \ref{fig:Salix-flexing}, which contains a selection of frames captured by a side viewing camera attached to the underside of the carriage. It is claimed that the reconfiguration of the specimen is an essential mechanism employed by vegetation in order to reduce the stress induced by an external flow \citep{Harder-04}.
 
 
 \begin{figure}[H]
@@ -30,7 +30,9 @@ Figure \ref{fig:Salix-flexing} demonstrates one of the main difficulties in appl
 \subsection{Approach}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-In this section an analysis of the experimental data obtained from the Hydralab project is undertaken using two different approaches, with the aim of providing practical relationships that can be used to give better estimates of the drag force on complex flexible vegetation. To this end, the data for all the tested specimens is considered as a whole, rather than developing separate analyses for each of the three tree species (\Alnus, \Populus and \Salix). This is because the morphology of an individual specimen is not totally determined by species, but is heavily influenced by the local conditions (soil type, moisture content, competition, \etc) in which it grows \citep{Haines-04}. For example, the species \textit{Salix alba}, which is widely used in river management, can exist in both a single and multi-stem form within a small area, depending on the different conditions each tree experiences \citep{Rauch-04}.
+In this section an analysis of the experimental data obtained from the Hydralab project is undertaken using two different approaches, with the aim of providing functional relationships that can be used to give better estimates of the hydrodynamic drag force exerted on submerged flexible vegetation. To this end, the data for all the tested specimens is considered as a whole, rather than developing separate analyses for each of the three tree species (\Alnus, \Populus and \Salix). This is because the morphology of an individual specimen is not totally determined by species, but is heavily influenced by the local conditions (soil type, moisture content, competition, \etc) in which it grows \citep{Haines-04}. For example, the species \textit{Salix alba}, which is widely used in river management, can exist in both a single and multi-stem form within a small area, depending on the different conditions each tree experiences \citep{Rauch-04}.
+
+
 
 In the first analysis the drag force exerted on the specimens is assumed to vary linearly with velocity, while in the second analysis the drag force is investigated via a power-law relation with velocity based on the Vogel exponent. In both cases, the results from the predicted relationships are compared to two 'baseline' equations: a linear regression of the data; and the classical drag formula. 
 
@@ -38,8 +40,37 @@ In the first analysis the drag force exerted on the specimens is assumed to vary
 
 
 
+To measure the quality of the fit to the observed data, it is often customary to express the 'goodness of fit' in terms of the coefficient of determination, known as \Rsq. However, in this case where non-linear regression is utilised in the fitting process, such a value is not easily defined since the coefficient of determination requires the presence of an intercept, which may or may not exist in a non-linear model. Therefore, a pseudo coefficient of determination for non-linear regression \citep{Gaudoin-03} can be defined as:
 
-Finally, in the following analyses of the Hydralab data, the density of water is taken as a constant $\rho = 1000$ \density. A value had to be assumed since the density of the water in the facility was not directly measured. This value was deemed acceptable as the towing tank contained fresh water at room temperature.
+\begin{equation}
+R^{2} = 1 - \frac{SSE}{SST}
+\label{eq:R-square}
+\end{equation}
+
+where $SSE$ is the summed square of residuals, and $SST$ is the total sum of squares. The values of $SSE$ and $SST$, respectively, are calculated using the two equations below:
+
+\begin{subequations}
+\begin{equation}
+SSE = \sum^{n}_{i=1} (y_{i} - f_{i})^{2}
+\label{eq:SSE}
+\end{equation}
+\begin{equation}
+SST = \sum^{n}_{i=1} (y_{i} - y_{av})^{2}
+\label{eq:SST}
+\end{equation}
+\label{eq:SSE-and-SST}
+\end{subequations}
+
+where $n$ is the number of data points, $y_{i}$ is a measured data value, $f_{i}$ is the value predicted by the fit, and $y_{av}$ is the mean of the measured data.
+
+
+
+
+
+
+
+
+Finally, in the following analyses, the density of water is taken as a constant $\rho = 1000$ \density. A value had to be assumed since the density of the water in the facility was not directly measured. This value was deemed acceptable as the towing tank contained fresh water at room temperature.
 
 
 
@@ -51,7 +82,7 @@ Reference other people's assumption that force is linear (see Mayhead-73, Fahti-
 
 Xavier et al found that there was a 
 
-
+In this analysis...
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -64,18 +95,36 @@ Assuming that the drag force varies linearly with velocity, the equation of the 
 F = mU + c
 \end{equation}
 
-where $m$ is the gradient of the force-velocity line and $c$ is the intercept with the y-axis.
-
-To avoid a negative drag force at low velocities in the case when $c < 0$, a threshold velocity, \Ut, is introduced below which the classical drag equation (Eq. \ref{eq:Total-drag-force-classical}) applies. \citet{Xavier-10} calculated this value by applying a linear regression analysis to each data set and then systematically discarding lower velocity data until the coefficient of determination, R\sps{2}, was greater than 0.99 for the linear regression. This approach, however, introduces a number of subjective elements. Firstly, the value of the coefficient of determination at which the linear regression fit was deemed to be acceptable was arbitrarily chosen. ???
-
-Therefore, to reduce the subjectivity of the approach used by \citet{Xavier-10}, a new method of calculating the threshold velocity is presented. The threshold velocity is equated here as the intersection between the linear force regression line (derived using all force-velocity data points) and the quadratic curve described by the classical drag equation, in which the gradient of the linear regression line, $m$, is used as the value of $\frac{1}{2} \rho C_{d} A_{p}$ (why ???). The intersection of these two functions will be at the point where:
+where $m$ is the gradient of the force-velocity line and $c$ is the intercept with the y-axis. Referring to the classical drag equation (Eq. \ref{eq:Total-drag-force-classical}), the gradient term can be expressed:
 
 \begin{equation}
-F_{rigid} = F_{flex}
+m = \frac{1}{2} \rho C_{dv} A_{p}
+\end{equation}
+
+However, the drag coefficient, $C_{dv}$, differs from its usual definition in that it has units of velocity in order to maintain dimensional correctness.
+
+
+To avoid a negative drag force at low velocities in the case when $c < 0$, a threshold velocity, \Ut, is introduced below which the classical drag equation is valid. \citet{Xavier-09} calculated this value by implementing a linear regression analysis on the force-velocity data for each tree and condition and then systematically discarding lower velocity data until the coefficient of determination, R\sps{2}, was greater than 0.99 for the linear regression. A power-law regression was then applied to the discarded lower velocities, plus two or three of the lowest velocities from the linear regression, and the threshold velocity taken at the point where the two curves intersected.
+
+This approach, however, introduced a number of subjective elements. Firstly, the value of the coefficient of determination at which the linear regression fit was deemed to be acceptable was arbitrarily chosen. For instance, while a coefficient of determination of 0.99 implies an excellent fit with the data, a slightly lower value, such as 0.95, also indicates a very close agreement. Due to the nature of the method detailed above, selecting a different cut-off value for the coefficient of determination would impact on the threshold velocity.
+
+Secondly, unless the linear regression line is tangential to the power-law curve, there will be two intersection points. It is not specified which of intersection points was chosen as the threshold. Also, when undertaking the power-law regression, it is unclear how the number of velocities added to the velocities discarded from the linear regression analysis was determined. 
+
+
+Therefore, to reduce the subjectivity of the approach used by \citet{Xavier-09}, a new method of calculating the threshold velocity is presented. It is redefined here as the velocity at which the object's response to hydrodynamic loading transitions from the behaviour of a rigid body to that of a flexible body. At this point, the linear drag force regression line (derived using all the velocity points) intersects with the quadratic function described by the classical drag equation for rigid bodies, \ie:
+
+\begin{equation}
+\frac{1}{2} \rho C_{d} A_{p} U^{2} = \frac{1}{2} \rho C_{dv} A_{p} U + c
 \label{eq:Classical-equal-linear}
 \end{equation}
 
-Substituting the gradient of the linear regression line, $m$, into the classical drag force equation and replacing the right hand side with the linear approximation:
+And, for this point only, the combined characteristic drag coefficients are equal:
+
+\begin{equation}
+C_{d} A_{p} = C_{dv} A_{p}
+\end{equation}
+
+Thus, substituting the gradient of the linear regression line, $m$, into Equation \ref{eq:Classical-equal-linear} and rearranging yields:
 
 \begin{equation}
 mU^{2} = mU + c
@@ -86,17 +135,17 @@ mU^{2} - mU - c = 0
 \label{eq:Classical-linear-quadratic}
 \end{equation}
 
-Equation \ref{eq:Classical-equal-linear} is now a quadratic expression and thus the threshold velocity, \Ut, can be found by taking the root of Equation \ref{eq:Classical-linear-quadratic}, \ie:
+Equation \ref{eq:Classical-equal-linear} is now a quadratic expression in which the variables are provided via the linear regression analysis of each specimen's entire force-velocity data. The threshold velocity, \Ut, can thus be found by taking the root of Equation \ref{eq:Classical-linear-quadratic}:
 
 \begin{equation}
-U_{t} = \frac{m \pm \sqrt{m^{2} + 4ac}}{2m}
+U_{t} = \frac{m \pm \sqrt{m^{2} + 4mc}}{2m}
 \label{eq:Ut-quadratic-solution}
 \end{equation}
 
-The solution to Equation \ref{eq:Ut-quadratic-solution} has two roots since it is a quadratic equation. Preliminary results using this approach showed that when the greater of the two roots was taken the threshold velocity was unreasonably high and did not correspond to the beginning of the linear drag force phase (see Appendix Tables \ref{tab:Alnus-linear-threshold} - \ref{tab:Salix-linear-threshold}). Therefore, the lower of the two roots is taken as the threshold velocity, \ie:
+Preliminary results using this approach showed that when the greater of the two roots was taken the threshold velocity was unreasonably high and did not correspond to the beginning of the linear drag force phase (see Tables \ref{tab:Alnus-linear-threshold} - \ref{tab:Salix-linear-threshold}). Therefore, the lower of the two roots is taken as the threshold velocity:
 
 \begin{equation}
-U_{t} = \frac{m - \sqrt{m^{2} + 4ac}}{2m}
+U_{t} = \frac{m - \sqrt{m^{2} + 4mc}}{2m}
 \label{eq:Ut-root}
 \end{equation}
 
@@ -107,7 +156,7 @@ U_{t} = \frac{m - \sqrt{m^{2} + 4ac}}{2m}
 Stuff
 
 \begin{table}[H]
-\caption{Linear regression analysis for \Alnus specimens}
+\caption{Linear regression analysis of the force-velocity data for \Alnus specimens}
 \centering
 \begin{threeparttable}
 \begin{footnotesize}
@@ -137,7 +186,7 @@ A5 & 75.6 & -13.0 & 0.220 & 0.9900 & & 63.2 & -14.1 & 0.335 & 0.9847 \tabularnew
 
 
 \begin{table}[H]
-\caption{Linear regression analysis for \Populus specimens}
+\caption{Linear regression analysis of the force-velocity data for \Populus specimens}
 \centering
 \begin{threeparttable}
 \begin{footnotesize}
@@ -169,7 +218,7 @@ P4B1 & 19.1 & -1.6 & 0.091 & 0.9956 & & - & - & - & - \tabularnewline \bottomrul
 
 
 \begin{table}[H]
-\caption{Linear regression analysis for \Salix specimens}
+\caption{Linear regression analysis of the force-velocity data for \Salix specimens}
 \centering
 \begin{threeparttable}
 \begin{footnotesize}
@@ -221,28 +270,28 @@ Stuff
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{Foliated_Phys_Linear_m_dims}
-\caption{Variation of linear regression gradient, $m$, with foliated specimen physical properties}
+\caption{Variation of linear regression gradient, $m$, with foliated specimen physical properties: height (a); basal diameter (b); \first quartile diameter (c); mid-stem diameter (d); \third quartile diameter (e)}
 \label{fig:Foliated_Phys_Linear_m_dims}
 \end{figure}
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{Foliated_Phys_Linear_m_mass}
-\caption{Variation of linear regression gradient, $m$, with foliated specimen physical properties, \cont}
+\caption{Variation of linear regression gradient, $m$, with foliated specimen physical properties: wet mass (a); dry mass (b); volume (c); wet density (d); dry density (e)}
 \label{fig:Foliated_Phys_Linear_m_mass}
 \end{figure}
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{Defoliated_Phys_Linear_m_dims}
-\caption{Variation of linear regression gradient, $m$, with defoliated specimen physical properties}
+\caption{Variation of linear regression gradient, $m$, with defoliated specimen physical properties: height (a); basal diameter (b); \first quartile diameter (c); mid-stem diameter (d); \third quartile diameter (e)}
 \label{fig:Defoliated_Phys_Linear_m_dims}
 \end{figure}
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{Defoliated_Phys_Linear_m_mass}
-\caption{Variation of linear regression gradient, $m$, with defoliated specimen physical properties, \cont}
+\caption{Variation of linear regression gradient, $m$, with defoliated specimen physical properties: wet mass (a); dry mass (b); volume (c); wet density (d); dry density (e)}
 \label{fig:Defoliated_Phys_Linear_m_mass}
 \end{figure}
 
@@ -251,28 +300,28 @@ Stuff
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{Foliated_Phys_Linear_c_dims}
-\caption{Variation of linear regression intercept, $c$, with foliated specimen physical properties}
+\caption{Variation of linear regression intercept, $c$, with foliated specimen physical properties: height (a); basal diameter (b); \first quartile diameter (c); mid-stem diameter (d); \third quartile diameter (e)}
 \label{fig:Foliated_Phys_Linear_c_dims}
 \end{figure}
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{Foliated_Phys_Linear_c_mass}
-\caption{Variation of linear regression intercept, $c$, with foliated specimen physical properties, \cont}
+\caption{Variation of linear regression intercept, $c$, with foliated specimen physical properties: wet mass (a); dry mass (b); volume (c); wet density (d); dry density (e)}
 \label{fig:Foliated_Phys_Linear_c_mass}
 \end{figure}
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{Defoliated_Phys_Linear_c_dims}
-\caption{Variation of linear regression intercept, $c$, with defoliated specimen physical properties}
+\caption{Variation of linear regression intercept, $c$, with defoliated specimen physical properties: height (a); basal diameter (b); \first quartile diameter (c); mid-stem diameter (d); \third quartile diameter (e)}
 \label{fig:Defoliated_Phys_Linear_c_dims}
 \end{figure}
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{Defoliated_Phys_Linear_c_mass}
-\caption{Variation of linear regression intercept, $c$, with defoliated specimen physical properties, \cont}
+\caption{Variation of linear regression intercept, $c$, with defoliated specimen physical properties: wet mass (a); dry mass (b); volume (c); wet density (d); dry density (e)}
 \label{fig:Defoliated_Phys_Linear_c_mass}
 \end{figure}
 
@@ -281,7 +330,7 @@ From Figures \ref{fig:Foliated_Phys_Linear_m_dims} to \ref{fig:Defoliated_Phys_L
 
 
 \begin{table}[H]
-\caption{Linear regression analysis of linear force gradient, $m$, for each of the measured physical properties}
+\caption{Linear regression analysis of the linear force gradient, $m$, for each of the measured physical properties of all the specimens}
 \centering
 \begin{threeparttable}
 \begin{footnotesize}
@@ -316,7 +365,7 @@ Dry density & 0.12 & 17.53 & 0.121 & & -0.01 & 44.94 & 0.002 \tabularnewline \bo
 
 
 \begin{table}[H]
-\caption{Linear regression analysis of linear force y-axis intercept, $c$, for each of the measured physical properties}
+\caption{Linear regression analysis of the linear force y-axis intercept, $c$, for each of the measured physical properties of all the specimens}
 \centering
 \begin{threeparttable}
 \begin{footnotesize}
@@ -545,16 +594,18 @@ Compare Ut values with those found by \citet{Xavier-09}
 \subsection{Vogel exponent}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-As stated at the beginning of Section \ref{sec:Data-analysis}, flexible vegetation tends to reconfigure and streamline under wind or flow loading in order to reduce the magnitude of the drag force it experiences. The extent to which the vegetation reconfigures and the drag force deviates from the squared velocity relationship (Eq. \ref{eq:Total-drag-force-classical}), has often been expressed in terms of a Vogel exponent:
+As stated at the beginning of Section \ref{sec:Data-analysis}, flexible vegetation tends to reconfigure and streamline under wind or flow loading in order to reduce the magnitude of the drag force it experiences. The extent to which the vegetation reconfigures and the drag force deviates from the squared velocity relationship (Eq. \ref{eq:Total-drag-force-classical}), has often been expressed in terms of a Vogel exponent, \E:
 
 \begin{equation}
 F \propto U^{2+\psi}
 \label{eq:Vogel-exponent}
 \end{equation}
 
-where $F$ is the total drag force, $U$ is the free stream velocity and \E is the Vogel exponent. The idea was first introduced by \citet{Vogel-84} and later investigated, for example, by \citet{Gaylord-94} and \citet{Gosselin-10}.
+where $F$ is the total drag force, and $U$ is the free stream velocity.
 
-Example exponent values
+The idea was first introduced by \citet{Vogel-84} and later investigated, for example, by \citet{Gaylord-94} and \citet{Gosselin-10}. In this section, the value of the Vogel exponent is investigated for each of the specimens and ???.
+
+% Example exponent values - move to chapter 2 (lit review)
 
 %2006 The hydrodynamic effects of shape and size change during reconfiguration of flexible macroalga (M Boller, E Carrington)
 %
@@ -567,14 +618,14 @@ Example exponent values
 \subsubsection{Theory}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-In order to obtain values for the Vogel exponent, a regression analysis was carried out on the force-velocity data sets using the 'fit' command in the plotting program gnuplot. The 'fit' command takes a specified function and implements the Marquardt-Levenberg procedure, which is a non-linear least-squares fitting algorithm, on the input data and returns the values of the function variables. For the analysis in this section the following power-law function was entered to be used in the fitting operation:
+??? In order to obtain values for the Vogel exponent, a regression analysis was carried out on the force-velocity data sets using the 'fit' command in the plotting program gnuplot. The 'fit' command takes a specified function and implements the Marquardt-Levenberg procedure, which is a non-linear least-squares fitting algorithm, on the input data and returns the values of the function variables. For the analysis in this section the following power-law function was entered to be used in the fitting operation: ???
 
 \begin{equation}
-y = B.x^{2+E}
+F(U) = B.U^{2+\psi}
 \label{eq:gnuplot-power-function}
 \end{equation}
 
-where $y$ was the measured drag force input data, $x$ was the velocity input data, $B$ was an arbitrary coefficient to be found, and $E$ represented the Vogel exponent.
+where $F$ was the measured drag force input data, $U$ was the velocity input data, and $B$ was an arbitrary coefficient to be found.
 
 
 Equating the classical drag force equation (Eq. \ref{eq:Total-drag-force-classical}) and the power law function applied to the data (Eq. \ref{eq:gnuplot-power-function}), it can be seen that the squared velocity term cancels from both sides, so that:
@@ -586,34 +637,14 @@ Equating the classical drag force equation (Eq. \ref{eq:Total-drag-force-classic
 Further, since the flow is assumed to be incompressible, the density can be taken to be constant over the range of temperatures in the towing tank and the expression reduces to:
 
 \begin{equation}
-C_{d} A_{p} = b.U^{\psi}
+C_{d} A_{p} \equiv b.U^{\psi}
 \label{eq:CdAp-prop-Vogel}
 \end{equation}
 
-Equation \ref{eq:CdAp-prop-Vogel} clearly shows that the product of the drag coefficient, \Cd, and projected area, \Ap, is a function of the velocity. In the case of a negative Vogel exponent ($\psi < 0$), the combined drag coefficient and projected area term will decrease in value as the velocity increases, thereby reproducing the effect of the vegetation's reconfiguration. This enables the specimens to be categorised based on their Vogel exponent and the value of the coefficient, $b$.
+Equation \ref{eq:CdAp-prop-Vogel} clearly shows that the product of the drag coefficient, \Cd, and projected area, \Ap, is a function of the velocity. In the case of a negative Vogel exponent, the combined drag coefficient and projected area term will decrease in value as the velocity increases, thereby reproducing the effect of the vegetation's reconfiguration. This enables the specimens to be categorised based on their Vogel exponent and the value of the coefficient, $b$.
 
-To measure the quality of the fit to the observed data, it is often customary to express the 'goodness of fit' in terms of the coefficient of determination, known as \Rsq. However, in this case where non-linear regression is utilised in the fitting process, such a value is not easily defined since the coefficient of determination requires the presence of an intercept, which may or may not exist in a non-linear model. Therefore, a pseudo coefficient of determination for non-linear regression \citep{Gaudoin-03} can be defined as:
 
-\begin{equation}
-R^{2} = 1 - \frac{SSE}{SST}
-\label{eq:R-square}
-\end{equation}
-
-where $SSE$ is the summed square of residuals, and $SST$ is the total sum of squares. The values of $SSE$ and $SST$, respectively, are calculated using the two equations below:
-
-\begin{subequations}
-\begin{equation}
-SSE = \sum^{n}_{i=1} (y_{i} - f_{i})^{2}
-\label{eq:SSE}
-\end{equation}
-\begin{equation}
-SST = \sum^{n}_{i=1} (y_{i} - y_{av})^{2}
-\label{eq:SST}
-\end{equation}
-\label{eq:SSE-and-SST}
-\end{subequations}
-
-where $n$ is the number of data points, $y_{i}$ is a measured data value, $f_{i}$ is the value predicted by the fit, and $y_{av}$ is the mean of the measured data.
+In the following sections, when describing the Vogel exponent, the terms 'greater' and 'lesser' refer to the magnitude of the exponent, rather than its absolute value, since a more negative exponent implies a greater degree of reconfiguration. For instance, an exponent of $\psi = -0.75$ is said to be greater than an exponent of $\psi = -0.50$.
 
 
 
@@ -621,15 +652,11 @@ where $n$ is the number of data points, $y_{i}$ is a measured data value, $f_{i}
 \subsubsection{Results}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-In total there are 31 discrete specimens, including the data from the tests carried out on the main branches of some specimens (\eg those suffixed 'B\#'). Of the 31 data sets, there were 8 specimens that were only tested in a foliated condition due to the fact that once the main branches had been cut from a foliated specimen to be tested separately, the specimen could not be tested as a whole tree in a defoliated state. Therefore, there are 23 sets of data which can be compared.
-
-In the following, when used to describe the Vogel exponent, the terms 'greater' and 'lesser' refer to the magnitude of the exponent rather than its absolute value since a more negative exponent implies a greater degree of reconfiguration. For instance, an exponent of $\psi = -0.75$ is said to be greater than an exponent of $\psi = -0.50$.
-
-The parameters of the power-law fit as found by the non-linear regression are summarised in Tables \ref{tab:Alnus-vogel} to \ref{tab:Salix-vogel} for each of the three different tree species and for both the foliated and defoliated data sets. The coefficient of determination, \Rsq, is also included.
+The power-law coefficients, $B$, and the Vogel exponents, \E, as found by the regression analysis of Equation {eq:gnuplot-power-function} are summarised in Tables \ref{tab:Alnus-vogel} to \ref{tab:Salix-vogel} for each of the three different tree species and for both the foliated and defoliated data sets. The coefficient of determination, \Rsq, is also included (see Equation \ref{eq:R-square}).
 
 
 \begin{table}[H]
-\caption{Vogel exponents for \Alnus specimens}
+\caption{Vogel exponent analysis for the \Alnus specimens}
 \centering
 \begin{threeparttable}
 \begin{footnotesize}
@@ -658,7 +685,7 @@ A5 & 57.75 & -0.613 & 0.9996 & & 43.63 & -0.457 & 0.9995 \tabularnewline \bottom
 
 
 \begin{table}[H]
-\caption{Vogel exponents for \Populus specimens}
+\caption{Vogel exponent analysis for the \Populus specimens}
 \centering
 \begin{threeparttable}
 \begin{footnotesize}
@@ -689,7 +716,7 @@ P4B1 & 18.01 & -0.751 & 0.9998 & & - & - & - \tabularnewline \bottomrule
 
 
 \begin{table}[H]
-\caption{Vogel exponents for \Salix specimens}
+\caption{Vogel exponent analysis for the \Salix specimens}
 \centering
 \begin{threeparttable}
 \begin{footnotesize}
@@ -759,56 +786,56 @@ Stuff
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{Foliated_Phys_Vogel_B_dims}
-\caption{Variation of power-law coefficient, $B$, with foliated specimen physical properties}
+\caption{Variation of power-law coefficient, $B$, with foliated specimen physical properties: height (a); basal diameter (b); \first quartile diameter (c); mid-stem diameter (d); \third quartile diameter (e)}
 \label{fig:Foliated_Phys_Vogel_B_dims}
 \end{figure}
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{Foliated_Phys_Vogel_B_mass}
-\caption{Variation of power-law coefficient, $B$, with foliated specimen physical properties, \cont}
+\caption{Variation of power-law coefficient, $B$, with foliated specimen physical properties: wet mass (a); dry mass (b); volume (c); wet density (d); dry density (e)}
 \label{fig:Foliated_Phys_Vogel_B_mass}
 \end{figure}
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{Defoliated_Phys_Vogel_B_dims}
-\caption{Variation of power-law coefficient, $B$, with defoliated specimen physical properties}
+\caption{Variation of power-law coefficient, $B$, with defoliated specimen physical properties: height (a); basal diameter (b); \first quartile diameter (c); mid-stem diameter (d); \third quartile diameter (e)}
 \label{fig:Defoliated_Phys_Vogel_B_dims}
 \end{figure}
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{Defoliated_Phys_Vogel_B_mass}
-\caption{Variation of power-law coefficient, $B$, with defoliated specimen physical properties, \cont}
+\caption{Variation of power-law coefficient, $B$, with defoliated specimen physical properties: wet mass (a); dry mass (b); volume (c); wet density (d); dry density (e)}
 \label{fig:Defoliated_Phys_Vogel_B_mass}
 \end{figure}
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{Foliated_Phys_Vogel_E_dims}
-\caption{Variation of Vogel exponent, $\psi$, with foliated specimen physical properties}
+\caption{Variation of Vogel exponent, $\psi$, with foliated specimen physical properties: height (a); basal diameter (b); \first quartile diameter (c); mid-stem diameter (d); \third quartile diameter (e)}
 \label{fig:Foliated_Phys_Vogel_E_dims}
 \end{figure}
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{Foliated_Phys_Vogel_E_mass}
-\caption{Variation of Vogel exponent, $\psi$, with foliated specimen physical properties, \cont}
+\caption{Variation of Vogel exponent, $\psi$, with foliated specimen physical properties: wet mass (a); dry mass (b); volume (c); wet density (d); dry density (e)}
 \label{fig:Foliated_Phys_Vogel_E_mass}
 \end{figure}
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{Defoliated_Phys_Vogel_E_dims}
-\caption{Variation of Vogel exponent, $\psi$, with defoliated specimen physical properties}
+\caption{Variation of Vogel exponent, $\psi$, with defoliated specimen physical properties: height (a); basal diameter (b); \first quartile diameter (c); mid-stem diameter (d); \third quartile diameter (e)}
 \label{fig:Defoliated_Phys_Vogel_E_dims}
 \end{figure}
 
 \begin{figure}[H]
 \centering
 \includegraphics[width=\textwidth]{Defoliated_Phys_Vogel_E_mass}
-\caption{Variation of Vogel exponent, $\psi$, with defoliated specimen physical properties, \cont}
+\caption{Variation of Vogel exponent, $\psi$, with defoliated specimen physical properties: wet mass (a); dry mass (b); volume (c); wet density (d); dry density (e)}
 \label{fig:Defoliated_Phys_Vogel_E_mass}
 \end{figure}
 
@@ -817,7 +844,7 @@ Stuff
 
 
 \begin{table}[H]
-\caption{Linear regression analysis of power-law coefficient, $B$, for each of the measured physical properties}
+\caption{Linear regression analysis of the power-law coefficient, $B$, for each of the measured physical properties of all the specimens}
 \centering
 \begin{threeparttable}
 \begin{footnotesize}
@@ -851,7 +878,7 @@ Dry density & 0.11 & 16.87 & 0.119 &  & 0.00 & 35.92 & 0.000 \tabularnewline \bo
 
 
 \begin{table}[H]
-\caption{Linear regression analysis of the Vogel exponent, $E$, for each of the measured physical properties}
+\caption{Linear regression analysis of the Vogel exponent, $E$, for each of the measured physical properties of all the specimens}
 \centering
 \begin{threeparttable}
 \begin{footnotesize}
@@ -1091,12 +1118,14 @@ Limitations of Vogel exponent approach. How well does proposed relationship pred
 %predictions for individuals are all within 0.4 N at 2.0 m/s
 
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
 
 \begin{figure}[H]
 \centering
 \subfloat[Foliated specimens]{\includegraphics[width=0.9\textwidth]{CdAp-vs-U_Foliated}\label{fig:CdAp-vs-U-foliated}}
 \\
 \subfloat[Defoliated specimens]{\includegraphics[width=0.9\textwidth]{CdAp-vs-U_Defoliated}\label{fig:CdAp-vs-U-defoliated}}
-\caption{Variation of the combined drag area coefficient with velocity for foliated (a) and defoliated (b) specimens}
+\caption{Variation of the combined drag area coefficient with velocity for the foliated (a) and defoliated (b) specimens}
 \label{fig:CdAp-vs-U}
 \end{figure}

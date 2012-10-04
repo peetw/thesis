@@ -55,7 +55,9 @@
 \newcommand{\Rsq}{$R^{2}$\xspace}
 \newcommand{\E}{$\psi$\xspace}
 
-
+\newcommand{\first}{1\sps{st}\xspace}
+\newcommand{\second}{2\sps{nd}\xspace}
+\newcommand{\third}{3\sps{rd}\xspace}
 
 
 \begin{document}
@@ -123,10 +125,10 @@
 \chapter{A Drag Approach for Hydraulic Modelling of Full-scale Trees}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\input{Hydralab/bak/1_Introduction}
-%\input{Hydralab/2_Drag_force_theory}
-%\input{Hydralab/3_Experimental_data}
-%\input{Hydralab/4_Data_analysis}
+\input{Hydralab/1_Introduction}
+\input{Hydralab/2_Drag_force_theory}
+\input{Hydralab/3_Experimental_data}
+\input{Hydralab/4_Data_analysis}
 %\input{Hydralab/5_Testing}
 
 
@@ -164,7 +166,7 @@
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \bibliographystyle{apalike}
-\bibliography{/home/peet/Documents/PhD/Thesis/References/references}
+\bibliography{/home/peet/Documents/Thesis/References/references}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
@@ -176,7 +178,239 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \appendix
 
-\chapter{Appendix Data}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Hydrodynamic Drag of Full-Scale Trees}
+\section{Specimen Physical Properties}
+
+\begin{table}[H]
+\caption{\textit{Alnus} dimensions}
+\centering
+\begin{footnotesize}
+\begin{tabular}
+{m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}
+>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}}
+\toprule
+Specimen & \pbox{20cm}{\centering Height\newline(m)} & Base diam. (mm) & 1\sps{st} Quartile diam. (mm) & Mid-stem diam. (mm) & 3\sps{rd} Quartile diam. (mm) \tabularnewline \midrule
+A1 & 2.45 & 58.41 & 29.24 & 25.31 & 10.52 \tabularnewline
+A2 & 3.6 & 35.02 & 33.16 & 17.98 & 8.58 \tabularnewline
+A3 & 2.6 & 28.38 & 21.26 & 15.67 & 4.63 \tabularnewline
+A4 & 2.4 & 27.08 & 21.99 & 16.23 & 8.2 \tabularnewline
+A5 & 1.8 & 28.29 & 19.52 & 12.2 & 8.06 \tabularnewline \addlinespace
+Average & 2.57 & 35.44 & 25.03 & 17.48 & 8.00 \tabularnewline \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:Alnus_dims}
+\end{table}
+
+\begin{table}[H]
+\caption{\Alnus wood mass}
+\centering
+\begin{footnotesize}
+\begin{tabular}{m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}
+>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}}
+\toprule
+Specimen & \pbox{20cm}{\centering Wet mass\newline(g)} & \pbox{20cm}{\centering Dry mass\newline(g)} & Volume (cm\sps{3}) & Wet density (\density) & Dry density (\density) \tabularnewline \midrule
+A1 & 2110 & - & 1394 & 1513.6 & - \tabularnewline
+A2 & 2772 & 1289 & 2866 & 967.2 & 449.7 \tabularnewline
+A3 & - & - & - & - & - \tabularnewline
+A4 & 1168 & 529 & 1194 & 978.2 & 443 \tabularnewline
+A5 & 1228 & - & 1331 & 922.6 & - \tabularnewline \addlinespace
+Average & 1819.50 & 909.00 & 1696.25 & 1095.40 & 446.35 \tabularnewline \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:Alnus_wood-mass}
+\end{table}
+
+\begin{table}[H]
+\caption{\Alnus leaf mass}
+\centering
+\begin{footnotesize}
+\begin{tabular}{m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}
+>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}}
+\toprule
+Specimen & \pbox{20cm}{\centering Wet mass\newline(g)} & \pbox{20cm}{\centering Dry mass\newline(g)} & Volume (cm\sps{3}) & Wet density (\density) & Dry density (\density) \tabularnewline \midrule
+A1 & 148 & 32 & 222 & 666.7 & 144.1 \tabularnewline
+A2 & 220 & 48 & 290 & 758.6 & 165.5 \tabularnewline
+A3 & - & - & - & - & - \tabularnewline
+A4 & 144 & 30 & 200 & 720 & 150 \tabularnewline
+A5 & 102 & 22 & 130 & 784.6 & 169.2 \tabularnewline \addlinespace
+Average & 153.50 & 33.00 & 210.50 & 732.48 & 157.20 \tabularnewline \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:Alnus_leaf-mass}
+\end{table}
+
+
+\begin{table}[H]
+\caption{\Populus dimensions}
+\centering
+\begin{footnotesize}
+\begin{tabular}
+{m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}
+>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}}
+\toprule
+Specimen & \pbox{20cm}{\centering Height\newline(m)} & Base diam. (mm) & 1\sps{st} Quartile diam. (mm) & Mid-stem diam. (mm) & 3\sps{rd} Quartile diam. (mm) \tabularnewline \midrule
+P1 & 2.68 & 34.97 & 18.2 & 12.38 & 7.95 \tabularnewline
+P2 & 3.77 & 36.5 & 22.7 & 21 & 8.24 \tabularnewline
+P2B1 & - & - & - & - & - \tabularnewline
+P2B2 & - & - & - & - & - \tabularnewline
+P3 & 2.6 & 23.23 & 19.85 & 16.44 & 6.73 \tabularnewline
+P4 & 3.9 & 35.44 & 29.48 & 21.68 & 16.37 \tabularnewline
+P4B1 & - & - & - & - & - \tabularnewline \addlinespace
+Average & 3.24 & 32.54 & 22.56 & 17.88 & 9.82 \tabularnewline \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:Populus_dims}
+\end{table}
+
+\begin{table}[H]
+\caption{\Populus wood mass}
+\centering
+\begin{footnotesize}
+\begin{tabular}{m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}
+>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}}
+\toprule
+Specimen & \pbox{20cm}{\centering Wet mass\newline(g)} & \pbox{20cm}{\centering Dry mass\newline(g)} & Volume (cm\sps{3}) & Wet density (\density) & Dry density (\density) \tabularnewline \midrule
+P1 & 1210 & 560 & 1218 & 993.4 & 459.7 \tabularnewline
+P2 & 2082 & 933 & - & - & - \tabularnewline
+P2B1 & 1364 & 611 & - & - & - \tabularnewline
+P2B2 & 718 & 317 & 417 & 1721.8 & 760.1 \tabularnewline
+P3 & 840 & 378 & 945 & 888.8 & 400 \tabularnewline
+P4 & 2416 & 1009 & 2344 & 1030.7 & 430.4 \tabularnewline
+P4B1 & 2076 & 867 & 1964 & 1057 & 41.4 \tabularnewline \addlinespace
+Average & 1529.43 & 667.86 & 1377.60 & 1138.34 & 418.32 \tabularnewline \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:Populus_wood-mass}
+\end{table}
+
+\begin{table}[H]
+\caption{\Populus leaf mass}
+\centering
+\begin{footnotesize}
+\begin{tabular}{m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}
+>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}}
+\toprule
+Specimen & \pbox{20cm}{\centering Wet mass\newline(g)} & \pbox{20cm}{\centering Dry mass\newline(g)} & Volume (cm\sps{3}) & Wet density (\density) & Dry density (\density) \tabularnewline \midrule
+P1 & - & - & - & - & - \tabularnewline
+P2 & 182 & 36 & 240 & 758.3 & 150 \tabularnewline
+P2B1 & 122 & 24.1 & 150 & 813.3 & 160.7 \tabularnewline
+P2B2 & 60 & 11.9 & 90 & 666.7 & 132.2 \tabularnewline
+P3 & 78 & 16 & 100 & 780 & 160 \tabularnewline
+P4 & 218 & 67.1 & - & - & - \tabularnewline
+P4B1 & 78 & 24 & 100 & 780 & 240 \tabularnewline \addlinespace
+Average & 123.00 & 29.85 & 136.00 & 759.67 & 168.58 \tabularnewline \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:Populus_leaf-mass}
+\end{table}
+
+
+\begin{table}[H]
+\caption{\Salix dimensions}
+\centering
+\begin{footnotesize}
+\begin{tabular}
+{m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}
+>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}}
+\toprule
+Specimen & \pbox{20cm}{\centering Height\newline(m)} & Base diam. (mm) & 1\sps{st} Quartile diam. (mm) & Mid-stem diam. (mm) & 3\sps{rd} Quartile diam. (mm) \tabularnewline \midrule
+S1 & 2.1 & 29.42 & 24.68 & 17.41 & 7.66 \tabularnewline
+S2 & 2.4 & 26.21 & 21.36 & 11.42 & 2.79 \tabularnewline
+S3 & 3.95 & 44.4 & 40.12 & 27.5 & 9.75 \tabularnewline
+S4 & 2 & 22.9 & 16.06 & 8.62 & 5.43 \tabularnewline
+S5 & 3.6 & 47.07 & 14.25 & 18.15 & 8.66 \tabularnewline
+S5B1 & - & - & - & - & - \tabularnewline
+S5B2 & - & - & - & - & - \tabularnewline
+S6 & 3.2 & 25.31 & 11.95 & 9.27 & 4.99 \tabularnewline
+S6B1 & - & - & - & - & - \tabularnewline
+S6B2 & - & - & - & - & - \tabularnewline
+S7 & 2.3 & 31.46 & 19.4 & 14.99 & 8.42 \tabularnewline
+S7B1 & - & - & - & - & - \tabularnewline
+S7B2 & - & - & - & - & - \tabularnewline
+S7B3 & - & - & - & - & - \tabularnewline
+S8 & 3 & 20.13 & 17.13 & 13.27 & 4.74 \tabularnewline
+S9 & 3.6 & 28.6 & 22.5 & 14.37 & 7.1 \tabularnewline
+S10 & 3.24 & 33.12 & 31.27 & 21.9 & 13.72 \tabularnewline
+S11 & 3.5 & 25.98 & 17.94 & 11.42 & 7.29 \tabularnewline
+S12 & 4.1 & 29.08 & 20.8 & 15.78 & 7.01 \tabularnewline \addlinespace
+Average & 3.08 & 30.31 & 21.46 & 15.34 & 7.30 \tabularnewline \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:Salix_dims}
+\end{table}
+
+\begin{table}[H]
+\caption{\Salix wood mass}
+\centering
+\begin{footnotesize}
+\begin{tabular}{m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}
+>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}}
+\toprule
+Specimen & \pbox{20cm}{\centering Wet mass\newline(g)} & \pbox{20cm}{\centering Dry mass\newline(g)} & Volume (cm\sps{3}) & Wet density (\density) & Dry density (\density) \tabularnewline \midrule
+S1 & 2892 & 378 & 2271 & 1273.4 & 166.4 \tabularnewline
+S2 & 1450 & - & 1561 & 928.9 & - \tabularnewline
+S3 & 5450 & - & 5250 & 1038.1 & - \tabularnewline
+S4 & 714 & - & - & - & - \tabularnewline
+S5 & 2416 & 973 & 3051 & 791.9 & 318.9 \tabularnewline
+S5B1 & 1286 & 583 & 1594 & 806.7 & 365.7 \tabularnewline
+S5B2 & 1130 & 512 & 1457 & 775.5 & 351.4 \tabularnewline
+S6 & 1538 & 655 & 1788 & 300.8 & 366.3 \tabularnewline
+S6B1 & 920 & 392 & 1039 & 885.4 & 377.2 \tabularnewline
+S6B2 & 618 & 263 & 749 & 825.1 & 351.1 \tabularnewline
+S7 & 2070 & 856 & 2359 & 877.4 & 362.8 \tabularnewline
+S7B1 & 554 & 244 & 604 & 917.2 & 403.9 \tabularnewline
+S7B2 & 796 & 351 & 907 & 877.6 & 386.9 \tabularnewline
+S7B3 & 720 & 262 & 848 & 849 & 308.9 \tabularnewline
+S8 & 744 & 316 & 765 & 972.5 & 413 \tabularnewline
+S9 & 1524 & 770 & 1540 & 989.6 & 500 \tabularnewline
+S10 & 2486 & 1115 & 2388 & 1041 & 466.9 \tabularnewline
+S11 & 706 & 353 & 1039 & 679.4 & 339.7 \tabularnewline
+S12 & 954 & 529 & 1346 & 708.7 & 393 \tabularnewline \addlinespace
+Average & 1524.63 & 534.50 & 1697.56 & 863.23 & 367.01 \tabularnewline \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:Salix_wood-mass}
+\end{table}
+
+\begin{table}[H]
+\caption{\Salix leaf mass}
+\centering
+\begin{footnotesize}
+\begin{tabular}{m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}
+>{\centering}m{0.135\textwidth}>{\centering}m{0.135\textwidth}}
+\toprule
+Specimen & \pbox{20cm}{\centering Wet mass\newline(g)} & \pbox{20cm}{\centering Dry mass\newline(g)} & Volume (cm\sps{3}) & Wet density (\density) & Dry density (\density) \tabularnewline \midrule
+S1 & 190 & 44 & - & - & - \tabularnewline
+S2 & 72 & 18 & 120 & 600 & 150 \tabularnewline
+S3 & 324 & 66 & 490 & 661.2 & 134.7 \tabularnewline
+S4 & 132 & 32 & - & - & - \tabularnewline
+S5 & 612 & - & 720 & 850.0 & - \tabularnewline
+S5B1 & 298 & 74 & 350 & 851.4 & 211.4 \tabularnewline
+S5B2 & 314 & - & 370 & 848.6 &  \tabularnewline
+S6 & 558 & 139.5 & 840 & 664.3 & 166.1 \tabularnewline
+S6B1 & 296 & 74 & 490 & 604.1 & 151 \tabularnewline
+S6B2 & 262 & 65.5 & 350 & 748.6 & 187.1 \tabularnewline
+S7 & 179 & - & 315 & 568.3 & - \tabularnewline
+S7B1 & 60 & - & 115 & 521.7 & - \tabularnewline
+S7B2 & 72 & - & 130 & 553.8 & - \tabularnewline
+S7B3 & 47 & - & 70 & 671.4 & - \tabularnewline
+S8 & 230 & 84 & - & - & - \tabularnewline
+S9 & 466 & - & 510 & 913.7 & - \tabularnewline
+S10 & 352 & 84 & 470 & 748.9 & 178.7 \tabularnewline
+S11 & 116 & 52 & 170 & 682.4 & 305.9 \tabularnewline
+S12 & 84 & 50 & 120 & 700 & 416.7 \tabularnewline \addlinespace
+Average & 245.47 & 65.25 & 351.88 & 699.27 & 211.29 \tabularnewline \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:Salix_leaf-mass}
+\end{table}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Linear Force Analysis}
+
 
 \begin{table}[H]
 \caption{Threshold velocities for the linear force analysis of the \Alnus specimens}
@@ -270,6 +504,10 @@ S12 & 0.151 & 0.849 & & 0.311 & 0.689 \tabularnewline \bottomrule
 \end{threeparttable}
 \label{tab:Salix-linear-threshold}
 \end{table}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Vogel Exponent Analysis}
 
 
 \end{document}
