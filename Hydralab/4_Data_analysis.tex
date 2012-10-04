@@ -78,9 +78,10 @@ Finally, in the following analyses, the density of water is taken as a constant 
 \subsection{Linear drag force relationship}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-Reference other people's assumption that force is linear (see Mayhead-73, Fahti-97, Vogel-, P's thesis and Wilson et al unpub). This agrees with the data in Figures \ref{fig:F-vs-U-foliated} and \ref{fig:F-vs-U-defoliated} which show a linear variation.
+%MOVE THIS TO LIT REVIEW
+%Reference other people's assumption that force is linear (see Mayhead-73, Fahti-97, Vogel-, P's thesis and Wilson et al unpub). This agrees with %the data in Figures \ref{fig:F-vs-U-foliated} and \ref{fig:F-vs-U-defoliated} which show a linear variation.
 
-Xavier et al found that there was a 
+%Xavier et al found that there was a 
 
 In this analysis...
 
@@ -106,10 +107,7 @@ However, the drag coefficient, $C_{dv}$, differs from its usual definition in th
 
 To avoid a negative drag force at low velocities in the case when $c < 0$, a threshold velocity, \Ut, is introduced below which the classical drag equation is valid. \citet{Xavier-09} calculated this value by implementing a linear regression analysis on the force-velocity data for each tree and condition and then systematically discarding lower velocity data until the coefficient of determination, R\sps{2}, was greater than 0.99 for the linear regression. A power-law regression was then applied to the discarded lower velocities, plus two or three of the lowest velocities from the linear regression, and the threshold velocity taken at the point where the two curves intersected.
 
-This approach, however, introduced a number of subjective elements. Firstly, the value of the coefficient of determination at which the linear regression fit was deemed to be acceptable was arbitrarily chosen. For instance, while a coefficient of determination of 0.99 implies an excellent fit with the data, a slightly lower value, such as 0.95, also indicates a very close agreement. Due to the nature of the method detailed above, selecting a different cut-off value for the coefficient of determination would impact on the threshold velocity.
-
-Secondly, unless the linear regression line is tangential to the power-law curve, there will be two intersection points. It is not specified which of intersection points was chosen as the threshold. Also, when undertaking the power-law regression, it is unclear how the number of velocities added to the velocities discarded from the linear regression analysis was determined. 
-
+This approach, however, introduced a number of subjective elements. Firstly, the value of the coefficient of determination at which the linear regression fit was deemed to be acceptable was arbitrarily chosen. For instance, while a coefficient of determination of 0.99 implies an excellent fit with the data, a slightly lower value, such as 0.95, also indicates a very close agreement. Due to the nature of the method detailed above, selecting a different cut-off value for the coefficient of determination would impact on the threshold velocity. Secondly, unless the linear regression line is tangential to the power-law curve, there will be two intersection points. It is not specified which of intersection points was chosen as the threshold. Also, when undertaking the power-law regression, it is unclear how the number of velocities added to the velocities discarded from the linear regression analysis was determined. 
 
 Therefore, to reduce the subjectivity of the approach used by \citet{Xavier-09}, a new method of calculating the threshold velocity is presented. It is redefined here as the velocity at which the object's response to hydrodynamic loading transitions from the behaviour of a rigid body to that of a flexible body. At this point, the linear drag force regression line (derived using all the velocity points) intersects with the quadratic function described by the classical drag equation for rigid bodies, \ie:
 
