@@ -29,11 +29,13 @@ Figure \ref{fig:Salix-flexing} demonstrates one of the main difficulties in appl
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{Methodology}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\label{sec:Methodology}
+
 
 In this section an analysis of the experimental data obtained from the Hydralab project is undertaken using two different approaches, with the aim of providing functional relationships that can be used to give better estimates of the hydrodynamic drag force exerted on submerged flexible vegetation. To this end, the data for all the tested specimens is considered as a whole, rather than developing separate analyses for each of the three tree species (\Alnus, \Populus and \Salix). This is because the morphology of an individual specimen is not totally determined by species, but is heavily influenced by the local conditions (soil type, moisture content, competition, \etc) in which it grows \citep{Haines-04}. For example, the species \textit{Salix alba}, which is widely used in river management, can exist in both a single and multi-stem form within the same locality, depending on the different conditions each tree experiences \citep{Rauch-04}.
 
 
-In each of the approaches, a regression analysis is applied to the force-velocity data set of every specimen, with the foliated and defoliated states examined separately. In the first analysis the drag force exerted on the specimens is assumed to vary linearly with velocity, while in the second analysis the drag force is investigated via a power-law relation with velocity based on the Vogel exponent. The parameters of the equation used in the respective regression analyses are then plot against each of the physical properties that were recorded from the specimens. This enables a further linear regression to be carried out that links the parameters of the original force-velocity regression equation to a specimen's physical properties.
+In each of the approaches, a regression analysis is applied to the force-velocity data set of every specimen, with the foliated and defoliated states examined separately. In the first approach the drag force exerted on the specimens is assumed to vary linearly with velocity, while in the second the drag force is investigated via a power-law relation with velocity based on the Vogel exponent. The parameters of the equation used in the respective regression analyses are then plot against each of the physical properties that were recorded from the specimens. This enables a further linear regression to be carried out that links the parameters of the original force-velocity regression equation to a specimen's physical properties.
 
 If the initial force-velocity regression equation is expressed in its generic form, as in Equation \ref{eq:Generic-regression}, the process can be illustrated schematically (see Figures \ref{fig:F-vs-U-S1-Vogel} and \ref{fig:Parameters-vs-phys}).
 
@@ -42,7 +44,7 @@ F = f(z_{1}, z_{2}, U)
 \label{eq:Generic-regression}
 \end{equation}
 
-Figure \ref{fig:F-vs-U-S1-Vogel} shows the fit of an example regression equation to the force-velocity data:
+Figure \ref{fig:F-vs-U-S1-Vogel} shows the fit of an example regression equation to the force-velocity data.
 
 \begin{figure}[H]
 \centering
@@ -51,7 +53,7 @@ Figure \ref{fig:F-vs-U-S1-Vogel} shows the fit of an example regression equation
 \label{fig:F-vs-U-S1-Vogel}
 \end{figure}
 
-The analysis is repeated for every specimen and the values of the parameters are recorded. The parameters are here denoted $z_{1}$ and $z_{2}$ for the purpose of demonstration only. Figure \ref{fig:Parameters-vs-phys} is a plot of the resulting regression parameters against a measured physical property:
+The analysis is repeated for every specimen and the values of the parameters are recorded. The parameters are here denoted $z_{1}$ and $z_{2}$ for the purpose of demonstration only. Figure \ref{fig:Parameters-vs-phys} is a plot of the resulting regression parameters against a measured physical property.
 
 \begin{figure}[H]
 \centering
@@ -68,16 +70,14 @@ The equations of the linear regression lines in Figure \ref{fig:Parameters-vs-ph
 z_{1} = p_{z_{1}}x + q_{z_{1}}
 \label{eq:Param-1}
 \end{equation}
-
 \begin{equation}
 z_{2} = p_{z_{2}}x + q_{z_{2}}
 \label{eq:Param-2}
 \end{equation}
-
 \label{eq:Regression-params}
 \end{subequations}
 
-where $z_{1}$ and $z_{2}$ are the parameters for the regression relationship describing the variation in drag force with velocity (see Eq. \ref{eq:Generic-regression}); $p_{z_{n}}$ and $q_{z_{n}}$ are the gradient and intercept of the linear regression lines in Figure \ref{fig:Parameters-vs-phys}; and $x$ is the value of a physical property for a given specimen.
+where $z_{1}$ and $z_{2}$ are the parameters for the regression relationship describing the variation in drag force with velocity (see Eq. \ref{eq:Generic-regression}); $p_{z_{i}}$ and $q_{z_{i}}$ are the gradient and intercept of the linear regression lines in Figure \ref{fig:Parameters-vs-phys}; and $x$ is the value of a physical property for a given specimen.
 
 
 
@@ -130,7 +130,7 @@ where $y_{i}$ and $f_{i}$ have the same definition as in Equation \ref{eq:SSE-an
 where $n$ is the number of force-velocity data points for a given specimen.
 
 
-Finally, in the following analyses, the density of water is taken as a constant $\rho = 1000$ \density. A value had to be assumed since the density of the water in the facility was not directly measured. This value was deemed acceptable as the towing tank contained fresh water at room temperature.
+Finally, in the following analyses, the density of water is taken as a constant $\rho = 1000$ \density. A value had to be assumed since the density of the water in the facility was not directly measured. This value is deemed acceptable as the towing tank contained fresh water at room temperature.
 
 
 
@@ -183,11 +183,10 @@ C_{d} A_{p} = C_{dv} A_{p}
 Thus, substituting the gradient of the linear regression line, $m$, into Equation \ref{eq:Classical-equal-linear} and rearranging yields:
 
 \begin{equation}
-mU^{2} = mU + c
-\end{equation}
-
-\begin{equation}
+\begin{split}
+mU^{2} = mU + c \\ \\
 mU^{2} - mU - c = 0
+\end{split}
 \label{eq:Classical-linear-quadratic}
 \end{equation}
 
@@ -198,7 +197,7 @@ U_{t} = \frac{m \pm \sqrt{m^{2} + 4mc}}{2m}
 \label{eq:Ut-quadratic-solution}
 \end{equation}
 
-Preliminary results using this approach showed that when the greater of the two roots was taken, the threshold velocity was unreasonably high and did not correspond to the beginning of the linear drag force phase (see Tables \ref{tab:Alnus-linear-threshold} - \ref{tab:Salix-linear-threshold}). Therefore, the lower of the two roots is taken as the threshold velocity:
+Preliminary results using this approach showed that when the greater of the two roots is taken, the threshold velocity is unreasonably high and does not correspond to the beginning of the linear drag force phase (see Tables \ref{tab:Alnus-linear-threshold} - \ref{tab:Salix-linear-threshold}). Therefore, the lower of the two roots is taken as the threshold velocity:
 
 \begin{equation}
 U_{t} = \frac{m - \sqrt{m^{2} + 4mc}}{2m}
@@ -339,12 +338,20 @@ S12 & 45.5 & -5.8 & 0.151 & 0.9981 & & 33.7 & -7.2 & 0.311 & 0.9967 \tabularnewl
 \label{tab:Salix-linear}
 \end{table}
 
-??? Figure \ref{fig:Linear-regression-SD4} illustrates the key points of the linear-force fit for the defoliated \Salix specimen S4 ???:
+
+Inspecting the coefficient of determination, \Rsq, in Tables \ref{tab:Alnus-linear} to \ref{tab:Salix-linear}, it can be seen that the linear-force assumption is applicable to the measured data for the range of tested velocities, with the coefficient of determination for all specimens being within the limit of 0.9759 to 0.9999.
+
+Comparing the threshold velocities, \Ut, there are only two specimens (\Salix S8 and S9) for which it is higher in a foliated state than it is in a defoliated state. The reasons for this are unclear since the data for all other specimens agree with the prediction that the threshold will be higher in a defoliated rather than foliated state due to there being proportionally less drag for a given velocity when defoliated. This prediction is further supported by the fact that, in all cases, the linear-force gradient, $m$, is greater when a specimen is foliated rather than defoliated, indicating a greater increase in drag force for a given increase in velocity.
+
+The variation in the linear-force intercept, $c$, is not as clearly defined as the variation in threshold velocity or linear-force gradient. In eight cases the value of the intercept is more negative when the specimen is foliated, while it is more negative for fourteen specimens when they are defoliated. However, the magnitude is roughly similar between the foliated and defoliated states for each specimen. Additionally, the intercept is less than zero in all cases. This is because the linear regression does not take account of the quadratic response at low velocities and therefore underestimates the drag force exerted in this range.
+
+
+Figure \ref{fig:Linear-regression-SD4} illustrates the key points of the linear-force analysis, using the defoliated \Salix specimen S4. The excellent agreement with the measured data is apparent, as is the underestimation of the drag force at low velocities when only the linear regression is applied (Fig. \ref{fig:Linear-regression-SD4-pre}). The threshold velocity, \Ut, and the two-part description of the drag force, as defined in Equation \ref{eq:Linear-force-eqs-mc}, are shown in Figure \ref{fig:Linear-regression-SD4-post}. It can be seen that the combination of the linear regression and the classical drag equation  clearly captures the variation in drag force at low velocities with more accuracy than the linear regression in isolation, whilst also avoiding negative drag force values.
 
 \begin{figure}[H]
 \centering
-\subfloat[]{\includegraphics[width=0.5\textwidth]{Linear_Regression_S-D4_Pre}} \hfill
-\subfloat[]{\includegraphics[width=0.5\textwidth]{Linear_Regression_S-D4_Post}} \hfill
+\subfloat[]{\includegraphics[width=0.5\textwidth]{Linear_Regression_S-D4_Pre}\label{fig:Linear-regression-SD4-pre}} \hfill
+\subfloat[]{\includegraphics[width=0.5\textwidth]{Linear_Regression_S-D4_Post}\label{fig:Linear-regression-SD4-post}} \hfill
 \caption{Linear regression of the force-velocity data for the defoliated \Salix specimen S4. Linear regression only (a); combined linear regression and quadratic equation (b)}
 \label{fig:Linear-regression-SD4}
 \end{figure}
@@ -355,12 +362,35 @@ S12 & 45.5 & -5.8 & 0.151 & 0.9981 & & 33.7 & -7.2 & 0.311 & 0.9967 \tabularnewl
 \subsubsection{Correlation with physical properties}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-Stuff
+In order to establish a relationship between the linear-force gradients, $m$, and intercepts, $c$, listed in Tables \ref{tab:Alnus-linear} to \ref{tab:Salix-linear}, and the physical properties of the specimens, a further regression analysis is undertaken. To illustrate this, the correlation with wet mass for the foliated specimens' linear-force gradients and intercepts is shown in Figure \ref{fig:Linear-regression-wet-mass}. The plots for the remaining physical properties are provided in Appendix Figures \ref{fig:Foliated_Phys_Linear_m_dims} to \ref{fig:Defoliated_Phys_Linear_c_mass}.
 
 
+\begin{figure}[H]
+\centering
+\subfloat[]{\includegraphics[width=0.5\textwidth]{Linear_Params-vs-Wet-mass_Foliated_m}} \hfill
+\subfloat[]{\includegraphics[width=0.5\textwidth]{Linear_Params-vs-Wet-mass_Foliated_c}} \hfill
+\caption{Variation in (a) linear-force gradient, $m$, and (b) intercept, $c$, with wet mass for all foliated specimens}
+\label{fig:Linear-regression-wet-mass}
+\end{figure}
 
 
-From Figures \ref{fig:Foliated_Phys_Linear_m_dims} to \ref{fig:Defoliated_Phys_Linear_c_mass} it is apparent that there are varying degrees of correlation between the physical properties of the specimens and the gradients and intercepts of the linear approximations to the measured drag forces. In order to quantify the correlations, a linear regression analysis is undertaken for each of the plots in Figures \ref{fig:Foliated_Phys_Linear_m_dims} to \ref{fig:Defoliated_Phys_Linear_c_mass}.
+Assuming a linear relationship with specimen physical property, the linear-force gradient and intercept can be expressed:
+
+\begin{subequations}
+\begin{equation}
+m = p_{m}x + q_{m}
+\label{eq:Linear-param-1}
+\end{equation}
+\begin{equation}
+c = p_{c}x + q_{c}
+\label{eq:Linear-param-2}
+\end{equation}
+\label{eq:Linear-params}
+\end{subequations}
+
+where $p_{i}$ and $q_{i}$ are the gradient and intercept of the physical property linear regression lines (see Fig. \ref{fig:Linear-regression-wet-mass}), and $x$ is the value of a physical property for a given specimen.
+
+The results of the physical property regression analyses are summarised in Tables \ref{tab:Phys-linear-m} and \ref{tab:Phys-linear-c} for all foliated and defoliated specimens, and include the gradient, $p_{i}$, and intercept, $q_{i}$, for each regression, along with the corresponding coefficient of determination, \Rsq.
 
 
 \begin{table}[H]
@@ -369,22 +399,22 @@ From Figures \ref{fig:Foliated_Phys_Linear_m_dims} to \ref{fig:Defoliated_Phys_L
 \begin{threeparttable}
 \begin{footnotesize}
 \begin{tabular}
-{m{0.205\textwidth}>{\centering}m{0.09\textwidth}>{\centering}m{0.09\textwidth}
->{\centering}m{0.09\textwidth}m{0.01\textwidth}>{\centering}m{0.09\textwidth}>{\centering}m{0.09\textwidth}
->{\centering}m{0.09\textwidth}}
+{m{0.215\textwidth}>{\centering}m{0.08\textwidth}>{\centering}m{0.08\textwidth}
+>{\centering}m{0.08\textwidth}m{0.01\textwidth}>{\centering}m{0.08\textwidth}>{\centering}m{0.08\textwidth}
+>{\centering}m{0.08\textwidth}}
 \toprule
  & \multicolumn{3}{c}{Foliated} & & \multicolumn{3}{c}{Defoliated} \tabularnewline \cmidrule(lr){2-4} \cmidrule(lr){6-8}
 Physical property & $p_m$\tnote{(a)} & $q_m$\tnote{(b)} & \Rsq\tnote{(c)} & & $p_m$ & $q_m$ & \Rsq \tabularnewline \midrule
-Height & 13.94 & 43.65 & 0.060 & & 5.84 & 41.68 & 0.012 \tabularnewline
-Base diam. & 1.79 & 28.05 & 0.159 & & 1.79 & 3.88 & 0.209 \tabularnewline
-1\sps{st} Quartile diam. & 3.29 & 11.33 & 0.302 & & 4.90 & -55.00 & 0.675 \tabularnewline
-Mid-stem diam. & 4.12 & 18.03 & 0.258 & & 4.40 & -13.24 & 0.376 \tabularnewline
-3\sps{rd} Quartile diam. & 3.64 & 56.43 & 0.073 & & 4.89 & 22.08 & 0.119 \tabularnewline
-Wet mass & 31.42 & 19.86 & 0.729 & & 28.23 & 12.53 & 0.864 \tabularnewline
-Dry mass & 43.05 & 43.03 & 0.162 & & 43.19 & 23.00 & 0.197 \tabularnewline
-Volume & 0.03 & 14.93 & 0.702 & & 0.03 & 7.51 & 0.816 \tabularnewline
-Wet density & 0.05 & 25.83 & 0.059 & & 0.05 & 7.16 & 0.113 \tabularnewline
-Dry density & 0.12 & 17.53 & 0.121 & & -0.01 & 44.94 & 0.002 \tabularnewline \bottomrule
+Height (m) & 13.94 & 43.65 & 0.060 & & 5.84 & 41.68 & 0.012 \tabularnewline
+Base \diameter{} (mm) & 1.79 & 28.05 & 0.159 & & 1.79 & 3.88 & 0.209 \tabularnewline
+1\sps{st} Quart. \diameter{} (mm) & 3.29 & 11.33 & 0.302 & & 4.90 & -55.00 & 0.675 \tabularnewline
+Mid-stem \diameter{} (mm) & 4.12 & 18.03 & 0.258 & & 4.40 & -13.24 & 0.376 \tabularnewline
+3\sps{rd} Quart. \diameter{} (mm) & 3.64 & 56.43 & 0.073 & & 4.89 & 22.08 & 0.119 \tabularnewline
+Wet mass (kg) & 31.42 & 19.86 & 0.729 & & 28.23 & 12.53 & 0.864 \tabularnewline
+Dry mass (kg) & 43.05 & 43.03 & 0.162 & & 43.19 & 23.00 & 0.197 \tabularnewline
+Volume (cm\sps{3}) & 0.03 & 14.93 & 0.702 & & 0.03 & 7.51 & 0.816 \tabularnewline
+Wet density (\density) & 0.05 & 25.83 & 0.059 & & 0.05 & 7.16 & 0.113 \tabularnewline
+Dry density (\density) & 0.12 & 17.53 & 0.121 & & -0.01 & 44.94 & 0.002 \tabularnewline \bottomrule
 \end{tabular}
 \begin{tablenotes}
 \item [(a)] Linear regr. gradient
@@ -404,22 +434,22 @@ Dry density & 0.12 & 17.53 & 0.121 & & -0.01 & 44.94 & 0.002 \tabularnewline \bo
 \begin{threeparttable}
 \begin{footnotesize}
 \begin{tabular}
-{m{0.205\textwidth}>{\centering}m{0.09\textwidth}>{\centering}m{0.09\textwidth}
->{\centering}m{0.09\textwidth}m{0.01\textwidth}>{\centering}m{0.09\textwidth}>{\centering}m{0.09\textwidth}
->{\centering}m{0.09\textwidth}}
+{m{0.215\textwidth}>{\centering}m{0.08\textwidth}>{\centering}m{0.08\textwidth}
+>{\centering}m{0.08\textwidth}m{0.01\textwidth}>{\centering}m{0.08\textwidth}>{\centering}m{0.08\textwidth}
+>{\centering}m{0.08\textwidth}}
 \toprule
  & \multicolumn{3}{c}{Foliated} & & \multicolumn{3}{c}{Defoliated} \tabularnewline \cmidrule(lr){2-4} \cmidrule(lr){6-8}
 Physical property & $p_c$\tnote{(a)} & $q_c$\tnote{(b)} & \Rsq\tnote{(c)} & & $p_c$ & $q_c$ & \Rsq \tabularnewline \midrule
-Height & -0.398 & -8.93 & 0.002 & & 0.705 & -11.65 & 0.008 \tabularnewline
-Base diam. & -0.045 & -8.70 & 0.004 & & -0.259 & -1.78 & 0.184 \tabularnewline
-1\sps{st} Quartile diam. & -0.499 & 1.12 & 0.279 & & -0.599 & 4.20 & 0.426 \tabularnewline
-Mid-stem diam. & -0.391 & -3.73 & 0.093 & & -0.538 & -0.91 & 0.237 \tabularnewline
-3\sps{rd} Quartile diam. & -0.203 & -8.51 & 0.009 & & -0.636 & -4.94 & 0.085 \tabularnewline
-Wet mass & -3.598 & -2.22 & 0.382 & & -4.063 & -2.66 & 0.617 \tabularnewline
-Dry mass & -3.581 & -5.59 & 0.043 & & -4.209 & -4.89 & 0.038 \tabularnewline
-Volume & -0.003 & -2.17 & 0.292 & & -0.004 & -1.96 & 0.562 \tabularnewline
-Wet density & -0.010 & 1.00 & 0.093 & & -0.009 & 0.99 & 0.157 \tabularnewline
-Dry density & -0.021 & 2.05 & 0.243 & & 0.005 & -8.29 & 0.016 \tabularnewline \bottomrule
+Height (m) & -0.398 & -8.93 & 0.002 & & 0.705 & -11.65 & 0.008 \tabularnewline
+Base \diameter{} (mm) & -0.045 & -8.70 & 0.004 & & -0.259 & -1.78 & 0.184 \tabularnewline
+1\sps{st} Quart. \diameter{} (mm) & -0.499 & 1.12 & 0.279 & & -0.599 & 4.20 & 0.426 \tabularnewline
+Mid-stem \diameter{} (mm) & -0.391 & -3.73 & 0.093 & & -0.538 & -0.91 & 0.237 \tabularnewline
+3\sps{rd} Quart. \diameter{} (mm) & -0.203 & -8.51 & 0.009 & & -0.636 & -4.94 & 0.085 \tabularnewline
+Wet mass (kg) & -3.598 & -2.22 & 0.382 & & -4.063 & -2.66 & 0.617 \tabularnewline
+Dry mass (kg) & -3.581 & -5.59 & 0.043 & & -4.209 & -4.89 & 0.038 \tabularnewline
+Volume (cm\sps{3}) & -0.003 & -2.17 & 0.292 & & -0.004 & -1.96 & 0.562 \tabularnewline
+Wet density (\density) & -0.010 & 1.00 & 0.093 & & -0.009 & 0.99 & 0.157 \tabularnewline
+Dry density (\density) & -0.021 & 2.05 & 0.243 & & 0.005 & -8.29 & 0.016 \tabularnewline \bottomrule
 \end{tabular}
 \begin{tablenotes}
 \item [(a)] Linear regr. gradient
@@ -432,7 +462,7 @@ Dry density & -0.021 & 2.05 & 0.243 & & 0.005 & -8.29 & 0.016 \tabularnewline \b
 \end{table}
 
 
-From Table \ref{tab:Phys-linear-m} it can be seen that for both the foliated and defoliated states the gradient of the linear approximation to the measured force, $m$, is most closely related to the wet mass and volume of the specimens. In the foliated case the coefficients of determination for the wet mass and volume are 0.729 and 0.702 respectively. The correlation with the other physical properties is much lower, with the next highest coefficient of determination being 0.302 for the 1\sps{st} quartile diameter. There is slightly better correlation when the specimens are defoliated, with the coefficients of determination for the wet mass and volume being 0.864 and 0.816 respectively. Again, the next highest correlation is with the 1\sps{st} quartile diameter, which has a coefficient of determination of 0.675.
+From Table \ref{tab:Phys-linear-m} it can be seen that, for both the foliated and defoliated states, the linear-force gradient, $m$, is most closely related to the wet mass and volume of the specimens. In the foliated case the coefficients of determination for the wet mass and volume are 0.729 and 0.702 respectively. The correlation with the other physical properties is much lower, with the next highest coefficient of determination being 0.302 for the 1\sps{st} quartile diameter. There is slightly better correlation when the specimens are defoliated, with the coefficients of determination for the wet mass and volume being 0.864 and 0.816 respectively. Again, the next highest correlation is with the 1\sps{st} quartile diameter, which has a coefficient of determination of 0.675.
 
 
 Similarly, Table \ref{tab:Phys-linear-c} indicates that the intercept of the linear approximation, $c$, is also best correlated with the specimens' wet mass and volume, although to a lesser extent than the linear gradient, $m$. For example, when the specimens are foliated, the coefficients of determination for the wet mass and volume are only 0.382 and 0.292 respectively. There is somewhat better correlation with the defoliated data where the coefficients of determination for the wet mass and volume are 0.617 and 0.562 respectively. In both the foliated and defoliated cases the third highest correlation is again with the 1\sps{st} quartile diameter.
@@ -440,8 +470,12 @@ Similarly, Table \ref{tab:Phys-linear-c} indicates that the intercept of the lin
 
 
 
+
 correlation with 1\sps{st} quartile diameter - probably to do with the fact that a thicker stem can resist the bending moment better. 1st q easier to measure (non-invasive etc) in practice than mass or volume, but not as good correlation
 
+
+
+??? Introduce error analysis ???
 
 \begin{landscape}
 \begin{table}[H]
@@ -598,6 +632,7 @@ S12 & 1.44 & 39.2 & 424.0 &  & 4.33 & 23.4 & 42.0 &  & 28.43 & 50.3 & 63.8 &  & 
 \end{landscape}
 
 
+Mention that the FC would prefer volume rather than wet mass (easier to measure etc)
 
 
 
@@ -608,6 +643,7 @@ S12 & 1.44 & 39.2 & 424.0 &  & 4.33 & 23.4 & 42.0 &  & 28.43 & 50.3 & 63.8 &  & 
 Compare Ut values with those found by \citet{Xavier-09}
 
 
+Note that the physical property relationships for m and c do not pass through zero (ie $q_{i} != 0$)
 
 
 %2000 Determination of resistance due to shrubs and woody vegetation (G Freeman, et al)
@@ -646,14 +682,14 @@ In this analysis, the value of the Vogel exponent is investigated for each of th
 \subsubsection{Theory}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-In order to obtain values for the Vogel exponent, a regression analysis was carried out on the force-velocity data sets using the following power-law function:
+In order to obtain values for the Vogel exponent, a regression analysis is carried out on the force-velocity data sets using the following power-law function:
 
 \begin{equation}
 F = B.U^{2+\psi}
 \label{eq:Vogel-force}
 \end{equation}
 
-where the coefficient $B$ and Vogel exponent \E were the parameters to be found via regression analysis, $F$ was the measured drag force data, and $U$ was the velocity input data.
+where the coefficient $B$ and Vogel exponent \E are the parameters to be found via regression analysis, $F$ is the measured drag force data, and $U$ is the velocity input data.
 
 Equating the classical drag force equation (Eq. \ref{eq:Total-drag-force-classical}) and the power-law function applied to the data (Eq. \ref{eq:Vogel-force}), it can be seen that the squared velocity term cancels from both sides, so that:
 
@@ -671,7 +707,23 @@ C_{d} A_{p} \equiv b.U^{\psi}
 Equation \ref{eq:CdAp-prop-Vogel} clearly shows that the product of the drag coefficient, \Cd, and projected area, \Ap, is a function of the velocity. In the case of a negative Vogel exponent, the combined drag coefficient and projected area term will decrease in value as the velocity increases, thereby reproducing the effect of the vegetation's reconfiguration. This enables the specimens to be categorised based on their Vogel exponent and the value of the coefficient, $b = \frac{B}{\frac{1}{2} \rho}$.
 
 
-???
+Using the approach laid out in Section \ref{sec:Methodology}, the coefficient, $B$, and Vogel exponent, \E, can be related to the specimens' physical properties via linear regression, \ie:
+
+\begin{subequations}
+\begin{equation}
+B = p_{B}x + q_{B}
+\label{eq:Vogel-param-1}
+\end{equation}
+\begin{equation}
+\psi = p_{\psi}x + q_{\psi}
+\label{eq:Vogel-param-2}
+\end{equation}
+\label{eq:Vogel-params}
+\end{subequations}
+
+where $p_{i}$ and $q_{i}$ are the gradient and intercept of the physical property linear regression lines, and $x$ is the value of a physical property for a given specimen.
+
+The power-law function describing the variation in drag force with velocity (Eq. \ref{eq:Vogel-force}) can now be expressed using the above relationships:
 
 \begin{equation}
 F = (p_{B}x + q_{B})U^{2+(p_{\psi}x + q_{\psi})}
@@ -679,7 +731,7 @@ F = (p_{B}x + q_{B})U^{2+(p_{\psi}x + q_{\psi})}
 \end{equation}
 
 
-In the following sections, when describing the Vogel exponent, the terms 'greater' and 'lesser' refer to the magnitude of the exponent, rather than its absolute value, since a more negative exponent implies a greater degree of reconfiguration. For instance, an exponent of $\psi = -0.75$ is said to be greater than an exponent of $\psi = -0.50$.
+Finally, in the following sections, when describing the Vogel exponent the terms 'greater' and 'lesser' refer to the magnitude of the exponent, rather than its absolute value, since a more negative exponent implies a greater degree of reconfiguration. For instance, an exponent of $\psi = -0.75$ is said to be greater than an exponent of $\psi = -0.50$.
 
 
 
