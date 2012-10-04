@@ -64,7 +64,6 @@ The analysis is repeated for every specimen and the values of the parameters are
 \end{figure}
 
 The equations of the linear regression lines in Figure \ref{fig:Parameters-vs-phys} thus provide the relationship between a specimens's physical property and the parameters in the original force-velocity regression equation, \ie:
-
 \begin{subequations}
 \begin{equation}
 z_{1} = p_{z_{1}}x + q_{z_{1}}
@@ -76,8 +75,7 @@ z_{2} = p_{z_{2}}x + q_{z_{2}}
 \end{equation}
 \label{eq:Regression-params}
 \end{subequations}
-
-where $z_{1}$ and $z_{2}$ are the parameters for the regression relationship describing the variation in drag force with velocity (see Eq. \ref{eq:Generic-regression}); $p_{z_{i}}$ and $q_{z_{i}}$ are the gradient and intercept of the linear regression lines in Figure \ref{fig:Parameters-vs-phys}; and $x$ is the value of a physical property for a given specimen.
+\indent where $z_{1}$ and $z_{2}$ are the parameters for the regression relationship describing the variation in drag force with velocity (see Eq. \ref{eq:Generic-regression}); $p_{z_{i}}$ and $q_{z_{i}}$ are the gradient and intercept of the linear regression lines in Figure \ref{fig:Parameters-vs-phys}; and $x$ is the value of a physical property for a given specimen.
 
 
 
@@ -106,7 +104,7 @@ where $n$ is the number of data points, $y_{i}$ is a measured data value, $f_{i}
 
 
 
-In both of the following analyses, the results from the relationships predicted using the physical properties of the specimens are compared to two 'baseline' equations: a simple linear regression of the data; and the classical drag formula (Eq. \ref{eq:Total-drag-force-classical}), in which the value of $C_{d}A_{p}$ is kept constant with velocity and determined using the first point of each force-velocity data set as shown in Equation \ref{eq:Cd-Ap-zero}:
+In both of the following analyses, the results from the relationships predicted using the physical properties of the specimens are compared to the classical drag formula (Eq. \ref{eq:Total-drag-force-classical}), in which the value of the combined drag coefficient and projected area term, $C_{d}A_{p}$, is kept constant with velocity and determined using the first point of each force-velocity data set, as shown in Equation \ref{eq:Cd-Ap-zero}:
 
 \begin{equation}
 [C_{d} A_{p}]_{0} = \frac{F_{0}}{\frac{1}{2} \rho U_{0}^{2}}
@@ -120,7 +118,7 @@ e_{i} = \left\vert\frac{y_{i}-f{i}}{y_{i}}\right\vert \times 100\%
 \label{eq:Relative-error}
 \end{equation}
 
-where $y_{i}$ and $f_{i}$ have the same definition as in Equation \ref{eq:SSE-and-SST}. The minimum, maximum and mean errors are considered for each relationship and specimen. The mean error is found using:
+where $y_{i}$ and $f_{i}$ have the same definition as in Equation \ref{eq:SSE-and-SST}. For each relationship and specimen the minimum, maximum and mean errors are considered. The mean error is found using:
 
 \begin{equation}
 \bar{e} = \sum^{n}_{i=1} \frac{e_{i}}{n}
@@ -128,7 +126,6 @@ where $y_{i}$ and $f_{i}$ have the same definition as in Equation \ref{eq:SSE-an
 \end{equation}
 
 where $n$ is the number of force-velocity data points for a given specimen.
-
 
 Finally, in the following analyses, the density of water is taken as a constant $\rho = 1000$ \density. A value had to be assumed since the density of the water in the facility was not directly measured. This value is deemed acceptable as the towing tank contained fresh water at room temperature.
 
@@ -182,7 +179,7 @@ C_{d} A_{p} = C_{dv} A_{p}
 Thus, substituting the gradient of the linear regression line, $m$, into Equation \ref{eq:Classical-equal-linear} and rearranging yields:
 \begin{equation}
 \begin{split}
-mU^{2} = mU + c \\ \\
+mU^{2} = mU + c \\
 mU^{2} - mU - c = 0
 \end{split}
 \label{eq:Classical-linear-quadratic}
@@ -211,8 +208,7 @@ As stated previously, the threshold velocity, \Ut, defines the point at which th
 \end{align}
 \label{eq:Linear-force-eqs-mc}
 \end{subequations}
-
-Replacing the linear-force gradient, $m$, and intercept, $c$, terms with the relationships gained from the linear regression with respect to the specimens' physical properties (see Eq.s \ref{eq:Param-1} and \ref{eq:Param-2}), gives the final set of equations describing the variation in drag force with velocity for this analysis:
+\indent Replacing the linear-force gradient, $m$, and intercept, $c$, terms with the relationships gained from the linear regression with respect to the specimens' physical properties (see Eq.s \ref{eq:Param-1} and \ref{eq:Param-2}), gives the final set of equations describing the variation in drag force with velocity for this analysis:
 \begin{subequations}
 \begin{align}
 &F = (p_{m}x + q_{m})U^{2} &0 \leq U < U_{t}\label{eq:Linear-pqx-lt-Ut}\\
@@ -371,7 +367,6 @@ In order to establish a relationship between the linear-force gradients, $m$, an
 
 
 Assuming a linear relationship with specimen physical property, the linear-force gradient and intercept can be expressed:
-
 \begin{subequations}
 \begin{equation}
 m = p_{m}x + q_{m}
@@ -383,8 +378,7 @@ c = p_{c}x + q_{c}
 \end{equation}
 \label{eq:Linear-params}
 \end{subequations}
-
-where $p_{i}$ and $q_{i}$ are the gradient and intercept of the physical property linear regression lines (see Fig. \ref{fig:Linear-regression-wet-mass}), and $x$ is the value of a physical property for a given specimen.
+\indent where $p_{i}$ and $q_{i}$ are the gradient and intercept of the physical property linear regression lines (see Fig. \ref{fig:Linear-regression-wet-mass}), and $x$ is the value of a physical property for a given specimen.
 
 The results of the physical property regression analyses are summarised in Tables \ref{tab:Phys-linear-m} and \ref{tab:Phys-linear-c} for all foliated and defoliated specimens, and include the gradient, $p_{i}$, and intercept, $q_{i}$, for each regression, along with the corresponding coefficient of determination, \Rsq.
 
@@ -473,8 +467,7 @@ Referring back to Equation \ref{eq:Linear-params}, the linear-force gradient and
 \end{align}
 \label{eq:Linear-force-fol-wet-mass}
 \end{subequations}
-
-while the relationship with the wet mass when the specimens are defoliated is given as:
+\indent while the relationship with the wet mass when the specimens are defoliated is given as:
 \begin{subequations}
 \begin{align}
 &F = (28.2x + 12.5)U^{2} &0 \leq U < U_{t}\\
@@ -482,10 +475,9 @@ while the relationship with the wet mass when the specimens are defoliated is gi
 \end{align}
 \label{eq:Linear-force-defol-wet-mass}
 \end{subequations}
+\indent where, for Equations \ref{eq:Linear-force-fol-wet-mass} and \ref{eq:Linear-force-defol-wet-mass}, $x$ is the wet mass in kg of a given specimen.
 
-where, for Equations \ref{eq:Linear-force-fol-wet-mass} and \ref{eq:Linear-force-defol-wet-mass}, $x$ is the wet mass in kg of a given specimen.
-
-The correlation of the linear-force gradient and intercept with the specimens' volume is also investigated here since the correlation is only slightly worse than with the specimens' wet mass. Further, a tree's volume can be measured through photographic methods, making it a less invasive property to measure \insitu than wet mass where the tree has to be cut down. Therefore, again using Equation \ref{eq:Linear-force-eqs-pqx}, the force-velocity relationship with volume for foliated specimens can be specified as:
+The correlation of the linear-force gradient and intercept with the specimens' volume is also investigated here since the correlation is only slightly worse than with the specimens' wet mass. Further, a tree's volume can be measured through photographic methods, making it a less invasive property to measure \insitu than wet mass where the tree has to be cut down. Therefore, again employing Equation \ref{eq:Linear-force-eqs-pqx}, the force-velocity relationship with volume for foliated specimens can be specified as:
 \begin{subequations}
 \begin{align}
 &F = (0.0306x + 14.93)U^{2} &0 \leq U < U_{t}\\
@@ -493,8 +485,7 @@ The correlation of the linear-force gradient and intercept with the specimens' v
 \end{align}
 \label{eq:Linear-force-fol-volume}
 \end{subequations}
-
-while the relationship with the volume when the specimens are defoliated is given as:
+\indent while the relationship with the volume when the specimens are defoliated is given as:
 \begin{subequations}
 \begin{align}
 &F = (0.0306x + 7.51)U^{2} &0 \leq U < U_{t}\\
@@ -502,12 +493,10 @@ while the relationship with the volume when the specimens are defoliated is give
 \end{align}
 \label{eq:Linear-force-defol-volume}
 \end{subequations}
+\indent where, for Equations \ref{eq:Linear-force-fol-volume} and \ref{eq:Linear-force-defol-volume}, $x$ is the volume in cm\sps{3} of a given specimen.
 
-where, for Equations \ref{eq:Linear-force-fol-volume} and \ref{eq:Linear-force-defol-volume}, $x$ is the volume in cm\sps{3} of a given specimen.
 
-
-??? Introduce error analysis ???
-
+Using the approach detailed in Section \ref{sec:Methodology}, the proposed force-velocity relationships are applied to the data for each specimen. The resulting errors are then compared to those generated by the classical drag equation (Eq. \ref{eq:Total-drag-force-classical}), in which the value of the combined drag coefficient and projected area term, $C_{d} A_{p}$, remains constant with velocity (see Equation \ref{eq:Cd-Ap-zero}). Tables \ref{tab:Linear-Alnus-errors} to \ref{tab:Linear-Salix-errors-defol} summarise the error statistics, including the minimum, maximum and mean errors, for the classical drag equation and the wet mass and volume relationships.
 
 
 \begin{landscape}
@@ -621,7 +610,7 @@ S11 & 0.21 & 2.7 & 9.8 &  & 1.53 & 23.0 & 68.4 &  & 17.89 & 37.5 & 64.1 &  & 0 &
 S12 & 0.71 & 14.4 & 96.7 &  & 14.43 & 25.2 & 63.2 &  & 30.74 & 39.7 & 47.7 &  & 0 & 226.0 & 559.4 \tabularnewline \bottomrule
 \end{tabular}
 \end{footnotesize}
-\label{tab:Linear-Salix-errors-foliated}
+\label{tab:Linear-Salix-errors-fol}
 \end{table}
 \end{landscape}
 
@@ -660,7 +649,7 @@ S11 & 1.93 & 42.2 & 450.4 &  & 8.76 & 51.9 & 73.2 &  & 5.81 & 80.6 & 110.8 &  & 
 S12 & 1.44 & 39.2 & 424.0 &  & 4.33 & 23.4 & 42.0 &  & 28.43 & 50.3 & 63.8 &  & 0 & 396.4 & 1117.7 \tabularnewline \bottomrule
 \end{tabular}
 \end{footnotesize}
-\label{tab:Linear-Salix-errors-defoliated}
+\label{tab:Linear-Salix-errors-defol}
 \end{table}
 \end{landscape}
 
@@ -741,7 +730,6 @@ Equation \ref{eq:CdAp-prop-Vogel} clearly shows that the product of the drag coe
 
 
 Using the approach laid out in Section \ref{sec:Methodology}, the coefficient, $B$, and Vogel exponent, \E, can be related to the specimens' physical properties via linear regression, \ie:
-
 \begin{subequations}
 \begin{equation}
 B = p_{B}x + q_{B}
@@ -753,8 +741,7 @@ B = p_{B}x + q_{B}
 \end{equation}
 \label{eq:Vogel-params}
 \end{subequations}
-
-where $p_{i}$ and $q_{i}$ are the gradient and intercept of the physical property linear regression lines, and $x$ is the value of a physical property for a given specimen.
+\indent where $p_{i}$ and $q_{i}$ are the gradient and intercept of the physical property linear regression lines, and $x$ is the value of a physical property for a given specimen.
 
 The power-law function describing the variation in drag force with velocity (Eq. \ref{eq:Vogel-force}) can then be expressed using the above relationships:
 
@@ -986,7 +973,50 @@ Dry density (\density) & 0.001 & -1.10 & 0.467 &  & 0.000 & -0.79 & 0.010 \tabul
 \end{table}
 
 
-From Tables \ref{tab:Phys-Vogel-B} and \ref{tab:Phys-Vogel-E}, it can be seen that 
+From Table \ref{tab:Phys-Vogel-B}, it can be seen that, for both the foliated and defoliated tree states, the power-law coefficient, $B$, is most closely related to the wet mass and volume of the specimens. In the foliated case the coefficients of determination for the wet mass and volume are 0.763 and 0.747 respectively. The correlation with the other physical properties is much lower, with the next highest coefficient of determination being 0.310 for the \first quartile diameter. There is somewhat better correlation when the specimens are defoliated, with the coefficients of determination for the wet mass and volume being 0.876 and 0.827 respectively. Again, the next highest correlation is with the \first quartile diameter, which has a coefficient of determination of 0.704.
+
+
+??? Explain why B is correlated with wet mass and volume ???
+
+
+??? No correlation with physical properties for Vogel exponent ???
+
+??? Use average Vogel expo ???
+
+
+
+??? Introduce relationships ???
+
+??? Wet mass relationships: ???
+
+\begin{subequations}
+\begin{equation}
+F_{foliated} = (30.8 x + 11.7)U^{2-0.797}
+\label{eq:Vogel-wet-mass-fol}
+\end{equation}
+\begin{equation}
+F_{defoliated} = (23.5 x + 9.17)U^{2-0.773}
+\label{eq:Vogel-wet-mass-defol}
+\end{equation}
+\label{eq:Vogel-wet-mass}
+\end{subequations}
+\indent where $x$ is the wet mass in kg of a given specimen.
+
+
+??? Volume relationships: ???
+
+\begin{subequations}
+\begin{equation}
+F_{foliated} = (0.0309 x + 6.35)U^{2-0.797}
+\label{eq:Vogel-volume-fol}
+\end{equation}
+\begin{equation}
+F_{defoliated} = (0.0256 x + 5.37)U^{2-0.773}
+\label{eq:Vogel-volume-defol}
+\end{equation}
+\label{eq:Vogel-volume}
+\end{subequations}
+\indent where $x$ is the volume in cm\sps{3} of a given specimen.
 
 
 
