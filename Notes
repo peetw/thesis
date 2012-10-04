@@ -1,0 +1,74 @@
+1999 1999 Drag, turbulence, and diffusion in flow through emergent vegetation (H Nepf)
+
+P.2		In coastal and freshwater systems Re_stem = O(1–1000) (Leonard and Luther, 1995; Hammer and Kadlec, 1986)
+
+		Other important info on transition from laminar to turbulent flow around a cylinder and the Reynolds numbers where vortex shedding etc occurs.
+
+
+2011 Influence of vegetation on flow resistance and flow field
+(A Dittrich, et al)
+
+
+P.5		The difference in the resistance behaviour of flexible and rigid plants has been expressed in
+		the literature in a more general way in terms of the Vogel exponent b describing the deviation of
+		the FD-um relationship from the quadratic law (de Langre, 2008):
+
+		FD ~ um 2+ b
+
+		A value of b = -1 was suggested for flexible leafy trees in various wind-tunnel investigations
+		(e.g., Cullen, 2005, de Langre, 2008) indicating a linear relationship between FD and um. Similar
+		results were reported in studies carried out in water flows (e.g., Fathi-Maghadam & Kouwen,
+		1997, Armanini et al., 2005, Wilson et al.2010). Taking into account Equation (1), a value of b
+		= -1 suggests ApCD ~ um-1. However, results reported from Oplatka (1998) with an identical tree
+		of different stiffness indicate that b depends on the flexural rigidity of the plants. For a fully stiff
+		tree, Oplatka (1998) obtained b = 0 while he obtained b = -0.36 for a partially stiff tree and b = -
+		1 for a fully flexible tree. Thus, although b = -1 has been concluded in various studies, it seems
+		that the linear model may not be a priori applicable for all species, indicating the need for fur-
+		ther research.
+
+
+P.6		The wake flow characteristics and the associated differences between the approach velocity
+		uR of an individual cylinder within the array and the cross-sectionally averaged flow velocity um,
+		can be taken into account by a computational approach developed by Lindner (1982). This ap-
+		proach, representing an enhancement of the approach developed by Li & Shen (1973), allows
+		the determination of <CD> considering the effects of cylinder arrangement and density. It was
+		recently validated by Schoneboom et al.(2011) on the basis of direct drag force measurements
+		within a multicylinder array.
+
+
+P.12-13		Percentage of drag coming from foliage and wood
+
+
+P.21		The investigation of the obtained drag force - velocity relationships for both single elements
+		and vegetation arrays indicated that the data could be described by both a power law and a lin-
+		ear relationship with the similar accuracy. The deviation from the quadratic law expected for
+		rigid bodies results from the reconfiguration of the plants which is associated with their efforts
+		to reduce pressure drag. While the linear relationship has been suggested in various investiga-
+		tions, it still requires theoretical justification. On the other hand, the Vogel-exponents b result-
+		ing from the power law approach allow for a broader quantification of the flexibility.
+
+
+
+
+2006 The debate about drag and reconfiguration of freshwater
+macrophytes: comparing results obtained by three
+recently discussed approaches (Statzner)
+
+
+P.1		"The dependence of CD on the chosen definition of A and uR
+		aggravates the comparability of experimental results from different studies. In fact, these pa-
+		rameters were often defined differently highlighting problems with experimental design, data
+		analysis and interpretation in studies of drag acting on plants"
+
+
+
+P.4		Note also that variations in the exponent relating drag to
+		velocity (or ‘E’-value in Vogel, 1994), already used in
+		a number of studies (e.g. Gaylord et al., 1994), are in
+		principle influenced by all mechanisms of reconfi-
+		guration, similar to the Cds values.
+
+
+
+
+

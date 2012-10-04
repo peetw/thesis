@@ -1,0 +1,275 @@
+% Standard header
+\documentclass[12pt,a4paper,onecolumn,oneside,notitlepage]{report}
+\usepackage[latin1]{inputenc}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+
+
+% My packages
+\usepackage[T1]{fontenc}				% Make pdf text crisper
+\usepackage{pslatex}					% Use postscipt font
+\usepackage{setspace}					% Set line spacing 
+\onehalfspacing
+\usepackage[hang,small,bf]{caption}		% Set caption size and other options
+\usepackage{float}
+\usepackage{subfig}
+\usepackage{array}						% More table commands
+\usepackage{pbox}						% Use in tables to force line break in cell
+\usepackage{fixltx2e}					% Include for \textsubscript{}
+\usepackage[pdftex]{graphicx}			% Insert graphics
+\usepackage{xspace}						% Adds space after \commands
+\usepackage{natbib}						% Referencing package
+\usepackage{booktabs}					% Make tables more professional
+\usepackage[para]{threeparttable}		% Put footnotes in tables
+\usepackage{pdflscape}
+
+\usepackage[colorlinks=false,pdfborder=0]{hyperref}		% Include hyperlinks (must be last \usepackage)
+
+% Location of graphic files
+\graphicspath{{Hydralab/graphs/}{Hydralab/images/}}
+
+% Change the title of the bibliography
+\renewcommand{\bibname}{References}
+
+% My commands
+\newcommand{\sps}[1]{\textsuperscript{\ensuremath{\textrm{#1}}}}
+\newcommand{\sbs}[1]{\textsubscript{\ensuremath{\textrm{#1}}}}
+
+\newcommand{\ie}{\textit{i.e.}\xspace}
+\newcommand{\eg}{\textit{e.g.}\xspace}
+\newcommand{\etc}{\textit{etc.}\xspace}
+\newcommand{\cont}{\textit{cont.}\xspace}
+
+\newcommand{\acc}{m/s\sps{2}\xspace}
+\newcommand{\density}{kg/m\sps{3}\xspace}
+
+\newcommand{\Alnus}{\textit{Alnus}\xspace}
+\newcommand{\Populus}{\textit{Populus}\xspace}
+\newcommand{\Salix}{\textit{Salix}\xspace}
+
+\newcommand{\Ap}{$A_{p}$\xspace}
+\newcommand{\Cd}{$C_{d}$\xspace}
+\newcommand{\CdAp}{$C_{d}A_{p}$\xspace}
+\newcommand{\Ut}{$U_{t}$\xspace}
+\newcommand{\Rsq}{$R^{2}$\xspace}
+\newcommand{\E}{$\psi$\xspace}
+
+
+
+
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\title{Thesis}
+\author{Peter Whittaker}
+%\date{}
+\maketitle
+\thispagestyle{empty}
+\clearpage
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{abstract}
+
+
+\thispagestyle{empty}
+\end{abstract}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+\tableofcontents
+
+\pagenumbering{roman}
+
+\listoffigures
+
+\listoftables
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Introduction}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\pagenumbering{arabic}
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Literature Review}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Numerical Model}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{A Drag Approach for Hydraulic Modelling of Full-scale Trees}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\input{Hydralab/bak/1_Introduction}
+%\input{Hydralab/2_Drag_force_theory}
+%\input{Hydralab/3_Experimental_data}
+%\input{Hydralab/4_Data_analysis}
+%\input{Hydralab/5_Testing}
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{A New Zero-equation Turbulence Model}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\chapter{Finite Element Plant Bending}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%\chapter{Conclusions and Future Work}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\bibliographystyle{apalike}
+\bibliography{/home/peet/Documents/PhD/Thesis/References/references}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% APPENDIX
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\appendix
+
+\chapter{Appendix Data}
+
+\begin{table}[H]
+\caption{Threshold velocities for the linear force analysis of the \Alnus specimens}
+\centering
+\begin{threeparttable}
+\begin{footnotesize}
+\begin{tabular}
+{m{0.13\textwidth}>{\centering}m{0.1\textwidth}>{\centering}m{0.1\textwidth}m{0.02\textwidth}
+>{\centering}m{0.1\textwidth}>{\centering}m{0.1\textwidth}}
+\toprule
+ & \multicolumn{2}{c}{Foliated} & & \multicolumn{2}{c}{Defoliated} \tabularnewline \cmidrule(lr){2-3} \cmidrule(lr){5-6}
+Specimen & $U^{-}_{t}$ & $U^{+}_{t}$ & & $U^{-}_{t}$ & $U^{+}_{t}$ \tabularnewline \midrule
+A1 & 0.125 & 0.875 & & 0.250 & 0.750 \tabularnewline
+A2 & 0.125 & 0.875 & & - & - \tabularnewline
+A3 & 0.091 & 0.909 & & 0.180 & 0.820 \tabularnewline
+A4 & 0.144 & 0.856 & & 0.280 & 0.720 \tabularnewline
+A5 & 0.220 & 0.780 & & 0.335 & 0.665 \tabularnewline \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item [*] $U^{-}_{t}$ and $U^{+}_{t}$ calculated from the roots of Equation \ref{eq:Ut-quadratic-solution}
+\end{tablenotes}
+\end{footnotesize}
+\end{threeparttable}
+\label{tab:Alnus-linear-threshold}
+\end{table}
+
+
+\begin{table}[H]
+\caption{Threshold velocities for the linear force analysis of the \Populus specimens}
+\centering
+\begin{threeparttable}
+\begin{footnotesize}
+\begin{tabular}
+{m{0.13\textwidth}>{\centering}m{0.1\textwidth}>{\centering}m{0.1\textwidth}m{0.02\textwidth}
+>{\centering}m{0.1\textwidth}>{\centering}m{0.1\textwidth}}
+\toprule
+ & \multicolumn{2}{c}{Foliated} & & \multicolumn{2}{c}{Defoliated} \tabularnewline \cmidrule(lr){2-3} \cmidrule(lr){5-6}
+Specimen & $U^{-}_{t}$ & $U^{+}_{t}$ & & $U^{-}_{t}$ & $U^{+}_{t}$ \tabularnewline \midrule
+P1 & 0.075 & 0.925 & & - & - \tabularnewline
+P2 & 0.126 & 0.874 & & - & - \tabularnewline
+P2B1 & 0.220 & 0.780 & & 0.335 & 0.665 \tabularnewline
+P2B2 & 0.116 & 0.884 & & 0.225 & 0.775 \tabularnewline
+P3 & 0.158 & 0.842 & & 0.204 & 0.796 \tabularnewline
+P4 & 0.124 & 0.876 & & - & - \tabularnewline
+P4B1 & 0.091 & 0.909 & & - & - \tabularnewline \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item [*] $U^{-}_{t}$ and $U^{+}_{t}$ calculated from the roots of Equation \ref{eq:Ut-quadratic-solution}
+\end{tablenotes}
+\end{footnotesize}
+\end{threeparttable}
+\label{tab:Populus-linear-threshold}
+\end{table}
+
+
+\begin{table}[H]
+\caption{Threshold velocities for the linear force analysis of the \Salix specimens}
+\centering
+\begin{threeparttable}
+\begin{footnotesize}
+\begin{tabular}
+{m{0.13\textwidth}>{\centering}m{0.1\textwidth}>{\centering}m{0.1\textwidth}m{0.02\textwidth}
+>{\centering}m{0.1\textwidth}>{\centering}m{0.1\textwidth}}
+\toprule
+ & \multicolumn{2}{c}{Foliated} & & \multicolumn{2}{c}{Defoliated} \tabularnewline \cmidrule(lr){2-3} \cmidrule(lr){5-6}
+Specimen & $U^{-}_{t}$ & $U^{+}_{t}$ & & $U^{-}_{t}$ & $U^{+}_{t}$ \tabularnewline \midrule
+S1 & 0.210 & 0.790 & & 0.272 & 0.728 \tabularnewline
+S2 & 0.167 & 0.833 & & 0.179 & 0.821 \tabularnewline
+S3 & 0.136 & 0.864 & & 0.167 & 0.833 \tabularnewline
+S4 & 0.131 & 0.869 & & 0.219 & 0.781 \tabularnewline
+S5 & 0.028 & 0.972 & & - & - \tabularnewline
+S5B1 & 0.057 & 0.943 & & 0.171 & 0.829 \tabularnewline
+S5B2 & 0.036 & 0.964 & & 0.095 & 0.905 \tabularnewline
+S6 & 0.096 & 0.904 & & - & - \tabularnewline
+S6B1 & 0.070 & 0.930 & & 0.083 & 0.917 \tabularnewline
+S6B2 & 0.003 & 0.997 & & 0.046 & 0.954 \tabularnewline
+S7 & 0.119 & 0.881 & & - & - \tabularnewline
+S7B1 & 0.127 & 0.873 & & 0.185 & 0.815 \tabularnewline
+S7B2 & 0.101 & 0.899 & & 0.162 & 0.838 \tabularnewline
+S7B3 & 0.156 & 0.844 & & 0.242 & 0.758 \tabularnewline
+S8 & 0.192 & 0.808 & & 0.125 & 0.875 \tabularnewline
+S9 & 0.500 & 0.500 & & 0.140 & 0.860 \tabularnewline
+S10 & 0.112 & 0.888 & & 0.123 & 0.877 \tabularnewline
+S11 & 0.061 & 0.939 & & 0.500 & 0.500 \tabularnewline
+S12 & 0.151 & 0.849 & & 0.311 & 0.689 \tabularnewline \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item [*] $U^{-}_{t}$ and $U^{+}_{t}$ calculated from the roots of Equation \ref{eq:Ut-quadratic-solution}
+\end{tablenotes}
+\end{footnotesize}
+\end{threeparttable}
+\label{tab:Salix-linear-threshold}
+\end{table}
+
+
+\end{document}

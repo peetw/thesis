@@ -1,0 +1,1102 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Data Analysis}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\label{sec:Data-analysis}
+
+
+Through Figure \ref{fig:F-vs-U}, it can be seen that the relationship between drag force and velocity deviates from the quadratic law specified in Equation \ref{eq:Total-drag-force-classical}, for both the foliated and defoliated states. Instead, the drag force exhibits an approximately linear variation with velocity due to the tree reconfiguring in the flow, causing the projected area to decrease with increasing velocity. This is illustrated in Figure \ref{fig:Salix-flexing}, which contains a selection of frames captured by a side viewing camera attached to the underside of the carriage. The reconfiguration of the specimen is an essential mechanism employed by vegetation in order to reduce the stress induced by an external flow \citep{Harder-04}.
+
+
+\begin{figure}[H]
+\centering
+\subfloat[]{\includegraphics[width=0.3\textwidth]{S1a_(Xavier_2009)}} \hfill
+\subfloat[]{\includegraphics[width=0.3\textwidth]{S1b_(Xavier_2009)}} \hfill
+\subfloat[]{\includegraphics[width=0.3\textwidth]{S1c_(Xavier_2009)}} \hfill
+\\
+\subfloat[]{\includegraphics[width=0.3\textwidth]{S1d_(Xavier_2009)}} \hfill
+\subfloat[]{\includegraphics[width=0.3\textwidth]{S1e_(Xavier_2009)}} \hfill
+\subfloat[]{\includegraphics[width=0.3\textwidth]{S1f_(Xavier_2009)}} \hfill
+\caption{Images of foliated specimen \Salix 1 flexing at different testing velocities. Velocity in m/s is given in lower left corner of each frame. Images reproduced from \cite{Xavier-09}}
+\label{fig:Salix-flexing}
+\end{figure}
+
+Figure \ref{fig:Salix-flexing} demonstrates one of the main difficulties in applying Equation \ref{eq:Total-drag-force-classical} to a complex flexible body, such as a tree; it is not practical to determine the projected area, \Ap, at every required velocity. Furthermore, even if the projected area could easily be calculated, the drag coefficient, \Cd, for a tree-like object is impossible to determine \textit{a priori} and may also change as the tree reconfigures \citep{Vogel-84,Armanini-05,Boller-06}. The proportions of form drag and skin-friction drag contributing to the overall drag will also vary as the tree streamlines into a more aerodynamic shape in the flow \citep{Shames-03}. Thus, the unmodified standard drag equation (Eq. \ref{eq:Total-drag-force-classical}), is not valid for modelling the force exerted on a flexible, heterogeneous body by a moving fluid since it assumes a constant projected area and requires detailed prior knowledge of the variation in the drag coefficient with respect to the Reynolds number.
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Approach}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In this section an analysis of the experimental data obtained from the Hydralab project is undertaken using two different approaches, with the aim of providing practical relationships that can be used to give better estimates of the drag force on complex flexible vegetation. To this end, the data for all the tested specimens is considered as a whole, rather than developing separate analyses for each of the three tree species (\Alnus, \Populus and \Salix). This is because the morphology of an individual specimen is not totally determined by species, but is heavily influenced by the local conditions (soil type, moisture content, competition, \etc) in which it grows \citep{Haines-04}. For example, the species \textit{Salix alba}, which is widely used in river management, can exist in both a single and multi-stem form within a small area, depending on the different conditions each tree experiences \citep{Rauch-04}.
+
+In the first analysis the drag force exerted on the specimens is assumed to vary linearly with velocity, while in the second analysis the drag force is investigated via a power-law relation with velocity based on the Vogel exponent. In both cases, the results from the predicted relationships are compared to two 'baseline' equations: a linear regression of the data; and the classical drag formula. 
+
+
+
+
+
+
+Finally, in the following analyses of the Hydralab data, the density of water is taken as a constant $\rho = 1000$ \density. A value had to be assumed since the density of the water in the facility was not directly measured. This value was deemed acceptable as the towing tank contained fresh water at room temperature.
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Linear drag force relationship}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Reference other people's assumption that force is linear (see Mayhead-73, Fahti-97, Vogel-, P's thesis and Wilson et al unpub). This agrees with the data in Figures \ref{fig:F-vs-U-foliated} and \ref{fig:F-vs-U-defoliated} which show a linear variation.
+
+Xavier et al found that there was a 
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Theory}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Assuming that the drag force varies linearly with velocity, the equation of the line describing the drag force as a function of velocity can be written:
+
+\begin{equation}
+F = mU + c
+\end{equation}
+
+where $m$ is the gradient of the force-velocity line and $c$ is the intercept with the y-axis.
+
+To avoid a negative drag force at low velocities in the case when $c < 0$, a threshold velocity, \Ut, is introduced below which the classical drag equation (Eq. \ref{eq:Total-drag-force-classical}) applies. \citet{Xavier-10} calculated this value by applying a linear regression analysis to each data set and then systematically discarding lower velocity data until the coefficient of determination, R\sps{2}, was greater than 0.99 for the linear regression. This approach, however, introduces a number of subjective elements. Firstly, the value of the coefficient of determination at which the linear regression fit was deemed to be acceptable was arbitrarily chosen. ???
+
+Therefore, to reduce the subjectivity of the approach used by \citet{Xavier-10}, a new method of calculating the threshold velocity is presented. The threshold velocity is equated here as the intersection between the linear force regression line (derived using all force-velocity data points) and the quadratic curve described by the classical drag equation, in which the gradient of the linear regression line, $m$, is used as the value of $\frac{1}{2} \rho C_{d} A_{p}$ (why ???). The intersection of these two functions will be at the point where:
+
+\begin{equation}
+F_{rigid} = F_{flex}
+\label{eq:Classical-equal-linear}
+\end{equation}
+
+Substituting the gradient of the linear regression line, $m$, into the classical drag force equation and replacing the right hand side with the linear approximation:
+
+\begin{equation}
+mU^{2} = mU + c
+\end{equation}
+
+\begin{equation}
+mU^{2} - mU - c = 0
+\label{eq:Classical-linear-quadratic}
+\end{equation}
+
+Equation \ref{eq:Classical-equal-linear} is now a quadratic expression and thus the threshold velocity, \Ut, can be found by taking the root of Equation \ref{eq:Classical-linear-quadratic}, \ie:
+
+\begin{equation}
+U_{t} = \frac{m \pm \sqrt{m^{2} + 4ac}}{2m}
+\label{eq:Ut-quadratic-solution}
+\end{equation}
+
+The solution to Equation \ref{eq:Ut-quadratic-solution} has two roots since it is a quadratic equation. Preliminary results using this approach showed that when the greater of the two roots was taken the threshold velocity was unreasonably high and did not correspond to the beginning of the linear drag force phase (see Appendix Tables \ref{tab:Alnus-linear-threshold} - \ref{tab:Salix-linear-threshold}). Therefore, the lower of the two roots is taken as the threshold velocity, \ie:
+
+\begin{equation}
+U_{t} = \frac{m - \sqrt{m^{2} + 4ac}}{2m}
+\label{eq:Ut-root}
+\end{equation}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Results}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Stuff
+
+\begin{table}[H]
+\caption{Linear regression analysis for \Alnus specimens}
+\centering
+\begin{threeparttable}
+\begin{footnotesize}
+\begin{tabular}
+{m{0.13\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.01\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}}
+\toprule
+ & \multicolumn{4}{c}{Foliated} & & \multicolumn{4}{c}{Defoliated} \tabularnewline \cmidrule(lr){2-5} \cmidrule(lr){7-10}
+Specimen & $m$\tnote{(a)} & $c$\tnote{(b)} & \Ut\tnote{(c)} & \Rsq\tnote{(d)} & & $m$ & $c$ & \Ut & \Rsq \tabularnewline \midrule
+A1 & 65.1 & -7.1 & 0.125 & 0.9927 & & 53.0 & -9.9 & 0.250 & 0.9976 \tabularnewline
+A2 & 109.4 & -12.0 & 0.125 & 0.9986 & & - & - & - & - \tabularnewline
+A3 & 43.7 & -3.6 & 0.091 & 0.9968 & & 34.6 & -5.1 & 0.180 & 0.9904 \tabularnewline
+A4 & 69.1 & -8.5 & 0.144 & 0.9980 & & 53.3 & -10.8 & 0.280 & 0.9918 \tabularnewline
+A5 & 75.6 & -13.0 & 0.220 & 0.9900 & & 63.2 & -14.1 & 0.335 & 0.9847 \tabularnewline \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item [(a)] Gradient (N/ms\sps{-1})
+\item [(b)] Intercept (N)
+\item [(c)] Threshold velocity (m/s)
+\item [(d)] Coef. of determ.
+\end{tablenotes}
+\end{footnotesize}
+\end{threeparttable}
+\label{tab:Alnus-linear}
+\end{table}
+
+
+\begin{table}[H]
+\caption{Linear regression analysis for \Populus specimens}
+\centering
+\begin{threeparttable}
+\begin{footnotesize}
+\begin{tabular}
+{m{0.13\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.01\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}}
+\toprule
+ & \multicolumn{4}{c}{Foliated} & & \multicolumn{4}{c}{Defoliated} \tabularnewline \cmidrule(lr){2-5} \cmidrule(lr){7-10}
+Specimen & $m$\tnote{(a)} & $c$\tnote{(b)} & \Ut\tnote{(c)} & \Rsq\tnote{(d)} & & $m$ & $c$ & \Ut & \Rsq \tabularnewline \midrule
+P1 & 48.1 & -3.3 & 0.075 & 0.9759 & & - & - & - & - \tabularnewline
+P2 & 93.6 & -10.3 & 0.126 & 0.9963 & & - & - & - & - \tabularnewline
+P2B1 & 75.6 & -13.0 & 0.220 & 0.9900 & & 63.2 & -14.1 & 0.335 & 0.9847 \tabularnewline
+P2B2 & 99.2 & -10.2 & 0.116 & 0.9980 & & 57.9 & -10.1 & 0.225 & 0.9929 \tabularnewline
+P3 & 40.1 & -5.3 & 0.158 & 0.9967 & & 32.6 & -5.3 & 0.204 & 0.9981 \tabularnewline
+P4 & 86.3 & -9.4 & 0.124 & 0.9995 & & - & - & - & - \tabularnewline
+P4B1 & 19.1 & -1.6 & 0.091 & 0.9956 & & - & - & - & - \tabularnewline \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item [(a)] Gradient (N/ms\sps{-1})
+\item [(b)] Intercept (N)
+\item [(c)] Threshold velocity (m/s)
+\item [(d)] Coef. of determ.
+\end{tablenotes}
+\end{footnotesize}
+\end{threeparttable}
+\label{tab:Populus-linear}
+\end{table}
+
+
+\begin{table}[H]
+\caption{Linear regression analysis for \Salix specimens}
+\centering
+\begin{threeparttable}
+\begin{footnotesize}
+\begin{tabular}
+{m{0.13\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.01\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}}
+\toprule
+ & \multicolumn{4}{c}{Foliated} & & \multicolumn{4}{c}{Defoliated} \tabularnewline \cmidrule(lr){2-5} \cmidrule(lr){7-10}
+Specimen & $m$\tnote{(a)} & $c$\tnote{(b)} & \Ut\tnote{(c)} & \Rsq\tnote{(d)} & & $m$ & $c$ & \Ut & \Rsq \tabularnewline \midrule
+S1 & 138.2 & -22.9 & 0.210 & 0.9988 & & 99.9 & -19.8 & 0.272 & 0.9985 \tabularnewline
+S2 & 98.3 & -13.6 & 0.167 & 0.9986 & & 75.1 & -11.1 & 0.179 & 0.9993 \tabularnewline
+S3 & 205.4 & -24.2 & 0.136 & 0.9904 & & 169.2 & -23.5 & 0.167 & 0.9993 \tabularnewline
+S4 & 57.2 & -6.5 & 0.131 & 0.9982 & & 43.4 & -7.4 & 0.219 & 0.9981 \tabularnewline
+S5 & 121.1 & -3.3 & 0.028 & 0.9988 & & - & - & - & - \tabularnewline
+S5B1 & 61.2 & -3.3 & 0.057 & 0.9997 & & 54.3 & -7.7 & 0.171 & 0.9971 \tabularnewline
+S5B2 & 58.7 & -2.0 & 0.036 & 0.9998 & & 31.0 & -2.7 & 0.095 & 0.9997 \tabularnewline
+S6 & 106.9 & -9.3 & 0.096 & 0.9984 & & - & - & - & - \tabularnewline
+S6B1 & 56.9 & -3.7 & 0.070 & 0.9999 & & 44.3 & -3.4 & 0.083 & 0.9991 \tabularnewline
+S6B2 & 28.7 & -0.1 & 0.003 & 0.9885 & & 18.1 & -0.8 & 0.046 & 0.9970 \tabularnewline
+S7 & 103.3 & -10.8 & 0.119 & 0.9987 & & - & - & - & - \tabularnewline
+S7B1 & 31.2 & -3.5 & 0.127 & 0.9980 & & 23.7 & -3.6 & 0.185 & 0.9937 \tabularnewline
+S7B2 & 40.0 & -3.6 & 0.101 & 0.9980 & & 29.6 & -4.0 & 0.162 & 0.9998 \tabularnewline
+S7B3 & 31.3 & -4.1 & 0.156 & 0.9959 & & 26.6 & -4.9 & 0.242 & 0.9931 \tabularnewline
+S8 & 49.0 & -7.6 & 0.192 & 0.9976 & & 22.4 & -2.5 & 0.125 & 0.9987 \tabularnewline
+S9 & 90.6 & -22.8 & 0.500 & 0.9878 & & 43.3 & -5.2 & 0.140 & 0.9996 \tabularnewline
+S10 & 110.1 & -11.0 & 0.112 & 0.9993 & & 69.5 & -7.5 & 0.123 & 0.9995 \tabularnewline
+S11 & 35.0 & -2.0 & 0.061 & 0.9996 & & 22.0 & -5.7 & 0.500 & 0.9911 \tabularnewline
+S12 & 45.5 & -5.8 & 0.151 & 0.9981 & & 33.7 & -7.2 & 0.311 & 0.9967 \tabularnewline \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item [(a)] Gradient (N/ms\sps{-1})
+\item [(b)] Intercept (N)
+\item [(c)] Threshold velocity (m/s)
+\item [(d)] Coef. of determ.
+\end{tablenotes}
+\end{footnotesize}
+\end{threeparttable}
+\label{tab:Salix-linear}
+\end{table}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Correlation with physical properties}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Stuff
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Foliated_Phys_Linear_m_dims}
+\caption{Variation of linear regression gradient, $m$, with foliated specimen physical properties}
+\label{fig:Foliated_Phys_Linear_m_dims}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Foliated_Phys_Linear_m_mass}
+\caption{Variation of linear regression gradient, $m$, with foliated specimen physical properties, \cont}
+\label{fig:Foliated_Phys_Linear_m_mass}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Defoliated_Phys_Linear_m_dims}
+\caption{Variation of linear regression gradient, $m$, with defoliated specimen physical properties}
+\label{fig:Defoliated_Phys_Linear_m_dims}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Defoliated_Phys_Linear_m_mass}
+\caption{Variation of linear regression gradient, $m$, with defoliated specimen physical properties, \cont}
+\label{fig:Defoliated_Phys_Linear_m_mass}
+\end{figure}
+
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Foliated_Phys_Linear_c_dims}
+\caption{Variation of linear regression intercept, $c$, with foliated specimen physical properties}
+\label{fig:Foliated_Phys_Linear_c_dims}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Foliated_Phys_Linear_c_mass}
+\caption{Variation of linear regression intercept, $c$, with foliated specimen physical properties, \cont}
+\label{fig:Foliated_Phys_Linear_c_mass}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Defoliated_Phys_Linear_c_dims}
+\caption{Variation of linear regression intercept, $c$, with defoliated specimen physical properties}
+\label{fig:Defoliated_Phys_Linear_c_dims}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Defoliated_Phys_Linear_c_mass}
+\caption{Variation of linear regression intercept, $c$, with defoliated specimen physical properties, \cont}
+\label{fig:Defoliated_Phys_Linear_c_mass}
+\end{figure}
+
+
+From Figures \ref{fig:Foliated_Phys_Linear_m_dims} to \ref{fig:Defoliated_Phys_Linear_c_mass} it is apparent that there are varying degrees of correlation between the physical properties of the specimens and the gradients and intercepts of the linear approximations to the measured drag forces. In order to quantify the correlations, a linear regression analysis is undertaken for each of the plots in Figures \ref{fig:Foliated_Phys_Linear_m_dims} to \ref{fig:Defoliated_Phys_Linear_c_mass}.
+
+
+\begin{table}[H]
+\caption{Linear regression analysis of linear force gradient, $m$, for each of the measured physical properties}
+\centering
+\begin{threeparttable}
+\begin{footnotesize}
+\begin{tabular}
+{m{0.205\textwidth}>{\centering}m{0.09\textwidth}>{\centering}m{0.09\textwidth}
+>{\centering}m{0.09\textwidth}m{0.01\textwidth}>{\centering}m{0.09\textwidth}>{\centering}m{0.09\textwidth}
+>{\centering}m{0.09\textwidth}}
+\toprule
+ & \multicolumn{3}{c}{Foliated} & & \multicolumn{3}{c}{Defoliated} \tabularnewline \cmidrule(lr){2-4} \cmidrule(lr){6-8}
+Physical property & $p_m$\tnote{(a)} & $q_m$\tnote{(b)} & \Rsq\tnote{(c)} & & $p_m$ & $q_m$ & \Rsq \tabularnewline \midrule
+Height & 13.94 & 43.65 & 0.060 & & 5.84 & 41.68 & 0.012 \tabularnewline
+Base diam. & 1.79 & 28.05 & 0.159 & & 1.79 & 3.88 & 0.209 \tabularnewline
+1\sps{st} Quartile diam. & 3.29 & 11.33 & 0.302 & & 4.90 & -55.00 & 0.675 \tabularnewline
+Mid-stem diam. & 4.12 & 18.03 & 0.258 & & 4.40 & -13.24 & 0.376 \tabularnewline
+3\sps{rd} Quartile diam. & 3.64 & 56.43 & 0.073 & & 4.89 & 22.08 & 0.119 \tabularnewline
+Wet mass & 31.42 & 19.86 & 0.729 & & 28.23 & 12.53 & 0.864 \tabularnewline
+Dry mass & 43.05 & 43.03 & 0.162 & & 43.19 & 23.00 & 0.197 \tabularnewline
+Volume & 0.03 & 14.93 & 0.702 & & 0.03 & 7.51 & 0.816 \tabularnewline
+Wet density & 0.05 & 25.83 & 0.059 & & 0.05 & 7.16 & 0.113 \tabularnewline
+Dry density & 0.12 & 17.53 & 0.121 & & -0.01 & 44.94 & 0.002 \tabularnewline \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item [(a)] Linear regr. gradient
+\item [(b)] Linear regr. intercept
+\item [(c)] Coeff. of determination
+\end{tablenotes}
+\end{footnotesize}
+\end{threeparttable}
+\label{tab:Phys-linear-m}
+\end{table}
+
+
+
+\begin{table}[H]
+\caption{Linear regression analysis of linear force y-axis intercept, $c$, for each of the measured physical properties}
+\centering
+\begin{threeparttable}
+\begin{footnotesize}
+\begin{tabular}
+{m{0.205\textwidth}>{\centering}m{0.09\textwidth}>{\centering}m{0.09\textwidth}
+>{\centering}m{0.09\textwidth}m{0.01\textwidth}>{\centering}m{0.09\textwidth}>{\centering}m{0.09\textwidth}
+>{\centering}m{0.09\textwidth}}
+\toprule
+ & \multicolumn{3}{c}{Foliated} & & \multicolumn{3}{c}{Defoliated} \tabularnewline \cmidrule(lr){2-4} \cmidrule(lr){6-8}
+Physical property & $p_c$\tnote{(a)} & $q_c$\tnote{(b)} & \Rsq\tnote{(c)} & & $p_c$ & $q_c$ & \Rsq \tabularnewline \midrule
+Height & -0.398 & -8.93 & 0.002 & & 0.705 & -11.65 & 0.008 \tabularnewline
+Base diam. & -0.045 & -8.70 & 0.004 & & -0.259 & -1.78 & 0.184 \tabularnewline
+1\sps{st} Quartile diam. & -0.499 & 1.12 & 0.279 & & -0.599 & 4.20 & 0.426 \tabularnewline
+Mid-stem diam. & -0.391 & -3.73 & 0.093 & & -0.538 & -0.91 & 0.237 \tabularnewline
+3\sps{rd} Quartile diam. & -0.203 & -8.51 & 0.009 & & -0.636 & -4.94 & 0.085 \tabularnewline
+Wet mass & -3.598 & -2.22 & 0.382 & & -4.063 & -2.66 & 0.617 \tabularnewline
+Dry mass & -3.581 & -5.59 & 0.043 & & -4.209 & -4.89 & 0.038 \tabularnewline
+Volume & -0.003 & -2.17 & 0.292 & & -0.004 & -1.96 & 0.562 \tabularnewline
+Wet density & -0.010 & 1.00 & 0.093 & & -0.009 & 0.99 & 0.157 \tabularnewline
+Dry density & -0.021 & 2.05 & 0.243 & & 0.005 & -8.29 & 0.016 \tabularnewline \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item [(a)] Linear regr. gradient
+\item [(b)] Linear regr. intercept
+\item [(c)] Coeff. of determination
+\end{tablenotes}
+\end{footnotesize}
+\end{threeparttable}
+\label{tab:Phys-linear-c}
+\end{table}
+
+
+From Table \ref{tab:Phys-linear-m} it can be seen that for both the foliated and defoliated states the gradient of the linear approximation to the measured force, $m$, is most closely related to the wet mass and volume of the specimens. In the foliated case the coefficients of determination for the wet mass and volume are 0.729 and 0.702 respectively. The correlation with the other physical properties is much lower, with the next highest coefficient of determination being 0.302 for the 1\sps{st} quartile diameter. There is slightly better correlation when the specimens are defoliated, with the coefficients of determination for the wet mass and volume being 0.864 and 0.816 respectively. Again, the next highest correlation is with the 1\sps{st} quartile diameter, which has a coefficient of determination of 0.675.
+
+
+Similarly, Table \ref{tab:Phys-linear-c} indicates that the intercept of the linear approximation, $c$, is also best correlated with the specimens' wet mass and volume, although to a lesser extent than the linear gradient, $m$. For example, when the specimens are foliated, the coefficients of determination for the wet mass and volume are only 0.382 and 0.292 respectively. There is somewhat better correlation with the defoliated data where the coefficients of determination for the wet mass and volume are 0.617 and 0.562 respectively. In both the foliated and defoliated cases the third highest correlation is again with the 1\sps{st} quartile diameter.
+
+
+
+
+correlation with 1\sps{st} quartile diameter - probably to do with the fact that a thicker stem can resist the bending moment better. 1st q easier to measure (non-invasive etc) in practice than mass or volume, but not as good correlation
+
+
+\begin{landscape}
+\begin{table}[H]
+\caption{Error analysis of the different data fits for the foliated and defoliated \Alnus specimens}
+\centering
+\begin{threeparttable}
+\begin{footnotesize}
+\begin{tabular}
+{m{0.11\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}}
+\toprule
+ & \multicolumn{3}{c}{Linear regression error (\%)} & & \multicolumn{3}{c}{Wet mass relation error (\%)} & & \multicolumn{3}{c}{Volume relation error (\%)} & & \multicolumn{3}{c}{Classical formula error (\%)} \tabularnewline \cmidrule(lr){2-4} \cmidrule(lr){6-8} \cmidrule(lr){10-12} \cmidrule(lr){14-16}
+Specimen \tnote{(*)} & Min & Mean & Max & & Min & Mean & Max & & Min & Mean & Max & & Min & Mean & Max \tabularnewline \midrule
+A1 & 0.70 & 18.3 & 79.4 &  & 26.22 & 44.1 & 60.1 &  & 0.11 & 16.8 & 71.7 &  & 0 & 181.0 & 363.3 \tabularnewline
+A2 & 0.07 & 10.5 & 61.6 &  & 2.76 & 13.5 & 67.4 &  & 1.33 & 10.6 & 48.7 &  & 0 & 213.1 & 489.8 \tabularnewline
+A3 & 0.46 & 9.0 & 38.7 &  & - & - & - &  & - & - & - &  & 0 & 169.2 & 373.9 \tabularnewline
+A4 & 0.30 & 13.7 & 87.0 &  & 2.31 & 15.7 & 70.4 &  & 6.60 & 18.9 & 65.4 &  & 0 & 201.0 & 452.8 \tabularnewline
+A5 & 2.33 & 35.1 & 232.0 &  & 0.75 & 16.6 & 70.1 &  & 0.41 & 17.0 & 71.1 &  & 0 & 202.3 & 408.8 \tabularnewline \addlinespace \midrule
+
+A1 & 0.04 & 44.3 & 385.3 &  & 2.89 & 44.2 & 76.9 &  & 1.88 & 10.2 & 32.4 &  & 0 & 115.0 & 278.2 \tabularnewline
+A2 & - & - & - &  & - & - & - &  & - & - & - &  & - & - & - \tabularnewline
+A3 & 0.68 & 39.1 & 193.1 &  & - & - & - &  & - & - & - &  & 0 & 35.6 & 91.3 \tabularnewline
+A4 & 0.94 & 72.4 & 563.3 &  & 1.76 & 14.2 & 30.3 &  & 0.88 & 15.0 & 32.5 &  & 0 & 53.9 & 133.9 \tabularnewline
+A5 & 1.92 & 84.1 & 627.5 &  & 0.10 & 14.3 & 28.1 &  & 3.15 & 15.4 & 26.5 &  & 0 & 37.7 & 96.4 \tabularnewline \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item [(*)] First group is foliated, second is defoliated
+\end{tablenotes}
+\end{footnotesize}
+\end{threeparttable}
+\label{tab:Linear-Alnus-errors}
+\end{table}
+\end{landscape}
+
+\begin{landscape}
+\begin{table}[H]
+\caption{Error analysis of the different data fits for the foliated and defoliated \Populus specimens}
+\centering
+\begin{threeparttable}
+\begin{footnotesize}
+\begin{tabular}
+{m{0.11\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}}
+\toprule
+ & \multicolumn{3}{c}{Linear regression error (\%)} & & \multicolumn{3}{c}{Wet mass relation error (\%)} & & \multicolumn{3}{c}{Volume relation error (\%)} & & \multicolumn{3}{c}{Classical formula error (\%)} \tabularnewline \cmidrule(lr){2-4} \cmidrule(lr){6-8} \cmidrule(lr){10-12} \cmidrule(lr){14-16}
+Specimen \tnote{(*)} & Min & Mean & Max & & Min & Mean & Max & & Min & Mean & Max & & Min & Mean & Max \tabularnewline \midrule
+P1 & 2.53 & 32.6 & 127.3 &  & - & - & - &  & - & - & - &  & 0 & 70.3 & 255.7 \tabularnewline
+P2 & 2.32 & 12.4 & 55.9 &  & 0.12 & 12.4 & 63.8 &  & - & - & - &  & 0 & 138.2 & 348.1 \tabularnewline
+P2B1 & 2.33 & 35.1 & 232.0 &  & 1.84 & 17.2 & 67.7 &  & - & - & - &  & 0 & 202.3 & 408.8 \tabularnewline
+P2B2 & 0.33 & 11.7 & 56.0 &  & 54.67 & 60.6 & 84.1 &  & 69.68 & 73.5 & 89.0 &  & 0 & 84.9 & 207.7 \tabularnewline
+P3 & 0.38 & 20.6 & 131.0 &  & 21.93 & 36.8 & 59.0 &  & 17.60 & 33.2 & 60.5 &  & 0 & 173.7 & 385.7 \tabularnewline
+P4 & 0.12 & 7.2 & 58.5 &  & 16.16 & 23.3 & 60.3 &  & - & - & - &  & 0 & 299.4 & 691.8 \tabularnewline
+P4B1 & 1.22 & 10.3 & 40.4 &  & 4.18 & 270.3 & 351.6 &  & 7.06 & 240.8 & 311.5 &  & 0 & 167.8 & 367.0 \tabularnewline \addlinespace \midrule
+
+P1 & - & - & - &  & - & - & - &  & - & - & - &  & - & - & - \tabularnewline
+P2 & - & - & - &  & - & - & - &  & - & - & - &  & - & - & - \tabularnewline
+P2B1 & 1.92 & 84.1 & 627.5 &  & 2.47 & 14.9 & 22.3 &  & - & - & - &  & 0 & 37.7 & 96.4 \tabularnewline
+P2B2 & 0.56 & 74.2 & 703.3 &  & 4.07 & 32.9 & 49.5 &  & 37.24 & 59.0 & 69.2 &  & 0 & 31.9 & 106.4 \tabularnewline
+P3 & 0.13 & 30.7 & 238.9 &  & 0.21 & 13.5 & 23.9 &  & 6.29 & 15.3 & 27.1 &  & 0 & 60.8 & 201.8 \tabularnewline
+P4 & - & - & - &  & - & - & - &  & - & - & - &  & - & - & - \tabularnewline
+P4B1 & - & - & - &  & - & - & - &  & - & - & - &  & - & - & - \tabularnewline \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item [(*)] First group is foliated, second is defoliated
+\end{tablenotes}
+\end{footnotesize}
+\end{threeparttable}
+\label{tab:Linear-Populus-errors}
+\end{table}
+\end{landscape}
+
+\begin{landscape}
+\begin{table}[H]
+\caption{Error analysis of the different data fits for the foliated \Salix specimens}
+\centering
+\begin{footnotesize}
+\begin{tabular}
+{m{0.11\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}}
+\toprule
+ & \multicolumn{3}{c}{Linear regression error (\%)} & & \multicolumn{3}{c}{Wet mass relation error (\%)} & & \multicolumn{3}{c}{Volume relation error (\%)} & & \multicolumn{3}{c}{Classical formula error (\%)} \tabularnewline \cmidrule(lr){2-4} \cmidrule(lr){6-8} \cmidrule(lr){10-12} \cmidrule(lr){14-16}
+Specimen & Min & Mean & Max & & Min & Mean & Max & & Min & Mean & Max & & Min & Mean & Max \tabularnewline \midrule
+S1 & 0.30 & 25.6 & 235.4 &  & 3.92 & 15.0 & 46.4 &  & - & - & - &  & 0 & 114.8 & 318.7 \tabularnewline
+S2 & 0.45 & 18.2 & 125.5 &  & 9.92 & 30.3 & 66.3 &  & 7.52 & 29.3 & 55.6 &  & 0 & 133.2 & 331.4 \tabularnewline
+S3 & 2.35 & 24.1 & 92.7 &  & 1.19 & 16.8 & 56.2 &  & 0.67 & 15.6 & 42.8 &  & 0 & 39.5 & 93.2 \tabularnewline
+S4 & 0.59 & 12.8 & 86.3 &  & 13.79 & 24.3 & 73.7 &  & - & - & - &  & 0 & 205.1 & 473.3 \tabularnewline
+S5 & 0.25 & 5.4 & 23.3 &  & 12.76 & 34.5 & 81.2 &  & 0.23 & 21.5 & 67.6 &  & 0 & 169.9 & 422.4 \tabularnewline
+S5B1 & 0.60 & 1.8 & 4.3 &  & 0.12 & 19.5 & 76.2 &  & 2.33 & 20.0 & 68.2 &  & 0 & 170.3 & 401.1 \tabularnewline
+S5B2 & 0.42 & 1.4 & 3.0 &  & 0.57 & 22.8 & 80.8 &  & 2.88 & 21.7 & 79.2 &  & 0 & 211.3 & 496.3 \tabularnewline
+S6 & 0.15 & 4.3 & 13.6 &  & 17.97 & 27.0 & 49.0 &  & 7.56 & 16.5 & 35.9 &  & 0 & 216.5 & 500.5 \tabularnewline
+S6B1 & 0.20 & 0.5 & 0.8 &  & 3.25 & 13.4 & 37.6 &  & 0.68 & 8.4 & 29.0 &  & 0 & 125.8 & 269.1 \tabularnewline
+S6B2 & 0.61 & 19.5 & 129.4 &  & 17.81 & 39.5 & 67.4 &  & 22.19 & 42.2 & 71.3 &  & 0 & 217.5 & 602.6 \tabularnewline
+S7 & 0.24 & 11.2 & 62.5 &  & 10.09 & 20.9 & 69.0 &  & 1.38 & 12.6 & 62.8 &  & 0 & 115.6 & 284.3 \tabularnewline
+S7B1 & 0.20 & 13.0 & 79.7 &  & 16.24 & 30.5 & 60.9 &  & 7.26 & 23.8 & 63.1 &  & 0 & 179.9 & 408.8 \tabularnewline
+S7B2 & 0.18 & 6.9 & 28.0 &  & 8.60 & 19.2 & 57.8 &  & 8.61 & 18.6 & 58.3 &  & 0 & 138.1 & 354.7 \tabularnewline
+S7B3 & 0.29 & 20.4 & 129.4 &  & 38.14 & 49.8 & 59.9 &  & 35.20 & 47.1 & 56.5 &  & 0 & 150.3 & 335.5 \tabularnewline
+S8 & 0.19 & 16.7 & 177.8 &  & 0.49 & 11.7 & 67.4 &  & - & - & - &  & 0 & 456.7 & 1015.5 \tabularnewline
+S9 & 0.67 & 44.2 & 411.9 &  & 0.32 & 13.3 & 69.0 &  & 0.26 & 11.7 & 70.8 &  & 0 & 485.3 & 1078.7 \tabularnewline
+S10 & 0.35 & 8.8 & 49.7 &  & 1.86 & 12.1 & 64.6 &  & 5.03 & 14.4 & 61.7 &  & 0 & 111.6 & 278.1 \tabularnewline
+S11 & 0.21 & 2.7 & 9.8 &  & 1.53 & 23.0 & 68.4 &  & 17.89 & 37.5 & 64.1 &  & 0 & 284.8 & 750.9 \tabularnewline
+S12 & 0.71 & 14.4 & 96.7 &  & 14.43 & 25.2 & 63.2 &  & 30.74 & 39.7 & 47.7 &  & 0 & 226.0 & 559.4 \tabularnewline \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:Linear-Salix-errors-foliated}
+\end{table}
+\end{landscape}
+
+\begin{landscape}
+\begin{table}[H]
+\caption{Error analysis of the different data fits for the defoliated \Salix specimens}
+\centering
+\begin{footnotesize}
+\begin{tabular}
+{m{0.11\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}}
+\toprule
+ & \multicolumn{3}{c}{Linear regression error (\%)} & & \multicolumn{3}{c}{Wet mass relation error (\%)} & & \multicolumn{3}{c}{Volume relation error (\%)} & & \multicolumn{3}{c}{Classical formula error (\%)} \tabularnewline \cmidrule(lr){2-4} \cmidrule(lr){6-8} \cmidrule(lr){10-12} \cmidrule(lr){14-16}
+Specimen & Min & Mean & Max & & Min & Mean & Max & & Min & Mean & Max & & Min & Mean & Max \tabularnewline \midrule
+S1 & 0.78 & 5.8 & 42.5 &  & 0.05 & 4.3 & 13.0 &  & 6.85 & 18.0 & 23.2 &  & 0 & 181.7 & 445.6 \tabularnewline
+S2 & 0.01 & 20.4 & 194.3 &  & 26.40 & 32.9 & 64.5 &  & 22.76 & 29.8 & 63.3 &  & 0 & 186.4 & 532.5 \tabularnewline
+S3 & 0.04 & 18.4 & 171.3 &  & 1.65 & 7.1 & 47.0 &  & 0.29 & 6.5 & 46.4 &  & 0 & 138.3 & 343.3 \tabularnewline
+S4 & 0.11 & 32.1 & 306.3 &  & 18.50 & 26.8 & 56.0 &  & - & - & - &  & 0 & 133.9 & 356.0 \tabularnewline
+S5 & - & - & - &  & - & - & - &  & - & - & - &  & - & - & - \tabularnewline
+S5B1 & 0.01 & 17.1 & 164.8 &  & 5.77 & 13.7 & 46.2 &  & 0.16 & 6.9 & 38.0 &  & 0 & 158.5 & 446.5 \tabularnewline
+S5B2 & 0.05 & 3.0 & 19.3 &  & 1.42 & 30.9 & 54.4 &  & 4.30 & 47.8 & 61.9 &  & 0 & 269.7 & 628.3 \tabularnewline
+S6 & - & - & - &  & - & - & - &  & - & - & - &  & - & - & - \tabularnewline
+S6B1 & 0.22 & 5.8 & 25.8 &  & 22.10 & 41.6 & 78.7 &  & 20.03 & 39.4 & 78.2 &  & 0 & 145.7 & 338.1 \tabularnewline
+S6B2 & 0.80 & 9.0 & 43.0 &  & 1.20 & 35.2 & 55.0 &  & 4.80 & 36.9 & 57.2 &  & 0 & 220.6 & 502.2 \tabularnewline
+S7 & - & - & - &  & - & - & - &  & - & - & - &  & - & - & - \tabularnewline
+S7B1 & 0.64 & 3.8 & 10.1 &  & 8.29 & 15.5 & 23.3 &  & 0.24 & 8.3 & 24.3 &  & 0 & 120.7 & 302.1 \tabularnewline
+S7B2 & 0.31 & 0.6 & 1.0 &  & 4.32 & 10.5 & 15.4 &  & 0.86 & 11.3 & 16.8 &  & 0 & 72.9 & 154.3 \tabularnewline
+S7B3 & 1.01 & 42.7 & 325.3 &  & 10.91 & 26.6 & 38.1 &  & 10.23 & 30.1 & 41.7 &  & 0 & 67.7 & 196.5 \tabularnewline
+S8 & 0.33 & 7.7 & 73.8 &  & 7.59 & 38.1 & 48.7 &  & 0.09 & 29.7 & 49.4 &  & 0 & 341.3 & 856.8 \tabularnewline
+S9 & 0.07 & 8.5 & 75.1 &  & 8.27 & 23.5 & 45.7 &  & 5.58 & 22.3 & 46.6 &  & 0 & 224.4 & 632.8 \tabularnewline
+S10 & 0.01 & 9.4 & 64.9 &  & 3.37 & 15.5 & 49.8 &  & 2.78 & 13.9 & 51.0 &  & 0 & 142.1 & 403.0 \tabularnewline
+S11 & 1.93 & 42.2 & 450.4 &  & 8.76 & 51.9 & 73.2 &  & 5.81 & 80.6 & 110.8 &  & 0 & 661.9 & 1540.6 \tabularnewline
+S12 & 1.44 & 39.2 & 424.0 &  & 4.33 & 23.4 & 42.0 &  & 28.43 & 50.3 & 63.8 &  & 0 & 396.4 & 1117.7 \tabularnewline \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:Linear-Salix-errors-defoliated}
+\end{table}
+\end{landscape}
+
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Discussion}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Compare Ut values with those found by \citet{Xavier-09}
+
+
+
+
+%2000 Determination of resistance due to shrubs and woody vegetation (G Freeman, et al)
+%
+%If plant resistance were constant with increasing velocities, a plot of velocity
+%versus drag force would appear as a smooth exponentially increasing curve. A
+%typical curve from the data is shown in Figure 14. In this figure the drag varies
+%almost linearly with velocity as the leaf mass continues to streamline. At a
+%velocity of about 1.2 m/sec (4 ft/sec) the leaf mass has reached its streamlining
+%limit and the curve begins to take on the expected exponential form. Above this
+%limiting velocity it would be appropriate to assign a constant roughness
+%coefficient.
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Vogel exponent}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+As stated at the beginning of Section \ref{sec:Data-analysis}, flexible vegetation tends to reconfigure and streamline under wind or flow loading in order to reduce the magnitude of the drag force it experiences. The extent to which the vegetation reconfigures and the drag force deviates from the squared velocity relationship (Eq. \ref{eq:Total-drag-force-classical}), has often been expressed in terms of a Vogel exponent:
+
+\begin{equation}
+F \propto U^{2+\psi}
+\label{eq:Vogel-exponent}
+\end{equation}
+
+where $F$ is the total drag force, $U$ is the free stream velocity and \E is the Vogel exponent. The idea was first introduced by \citet{Vogel-84} and later investigated, for example, by \citet{Gaylord-94} and \citet{Gosselin-10}.
+
+Example exponent values
+
+%2006 The hydrodynamic effects of shape and size change during reconfiguration of flexible macroalga (M Boller, E Carrington)
+%
+%This basic equation is reported
+%in different forms (Denny, 1995; Gaylord, 2000; Denny and
+%Gaylord, 2002).
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Theory}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In order to obtain values for the Vogel exponent, a regression analysis was carried out on the force-velocity data sets using the 'fit' command in the plotting program gnuplot. The 'fit' command takes a specified function and implements the Marquardt-Levenberg procedure, which is a non-linear least-squares fitting algorithm, on the input data and returns the values of the function variables. For the analysis in this section the following power-law function was entered to be used in the fitting operation:
+
+\begin{equation}
+y = B.x^{2+E}
+\label{eq:gnuplot-power-function}
+\end{equation}
+
+where $y$ was the measured drag force input data, $x$ was the velocity input data, $B$ was an arbitrary coefficient to be found, and $E$ represented the Vogel exponent.
+
+
+Equating the classical drag force equation (Eq. \ref{eq:Total-drag-force-classical}) and the power law function applied to the data (Eq. \ref{eq:gnuplot-power-function}), it can be seen that the squared velocity term cancels from both sides, so that:
+
+\begin{equation}
+\frac{1}{2} \rho C_{d} A_{p} \equiv B.U^{\psi}
+\end{equation} 
+
+Further, since the flow is assumed to be incompressible, the density can be taken to be constant over the range of temperatures in the towing tank and the expression reduces to:
+
+\begin{equation}
+C_{d} A_{p} = b.U^{\psi}
+\label{eq:CdAp-prop-Vogel}
+\end{equation}
+
+Equation \ref{eq:CdAp-prop-Vogel} clearly shows that the product of the drag coefficient, \Cd, and projected area, \Ap, is a function of the velocity. In the case of a negative Vogel exponent ($\psi < 0$), the combined drag coefficient and projected area term will decrease in value as the velocity increases, thereby reproducing the effect of the vegetation's reconfiguration. This enables the specimens to be categorised based on their Vogel exponent and the value of the coefficient, $b$.
+
+To measure the quality of the fit to the observed data, it is often customary to express the 'goodness of fit' in terms of the coefficient of determination, known as \Rsq. However, in this case where non-linear regression is utilised in the fitting process, such a value is not easily defined since the coefficient of determination requires the presence of an intercept, which may or may not exist in a non-linear model. Therefore, a pseudo coefficient of determination for non-linear regression \citep{Gaudoin-03} can be defined as:
+
+\begin{equation}
+R^{2} = 1 - \frac{SSE}{SST}
+\label{eq:R-square}
+\end{equation}
+
+where $SSE$ is the summed square of residuals, and $SST$ is the total sum of squares. The values of $SSE$ and $SST$, respectively, are calculated using the two equations below:
+
+\begin{subequations}
+\begin{equation}
+SSE = \sum^{n}_{i=1} (y_{i} - f_{i})^{2}
+\label{eq:SSE}
+\end{equation}
+\begin{equation}
+SST = \sum^{n}_{i=1} (y_{i} - y_{av})^{2}
+\label{eq:SST}
+\end{equation}
+\label{eq:SSE-and-SST}
+\end{subequations}
+
+where $n$ is the number of data points, $y_{i}$ is a measured data value, $f_{i}$ is the value predicted by the fit, and $y_{av}$ is the mean of the measured data.
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Results}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In total there are 31 discrete specimens, including the data from the tests carried out on the main branches of some specimens (\eg those suffixed 'B\#'). Of the 31 data sets, there were 8 specimens that were only tested in a foliated condition due to the fact that once the main branches had been cut from a foliated specimen to be tested separately, the specimen could not be tested as a whole tree in a defoliated state. Therefore, there are 23 sets of data which can be compared.
+
+In the following, when used to describe the Vogel exponent, the terms 'greater' and 'lesser' refer to the magnitude of the exponent rather than its absolute value since a more negative exponent implies a greater degree of reconfiguration. For instance, an exponent of $\psi = -0.75$ is said to be greater than an exponent of $\psi = -0.50$.
+
+The parameters of the power-law fit as found by the non-linear regression are summarised in Tables \ref{tab:Alnus-vogel} to \ref{tab:Salix-vogel} for each of the three different tree species and for both the foliated and defoliated data sets. The coefficient of determination, \Rsq, is also included.
+
+
+\begin{table}[H]
+\caption{Vogel exponents for \Alnus specimens}
+\centering
+\begin{threeparttable}
+\begin{footnotesize}
+\begin{tabular}
+{m{0.135\textwidth}>{\centering}m{0.10\textwidth}>{\centering}m{0.10\textwidth}
+>{\centering}m{0.10\textwidth}m{0.02\textwidth}>{\centering}m{0.10\textwidth}>{\centering}m{0.10\textwidth}
+>{\centering}m{0.10\textwidth}}
+\toprule
+ & \multicolumn{3}{c}{Foliated} & & \multicolumn{3}{c}{Defoliated} \tabularnewline \cmidrule(lr){2-4} \cmidrule(lr){6-8}
+Specimen & $B$\tnote{(a)} & \E\tnote{(b)} & \Rsq\tnote{(c)} & & $B$ & \E & \Rsq \tabularnewline \midrule
+A1 & 57.27 & -0.678 & 0.9998 & & 40.82 & -0.774 & 0.9968 \tabularnewline
+A2 & 94.21 & -0.811 & 0.9991 & & - & - & - \tabularnewline
+A3 & 40.96 & -0.760 & 0.9995 & & 30.76 & -0.498 & 0.9969 \tabularnewline
+A4 & 58.06 & -0.774 & 0.9995 & & 38.96 & -0.566 & 0.9980 \tabularnewline
+A5 & 57.75 & -0.613 & 0.9996 & & 43.63 & -0.457 & 0.9995 \tabularnewline \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item [(a)] Power-law coefficient
+\item [(b)] Vogel exponent
+\item [(c)] Coefficient of determination
+\end{tablenotes}
+\end{footnotesize}
+\end{threeparttable}
+\label{tab:Alnus-vogel}
+\end{table}
+
+
+\begin{table}[H]
+\caption{Vogel exponents for \Populus specimens}
+\centering
+\begin{threeparttable}
+\begin{footnotesize}
+\begin{tabular}
+{m{0.135\textwidth}>{\centering}m{0.10\textwidth}>{\centering}m{0.10\textwidth}
+>{\centering}m{0.10\textwidth}m{0.02\textwidth}>{\centering}m{0.10\textwidth}>{\centering}m{0.10\textwidth}
+>{\centering}m{0.10\textwidth}}
+\toprule
+ & \multicolumn{3}{c}{Foliated} & & \multicolumn{3}{c}{Defoliated} \tabularnewline \cmidrule(lr){2-4} \cmidrule(lr){6-8}
+Specimen & $B$\tnote{(a)} & \E\tnote{(b)} & \Rsq\tnote{(c)} & & $B$ & \E & \Rsq \tabularnewline \midrule
+P1 & 45.60 & -1.000 & 0.9720 & & - & - & - \tabularnewline
+P2 & 81.64 & -0.822 & 0.9920 & & - & - & - \tabularnewline
+P2B1 & 57.75 & -0.613 & 0.9996 & & 43.63 & -0.457 & 0.9995 \tabularnewline
+P2B2 & 91.20 & -0.708 & 0.9985 & & 48.29 & -0.886 & 0.9861 \tabularnewline
+P3 & 33.60 & -0.726 & 0.9970 & & 26.07 & -0.763 & 0.9948 \tabularnewline
+P4 & 75.41 & -0.891 & 0.9979 & & - & - & - \tabularnewline
+P4B1 & 18.01 & -0.751 & 0.9998 & & - & - & - \tabularnewline \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item [(a)] Power-law coefficient
+\item [(b)] Vogel exponent
+\item [(c)] Coefficient of determination
+\end{tablenotes}
+\end{footnotesize}
+\end{threeparttable}
+\label{tab:Populus-vogel}
+\end{table}
+
+
+\begin{table}[H]
+\caption{Vogel exponents for \Salix specimens}
+\centering
+\begin{threeparttable}
+\begin{footnotesize}
+\begin{tabular}
+{m{0.135\textwidth}>{\centering}m{0.10\textwidth}>{\centering}m{0.10\textwidth}
+>{\centering}m{0.10\textwidth}m{0.02\textwidth}>{\centering}m{0.10\textwidth}>{\centering}m{0.10\textwidth}
+>{\centering}m{0.10\textwidth}}
+\toprule
+ & \multicolumn{3}{c}{Foliated} & & \multicolumn{3}{c}{Defoliated} \tabularnewline \cmidrule(lr){2-4} \cmidrule(lr){6-8}
+Specimen & $B$\tnote{(a)} & \E\tnote{(b)} & \Rsq\tnote{(c)} & & $B$ & \E & \Rsq \tabularnewline \midrule
+S1 & 110.10 & -0.798 & 0.9975 & & 80.74 & -0.867 & 0.9963 \tabularnewline
+S2 & 81.31 & -0.795 & 0.9978 & & 62.06 & -0.858 & 0.9978 \tabularnewline
+S3 & 207.61 & -0.503 & 0.9982 & & 140.71 & -0.830 & 0.9971 \tabularnewline
+S4 & 48.90 & -0.798 & 0.9990 & & 34.14 & -0.782 & 0.9978 \tabularnewline
+S5 & 117.71 & -0.957 & 0.9976 & & - & - & - \tabularnewline
+S5B1 & 58.55 & -0.868 & 0.9995 & & 46.28 & -0.891 & 0.9939 \tabularnewline
+S5B2 & 57.03 & -0.922 & 0.9994 & & 27.66 & -0.892 & 0.9995 \tabularnewline
+S6 & 95.20 & -0.856 & 0.9996 & & - & - & - \tabularnewline
+S6B1 & 53.53 & -0.858 & 0.9990 & & 41.58 & -0.797 & 0.9991 \tabularnewline
+S6B2 & 29.22 & -1.052 & 0.9899 & & 17.27 & -0.966 & 0.9954 \tabularnewline
+S7 & 91.60 & -0.762 & 0.9979 & & - & - & - \tabularnewline
+S7B1 & 27.02 & -0.769 & 0.9995 & & 19.64 & -0.823 & 0.9904 \tabularnewline
+S7B2 & 35.75 & -0.859 & 0.9946 & & 25.28 & -0.760 & 0.9979 \tabularnewline
+S7B3 & 26.22 & -0.703 & 0.9997 & & 19.97 & -0.657 & 0.9995 \tabularnewline
+S8 & 39.33 & -0.837 & 0.9997 & & 19.40 & -0.895 & 0.9994 \tabularnewline
+S9 & 60.08 & -0.707 & 0.9989 & & 37.29 & -0.890 & 0.9984 \tabularnewline
+S10 & 98.29 & -0.780 & 0.9981 & & 60.47 & -0.859 & 0.9972 \tabularnewline
+S11 & 32.71 & -0.937 & 0.9985 & & 14.76 & -0.776 & 0.9985 \tabularnewline
+S12 & 37.99 & -0.795 & 0.9991 & & 25.12 & -0.840 & 0.9987 \tabularnewline \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item [(a)] Power-law coefficient
+\item [(b)] Vogel exponent
+\item [(c)] Coefficient of determination
+\end{tablenotes}
+\end{footnotesize}
+\end{threeparttable}
+\label{tab:Salix-vogel}
+\end{table}
+
+
+From Tables \ref{tab:Alnus-vogel} to \ref{tab:Salix-vogel} it can be seen that in 12 cases the Vogel exponent is greater when the specimen is foliated, while for the remaining 11 specimens the exponent is greater when in a defoliated state. The minimum and maximum Vogel exponents for the foliated specimens are $\psi = -0.503$ and $\psi = -1.05$, respectively, and the average exponent is $\psi = -0.797$. For the defoliated test data, the minimum and maximum Vogel exponents are $\psi = -0.457$ and $\psi = -0.966$, respectively, and the average exponent is $\psi = -0.773$. The Vogel exponents and the statistics for the foliated and defoliated specimens are presented in Figures \ref{fig:Vogel_statistics_foliated} and \ref{fig:Vogel_statistics_defoliated}.
+
+\begin{figure}[H]
+\centering
+\subfloat[Foliated specimens]{\includegraphics[width=0.9\textwidth]{Vogel_statistics_foliated}\label{fig:Vogel_statistics_foliated}}
+\\
+\subfloat[Defoliated specimens]{\includegraphics[width=0.9\textwidth]{Vogel_statistics_defoliated}\label{fig:Vogel_statistics_defoliated}}
+\caption{Vogel exponents and relevant statistics for the foliated (a) and defoliated (b) specimens. The thick black line represents the mean value and the dashed lines represent the minimum and maximum values}
+\label{fig:Vogel-exponents}
+\end{figure}
+
+
+With regards to the power-law coefficient, B, it can be seen from Tables \ref{tab:Alnus-vogel} to \ref{tab:Salix-vogel} that in the overwhelming majority of cases it is larger in magnitude when the specimen is foliated. Only 1 of the specimens had a larger coefficient when defoliated.
+
+
+
+Stuff about \Rsq
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Correlation with physical properties}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Stuff
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Foliated_Phys_Vogel_B_dims}
+\caption{Variation of power-law coefficient, $B$, with foliated specimen physical properties}
+\label{fig:Foliated_Phys_Vogel_B_dims}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Foliated_Phys_Vogel_B_mass}
+\caption{Variation of power-law coefficient, $B$, with foliated specimen physical properties, \cont}
+\label{fig:Foliated_Phys_Vogel_B_mass}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Defoliated_Phys_Vogel_B_dims}
+\caption{Variation of power-law coefficient, $B$, with defoliated specimen physical properties}
+\label{fig:Defoliated_Phys_Vogel_B_dims}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Defoliated_Phys_Vogel_B_mass}
+\caption{Variation of power-law coefficient, $B$, with defoliated specimen physical properties, \cont}
+\label{fig:Defoliated_Phys_Vogel_B_mass}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Foliated_Phys_Vogel_E_dims}
+\caption{Variation of Vogel exponent, $\psi$, with foliated specimen physical properties}
+\label{fig:Foliated_Phys_Vogel_E_dims}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Foliated_Phys_Vogel_E_mass}
+\caption{Variation of Vogel exponent, $\psi$, with foliated specimen physical properties, \cont}
+\label{fig:Foliated_Phys_Vogel_E_mass}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Defoliated_Phys_Vogel_E_dims}
+\caption{Variation of Vogel exponent, $\psi$, with defoliated specimen physical properties}
+\label{fig:Defoliated_Phys_Vogel_E_dims}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth]{Defoliated_Phys_Vogel_E_mass}
+\caption{Variation of Vogel exponent, $\psi$, with defoliated specimen physical properties, \cont}
+\label{fig:Defoliated_Phys_Vogel_E_mass}
+\end{figure}
+
+
+
+
+
+\begin{table}[H]
+\caption{Linear regression analysis of power-law coefficient, $B$, for each of the measured physical properties}
+\centering
+\begin{threeparttable}
+\begin{footnotesize}
+\begin{tabular}
+{m{0.205\textwidth}>{\centering}m{0.09\textwidth}>{\centering}m{0.09\textwidth}
+>{\centering}m{0.09\textwidth}m{0.01\textwidth}>{\centering}m{0.09\textwidth}>{\centering}m{0.09\textwidth}
+>{\centering}m{0.09\textwidth}}
+\toprule
+ & \multicolumn{3}{c}{Foliated} & & \multicolumn{3}{c}{Defoliated} \tabularnewline \cmidrule(lr){2-4} \cmidrule(lr){6-8}
+Physical property & $p_B$\tnote{(a)} & $q_B$\tnote{(b)} & \Rsq\tnote{(c)} & & $p_B$ & $q_B$ & \Rsq \tabularnewline \midrule
+Height & 16.45 & 25.34 & 0.085 &  & 6.61 & 28.01 & 0.022 \tabularnewline
+Base diam. & 2.02 & 9.88 & 0.206 &  & 1.48 & 1.96 & 0.201 \tabularnewline
+1\sps{st} Quartile diam. & 3.30 & 0.25 & 0.310 &  & 4.20 & -50.39 & 0.704 \tabularnewline
+Mid-stem diam. & 4.42 & 2.31 & 0.303 &  & 3.79 & -14.77 & 0.394 \tabularnewline
+3\sps{rd} Quartile diam. & 3.81 & 44.26 & 0.082 &  & 4.02 & 17.04 & 0.114 \tabularnewline
+Wet mass & 30.81 & 11.67 & 0.763 &  & 23.54 & 9.17 & 0.876 \tabularnewline
+Dry mass & 38.22 & 36.91 & 0.181 &  & 36.67 & 18.15 & 0.214 \tabularnewline
+Volume & 0.03 & 6.35 & 0.747 &  & 0.03 & 5.37 & 0.827 \tabularnewline
+Wet density & 0.05 & 23.00 & 0.049 &  & 0.04 & 5.90 & 0.110 \tabularnewline
+Dry density & 0.11 & 16.87 & 0.119 &  & 0.00 & 35.92 & 0.000 \tabularnewline \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item [(a)] Linear regr. gradient
+\item [(b)] Linear regr. intercept
+\item [(c)] Coeff. of determination
+\end{tablenotes}
+\end{footnotesize}
+\end{threeparttable}
+\label{tab:Phys-Vogel-B}
+\end{table}
+
+
+\begin{table}[H]
+\caption{Linear regression analysis of the Vogel exponent, $E$, for each of the measured physical properties}
+\centering
+\begin{threeparttable}
+\begin{footnotesize}
+\begin{tabular}
+{m{0.205\textwidth}>{\centering}m{0.09\textwidth}>{\centering}m{0.09\textwidth}
+>{\centering}m{0.09\textwidth}m{0.01\textwidth}>{\centering}m{0.09\textwidth}>{\centering}m{0.09\textwidth}
+>{\centering}m{0.09\textwidth}}
+\toprule
+ & \multicolumn{3}{c}{Foliated} & & \multicolumn{3}{c}{Defoliated} \tabularnewline \cmidrule(lr){2-4} \cmidrule(lr){6-8}
+Physical property & $p_E$\tnote{(a)} & $q_E$\tnote{(b)} & \Rsq\tnote{(c)} & & $p_E$ & $q_E$ & \Rsq \tabularnewline \midrule
+Height & -0.025 & -0.72 & 0.025 &  & -0.095 & -0.49 & 0.229 \tabularnewline
+Base diam. & 0.002 & -0.85 & 0.024 &  & -0.001 & -0.74 & 0.003 \tabularnewline
+1\sps{st} Quartile diam. & 0.009 & -0.99 & 0.282 &  & -0.005 & -0.65 & 0.044 \tabularnewline
+Mid-stem diam. & 0.009 & -0.94 & 0.163 &  & -0.004 & -0.69 & 0.024 \tabularnewline
+3\sps{rd} Quartile diam. & 0.001 & -0.80 & 0.001 &  & -0.003 & -0.74 & 0.004 \tabularnewline
+Wet mass & 0.033 & -0.85 & 0.100 &  & -0.010 & -0.77 & 0.006 \tabularnewline
+Dry mass & 0.029 & -0.84 & 0.009 &  & 0.022 & -0.81 & 0.001 \tabularnewline
+Volume & 0.000 & -0.84 & 0.065 &  & 0.000 & -0.79 & 0.006 \tabularnewline
+Wet density & 0.000 & -1.07 & 0.250 &  & 0.000 & -0.76 & 0.007 \tabularnewline
+Dry density & 0.001 & -1.10 & 0.467 &  & 0.000 & -0.79 & 0.010 \tabularnewline \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item [(a)] Linear regr. gradient
+\item [(b)] Linear regr. intercept
+\item [(c)] Coeff. of determination
+\end{tablenotes}
+\end{footnotesize}
+\end{threeparttable}
+\label{tab:Phys-Vogel-E}
+\end{table}
+
+
+
+
+
+
+
+
+\begin{landscape}
+\begin{table}[H]
+\caption{Error analysis of the different data fits for the foliated and defoliated \Alnus specimens}
+\centering
+\begin{threeparttable}
+\begin{footnotesize}
+\begin{tabular}
+{m{0.11\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}}
+\toprule
+ & \multicolumn{3}{c}{Linear regression error (\%)} & & \multicolumn{3}{c}{Wet mass relation error (\%)} & & \multicolumn{3}{c}{Volume relation error (\%)} & & \multicolumn{3}{c}{Classical formula error (\%)} \tabularnewline \cmidrule(lr){2-4} \cmidrule(lr){6-8} \cmidrule(lr){10-12} \cmidrule(lr){14-16}
+Specimen \tnote{(*)} & Min & Mean & Max & & Min & Mean & Max & & Min & Mean & Max & & Min & Mean & Max \tabularnewline \midrule
+A1 & 0.70 & 18.3 & 79.4 &  & 38.32 & 55.6 & 93.3 &  & 1.80 & 10.0 & 34.1 &  & 0 & 181.0 & 363.3 \tabularnewline
+A2 & 0.07 & 10.5 & 61.6 &  & 6.91 & 15.6 & 51.2 &  & 7.08 & 15.8 & 51.5 &  & 0 & 213.1 & 489.8 \tabularnewline
+A3 & 0.46 & 9.0 & 38.7 &  & - & - & - &  & - & - & - &  & 0 & 169.2 & 373.9 \tabularnewline
+A4 & 0.30 & 13.7 & 87.0 &  & 2.30 & 10.6 & 28.2 &  & 7.18 & 14.0 & 21.8 &  & 0 & 201.0 & 452.8 \tabularnewline
+A5 & 2.33 & 35.1 & 232.0 &  & 1.65 & 14.5 & 38.3 &  & 3.22 & 14.4 & 35.5 &  & 0 & 202.3 & 408.8 \tabularnewline \addlinespace \midrule
+
+A1 & 0.04 & 44.3 & 385.3 &  & 38.14 & 84.0 & 295.5 &  & 0.27 & 30.1 & 175.6 &  & 0 & 115.0 & 278.2 \tabularnewline
+A2 & - & - & - &  & - & - & - &  & - & - & - &  & - & - & - \tabularnewline
+A3 & 0.68 & 39.1 & 193.1 &  & - & - & - &  & - & - & - &  & 0 & 35.6 & 91.3 \tabularnewline
+A4 & 0.94 & 72.4 & 563.3 &  & 1.90 & 43.3 & 189.3 &  & 3.98 & 42.6 & 183.1 &  & 0 & 53.9 & 133.9 \tabularnewline
+A5 & 1.92 & 84.1 & 627.5 &  & 3.49 & 41.8 & 180.6 &  & 0.16 & 42.9 & 190.3 &  & 0 & 37.7 & 96.4 \tabularnewline \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item [(*)] First group is foliated, second is defoliated
+\end{tablenotes}
+\end{footnotesize}
+\end{threeparttable}
+\label{tab:Vogel-Alnus-errors}
+\end{table}
+\end{landscape}
+
+\begin{landscape}
+\begin{table}[H]
+\caption{Error analysis of the different data fits for the foliated and defoliated \Populus specimens}
+\centering
+\begin{threeparttable}
+\begin{footnotesize}
+\begin{tabular}
+{m{0.11\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}}
+\toprule
+ & \multicolumn{3}{c}{Linear regression error (\%)} & & \multicolumn{3}{c}{Wet mass relation error (\%)} & & \multicolumn{3}{c}{Volume relation error (\%)} & & \multicolumn{3}{c}{Classical formula error (\%)} \tabularnewline \cmidrule(lr){2-4} \cmidrule(lr){6-8} \cmidrule(lr){10-12} \cmidrule(lr){14-16}
+Specimen \tnote{(*)} & Min & Mean & Max & & Min & Mean & Max & & Min & Mean & Max & & Min & Mean & Max \tabularnewline \midrule
+P1 & 2.53 & 32.6 & 127.3 &  & - & - & - &  & - & - & - &  & 0 & 70.3 & 255.7 \tabularnewline
+P2 & 2.32 & 12.4 & 55.9 &  & 2.53 & 16.6 & 64.6 &  & - & - & - &  & 0 & 138.2 & 348.1 \tabularnewline
+P2B1 & 2.33 & 35.1 & 232.0 &  & 0.81 & 16.4 & 50.9 &  & - & - & - &  & 0 & 202.3 & 408.8 \tabularnewline
+P2B2 & 0.33 & 11.7 & 56.0 &  & 30.48 & 53.5 & 60.7 &  & 57.00 & 71.2 & 75.7 &  & 0 & 84.9 & 207.7 \tabularnewline
+P3 & 0.38 & 20.6 & 131.0 &  & 13.92 & 36.1 & 82.3 &  & 10.32 & 31.8 & 76.6 &  & 0 & 173.7 & 385.7 \tabularnewline
+P4 & 0.12 & 7.2 & 58.5 &  & 18.96 & 34.5 & 82.5 &  & - & - & - &  & 0 & 299.4 & 691.8 \tabularnewline
+P4B1 & 1.22 & 10.3 & 40.4 &  & 333.65 & 354.2 & 403.2 &  & 290.26 & 308.8 & 352.9 &  & 0 & 167.8 & 367.0 \tabularnewline \addlinespace \midrule
+
+P1 & - & - & - &  & - & - & - &  & - & - & - &  & - & - & - \tabularnewline
+P2 & - & - & - &  & - & - & - &  & - & - & - &  & - & - & - \tabularnewline
+P2B1 & 1.92 & 84.1 & 627.5 &  & 4.62 & 45.4 & 204.2 &  & - & - & - &  & 0 & 37.7 & 96.4 \tabularnewline
+P2B2 & 0.56 & 74.2 & 703.3 &  & 7.18 & 60.5 & 271.8 &  & 16.09 & 61.5 & 128.6 &  & 0 & 31.9 & 106.4 \tabularnewline
+P3 & 0.13 & 30.7 & 238.9 &  & 5.22 & 46.4 & 211.6 &  & 7.34 & 49.3 & 217.8 &  & 0 & 60.8 & 201.8 \tabularnewline
+P4 & - & - & - &  & - & - & - &  & - & - & - &  & - & - & - \tabularnewline
+P4B1 & - & - & - &  & - & - & - &  & - & - & - &  & - & - & - \tabularnewline \bottomrule
+\end{tabular}
+\begin{tablenotes}
+\item [(*)] First group is foliated, second is defoliated
+\end{tablenotes}
+\end{footnotesize}
+\end{threeparttable}
+\label{tab:Vogel-Populus-errors}
+\end{table}
+\end{landscape}
+
+\begin{landscape}
+\begin{table}[H]
+\caption{Error analysis of the different data fits for the foliated \Salix specimens}
+\centering
+\begin{footnotesize}
+\begin{tabular}
+{m{0.11\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}}
+\toprule
+ & \multicolumn{3}{c}{Linear regression error (\%)} & & \multicolumn{3}{c}{Wet mass relation error (\%)} & & \multicolumn{3}{c}{Volume relation error (\%)} & & \multicolumn{3}{c}{Classical formula error (\%)} \tabularnewline \cmidrule(lr){2-4} \cmidrule(lr){6-8} \cmidrule(lr){10-12} \cmidrule(lr){14-16}
+Specimen & Min & Mean & Max & & Min & Mean & Max & & Min & Mean & Max & & Min & Mean & Max \tabularnewline \midrule
+S1 & 0.30 & 25.6 & 235.4 &  & 1.23 & 23.9 & 148.9 &  & - & - & - &  & 0 & 114.8 & 318.7 \tabularnewline
+S2 & 0.45 & 18.2 & 125.5 &  & 7.91 & 28.1 & 48.4 &  & 7.56 & 28.2 & 47.9 &  & 0 & 133.2 & 331.4 \tabularnewline
+S3 & 2.35 & 24.1 & 92.7 &  & 0.19 & 39.9 & 123.4 &  & 2.76 & 36.9 & 116.9 &  & 0 & 39.5 & 93.2 \tabularnewline
+S4 & 0.59 & 12.8 & 86.3 &  & 15.92 & 21.1 & 24.6 &  & - & - & - &  & 0 & 205.1 & 473.3 \tabularnewline
+S5 & 0.25 & 5.4 & 23.3 &  & 10.14 & 18.6 & 28.9 &  & 0.76 & 8.1 & 16.6 &  & 0 & 169.9 & 422.4 \tabularnewline
+S5B1 & 0.60 & 1.8 & 4.3 &  & 1.05 & 4.5 & 7.7 &  & 1.79 & 9.5 & 18.5 &  & 0 & 170.3 & 401.1 \tabularnewline
+S5B2 & 0.42 & 1.4 & 3.0 &  & 1.42 & 9.9 & 18.3 &  & 0.31 & 5.2 & 10.4 &  & 0 & 211.3 & 496.3 \tabularnewline
+S6 & 0.15 & 4.3 & 13.6 &  & 17.27 & 21.2 & 27.3 &  & 4.86 & 9.4 & 16.4 &  & 0 & 216.5 & 500.5 \tabularnewline
+S6B1 & 0.20 & 0.5 & 0.8 &  & 6.27 & 10.5 & 13.8 &  & 0.04 & 3.2 & 5.8 &  & 0 & 125.8 & 269.1 \tabularnewline
+S6B2 & 0.61 & 19.5 & 129.4 &  & 15.15 & 41.3 & 109.6 &  & 19.84 & 47.0 & 118.1 &  & 0 & 217.5 & 602.6 \tabularnewline
+S7 & 0.24 & 11.2 & 62.5 &  & 5.28 & 15.7 & 50.4 &  & 0.43 & 13.7 & 65.5 &  & 0 & 115.6 & 284.3 \tabularnewline
+S7B1 & 0.20 & 13.0 & 79.7 &  & 10.98 & 21.9 & 65.7 &  & 3.78 & 14.0 & 55.0 &  & 0 & 179.9 & 408.8 \tabularnewline
+S7B2 & 0.18 & 6.9 & 28.0 &  & 0.28 & 18.6 & 86.2 &  & 0.36 & 18.7 & 86.3 &  & 0 & 138.1 & 354.7 \tabularnewline
+S7B3 & 0.29 & 20.4 & 129.4 &  & 30.28 & 51.9 & 123.9 &  & 28.29 & 49.6 & 120.5 &  & 0 & 150.3 & 335.5 \tabularnewline
+S8 & 0.19 & 16.7 & 177.8 &  & 1.85 & 10.7 & 45.8 &  & - & - & - &  & 0 & 456.7 & 1015.5 \tabularnewline
+S9 & 0.67 & 44.2 & 411.9 &  & 6.00 & 16.7 & 48.7 &  & 1.37 & 11.6 & 42.2 &  & 0 & 485.3 & 1078.7 \tabularnewline
+S10 & 0.35 & 8.8 & 49.7 &  & 0.40 & 14.3 & 74.6 &  & 0.74 & 13.8 & 67.0 &  & 0 & 111.6 & 278.1 \tabularnewline
+S11 & 0.21 & 2.7 & 9.8 &  & 2.10 & 15.0 & 38.8 &  & 20.78 & 36.0 & 64.2 &  & 0 & 284.8 & 750.9 \tabularnewline
+S12 & 0.71 & 14.4 & 96.7 &  & 12.96 & 22.5 & 55.6 &  & 33.85 & 45.1 & 84.4 &  & 0 & 226.0 & 559.4 \tabularnewline \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:Vogel-Salix-errors-foliated}
+\end{table}
+\end{landscape}
+
+\begin{landscape}
+\begin{table}[H]
+\caption{Error analysis of the different data fits for the defoliated \Salix specimens}
+\centering
+\begin{footnotesize}
+\begin{tabular}
+{m{0.11\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}m{0.005\textwidth}>{\centering}m{0.07\textwidth}>{\centering}m{0.07\textwidth}
+>{\centering}m{0.07\textwidth}}
+\toprule
+ & \multicolumn{3}{c}{Linear regression error (\%)} & & \multicolumn{3}{c}{Wet mass relation error (\%)} & & \multicolumn{3}{c}{Volume relation error (\%)} & & \multicolumn{3}{c}{Classical formula error (\%)} \tabularnewline \cmidrule(lr){2-4} \cmidrule(lr){6-8} \cmidrule(lr){10-12} \cmidrule(lr){14-16}
+Specimen & Min & Mean & Max & & Min & Mean & Max & & Min & Mean & Max & & Min & Mean & Max \tabularnewline \midrule
+S1 & 0.78 & 5.8 & 42.5 &  & 0.20 & 8.5 & 56.3 &  & 6.32 & 16.7 & 28.3 &  & 0 & 181.7 & 445.6 \tabularnewline
+S2 & 0.01 & 20.4 & 194.3 &  & 1.83 & 26.4 & 48.0 &  & 2.63 & 24.3 & 54.7 &  & 0 & 186.4 & 532.5 \tabularnewline
+S3 & 0.04 & 18.4 & 171.3 &  & 0.65 & 19.5 & 125.5 &  & 0.87 & 20.1 & 129.0 &  & 0 & 138.3 & 343.3 \tabularnewline
+S4 & 0.11 & 32.1 & 306.3 &  & 7.20 & 26.2 & 80.0 &  & - & - & - &  & 0 & 133.9 & 356.0 \tabularnewline
+S5 & - & - & - &  & - & - & - &  & - & - & - &  & - & - & - \tabularnewline
+S5B1 & 0.01 & 17.1 & 164.8 &  & 1.63 & 19.1 & 116.9 &  & 1.27 & 22.5 & 153.6 &  & 0 & 158.5 & 446.5 \tabularnewline
+S5B2 & 0.05 & 3.0 & 19.3 &  & 15.22 & 34.7 & 81.0 &  & 37.26 & 60.5 & 115.6 &  & 0 & 269.7 & 628.3 \tabularnewline
+S6 & - & - & - &  & - & - & - &  & - & - & - &  & - & - & - \tabularnewline
+S6B1 & 0.22 & 5.8 & 25.8 &  & 12.08 & 24.3 & 28.3 &  & 8.93 & 21.6 & 25.8 &  & 0 & 145.7 & 338.1 \tabularnewline
+S6B2 & 0.80 & 9.0 & 43.0 &  & 18.09 & 39.8 & 83.2 &  & 22.06 & 44.5 & 89.4 &  & 0 & 220.6 & 502.2 \tabularnewline
+S7 & - & - & - &  & - & - & - &  & - & - & - &  & - & - & - \tabularnewline
+S7B1 & 0.64 & 3.8 & 10.1 &  & 10.13 & 20.2 & 54.7 &  & 3.17 & 12.6 & 45.0 &  & 0 & 120.7 & 302.1 \tabularnewline
+S7B2 & 0.31 & 0.6 & 1.0 &  & 7.41 & 13.2 & 28.0 &  & 9.90 & 15.9 & 31.0 &  & 0 & 72.9 & 154.3 \tabularnewline
+S7B3 & 1.01 & 42.7 & 325.3 &  & 21.11 & 63.3 & 239.2 &  & 25.41 & 69.1 & 251.2 &  & 0 & 67.7 & 196.5 \tabularnewline
+S8 & 0.33 & 7.7 & 73.8 &  & 23.91 & 49.1 & 124.9 &  & 15.74 & 39.2 & 110.0 &  & 0 & 341.3 & 856.8 \tabularnewline
+S9 & 0.07 & 8.5 & 75.1 &  & 16.27 & 35.9 & 113.0 &  & 15.46 & 35.0 & 111.5 &  & 0 & 224.4 & 632.8 \tabularnewline
+S10 & 0.01 & 9.4 & 64.9 &  & 6.51 & 25.9 & 111.8 &  & 4.50 & 23.6 & 107.8 &  & 0 & 142.1 & 403.0 \tabularnewline
+S11 & 1.93 & 42.2 & 450.4 &  & 27.75 & 67.1 & 117.3 &  & 58.16 & 106.8 & 169.1 &  & 0 & 661.9 & 1540.6 \tabularnewline
+S12 & 1.44 & 39.2 & 424.0 &  & 20.79 & 42.4 & 139.3 &  & 51.91 & 79.1 & 201.0 &  & 0 & 396.4 & 1117.7 \tabularnewline \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:Vogel-Salix-errors-defoliated}
+\end{table}
+\end{landscape}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Discussion}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Limitations of Vogel exponent approach. How well does proposed relationship predict force. etc.
+
+
+% 2006 Boller and Carrington:
+%
+% Use when talking about limitations of Vogel E
+%
+%While Vogel’s E is useful for quantifying reconfiguration and
+%comparing drag among organisms, its application is limited.
+%First, it is an indirect measure of reconfiguration. While it is the
+%shape and size that change with increasing water velocity,
+%Vogel’s E modifies the exponent of the velocity only. Direct
+%measurements of changes in shape and area should be
+%considered independently to understand the mechanisms of
+%reconfiguration. Second, the introduction of Vogel’s E to the
+%exponent of velocity modifies the dimensionality of CD (Denny
+%and Wethey, 2001; Sukhodolov, 2005) (but see Sand-Jensen,
+%2005), which was originally defined as a unitless parameter
+%(Vogel, 1994). Thus, drag coefficients calculated for organisms
+%with different Vogel’s E have different units, complicating their
+%comparison. Third, Vogel’s E characterizes reconfiguration
+%over the range of velocities for which it is measured. It should
+%not used to extrapolate drag at higher velocities, despite its use
+%for such a purpose in the literature
+
+
+
+% 2006 Boller and Carrington:
+%
+% Use when describing the functional relationships (one relationship represents all specimens)
+%
+%The pooled parameters
+%describing the change in area and CD using Eqn 4 and 5,
+%respectively, are representative of the population of Chondrus
+%examined in the study and are meant to broadly describe the
+%hydrodynamic performance of the Chondrus morphologies
+%found in the wave-swept intertidal zone. Thus, the pooled
+%parameters include error due to the morphological variation
+%among individuals and are probably best applied at a population
+%level, not an individual level. Nonetheless, the pooled model
+%predictions for individuals are all within 0.4 N at 2.0 m/s
+
+
+
+\begin{figure}[H]
+\centering
+\subfloat[Foliated specimens]{\includegraphics[width=0.9\textwidth]{CdAp-vs-U_Foliated}\label{fig:CdAp-vs-U-foliated}}
+\\
+\subfloat[Defoliated specimens]{\includegraphics[width=0.9\textwidth]{CdAp-vs-U_Defoliated}\label{fig:CdAp-vs-U-defoliated}}
+\caption{Variation of the combined drag area coefficient with velocity for foliated (a) and defoliated (b) specimens}
+\label{fig:CdAp-vs-U}
+\end{figure}

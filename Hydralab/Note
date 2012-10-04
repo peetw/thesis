@@ -1,0 +1,54 @@
+2006 3D numerical modelling of a willow vegetated river/floodplain system (C Wilson, et al)
+
+	The drag force approach whereby an additional drag force
+	sink term, additional to the bed roughness, is implemented
+	into the momentum equations has proved successful in its
+	ability to represent the interaction of flow with simulated
+	vegetation (Choi and Kang, 2004; Fisher-Antze et al., 2001;
+	Lopez and Garcia, 2001; Shimizu and Tsujimoto, 1994). Pre-
+	vious studies have been limited to application of this model
+	at the laboratory scale using idealised rigid vegetation of
+	constant diameter and arranged at regular spacing in chan-
+	nels of simple and compound section. Thus the vegetation
+	canopy has been simplified and well defined compared to
+	that found in nature.
+
+	Probably, due to the complexities involved in defining
+	boundary conditions coupled with the limited lifespan of
+	plants in the laboratory flumes, there have been fewer
+	experimental studies conducted with real plant stands (Jar-
+	vela, 2002a; Stephan and Gutknecht, 2002; Wilson and Hor-
+	ritt, 2002) and hence few data sets available for
+	benchmarking and refining numerical codes.
+
+	Stoesser et al. (2003) upscaled the drag force approach
+	to the field and modelled a 3 km reach of the Rhine where
+	the floodplain comprised a riparian forest composed of a
+	variety of different vegetation types varying substantially
+	in geometrical and biomechanical properties. The vegeta-
+	tion was modelled using a cylinder analogy. This approach
+	was validated by comparing predicted and measured
+	reach-averaged value of velocities.
+	
+	
+2006 Application of the drag force approach to model the flow-interaction of natural vegetation (C Wilson, et al)	
+	
+	The Strahler hierarchical ordering
+	system was used (Strahler, 1953) to classify the branches in terms
+	of their relationship with the trunk. The main stem or trunk of
+	the tree is defined as third order, any branches which propagate
+	from it are defined as second order, branches propagating from
+	a second order branch are defined as first order etc. The branch
+	diameter was measured at the base and at the top of each branch
+	increment using digital calipers. 
+
+	There is some difficulty in determin-
+	ing the frontal projected area of natural plants and Fischenish
+	and Dudley (2000) have acknowledged this and reported various
+	approaches to determine the projected area of plants including
+	the point frame method (Dudley, 1997), and photogramme-
+	try techniques. The latter approach has also been used by
+	Fathi-Maghadam and Kouwen (1997) where digital imagery soft-
+	ware has been employed to estimate the frontal projected area
+	for pine and cedar tree saplings and branches with leaves.
+
