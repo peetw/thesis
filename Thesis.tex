@@ -1,5 +1,5 @@
 % Standard header
-\documentclass[12pt,a4paper,onecolumn,oneside,notitlepage]{report}	% Remove notitlepage option?
+\documentclass[12pt,a4paper,onecolumn,oneside,notitlepage]{report}	% Remove notitlepage option? Also remove a4 size, one column etc
 \usepackage[latin1]{inputenc}
 \usepackage{amsmath}
 \usepackage{amsfonts}
@@ -9,8 +9,7 @@
 % My packages
 \usepackage[T1]{fontenc}				% Make pdf text crisper
 \usepackage{pslatex}					% Use postscipt font
-\usepackage{setspace}					% Set line spacing 
-\onehalfspacing							% to 1.5x
+\usepackage{setspace}					% Set line spacing
 \usepackage[hang,small,bf]{caption}		% Set caption size and other options
 \usepackage{float}						% Extra float options, namely [H]
 \usepackage{subfig}						% Sub figures
@@ -24,6 +23,7 @@
 \usepackage[para]{threeparttable}		% Put footnotes in tables
 \usepackage{wasysym}					% Extra symbols (diameter etc.)
 \usepackage{pdflscape}					% Insert landscape pages
+%\usepackage[top=1in, bottom=1.2in, left=1.5in, right=1.5in]{geometry}	% set margins
 
 \usepackage[colorlinks=false,pdfborder=0]{hyperref}		% Include hyperlinks (must be last \usepackage)
 
@@ -84,7 +84,7 @@
 \end{abstract}
 \thispagestyle{empty}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
+\begin{spacing}{1.5}
 
 
 \tableofcontents
@@ -189,5 +189,5 @@
 \chapter{Hydrodynamic Drag of Full-Scale Trees}
 \input{Hydralab/Appendix}
 
-
+\end{spacing}
 \end{document}
