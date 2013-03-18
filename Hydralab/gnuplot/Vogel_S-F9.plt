@@ -2,7 +2,7 @@
 # SETTINGS
 ######################################################################################################################################
 
-load "~/Documents/PhD/Thesis/Useful/Gnuplot/header.plt"
+load "~/Documents/PhD/Thesis/common/gnuplot/header.plt"
 
 DATA = "../data/S_F9.dat"
 NAME = "Vogel_S-F9"

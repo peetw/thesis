@@ -2,7 +2,7 @@
 # SETTINGS
 ######################################################################################################################################
 
-load "~/Documents/PhD/Thesis/Useful/Gnuplot/header.plt"
+load "~/Documents/PhD/Thesis/common/gnuplot/header.plt"
 
 DATA = "../data/S_F1.dat"
 NAME = "Schematic_F-vs-U_S1"

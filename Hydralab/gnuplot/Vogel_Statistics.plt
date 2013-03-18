@@ -2,7 +2,7 @@
 # SETTINGS
 ######################################################################################################################################
 
-load "~/Documents/PhD/Thesis/Useful/Gnuplot/header.plt"
+load "~/Documents/PhD/Thesis/common/gnuplot/header.plt"
 
 DATA_FILE = "../data/Vogel_Results.dat"
 

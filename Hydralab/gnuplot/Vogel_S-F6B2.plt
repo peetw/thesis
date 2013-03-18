@@ -2,7 +2,7 @@
 # SETTINGS
 ######################################################################################################################################
 
-load "~/Documents/PhD/Thesis/Useful/Gnuplot/header.plt"
+load "~/Documents/PhD/Thesis/common/gnuplot/header.plt"
 
 DATA = "../data/S_F6B2.dat"
 NAME = "Vogel_S-F6B2"

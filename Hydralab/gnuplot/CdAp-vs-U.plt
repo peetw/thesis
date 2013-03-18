@@ -2,7 +2,7 @@
 # SETTINGS
 ######################################################################################################################################
 
-load "~/Documents/PhD/Thesis/Useful/Gnuplot/header.plt"
+load "~/Documents/PhD/Thesis/common/gnuplot/header.plt"
 
 set xrange[0:6]
 set yrange[0:1.4]
