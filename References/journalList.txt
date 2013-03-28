@@ -1658,6 +1658,7 @@ Biology of the Cell = Biol. Cell
 Biology of the Neonate = Biol. Neonate
 Biomacromolecules = Biomacromolecules
 Biomarkers = Biomarkers
+Biomass & Bioenergy = Biomass Bioenerg.
 Biomaterials = Biomaterials
 Biomaterials, Artificial Cells, and Artificial Organs = Biomater. Artif. Cells. Artif. Organs
 Biomaterials, Artificial Cells, and Immobilization Biotechnology = Biomater. Artif. Cells. Immobilization Biotechnol.
