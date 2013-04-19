@@ -7094,6 +7094,7 @@ Marine Chemistry = Mar. Chem.
 Marine Ecology Progress Series = Mar. Ecol. Prog. Ser.
 Marine Environmental Research = Mar. Environ. Res.
 Marine Pollution Bulletin = Mar. Pollut. Bull.
+Marine Technology Society Journal = Mar. Technol. Soc. J.
 Mariners Weather Log = Mar. Wea. Log
 Maritime Occupational Health = Marit. Occup. Health
 Marketing Health Services = Mark. Health Serv.
