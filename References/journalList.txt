@@ -5799,6 +5799,7 @@ Journal of Family Practice = J. Fam. Pract.
 Journal of Feline Medicine and Surgery = J. Feline Med. Surg.
 Journal of Fish Biology = J. Fish Biol.
 Journal of Fluid Mechanics = J. Fluid Mech.
+Journal of Fluids and Structures = J. Fluid. Struct.
 Journal of Fluorine Chemistry = J. Fluorine Chem.
 Journal of Food Protection = J. Food Prot.
 Journal of Food Science = J. Food Sci.
