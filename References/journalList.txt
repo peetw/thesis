@@ -3495,6 +3495,7 @@ Enfermedades Infecciosas y Microbiologia Clinica = Enferm. Infecc. Microbiol. Cl
 Enfermeria = Enfermeria
 Enfermeria Intensiva = Enferm. Intensiva
 Enfoque = Enfoque
+Engineering and Computational Mechanics = Eng. Comput. Mech.
 Engineering in Life Sciences = Eng. Life Sci.
 Engineering in Medicine = Eng. Med.
 Entomological News = Entomol. News
