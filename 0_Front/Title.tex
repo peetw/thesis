@@ -1,0 +1,34 @@
+\makeatletter
+\renewcommand{\maketitle}{
+	\thispagestyle{empty}
+	\begin{titlingpage}
+		\calccentering{\unitlength}
+		\begin{adjustwidth*}{\unitlength}{-\unitlength}
+			\begin{center}
+				{\LARGE \textbf{\@title} \par}
+				\vspace*{30mm}
+				\logo \par
+				\vspace*{20mm}
+				{\LARGE \@author} \par
+				{\large \vspace*{2ex}
+					Hydro-environmental Research Centre \par
+					\vspace*{1ex}
+					Cardiff University \par
+					\vspace*{25mm}
+					A thesis submitted for the degree of \par
+					\vspace*{1ex}
+					\textit{Doctor of Philosophy} \par
+					\vspace*{2ex}
+					\@date
+				}
+			\end{center}
+		\end{adjustwidth*}
+	\end{titlingpage}
+}
+
+\title{Realising the Potential of Floodplain Woodland in Flood Risk Reduction for Sub- and Trans- Critical Flow Conditions in Middle to Upper Catchments}
+\author{Peter Whittaker}
+\date{November 2013}
+\def\logo{{\includegraphics[width=35mm]{common/universitylogo}}}
+
+\maketitle
