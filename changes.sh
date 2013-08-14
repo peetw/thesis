@@ -1,24 +1,47 @@
 #!/bin/sh
 
-# ------------------------------------------------------------------------------------------------
-# Use git-latexdiff to create a pdf highlighting changes from previous paper version
+viewHelp () {
+cat << EOF
+# -----------------------------------------------------------------------------
+# Use git-latexdiff to create a pdf highlighting changes from previous version
 #
-# Usage: ./changes [old-SHA] [new-SHA]
-#	$1 key of previous commit (defaults to initial commit)
-#	$2 key of commit to be compared to (defaults to HEAD)
-# ------------------------------------------------------------------------------------------------
+#   Usage:
+#       $0 [options]
+#
+#   Options:
+#       -o <SHA>  SHA key of old commit (default: previous commit)
+#       -n <SHA>  SHA key of new commit (default: current HEAD)
+#       -h        Display this text
+# -----------------------------------------------------------------------------
+EOF
+[ "$1" ] && echo "\n  *** $1 ***\n"
+exit 1
+}
 
-# Parse command line options
-if [ $# = 0 ]; then
-	OLD="17470fc"
-	NEW="HEAD"
-elif [ $# = 1 ]; then
-	OLD=$1
-	NEW="HEAD"
-else
-	OLD=$1
-	NEW=$2
-fi
+# Default values
+OLD="HEAD~1"
+NEW="HEAD"
+
+# Process command line options
+while getopts ":o:n:h" opt; do
+	case $opt in
+		o)
+			OLD=$OPTARG
+			;;
+		n)
+			NEW=$OPTARG
+			;;
+		h)
+			viewHelp
+			;;
+		\?)
+			viewHelp "Invalid option: -$OPTARG"
+			;;
+		:)
+			viewHelp "Option -$OPTARG requires an argument"
+			;;
+	esac
+done
 
 # Run latexdiff using the two commit snapshots
 git-latexdiff --verbose --bibtex --mode errorstopmode --main Thesis.tex --output changes.pdf $OLD $NEW
