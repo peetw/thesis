@@ -1,5 +1,5 @@
 *.log
 *.pdf
 *.tmp
-*.doc
+*.doc*
 useful/
