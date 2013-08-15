@@ -11,7 +11,61 @@
 \subsection{Navier-Stokes Equations}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-~
+The velocity field of a fluid can generally be described by the Navier-Stokes equations, which can be derived by applying Newton's second law to the fluid, along with pressure gradients and assumptions about the viscous stresses.
+
+\subsubsection{Laminar Flow}
+
+The full Navier-Stokes equations of momentum for a Newtonian fluid with laminar, compressible flow can be written:
+
+\begin{equation}
+\frac{\partial u}{\partial t} + u \frac{\partial u}{\partial x} + v \frac{\partial u}{\partial y} + w \frac{\partial u}{\partial z} = X - \frac{1}{\rho}\frac{\partial P}{\partial x} + \nu \left(\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} + \frac{\partial^2 u}{\partial z^2}\right) + \frac{\nu}{3}\frac{\partial}{\partial x} \left(\frac{\partial u}{\partial x} + \frac{\partial v}{\partial y} + \frac{\partial w}{\partial z}\right)
+\end{equation}
+
+\begin{equation}
+\frac{\partial v}{\partial t} + u \frac{\partial v}{\partial x} + v \frac{\partial v}{\partial y} + w \frac{\partial v}{\partial z} = Y - \frac{1}{\rho}\frac{\partial P}{\partial y} + \nu \left(\frac{\partial^2 v}{\partial x^2} + \frac{\partial^2 v}{\partial y^2} + \frac{\partial^2 v}{\partial z^2}\right) + \frac{\nu}{3}\frac{\partial}{\partial y} \left(\frac{\partial u}{\partial x} + \frac{\partial v}{\partial y} + \frac{\partial w}{\partial z}\right)
+\end{equation}
+
+\begin{equation}
+\frac{\partial w}{\partial t} + u \frac{\partial w}{\partial x} + v \frac{\partial w}{\partial y} + w \frac{\partial w}{\partial z} = Z - \frac{1}{\rho}\frac{\partial P}{\partial z} + \nu \left(\frac{\partial^2 w}{\partial x^2} + \frac{\partial^2 w}{\partial y^2} + \frac{\partial^2 w}{\partial z^2}\right) + \frac{\nu}{3}\frac{\partial}{\partial z} \left(\frac{\partial u}{\partial x} + \frac{\partial v}{\partial y} + \frac{\partial w}{\partial z}\right)
+\end{equation}
+
+\noindent where $u$, $v$, and $w$ are the velocity components in each of the principal Cartesian axes $x$, $y$, and $z$ respectively; $\rho$ is the fluid density; $P$ is the pressure; and $\nu$ is the fluid's kinematic viscosity.
+
+The variables $X$, $Y$, and $Z$ represent external body forces and typically take the following values when considering the Coriolis effect and gravity:
+
+\begin{equation}
+X = 2 \omega v \sin \phi
+\end{equation}
+
+\begin{equation}
+Y = - 2 \omega u \sin \phi
+\end{equation}
+
+\begin{equation}
+Z = -g
+\end{equation}
+
+\noindent where $\omega$ is the angular frequency of Earth ($7.27 \times 10^{-5}$~rad\hspace{2pt}s\sps{-1}); $\phi$ is the latitude; and $g$ is the acceleration due to gravity ($9.81$~\acc).
+
+While Eqs. (\ref{eq:} -- \ref{eq:}) describe the motion, or momentum, of a fluid, a fourth relationship is required to maintain the conservation of mass within a control volume. This is known as the continuity equation:
+
+\begin{equation}
+\frac{\partial \rho}{\partial t} + \frac{\partial \rho u}{\partial x} + \frac{\partial \rho v}{\partial y} + \frac{\partial \rho w}{\partial z} = 0
+\end{equation}
+
+When supplied with sufficient boundary / initial conditions, the four equations can be used in a wide variety of modelling applications, including aeronautics, oceanography, physics and hydraulics.
+
+However, the Navier-Stokes equations (\ref{eq:} -- \ref{eq:}) and continuity equation (\ref{eq:}) can often be simplified. For example, many practical problems involve fluids that can be assumed to be incompressible, \ie $\partial \rho / \partial P = 0$. In the case of water the change in density at 1000~kPa is only 2 -- 3~\density \citep{?}. The continuity equation then becomes:
+
+\begin{equation}
+\frac{\partial u}{\partial x} + \frac{\partial v}{\partial y} + \frac{\partial w}{\partial z} = 0
+\end{equation}
+
+
+
+\subsubsection{Turbulent Flow}
+
+The equations of motion detailed above are applicable for laminar flows, whereby the viscous forces dominate and the total momentum of the flow is relatively low. This rarely occurs in practical engineering problems where most flows under consideration are classified as turbulent.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
