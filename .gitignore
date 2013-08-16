@@ -2,4 +2,5 @@
 *.pdf
 *.tmp
 *.doc*
+*.sh
 useful/
