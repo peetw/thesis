@@ -29,7 +29,7 @@
 \usepackage{hyperref}							% Include hyperlinks 
 
 % Graphics path
-\graphicspath{{2_Lit_Review/images/}}
+\graphicspath{{0_Front/images/}{1_Introduction/images/}{2_Lit_Review/images/}{3_Drag_Model/images/}{4_Drag_Coef/images/}{5_Modelling/images/}{7_Appendix/images/}}
 
 % My commands
 \newcommand{\sps}[1]{\textsuperscript{\ensuremath{\textrm{#1}}}}
@@ -98,6 +98,7 @@
 \chapter{Introduction}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \input{1_Intro/1-1_Introduction}
+\input{1_Intro/1-2_Overview}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -159,8 +160,9 @@
 %\OnehalfSpacing
 
 \chapter{Experimental Data}
-%\input{3_Drag_Model/Appendix}
+\input{7_Appendix/7-1_Hydralab_data}
 \chapter{Code Listings}
+\input{7_Appendix/7-2_Code_listings}
 
 
 \end{document}
