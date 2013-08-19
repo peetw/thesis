@@ -10,6 +10,7 @@
 % Style
 \usepackage{natbib}								% Referencing package
 \bibpunct{(}{)}{,}{a}{}{,}						% Specificy citation style
+\usepackage{siunitx}							% Align table values by decimal point
 \setsecnumdepth{subsection}						% Assign numbers to subsections
 \settocdepth{subsection}						% Include subsections in toc
 
@@ -20,6 +21,7 @@
 \usepackage{rotating}							% Rotate figs and tables
 \usepackage{pbox}								% Use in tables to force line break in cell
 \usepackage[para]{threeparttable}				% Put footnotes in tables
+\usepackage{multirow}							% Merge table rows
 
 % Misc
 \usepackage{fixltx2e}							% Include for \textsubscript{}
@@ -116,7 +118,7 @@
 \chapter{Predicting the Drag and Reconfiguration of Riparian Trees}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \input{3_Drag_Model/3-1_Introduction}
-%\input{3_Drag_Model/3-2_Drag_force_theory}
+\input{3_Drag_Model/3-2_Method}
 %\input{3_Drag_Model/3-3_Experimental_data}
 %\input{3_Drag_Model/3-4_Data_analysis}
 %\input{3_Drag_Model/3-5_Testing}
