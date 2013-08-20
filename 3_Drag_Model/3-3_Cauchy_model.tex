@@ -1,0 +1,59 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Cauchy Model Theory}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+As stated in the previous chapter, the drag force response of full-scale flexible vegetation is governed by an array of complex interactions. In order to parametrize this response in terms of the vegetation's physical properties, it is assumed that the drag force $F$ is dependent on the velocity $U$, density $\rho$ and kinematic viscosity $\nu$ of the fluid, along with the vegetation's projected area \Ap and modulus of elasticity $E$. According to the $\Pi$ theorem of \citet{Buckingham-14}, this system can be described by three dimensionless numbers. Here, we choose the drag coefficient, Reynolds number and the Cauchy number:
+%
+\begin{align}
+& C_d = \frac{2 F}{\rho A_p U^2}; & \Reyn = \frac{A^{1/2}_{p} U}{\nu}; & & \Cy = \frac{\rho U^2}{E}
+\label{eq:Dimensional-analysis}
+\end{align}
+
+This implies that the drag coefficient is dependent on both the Reynolds number and the Cauchy number. For a fully stiff object, the Cauchy number will be negligible and therefore there will be no deformation under loading \citep{Blevins-90, Cermak-98, Chakrabarti-02}. This leads to the well known observation that for rigid objects, such as plates and cylinders, the drag coefficient is a function of the Reynolds number only. Further, for flows where the Reynolds number effect is essentially constant, the above set of parameters form the classical drag equation \eqref{eq:Classical-drag}.
+
+The Cauchy number defined above, however, does not take into account the cross-sectional area or `slenderness' of an object and, as such, cannot accurately represent the compressibility of vegetation \citep{Langre-08}. Therefore, the Cauchy number is re-defined to incorporate the flexural rigidity $EI$:
+%
+\begin{equation}
+\Cy = \frac{\rho U^2 \left[A_p H W\right]_0}{EI}
+\label{eq:Cauchy}
+\end{equation}
+%
+where $H$ is the object's height; $W$ is the object's width; and the square brackets with a zero subscript indicate parameters defined using the object's undisturbed condition, \ie in still air.
+
+While this `vegetative' Cauchy number has not been investigated for full-scale flexible vegetation before, \citet{Luhar-11} predicted the drag force and posture of idealised seagrasses and marine macroalgae with high accuracy using an approach based on the vegetations' Cauchy number and buoyancy. \citet{Gosselin-10b} and \citet{Gosselin-11} also described the reconfiguration in terms of the Cauchy number in drag force studies on flexible plates and fibres.
+
+If Reynolds number effects are assumed to be negligible, it follows from Eq.~\eqref{eq:Dimensional-analysis} that, for flexible vegetation, the variation in characteristic drag coefficient \CdAp is determined by the Cauchy number \citep{Langre-08}, \ie $C_d A_p = f(\Cy)$. For this model, the dimensionless Cauchy number in Eq.~\eqref{eq:Cauchy} is rearranged and raised to an arbitrary power. This power is then identical to the Vogel exponent \E in Eq.~\eqref{eq:Vogel-exponent} and the characteristic drag coefficient can be expressed:
+%
+\begin{equation}
+C_d A_p = \left[C_d A_p\right]_0 \Cy^{-\psi / 2}
+\label{eq:Cauchy-CdAp}
+\end{equation}
+%
+where the terms within the square brackets are again defined using the object's undisturbed condition.
+
+In Eq.~\eqref{eq:Cauchy-CdAp}, it is possible that the characteristic drag coefficient \CdAp can exceed its initial value $[C_d A_p]_0$ when the Cauchy number is less than unity. In order to prevent this non-physical situation, a limiter is placed on the Cauchy number so that no deformation occurs in the model when the Cauchy number is less than unity:
+%
+\begin{equation}
+\Cy = \max (1, \Cy)
+\label{eq:Cauchy-max}
+\end{equation}
+
+To illustrate the relationship defined in this model between the characteristic drag coefficient and the Cauchy number, the variation in characteristic drag coefficient with velocity is plot schematically in Fig.~\ref{fig:Model-CdAp-vs-U}.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.75\textwidth]{cauchy-schematic}
+\caption{Proposed variation in characteristic drag coefficient with velocity for a flexible object (\ie assuming that $\psi < 0$).}
+\label{fig:Model-CdAp-vs-U}
+\end{figure}
+
+Physically, Eqs.~\eqref{eq:Cauchy-CdAp} and \eqref{eq:Cauchy-max} relate the reduction in characteristic drag coefficient experienced by flexible objects in aero- and hydrodynamic flows, to the compressibility of the object. The Cauchy number determines the magnitude of the deformation, while the Vogel exponent accounts for the rate and nature of that reduction. For example, the characteristic drag coefficient of an object with $\psi = -0.7$ will decrease quicker with velocity, compared to a similar object where $\psi = -0.5$. The relationship is valid for both flexible and rigid objects since when $\psi = 0$ or $\Cy \le 1$, the characteristic drag coefficient remains constant with velocity (see Fig.~\ref{fig:Model-CdAp-vs-U}). This enables the specimens in the present study to be categorised based on their Vogel exponent \E and their physical properties as measured in still air.
+
+Replacing the characteristic drag coefficient in the classical drag equation \eqref{eq:Classical-drag} with the relationships defined above, we thus arrive at the new `Cauchy model' for predicting drag force:
+%
+\begin{equation}
+F = \frac{1}{2} \rho \left[C_d A_p\right]_0 \Cy^{-\psi / 2} U^2
+\label{eq:Cauchy-drag}
+\end{equation}
