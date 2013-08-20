@@ -51,7 +51,7 @@ Although Eqs.~\eqref{eq:Skin-friction-drag-analytical} and \eqref{eq:Pressure-dr
 %
 \begin{equation}
 F = \frac{1}{2} \rho C_{d} A u^{2}
-\label{eq:Total-drag-force-classical}
+\label{eq:Classical-drag}
 \end{equation}
 %
 where $\rho$ is the density of the fluid; $C_d$ is the dimensionless drag coefficient; $A$ is the reference area of the body; and $u$ is the reference velocity.
@@ -248,7 +248,7 @@ For flow around a bluff body in the absence of viscosity there would be no bound
 \subsection{Drag Coefficient}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The equation used to determine the total drag (Eq.~\ref{eq:Total-drag-force-classical}) is based on an idealized situation where the fluid comes to a complete stop over the projected area of the body and the force on the rigid or bluff object is completely due to stagnation pressure over the whole front area. Since no real object exactly corresponds to this behaviour, a drag coefficient \Cd is introduced. This drag coefficient is the ratio of drag for any real object to that of the ideal object and incorporates the effects of both skin friction and pressure drag. For instance, the ideal plate shown in Fig.~\ref{fig:Ideal-plate} would have a drag coefficient of 1, while the actual plate, depicted in Fig.~\ref{fig:Real-plate}, experiences additional drag due to a suction pressure on the rear face as the fluid flows around it and subsequently has a higher drag coefficient of around 1.15 \citep{Shames-03}.
+The equation used to determine the total drag (Eq.~\ref{eq:Classical-drag}) is based on an idealized situation where the fluid comes to a complete stop over the projected area of the body and the force on the rigid or bluff object is completely due to stagnation pressure over the whole front area. Since no real object exactly corresponds to this behaviour, a drag coefficient \Cd is introduced. This drag coefficient is the ratio of drag for any real object to that of the ideal object and incorporates the effects of both skin friction and pressure drag. For instance, the ideal plate shown in Fig.~\ref{fig:Ideal-plate} would have a drag coefficient of 1, while the actual plate, depicted in Fig.~\ref{fig:Real-plate}, experiences additional drag due to a suction pressure on the rear face as the fluid flows around it and subsequently has a higher drag coefficient of around 1.15 \citep{Shames-03}.
 
 
 \begin{figure}[htbp]
@@ -261,7 +261,7 @@ The equation used to determine the total drag (Eq.~\ref{eq:Total-drag-force-clas
 \end{figure}
 
 
-The value of the drag coefficient for a particular object is determined experimentally using Eq.~\eqref{eq:Total-drag-force-classical}:
+The value of the drag coefficient for a particular object is determined experimentally using Eq.~\eqref{eq:Classical-drag}:
 %
 \begin{equation}
 C_{d} = \frac{F}{\frac{1}{2} \rho A_{p} U^{2}}
