@@ -27,13 +27,13 @@ While this `vegetative' Cauchy number has not been investigated for full-scale f
 If Reynolds number effects are assumed to be negligible, it follows from Eq.~\eqref{eq:Dimensional-analysis} that, for flexible vegetation, the variation in characteristic drag coefficient \CdAp is determined by the Cauchy number \citep{Langre-08}, \ie $C_d A_p = f(\Cy)$. For this model, the dimensionless Cauchy number in Eq.~\eqref{eq:Cauchy} is rearranged and raised to an arbitrary power. This power is then identical to the Vogel exponent \E in Eq.~\eqref{eq:Vogel-exponent} and the characteristic drag coefficient can be expressed:
 %
 \begin{equation}
-C_d A_p = \left[C_d A_p\right]_0 \Cy^{-\psi / 2}
+C_d A_p = \left[C_d A_p\right]_0 \Cy^{\psi / 2}
 \label{eq:Cauchy-CdAp}
 \end{equation}
 %
 where the terms within the square brackets are again defined using the object's undisturbed condition.
 
-In Eq.~\eqref{eq:Cauchy-CdAp}, it is possible that the characteristic drag coefficient \CdAp can exceed its initial value $[C_d A_p]_0$ when the Cauchy number is less than unity. In order to prevent this non-physical situation, a limiter is placed on the Cauchy number so that no deformation occurs in the model when the Cauchy number is less than unity:
+In Eq.~\eqref{eq:Cauchy-CdAp}, it is possible that the characteristic drag coefficient \CdAp can exceed its initial value $[C_d A_p]_0$ when the Cauchy number is less than unity and the Vogel exponent is less than zero. In order to prevent this non-physical situation, a limiter is placed on the Cauchy number so that no deformation occurs in the model when the Cauchy number is less than unity:
 %
 \begin{equation}
 \Cy = \max (1, \Cy)
@@ -54,6 +54,6 @@ Physically, Eqs.~\eqref{eq:Cauchy-CdAp} and \eqref{eq:Cauchy-max} relate the red
 Replacing the characteristic drag coefficient in the classical drag equation \eqref{eq:Classical-drag} with the relationships defined above, we thus arrive at the new `Cauchy model' for predicting drag force:
 %
 \begin{equation}
-F = \frac{1}{2} \rho \left[C_d A_p\right]_0 \Cy^{-\psi / 2} U^2
+F = \frac{1}{2} \rho \left[C_d A_p\right]_0 \Cy^{\psi / 2} U^2
 \label{eq:Cauchy-drag}
 \end{equation}
