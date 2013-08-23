@@ -25,4 +25,87 @@
 \subsection{Calibration}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-~
+In order to ensure that the model properly represented the physical site, a calibration of the channel bathymetry and bed roughness was undertaken. Typically, calibration would be performed against stage-discharge data obtained from fixed gauging stations. In this case, however, gauging station data was not available due to the small size of the river. Therefore, a number of in-channel flow measurements were taken manually during the summer of 2013.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Flow Data}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In total, stage-discharge data for Lopen Brook were collected at five cross-sections. The cross-sections were situated at the upstream and downstream boundaries (A \& E), the two water level meter locations (B \& D) and immediately upstream of the main footbridge (C). These locations are highlighted in Fig.~\ref{fig:WB-flow-locations}.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{WB-flow-locations}
+\caption{Cross-sections A--E on Lopen Brook where stage-discharge data was collected for use in model calibration.}
+\label{fig:WB-flow-locations}
+\end{figure}
+
+The procedure used to collect the stage-discharge data can be summarised as:
+%
+\begin{enumerate}
+	\item Stretch a measuring tape perpendicularly across the channel at the desired location.
+	\item Divide the cross-section into roughly 20 segments of equal width. Note that this may not be possible for smaller streams since the minimum segment width is approximately 15~cm.
+	\item Starting at the left-hand bank (as looking downstream), measure the depth and velocity at the pre-determined widths.
+	\item Once the entire cross-section has been measured, the total flow rate can be calculated as the sum of the segments' flow rates (Fig.~\ref{fig:Flow-rate-measurement}).
+\end{enumerate}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.5\textwidth]{Flow-rate-measurement}
+\caption{Calculation of total cross-section flow rate using discrete depth and velocity measurements.}
+\label{fig:Flow-rate-measurement}
+\end{figure}
+
+It should be noted that the stream velocity varies vertically at each point in a stream. To account for this the United States Geological Survey (USGS) method assumes that at points where the depth is less than 2.5~ft (0.76~m), the average velocity occurs at six-tenths of the total depth. Where the stream is deeper than 2.5~ft, the velocity is measured at two-tenths and eight-tenths of the total depth, and the average of the two readings is used as the average velocity at that point \citep{Buchanan-76}.
+
+The depth-velocity measurements and resulting flow rate calculations are illustrated in Table~\ref{tab:WB-flow-downstream-bnd} for the downstream boundary cross-section (location E in Fig.~\ref{fig:WB-flow-locations}). Data for the remaining four cross-sections are presented in Tables~\ref{tab:WB-flow-upstream-bnd}--\ref{tab:WB-flow-downstream-wl}.
+
+\begin{table}[htbp]
+\caption{Stage-discharge data for Lopen Brook, collected at the downstream boundary.}
+\centering
+\sisetup{table-format=1.3}
+\begin{footnotesize}
+\begin{tabular}
+{S[table-format=1.1]S[table-format=1.2]SS}
+\toprule
+{Dist. from LB} & {Depth} & {Velocity} & {Flow rate} \\
+{(m)} & {(m)} & {(\mps)} & {(\cumecs)} \\ \midrule
+0 & 0 & 0 & 0 \\
+0.2 & 0.16 & 0.275 & 0.009 \\
+0.4 & 0.25 & 0.261 & 0.013 \\
+0.6 & 0.26 & 0.235 & 0.012 \\
+0.8 & 0.23 & 0.275 & 0.013 \\
+1 & 0.24 & 0.341 & 0.016 \\
+1.2 & 0.25 & 0.368 & 0.018 \\
+1.4 & 0.18 & 0.555 & 0.020 \\
+1.6 & 0.11 & 0.528 & 0.015 \\
+1.9 & 0 & 0 & 0 \\ \cmidrule(lr){3-4}
+ & & {Total} & 0.116 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:WB-flow-downstream-bnd}
+\end{table}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{1D Calibration}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+HEC-RAS United States Army Corps of Engineers (USACE).
+
+Initially, an in-channel Manning's value of $n = 0.03$ was chosen based on the observed channel properties \citep{Chow-59}.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{2D Calibration}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Need to perform 2D calibration due to grid resolution, etc.
+
+The bed friction module within DIVAST-TVD can represent bed roughness using either Manning's $n$ or roughness height $k_s$. Whilst the use of HEC-RAS in the previous 1D calibration prescribed the use of Manning's $n$ values, the bed roughness height $k_s$ allows a more complex and accurate analysis of bed friction to be performed in DIVAST-TVD. Therefore, the Manning's $n$ values from the HEC-RAS analysis will be converted to bed roughness heights via the Strickler equation \citep{Yen-91}:
+%
+\begin{equation}
+%k_s = \left(21.1 n\right)^6
+n = \frac{1}{21.1} k^{1/6}_s
+\end{equation}
