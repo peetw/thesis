@@ -21,7 +21,7 @@ set xrange [0:XMAX]
 set yrange [0:YMAX]
 set xlabel 'Eastings (m)'
 set ylabel 'Northings (m)'
-set cblabel 'OS Elevation (m)'
+set cblabel 'Elevation AOD (m)'
 set xtics add ("%g" XMAX)
 set ytics add ("%g" YMAX)
 set palette gray
