@@ -14,6 +14,20 @@
 ~
 
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Channel Bathymetry}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+~
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{LiDAR Data}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+~
+
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{Boundary Conditions}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -25,7 +39,7 @@
 \subsection{Calibration}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-In order to ensure that the model properly represented the physical site, a calibration of the channel bathymetry and bed roughness was undertaken. Typically, calibration would be performed against stage-discharge data obtained from fixed gauging stations. In this case, however, gauging station data was not available due to the small size of the river. Therefore, a number of in-channel flow measurements were taken manually during the summer of 2013.
+In order to ensure that the model properly represented the physical site, a calibration of the channel bathymetry and bed roughness was undertaken. Typically, calibration of a river model would be performed against stage-discharge data obtained from fixed gauging stations over a period of months or years. In this case, however, gauging station data was not available due to the small size of the river. Therefore, a number of in-channel flow measurements were taken manually during the summer of 2013.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -59,27 +73,71 @@ The procedure used to collect the stage-discharge data can be summarised as:
 
 It should be noted that the stream velocity varies vertically at each point in a stream. To account for this the United States Geological Survey (USGS) method assumes that at points where the depth is less than 2.5~ft (0.76~m), the average velocity occurs at six-tenths of the total depth. Where the stream is deeper than 2.5~ft, the velocity is measured at two-tenths and eight-tenths of the total depth, and the average of the two readings is used as the average velocity at that point \citep{Buchanan-76}.
 
-The depth-velocity measurements and resulting flow rate calculations are illustrated in Tables~\ref{tab:WB-flow-upstream-bnd}--\ref{tab:WB-flow-downstream-bnd} for each of the five measurement cross-sections. It can be seen that the total flow rates varied from 0.11~\cumecs at the upstream boundary (A) to 0.116~\cumecs at the downstream boundary (E). The maximum calculated flow rate was 0.129~\cumecs at the downstream water level meter (D). The difference between the maximum and minimum calculated flow rates was 14.7~\%. The variation in flow rate between cross-sections is therefore relatively minor, but is most likely caused by small errors in depth measurements or vertical placement of the velocity meter. For the following calibration, an average flow rate of 0.12~\cumecs will be used at the upstream boundary, whilst the bed roughness is modified so that the resulting depths in the model are consistent with those recorded in Tables~\ref{tab:WB-flow-upstream-bnd}--\ref{tab:WB-flow-downstream-bnd}.
+The depth-velocity measurements and resulting flow rate calculations are presented in Tables~\ref{tab:WB-flow-upstream-bnd}--\ref{tab:WB-flow-downstream-bnd} for each of the five measurement cross-sections. The total flow rates varied from 0.11~\cumecs at the upstream boundary (A) to 0.116~\cumecs at the downstream boundary (E). The maximum calculated flow rate was 0.129~\cumecs at the downstream water level meter (D). The difference between the maximum and minimum calculated flow rates was 14.7~\%. The variation in flow rate between cross-sections is therefore relatively minor and was most likely caused by small errors in depth measurements or vertical placement of the velocity meter. For the following calibrations, an average flow rate of 0.12~\cumecs was used at the upstream boundary, whilst the bed roughness was modified so that the resulting depths in the model were consistent with those recorded in Tables~\ref{tab:WB-flow-upstream-bnd}--\ref{tab:WB-flow-downstream-bnd}.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{1D Calibration}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-HEC-RAS United States Army Corps of Engineers (USACE).
+Initially, a one-dimensional (1D) calibration was performed so that the channel bathymetry and bed roughness could be quickly checked and set to appropriate values, before being more precisely configured in the two-dimensional (2D) DIVAST-TVD model. The software used was HEC-RAS (v4.1.0), which enables one-dimensional steady flow, unsteady flow, sediment transport / mobile bed computations and water temperature modelling of river systems. It is developed by the United States Army Corps of Engineers (USACE) and is freely distributed.
 
-Initially, an in-channel Manning's value of $n = 0.03$ was chosen based on the observed channel properties \citep{Chow-59}.
+The 63 cross-sections from the channel bathymetry surveying were used to create the HEC-RAS model of Lopen Brook (Fig.~\ref{fig:HEC-RAS-Lopen-Brook}). Extension of the left and right banks to represent the floodplain was not necessary since the flow was contained within the channel during the calibration. To represent bed roughness, HEC-RAS uses three Manning's $n$ values: one for in-channel flow and one each for the left and right banks. An initial in-channel bed roughness of $n = 0.03$ was chosen based on the observed channel properties \citep{Chow-59}.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.75\textwidth]{HEC-RAS-Lopen-Brook}
+\caption{View of 1D Lopen Brook model within HEC-RAS.}
+\label{fig:HEC-RAS-Lopen-Brook}
+\end{figure}
+
+The model was then run as a steady state analysis, with the upstream boundary specified as a flow rate of 0.12~\cumecs and the downstream boundary set to a normal depth with a slope of 0.001. After each run the water levels at each of the five cross-sections was inspected and compared with the data in Tables~\ref{tab:WB-flow-upstream-bnd}--\ref{tab:WB-flow-downstream-bnd} respectively. The in-channel roughness was then modified accordingly and the model run again as iterative procedure until the depths were in agreement with the measured stage-discharge data.
+
+\begin{table}[htbp]
+\caption{In-channel bed roughness calibration for Lopen Brook using HEC-RAS. The total errors $\epsilon$ were calculated as the sum of the errors between the predicted and measured water levels at each of the five cross-sections.}
+\centering
+\sisetup{table-format=2.2}
+\begin{footnotesize}
+\begin{tabular}
+{S[table-format=0.3]SSSSSS[table-format=1.2]S[table-format=1.2]}
+\toprule
+{Manning's $n$} & \multicolumn{5}{c}{Cross-section WL (m AOD)} & \multicolumn{2}{c}{Total error} \\ \cmidrule(lr){2-6} \cmidrule(lr){7-8}
+{(\mannings)} & {A} & {B} & {C} & {D} & {E} & {$\epsilon$\sbs{abs} (m)} & {$\epsilon$\sbs{\%} (\%)} \\ \midrule
+0.01 & 21.16 & 20.81 & 20.6 & 20.33 & 19.17 & 0.31 & 1.54 \\
+0.02 & 21.16 & 20.85 & 20.61 & 20.36 & 19.23 & 0.25 & 1.23 \\
+0.03 & 21.17 & 20.89 & 20.63 & 20.39 & 19.28 & 0.22 & 1.07 \\
+0.033 & 21.17 & 20.89 & 20.64 & 20.39 & 19.29 & 0.22 & 1.07 \\
+0.035 & 21.17 & 20.9 & 20.65 & 20.4 & 19.3 & 0.22 & 1.07 \\
+0.037 & 21.18 & 20.91 & 20.66 & 20.41 & 19.31 & 0.27 & 1.31 \\
+0.04 & 21.18 & 20.92 & 20.67 & 20.42 & 19.32 & 0.31 & 1.51 \\
+0.05 & 21.19 & 20.94 & 20.7 & 20.44 & 19.36 & 0.43 & 2.10 \\ \midrule
+{Measured} & 21.1 & 20.9 & 20.6 & 20.3 & 19.3 & {-} & {-} \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:1d-calibration}
+\end{table}
+
+The results of the 1D calibration are presented in Table~\ref{tab:1d-calibration}. As expected, an increase in the bed roughness was accompanied by a rise in the predicted water levels due to the decreased velocities. The total errors $\epsilon$ were calculated as the sum of the errors between the predicted and measured water levels at each of the five cross-sections. The most accurate water level predictions occurred when the in-channel bed roughness was set between $n = 0.03$ and $n = 0.035$, where the total percentage error over the five cross-sections was just 1.07 \%. As the accuracy of the model decreased either side of these limits, an in-channel bed roughness of $n = 0.033$ was chosen for the basis of the 2D calibration.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{2D Calibration}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-Need to perform 2D calibration due to grid resolution, etc.
+During the creation of the Lopen Brook DEM, some cross-section profile accuracy was lost as it was incorporated into the 1~m resolution LiDAR data. Therefore, a second 2D calibration was undertaken in order to ensure that the channel still represented the physical site.
 
-The bed friction module within DIVAST-TVD can represent bed roughness using either Manning's $n$ or roughness height $k_s$. Whilst the use of HEC-RAS in the previous 1D calibration prescribed the use of Manning's $n$ values, the bed roughness height $k_s$ allows a more complex and accurate analysis of bed friction to be performed in DIVAST-TVD. Therefore, the Manning's $n$ values from the HEC-RAS analysis will be converted to bed roughness heights via the Strickler equation \citep{Yen-91}:
+The bed friction module within DIVAST-TVD can represent bed roughness using either Manning's $n$ or roughness height $k_s$. Whilst the use of HEC-RAS in the previous 1D calibration prescribed the use of Manning's $n$ values, the bed roughness height $k_s$ allows a more complex and accurate analysis of bed friction to be performed. Therefore, the Manning's $n$ values from the HEC-RAS analysis were converted to bed roughness heights via the Strickler equation:
 %
 \begin{equation}
-%k_s = \left(21.1 n\right)^6
 n = \frac{1}{21.1} k^{1/6}_s
+\label{eq:Strickler}
 \end{equation}
+
+Although derived from gravel bed data and typically limited to wide, shallow flows where the width to depth ratio is greater than 10 \citep{Yen-91}, the Strickler equation none-the-less provided a starting point for the calibration. Substituting the value of $n = 0.033$ from the 1D calibration into Eq.~\eqref{eq:Strickler} produced an equivalent in-channel roughness height of 0.114~m.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%\subsubsection{Turbulence Calibration}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Calibrate eddy coefficient. Show that turbulence not that important for this site by changing Ce by an order of magnitude from 0.1 to 1 and compare model results.
