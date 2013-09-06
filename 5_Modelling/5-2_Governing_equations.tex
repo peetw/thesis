@@ -133,6 +133,7 @@ where the normal and shear stress are:
 %
 \begin{align}
 & \sigma_{xx} = \mu \frac{\partial \overline{u}}{\partial x} - \rho \overline{u'u'}; & \tau_{yx} = \mu \frac{\partial \overline{u}}{\partial y} - \rho \overline{u'v'}; & & \tau_{zx} = \mu \frac{\partial \overline{u}}{\partial z} - \rho \overline{u'w'}
+\label{eq:Navier-Stokes-shear}
 \end{align}
 
 Comparison with the original Navier-Stokes equation \eqref{eq:NS-laminar-incomp-x} shows that the instantaneous flow properties have been replaced with the time averaged values and that there is an additional three terms on the right hand side, namely:
@@ -154,19 +155,26 @@ The first step towards such a model was proposed by Boussinesq in 1877. In an an
 \tau_{yx} = \rho \epsilon_m \left(\frac{\partial \overline{u}}{\partial y} + \frac{\partial \overline{v}}{\partial x}\right)
 \end{equation}
 
+For two-dimensional flows this reduces to:
+%
+\begin{equation}
+\tau_{yx} = \rho \epsilon_m \frac{\partial \overline{u}}{\partial y}
+\label{eq:boussinesq-2d}
+\end{equation}
+
 However, the eddy viscosity had to be determined empirically and had a constant value. To address these issues Prandtl introduced the mixing length hypothesis in 1925, which assumes that the eddy viscosity is proportional to the turbulent velocity fluctuations and a `mixing length'. First, the turbulent fluctuation is related to the mixing length $l_m$ and the local mean velocity gradient:
 %
 \begin{equation}
 u' = l_m \left\lvert \frac{\partial \overline{u}}{\partial y} \right\rvert
 \end{equation}
 
-Assuming that $u' \approx v'$ and referring to Eq.~\eqref{}, the shear stress can then be written:
+Assuming that $u' \approx v'$ and referring to Eq.~\eqref{eq:Navier-Stokes-shear}, the shear stress can then be written:
 %
 \begin{equation}
-\tau_{yx} = \rho l_m \frac{\partial \overline{u}}{\partial y} \left\lvert \frac{\partial \overline{u}}{\partial y} \right\rvert
+\tau_{yx} = \rho l_m^2 \frac{\partial \overline{u}}{\partial y} \left\lvert \frac{\partial \overline{u}}{\partial y} \right\rvert
 \end{equation}
 
-From comparison to Eq.~\eqref{} it can be seen that the eddy viscosity is now:
+From comparison to Eq.~\eqref{eq:boussinesq-2d} it can be seen that the eddy viscosity is now:
 %
 \begin{equation}
 \epsilon_m = l_m^2 \frac{\partial \overline{u}}{\partial y}
@@ -184,7 +192,9 @@ Unbounded flow & & $l_m = C \delta$
 %
 where $\kappa$ is von Karman's constant ($\approx 0.41$); $C$ is a constant; and $\delta$ is the boundary layer thickness.
 
-Prandtl's mixing length hypothesis is still in common use today. This is because calculations based on the model are easy to undertake, since no additional differential equations need to be solved. However, there are a number of limitations. For instance, where the flow is bounded by non-planar walls it is impossible to estimate the distribution of mixing length magnitudes with acceptable accuracy. To overcome these problems many more turbulence closure models have been developed.
+Prandtl's mixing length hypothesis is still in common use today. This is because calculations based on the model are easy to undertake, since no additional differential equations need to be solved. However, there are a number of limitations. For instance, where the flow is bounded by non-planar walls it is impossible to estimate the distribution of mixing length magnitudes with acceptable accuracy.
+
+To overcome these problems many more turbulence closure models have been developed. These include so called `one-equation' models, such as depth-averaged eddy viscosity and Spalart-Allmaras (S-A), which calculate the eddy viscosity based on mean flow characteristics and empirical constants. Similarly, there are a number of `two-equation' models (\eg $k--\epsilon$ and $k--\omega$) that solve a further equation for the transport of turbulent kinetic energy. Another popular closure model is that of large eddy simulation (LES), where the large-scale eddies within the flow are resolved numerically, while only the small-scale turbulent eddies are modelled. Finally there is also direct numerical simulation (DNS), whereby the spatial and temporal resolutions of the computational domain are increased to such an extent that all the turbulent processes can be resolved.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
