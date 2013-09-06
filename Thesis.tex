@@ -28,6 +28,10 @@
 \usepackage{fixltx2e}							% Include for \textsubscript{}
 \usepackage{xspace}								% Adds space after \commands
 \usepackage{hyperref}							% Include hyperlinks
+\renewcommand{\chapterautorefname}{\S}			% Use section symbol for section referencing
+\renewcommand{\sectionautorefname}{\S}
+\renewcommand{\subsectionautorefname}{\S}
+\renewcommand{\subsubsectionautorefname}{\S}
 \usepackage[all]{hypcap}						% Force hyperlinks to point to start of floats
 
 % Graphics path
@@ -106,6 +110,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \chapter{Introduction}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\label{sec:intro}
 %\input{1_Intro/1-1_Introduction}
 %\input{1_Intro/1-2_Overview}
 
@@ -113,6 +118,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \chapter{Literature Review}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\label{sec:lit-review}
 %\input{2_Lit_Review/2-1_Introduction}
 %\input{2_Lit_Review/2-2_Drag_force}
 %\input{2_Lit_Review/2-3_Cylinder_drag}
@@ -124,6 +130,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \chapter{Predicting the Drag and Reconfiguration of Riparian Trees}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\label{sec:drag-force}
 %\input{3_Drag_Model/3-1_Introduction}
 %\input{3_Drag_Model/3-2_Method}
 %\input{3_Drag_Model/3-3_Cauchy_model}
@@ -134,12 +141,14 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \chapter{Investigating the Drag Coefficient of Flexible Vegetation}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\label{sec:drag-coef}
 %\input{4_Drag_Coef/4-1_Introduction}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \chapter{Numerical Modelling of Riparian Woodland}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\label{sec:modelling}
 %\input{5_Modelling/5-1_Introduction}
 %\input{5_Modelling/5-2_Governing_equations}
 %\input{5_Modelling/5-3_Numerical_model}
@@ -151,6 +160,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \chapter{Conclusions}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\label{sec:conclusion}
 %\input{6_Conclusions/6-1_Summary}
 %\input{6_Conclusions/6-2_Future_work}
 
