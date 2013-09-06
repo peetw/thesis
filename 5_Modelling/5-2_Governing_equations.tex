@@ -4,9 +4,6 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-~
-
-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{Navier-Stokes Equations}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -19,7 +16,7 @@ The velocity field of a fluid can generally be described by the Navier-Stokes eq
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 The full Navier-Stokes equations of momentum for a Newtonian fluid with laminar, compressible flow can be written:
-
+%
 \begin{subequations}
 \label{eq:NS-laminar-comp}
 \begin{align}
@@ -41,9 +38,11 @@ The full Navier-Stokes equations of momentum for a Newtonian fluid with laminar,
 \end{split}
 \end{align}
 \end{subequations}
+%
+where $u$, $v$, and $w$ are the velocity components in each of the principal Cartesian axes $x$, $y$, and $z$ respectively; $\rho$ is the fluid density; $P$ is the pressure; and $\nu$ is the fluid's kinematic viscosity.
 
-\noindent where $u$, $v$, and $w$ are the velocity components in each of the principal Cartesian axes $x$, $y$, and $z$ respectively; $\rho$ is the fluid density; $P$ is the pressure; and $\nu$ is the fluid's kinematic viscosity. The variables $X$, $Y$, and $Z$ represent external body forces and typically take the following values when considering gravity and the Coriolis effect:
-
+The variables $X$, $Y$, and $Z$ represent external body forces and typically take the following values when considering gravity and the Coriolis effect:
+%
 \begin{subequations}
 \begin{align}
 \label{eq:body-forces}
@@ -52,11 +51,11 @@ Y &= - 2 \omega u \sin \phi \\
 Z &= -g
 \end{align}
 \end{subequations}
-
-\noindent where $\omega$ is the angular frequency of Earth ($7.27 \times 10^{-5}$~rad\hspace{2pt}s\sps{-1}); $\phi$ is the latitude; and $g$ is the acceleration due to gravity ($9.81$~\acc).
+%
+where $\omega$ is the angular frequency of Earth ($7.27 \times 10^{-5}$~rad\hspace{2pt}s\sps{-1}); $\phi$ is the latitude; and $g$ is the acceleration due to gravity ($9.81$~\acc).
 
 While Eqs.~\eqref{eq:NS-laminar-comp} describe the motion, or momentum, of a fluid, a fourth relationship is required to maintain the conservation of mass within a control volume. This is known as the continuity equation:
-
+%
 \begin{equation}
 \label{eq:continuity-comp}
 \frac{\partial \rho}{\partial t} + \frac{\partial \rho u}{\partial x} + \frac{\partial \rho v}{\partial y} + \frac{\partial \rho w}{\partial z} = 0
@@ -65,14 +64,14 @@ While Eqs.~\eqref{eq:NS-laminar-comp} describe the motion, or momentum, of a flu
 When supplied with sufficient boundary and initial conditions, the four equations can be used in a wide variety of modelling applications, including aeronautics, oceanography, physics and hydraulics.
 
 However, the Navier-Stokes equations \eqref{eq:NS-laminar-comp} and continuity equation \eqref{eq:continuity-comp} can often be simplified. For example, many practical problems involve fluids that can be assumed to be incompressible, \ie $\partial \rho / \partial P = 0$. In the case of water, the increase in density is only approximately 0.5~\% at 1000~kPa. The continuity equation then becomes:
-
+%
 \begin{equation}
 \label{eq:continuity-incomp}
 \frac{\partial u}{\partial x} + \frac{\partial v}{\partial y} + \frac{\partial w}{\partial z} = 0
 \end{equation}
 
 Substituting Eq.~\eqref{eq:continuity-incomp} into Eqs.~\eqref{eq:NS-laminar-comp} then provides the governing equations of motion for a Newtonian fluid with laminar, incompressible flow:
-
+%
 \begin{subequations}
 \label{eq:NS-laminar-incomp}
 \begin{align}
@@ -97,16 +96,16 @@ Substituting Eq.~\eqref{eq:continuity-incomp} into Eqs.~\eqref{eq:NS-laminar-com
 The equations of motion detailed above are applicable for laminar flows, whereby the viscous forces dominate and the total momentum of the flow is relatively low. This rarely occurs in practical engineering problems where most flows under consideration are classified as turbulent.
 
 Turbulence is characterised by seemingly chaotic changes in the defining properties of the flow, including the rapid variation of velocity and pressure in space and time. In order to study and model this phenomenon, Osborne Reynolds (1842--1912) introduced the idea of decomposition, whereby a quantity is split into its time-averaged and fluctuating parts. For example, the instantaneous velocity component $u$ can be expressed:
-
+%
 \begin{equation}
 \label{eq:Reynolds-decomp}
 u = \overline{u} + u'
 \end{equation}
-
-\noindent where $\overline{u}$ is the time-averaged velocity component; and $u'$ is the fluctuating velocity component. Since the time-averaged component is constant by definition and the fluctuating velocity component is defined such that averaging it over time equals zero, it follows that $\overline{\overline{u} + u'} = \overline{u}$ and $\overline{\overline{uu} + 2\overline{u}u' + u'^2} = \overline{uu} + \overline{u'u'}$.
+%
+where $\overline{u}$ is the time-averaged velocity component; and $u'$ is the fluctuating velocity component. Since the time-averaged component is constant by definition and the fluctuating velocity component is defined such that averaging it over time equals zero, it follows that $\overline{\overline{u} + u'} = \overline{u}$ and $\overline{\overline{uu} + 2\overline{u}u' + u'^2} = \overline{uu} + \overline{u'u'}$.
 
 Applying this decomposition and replacing the instantaneous quantities in the Navier-Stokes equation for the $x$ direction \eqref{eq:NS-laminar-incomp-x} with their time-averaged and fluctuating components and finally time-averaging the result, produces:
-
+%
 \begin{equation}
 \begin{split}
 \label{eq:RANS-x}
@@ -117,32 +116,32 @@ Applying this decomposition and replacing the instantaneous quantities in the Na
 Equation \eqref{eq:RANS-x}, along with the corresponding equations in the $y$ and $z$ directions, are known as the Reynolds-averaged Navier-Stokes equations, or RANS equations. This formulation is said to be conservative since the variables are contained within the derivatives.
 
 The same decomposition procedure can also be applied to the continuity equation to give:
-
+%
 \begin{equation}
 \label{eq:continuity-turb}
 \frac{\partial \overline{u}}{\partial x} + \frac{\partial \overline{v}}{\partial y} + \frac{\partial \overline{w}}{\partial z} = 0
 \end{equation}
 
 If Eq.~\eqref{eq:continuity-turb} is multiplied by $u$ and subtracted from Eq.~\eqref{eq:RANS-x} then the Navier-Stokes equation for incompressible turbulent flow in the x-direction becomes:
-
+%
 \begin{equation}
 \label{eq:RANS-x-mod}
 \frac{\partial \overline{u}}{\partial t} + \overline{u}\frac{\partial \overline{u}}{\partial x} + \overline{v}\frac{\partial \overline{u}}{\partial y} + \overline{w}\frac{\partial \overline{u}}{\partial z} = \overline{X} - \frac{1}{\rho}\frac{\partial \overline{P}}{\partial x} + \frac{1}{\rho}\left(\frac{\partial \sigma_{xx}}{\partial x} + \frac{\partial \tau_{yx}}{\partial y} + \frac{\partial \tau_{zx}}{\partial z}\right)
 \end{equation}
-
-\noindent where the normal and shear stress are:
-
+%
+where the normal and shear stress are:
+%
 \begin{align}
 & \sigma_{xx} = \mu \frac{\partial \overline{u}}{\partial x} - \rho \overline{u'u'}; & \tau_{yx} = \mu \frac{\partial \overline{u}}{\partial y} - \rho \overline{u'v'}; & & \tau_{zx} = \mu \frac{\partial \overline{u}}{\partial z} - \rho \overline{u'w'}
 \end{align}
 
 Comparison with the original Navier-Stokes equation \eqref{eq:NS-laminar-incomp-x} shows that the instantaneous flow properties have been replaced with the time averaged values and that there is an additional three terms on the right hand side, namely:
-
+%
 \begin{align}
 & \frac{1}{\rho} \frac{\partial \rho \overline{u'u'}}{\partial x}; & \frac{1}{\rho} \frac{\partial \rho \overline{u'v'}}{\partial y}; & & \frac{1}{\rho} \frac{\partial \rho \overline{u'w'}}{\partial z}
 \end{align}
 
-The terms $-\rho \overline{u'u'}$, $-\rho \overline{u'v'}$ and $-\rho \overline{u'w'}$ are due to the fluctuating velocity field and are known as the apparent, or Reynolds, stresses. The Reynolds stresses are non-linear due to their fluctuating nature and therefore further assumptions and modelling are required in order to close the RANS equations. This has led to the creation of a number of different 'turbulence-closure' models. These introduce relationships between the mean motion of the fluid and the Reynolds stresses and thus provide the equations needed to solve for the extra unknowns.
+The terms $-\rho \overline{u'u'}$, $-\rho \overline{u'v'}$ and $-\rho \overline{u'w'}$ are due to the fluctuating velocity field and are known as the apparent, or Reynolds, stresses. The Reynolds stresses are non-linear due to their fluctuating nature and therefore further assumptions and modelling are required in order to close the RANS equations. This has led to the creation of a number of different `turbulence-closure' models. These introduce relationships between the mean motion of the fluid and the Reynolds stresses and thus provide the equations needed to solve for the extra unknowns.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -150,31 +149,31 @@ The terms $-\rho \overline{u'u'}$, $-\rho \overline{u'v'}$ and $-\rho \overline{
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 The first step towards such a model was proposed by Boussinesq in 1877. In an analogy with the kinematic viscosity of a fluid, he defined an eddy viscosity $\epsilon_m$ dependent on the local structure of the turbulence:
-
+%
 \begin{equation}
 \tau_{yx} = \rho \epsilon_m \left(\frac{\partial \overline{u}}{\partial y} + \frac{\partial \overline{v}}{\partial x}\right)
 \end{equation}
 
-However, the eddy viscosity had to be determined empirically and had a constant value. To address these issues Prandtl introduced the mixing length hypothesis in 1925, which assumes that the eddy viscosity is proportional to the turbulent velocity fluctuations and a 'mixing length'. First, the turbulent fluctuation is related to the mixing length $l_m$ and the local mean velocity gradient:
-
+However, the eddy viscosity had to be determined empirically and had a constant value. To address these issues Prandtl introduced the mixing length hypothesis in 1925, which assumes that the eddy viscosity is proportional to the turbulent velocity fluctuations and a `mixing length'. First, the turbulent fluctuation is related to the mixing length $l_m$ and the local mean velocity gradient:
+%
 \begin{equation}
 u' = l_m \left\lvert \frac{\partial \overline{u}}{\partial y} \right\rvert
 \end{equation}
 
 Assuming that $u' \approx v'$ and referring to Eq.~\eqref{}, the shear stress can then be written:
-
+%
 \begin{equation}
 \tau_{yx} = \rho l_m \frac{\partial \overline{u}}{\partial y} \left\lvert \frac{\partial \overline{u}}{\partial y} \right\rvert
 \end{equation}
 
 From comparison to Eq.~\eqref{} it can be seen that the eddy viscosity is now:
-
+%
 \begin{equation}
 \epsilon_m = l_m^2 \frac{\partial \overline{u}}{\partial y}
 \end{equation}
 
 The mixing length $l_m$ depends on the nature of the flow and is a function of space. For example:
-
+%
 \begin{center}
 \begin{tabular}{lll}
 At a wall, \ie $y = 0$ & & $l_m = 0$ \\
@@ -182,8 +181,8 @@ Near a wall & & $l_m = \kappa y$ \\
 Unbounded flow & & $l_m = C \delta$
 \end{tabular}
 \end{center}
-
-\noindent where $\kappa$ is von Karman's constant ($\approx 0.41$); $C$ is a constant; and $\delta$ is the boundary layer thickness.
+%
+where $\kappa$ is von Karman's constant ($\approx 0.41$); $C$ is a constant; and $\delta$ is the boundary layer thickness.
 
 Prandtl's mixing length hypothesis is still in common use today. This is because calculations based on the model are easy to undertake, since no additional differential equations need to be solved. However, there are a number of limitations. For instance, where the flow is bounded by non-planar walls it is impossible to estimate the distribution of mixing length magnitudes with acceptable accuracy. To overcome these problems many more turbulence closure models have been developed.
 
