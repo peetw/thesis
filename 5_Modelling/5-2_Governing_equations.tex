@@ -95,7 +95,7 @@ Substituting Eq.~\eqref{eq:continuity-incomp} into Eqs.~\eqref{eq:NS-laminar-com
 
 The equations of motion detailed above are applicable for laminar flows, whereby the viscous forces dominate and the total momentum of the flow is relatively low. This rarely occurs in practical engineering problems where most flows under consideration are classified as turbulent.
 
-Turbulence is characterised by seemingly chaotic changes in the defining properties of the flow, including the rapid variation of velocity and pressure in space and time. In order to study and model this phenomenon, Osborne Reynolds (1842--1912) introduced the idea of decomposition, whereby a quantity is split into its time-averaged and fluctuating parts. For example, the instantaneous velocity component $u$ can be expressed:
+Turbulence is characterized by seemingly chaotic changes in the defining properties of the flow, including the rapid variation of velocity and pressure in space and time. In order to study and model this phenomenon, Osborne Reynolds (1842--1912) introduced the idea of decomposition, whereby a quantity is split into its time-averaged and fluctuating parts. For example, the instantaneous velocity component $u$ can be expressed:
 %
 \begin{equation}
 \label{eq:Reynolds-decomp}
@@ -168,7 +168,7 @@ For wall-bounded flows, the eddy viscosity must vary with the distance from the 
 %
 where $y$ is the distance normal to the wall; and $l_m$ is the mixing length.
 
-The mixing length $l_m$ depends on the nature of the flow and is a function of space. For example:
+The mixing length depends on the nature of the flow and is a function of space. For example:
 %
 \begin{center}
 \begin{tabular}{lll}
@@ -189,9 +189,30 @@ To overcome these problems many more turbulence closure models have been develop
 \subsection{Shallow Water Equations}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-Often in fluid dynamics the horizontal scale of the area under consideration is much greater than the vertical scale. For example, this occurs in harbours, estuaries and even oceans, where the ocean depth is negligible when compared to the horizontal lengths. Under these conditions, the continuity equation implies that the vertical velocity component w is small in comparison to the horizontal components. Integrating the Navier-Stokes and continuity equations over the flow depth removes the vertical velocity component. The resulting statements are known as the shallow water equations and, once numerically solved, provide the depth averaged velocity field.
+Often in fluid dynamics the horizontal scale of the area under consideration is much greater than the vertical scale. For example, this occurs in harbours, estuaries and even oceans, where the ocean depth is negligible when compared to the horizontal lengths. Under these conditions, the continuity equation implies that the vertical velocity component $w$ is small in comparison to the horizontal components. Integrating the Navier-Stokes and continuity equations over the flow depth removes the vertical velocity component. The resulting statements are known as the shallow water equations (SWE) and, once numerically solved, provide the depth averaged velocity field.
 
-
-
+The depth-averaged continuity and momentum components of the SWEs can be written in general form as:
+%
+\begin{subequations}
+\label{eq:swe}
+\begin{equation}
+\label{eq:swe-continuity}
+\frac{\partial \eta}{\partial t} + \frac{\partial q_x}{\partial x} + \frac{\partial q_y}{\partial y} = 0
+\end{equation}
+\begin{align}
+\begin{split}
+\label{eq:swe-momentum-x}
+\frac{\partial q_x}{\partial t} + \frac{\partial \left(\beta q_x^2 / H\right)}{\partial x}  + \frac{\partial \left(\beta q_x q_y / H\right)}{\partial y} = X - \frac{H}{\rho}\frac{\partial P_a}{\partial x} - gH\frac{\partial \eta}{\partial x} \\- \frac{\tau_{xb}}{\rho} + \frac{\tau_{xw}}{\rho} + \nu_t \left(2\frac{\partial^2 q_x}{\partial x^2} + \frac{\partial^2 q_x}{\partial y^2} + \frac{\partial^2 q_y}{\partial x \partial y}\right)
+\end{split}
+\end{align}
+\begin{align}
+\begin{split}
+\label{eq:swe-momentum-y}
+\frac{\partial q_y}{\partial t} + \frac{\partial \left(\beta q_x q_y / H\right)}{\partial x}  + \frac{\partial \left(\beta q_y^2 / H\right)}{\partial y} = Y - \frac{H}{\rho}\frac{\partial P_a}{\partial y} - gH\frac{\partial \eta}{\partial y} \\- \frac{\tau_{yb}}{\rho} + \frac{\tau_{yw}}{\rho} + \nu_t \left(\frac{\partial^2 q_y}{\partial x^2} + 2\frac{\partial^2 q_y}{\partial y^2} + \frac{\partial^2 q_x}{\partial x \partial y}\right)
+\end{split}
+\end{align}
+\end{subequations}
+%
+where $t$ is time; $\eta$ is the water surface elevation; $q_x$ and $q_y$ are the discharges per unit width in the $x$ and $y$ directions, respectively; $\beta$ is the correction factor for non-uniform vertical velocity profiles, where $\beta = 1.016$ for a seventh power law velocity distribution (see Eq.~\ref{eq:Power-law-distribution}); $H$ is the total water depth; $X$ and $Y$ are the depth-averaged body forces, such as Coriolis or vegetative drag, in the $x$ and $y$ directions, respectively; $P_a$ is the atmospheric pressure; $g$ is the acceleration due to gravity; $\tau_{b}$ and $\tau_{w}$ are the bed and wind shear stresses, respectively; and $\nu_t$ is the kinematic eddy viscosity.
 
 It should be noted that although a vertical velocity term is not explicitly included in the shallow water equations, the vertical velocity is not necessarily zero. Once the horizontal velocities and free surface level have been solved for, the vertical velocity can be recovered via the continuity equation. This is important since the vertical velocity cannot be zero where there is a change in the bed depth.
