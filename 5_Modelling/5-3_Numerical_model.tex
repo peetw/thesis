@@ -14,25 +14,155 @@ One of the main advantages of the finite difference method is that it requires l
 
 On the other hand, the unstructured nature of the finite volume approach means that is capable of handling any form of boundary condition. The finite volume method is also inherently conservative since the flux entering a given volume is identical to the flux leaving the adjacent volume.
 
-In the following numerical modelling, a finite differencing scheme is employed. The choice of a finite differencing scheme over a finite volume scheme was motivated by the ease of grid generation, computational efficiency and amenability to additional numerical developments. Further, there was no need for special treatment of boundary cells in the case study modelled herein.
+In the following numerical modelling, an existing finite differencing scheme is employed. The choice of a finite differencing scheme over a finite volume scheme was motivated by the ease of grid generation, computational efficiency and amenability to additional numerical developments. Further, there was no need for special treatment of boundary cells in the case study modelled herein.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{DIVAST-TVD}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-~
+Why TVD over ADI, Godunov, etc. implicit vs explicit, side vs cell centered.
+
+In this study, the barometric pressure and wind shear stress terms in Eqs. \eqref{eq:swe-momentum-x} and \eqref{eq:swe-momentum-y} are neglected.
+
+Added vegetation drag and turbulence to model
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Bed Shear Stress}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The bed shear stress within DIVAST-TVD is represented in the form of a quadratic friction law. In the $x$ direction it is given by:
+%
+\begin{equation}
+\tau_{bx} = \frac{\rho g q_x \sqrt{q_x^2 + q_y^2}}{H^2 C^2}
+\label{eq:bed-shear-x}
+\end{equation}
+%
+where $C$ is the Chezy coefficient and which typically varies between 20~\chezy and 70~\chezy in rivers and floodplains \citep{Weiyan-92}.
+
+The Chezy coefficient can be calculated in a number of different ways within DIVAST-TVD. The simplest is to specify a constant value for each grid point at the start of the simulation. However, this approach obviously prevents any variation with flow depth or Reynolds number. A more common approach relates the Chezy coefficient to the local flow depth and Manning's $n$ via:
+%
+\begin{equation}
+C = \frac{R_h^{1/6}}{n}
+\label{eq:chezy-mannings}
+\end{equation}
+%
+where $R_h$ is the hydraulic radius and is taken as the flow depth $H$ in wide, open channel flow.
+
+%
+\begin{equation}
+C = -2 \sqrt{8g} \log_{10} \left(\frac{k_s}{12 H}\right)
+\label{eq:cw-rough}
+\end{equation}
+
+\begin{equation}
+C = -2 \sqrt{8g} \log_{10} \left(\frac{k_s}{12 H} + \frac{2.5}{\sqrt{8g} \Reyn} C\right)
+\label{eq:cw-transitional}
+\end{equation}
+
+
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Drag Force Model}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Incorporate porosity into continuity and bed friction terms
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Turbulence Model}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Assuming that the turbulent shear stress is dominated by the bottom friction, depth-averaging the eddy viscosity over the flow depth results in the following eddy viscosity model:
+%
+\begin{equation}
+\nu_t = C_e u_* H
+\label{eq:fischer-vt}
+\end{equation}
+%
+where $C_e$ is an empirical coefficient; $u_* = \sqrt{\tau_b / \rho}$ is the shear velocity; and $H$ is the flow depth \citep{Fischer-79}.
+
+Theoretically, $C_e$ should be equal to $\kappa / 6$, where $\kappa$ is the von Karman's constant. However, it is commonly accepted that $C_e$ may take values ranging from 0.15 in flumes to 1.0 in coastal and estuarine areas \citep{Elder-59,Fischer-79}. Referring to Eq.~\eqref{eq:bed-shear-x} and rearranging, the final depth-averaged eddy viscosity model can thus be written:
+%
+\begin{equation}
+\nu_t = \frac{C_e \sqrt{g (q_x^2 + q_y^2)}}{C}
+\label{eq:depth-averaged-vt}
+\end{equation}
+
+Although Eq.~\eqref{eq:depth-averaged-vt} is applicable in regions of open flow, significant errors may be introduced near rigid walls since it cannot account for horizontal velocity gradients. To address this issue, \citet{Wu-04} introduced a modified mixing length model by combining the depth-averaged approach with Prandtl's mixing length theory:
+%
+\begin{equation}
+\nu_t = \sqrt{\left(\alpha u_* H\right)^2 + \left(l_h^2 |\overline{S}|\right)^2}
+\end{equation}
+%
+where $\alpha$ is an empirical coefficient, analogous to $C_e$; $l_h$ is the horizontal mixing length; and $|\overline{S}| = \left[2\left(\partial u / \partial x\right)^2 + 2\left(\partial v / \partial y\right)^2 + \left(\partial u / \partial y + \partial v / \partial x\right)^2\right]^{1/2}$.
+
+The horizontal mixing length is a function of the distance to the nearest surface, \ie:
+%
+\begin{equation}
+l_h = \kappa \min \left(c_m H, y\right)
+\end{equation}
+%
+where $c_m$ is an empirical constant set to 1.2; $H$ is the flow depth; and $y$ is the distance to the nearest wall. In the case of river and floodplain modelling, a dry cell is counted as a wall when determining $y$.
+
+More advanced turbulence models, such as the `one-equation' SA or `two-equation' depth-averaged $k$-$\epsilon$ model proposed by \citet{Rastogi-78}, are not implemented in this study due to their higher computational cost. Furthermore, it has been shown that the velocity distributions predicted by the depth-averaged and mixing length models are very similar to those predicted by the $k$-$\epsilon$ model and its variants for simple river channels \citep{Wu-04}.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Solution Scheme}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{equation}
+\frac{\partial \mathbf{X}}{\partial t} + \frac{\partial \mathbf{F}}{\partial x} + \frac{\partial \mathbf{G}}{\partial y} = \mathbf{S} + \mathbf{T}
+\label{eq:}
+\end{equation}
+%
+where:
+%
+\begin{align}
+& \mathbf{X} = \begin{bmatrix}\eta \\q_x \\q_y \end{bmatrix}; & \mathbf{F} = \begin{bmatrix}q_x \\\frac{\beta q_x^2}{h + \eta} + \frac{g\eta^2}{2} + gh\eta\\\frac{\beta q_x q_y}{h + \eta}\end{bmatrix}; & & \mathbf{G} = \begin{bmatrix}q_y \\\frac{\beta q_x q_y}{h + \eta} \\\frac{\beta q_y^2}{h + \eta} + \frac{g\eta^2}{2} + gh\eta\end{bmatrix}
+\end{align}
+
+\begin{align}
+& \mathbf{S} = \begin{bmatrix}0 \\g\eta \frac{\partial h}{\partial x} - \frac{g q_x \sqrt{q_x^2 + q_y^2}}{(h+\eta)^2 C^2}\\0 \end{bmatrix}; & \mathbf{T} = \begin{bmatrix}0 \\0 \\g\eta \frac{\partial h}{\partial y} - \frac{g q_y \sqrt{q_x^2 + q_y^2}}{(h+\eta)^2 C^2} \end{bmatrix}
+\end{align}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{CPU Optimization}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-~
+Move code to strict Fortran 2003, no GNU extensions, implicit none, pointers where applicable (show example in Appendix)
+
+Move from monolithic to modular code -> faster compilation and easier comprehension of programme function 
+
+Input files split up -> smaller project size since constants like dem and initial conditions no longer duplicated unnecessarily
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Serial Optimizations}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Cache use (i, j indexes; real4 vs real8)
+
+Memory use (allocation and deallocation, intent in/out/inout)
+
+Speed-up table
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Parallel Optimizations}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+OpenMP
+
+Speed-up table
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{GPU Optimization}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-~
+Important to note that OpenMP may be faster in cases where computational effort per time-step is low (i.e. small grid domains or when turbulent diffusion, vegetative drag are neglected), due to GPU function overhead and host-device bandwidth.
