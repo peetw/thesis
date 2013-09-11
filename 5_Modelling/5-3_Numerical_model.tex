@@ -75,7 +75,7 @@ Incorporate porosity into continuity and bed friction terms
 \subsubsection{Turbulence Model}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-Assuming that the turbulent shear stress is dominated by the bottom friction, depth-averaging the eddy viscosity over the flow depth results in the following eddy viscosity model:
+In order to include the turbulent diffusion terms within DIVAST-TVD, a model for the eddy viscosity had to be developed as these terms were originally neglected. Assuming that the turbulent shear stress is dominated by the bottom friction, depth-averaging the eddy viscosity over the flow depth results in the following eddy viscosity model:
 %
 \begin{equation}
 \nu_t = C_e u_* H
@@ -134,18 +134,24 @@ where:
 \subsection{CPU Optimization}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-Move code to strict Fortran 2003, no GNU extensions, implicit none, pointers where applicable (show example in Appendix)
+The explicit TVD-MacCormack solution scheme detailed above is particularly computationally efficient, especially when compared to other implicit methods \citep{Liang-06a}. However, the original version of DIVAST-TVD may be considered as a naive implementation in terms of optimization. Therefore, three approaches were taken to improve programme run time, namely: general serial optimizations on a single central processing unit (CPU); parallel processing on multiple CPUs using shared memory; and massively parallel processing on the graphics processing unit (GPU). Combined, these optimizations enabled resolution of fine-scale effects over a large computational domain in this study.
 
-Move from monolithic to modular code -> faster compilation and easier comprehension of programme function 
+In addition to the following CPU and GPU optimizations, a number of improvements were made to the original code. While not strictly optimizations in the sense that they decreased programme execution time, they none-the-less enhance the functionality and maintainability of the code. 
 
-Input files split up -> smaller project size since constants like dem and initial conditions no longer duplicated unnecessarily
+These `quality-of-life' improvements include converting the code from a mix of Fortran 77 and 95 with GNU extensions, to strict Fortran 2003. This ensured that the code would be fully portable across different compilers and hardware. It was checked using the \texttt{gfortran} compiler option \texttt{-std=f2003}. Pointer arithmetic and operations were also used where applicable in order to reduce the number of lines of code required for certain tasks.
+
+The programme was also moved from a single, monolithic source file to a more modular, distributed system. In this, each logical part of the programme, such as file input and output routines, were assigned to separate modules and files. This results in easier comprehension of programme flow and function and faster programme compilation since only those files that have changed need to be re-compiled. Such a structure also allows additional modules to be quickly added and incorporated into the programme.
+
+Other minor changes include the use of \texttt{implicit none} throughout the code to reduce accidental programming errors. This was enforced using the \texttt{gfortran} compiler option \texttt{-fimplicit-none}. Stronger error checking and more useful error messages and exit codes were also introduced. Finally, the file input routines were modified so that the input data required to run a simulation is now split into multiple files containing various parameters. This results in a smaller overall project size since the larger and more constant data, such as the domain specification or digital elevation data, is no longer duplicated when modifying key model parameters such as run time or monitoring point locations.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Serial Optimizations}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-Cache use (i, j indexes; real4 vs real8)
+
+
+Cache use (i, j indexes; real4 vs real8; update counters outside of inner loop)
 
 Memory use (allocation and deallocation, intent in/out/inout)
 
