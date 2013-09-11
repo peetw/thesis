@@ -22,7 +22,8 @@
 \usepackage{pbox}								% Use in tables to force line break in cell
 \usepackage[para]{threeparttable}				% Put footnotes in tables
 \usepackage{multirow}							% Merge table rows
-\usepackage[chapter]{minted}					% Insert code listings with syntax highlighting
+\usepackage{listings}							% Plainer code listings, but more flexibility
+\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,language=[03]Fortran,frame=lines}
 
 % Misc
 \usepackage{fixltx2e}							% Include for \textsubscript{}
