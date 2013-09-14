@@ -21,6 +21,11 @@ In the following numerical modelling, an existing finite differencing scheme is 
 \subsection{DIVAST-TVD}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+An existing hydrodynamic modelling code was chosen as the basis for further development. The Depth-Integrated Velocity and Solute Transport Total Variation Decreasing (DIVAST-TVD) model solves the SWEs using a second-order accurate explicit scheme on a cell-centered grid \citep{}.
+
+
+and is an extension to the well known model DIVAST, which was originally developed for modelling coastal and estuarine regions \citep{}.
+
 Why TVD over ADI, Godunov, etc. implicit vs explicit, side vs cell centered.
 
 In this study, the barometric pressure and wind shear stress terms in Eqs. \eqref{eq:swe-momentum-x} and \eqref{eq:swe-momentum-y} are neglected.
@@ -39,7 +44,7 @@ The bed shear stress within DIVAST-TVD is represented in the form of a quadratic
 \label{eq:bed-shear-x}
 \end{equation}
 %
-where $C$ is the Chezy coefficient and which typically varies between 20~\chezy and 70~\chezy in rivers and floodplains \citep{Weiyan-92}.
+where $C$ is the Chezy coefficient, which typically varies between 20~\chezy and 70~\chezy in rivers and floodplains \citep{Weiyan-92}.
 
 The Chezy coefficient can be calculated in a number of different ways within DIVAST-TVD. The simplest is to specify a constant value for each grid point at the start of the simulation. However, this approach obviously prevents any variation with flow depth or Reynolds number. A more common approach relates the Chezy coefficient to the local flow depth and Manning's $n$ via:
 %
@@ -84,7 +89,7 @@ In order to include the turbulent diffusion terms within DIVAST-TVD, a model for
 %
 where $C_e$ is an empirical coefficient; $u_* = \sqrt{\tau_b / \rho}$ is the shear velocity; and $H$ is the flow depth \citep{Fischer-79}.
 
-Theoretically, $C_e$ should be equal to $\kappa / 6$, where $\kappa$ is the von Karman's constant. However, it is commonly accepted that $C_e$ may take values ranging from 0.15 in flumes to 1.0 in coastal and estuarine areas \citep{Elder-59,Fischer-79}. Referring to Eq.~\eqref{eq:bed-shear-x} and rearranging, the final depth-averaged eddy viscosity model can thus be written:
+Theoretically, $C_e$ should be equal to $\kappa / 6$, where $\kappa$ is the von Karman's constant. However, it is commonly accepted that $C_e$ may take values ranging from 0.15 in flumes to 1.5 in coastal and estuarine areas \citep{Elder-59,Fischer-79}. In the absence of calibration data, a value of $C_e = 1.2$ is recommended \citep{Falconer-91}. Referring to Eq.~\eqref{eq:bed-shear-x} and rearranging, the final depth-averaged eddy viscosity model can thus be written:
 %
 \begin{equation}
 \nu_t = \frac{C_e \sqrt{g (q_x^2 + q_y^2)}}{C}
@@ -114,6 +119,9 @@ More advanced turbulence models, such as the `one-equation' SA or `two-equation'
 \subsubsection{Solution Scheme}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+Describe solution scheme, then refer to Liang-06 paper for details. Specify how Coriolis, veg drag and second order turbulent diffusion terms are discretized (central difference).
+
+
 \begin{equation}
 \frac{\partial \mathbf{X}}{\partial t} + \frac{\partial \mathbf{F}}{\partial x} + \frac{\partial \mathbf{G}}{\partial y} = \mathbf{S} + \mathbf{T}
 \label{eq:}
@@ -124,51 +132,36 @@ where:
 \begin{align}
 & \mathbf{X} = \begin{bmatrix}\eta \\q_x \\q_y \end{bmatrix}; & \mathbf{F} = \begin{bmatrix}q_x \\\frac{\beta q_x^2}{h + \eta} + \frac{g\eta^2}{2} + gh\eta\\\frac{\beta q_x q_y}{h + \eta}\end{bmatrix}; & & \mathbf{G} = \begin{bmatrix}q_y \\\frac{\beta q_x q_y}{h + \eta} \\\frac{\beta q_y^2}{h + \eta} + \frac{g\eta^2}{2} + gh\eta\end{bmatrix}
 \end{align}
+%
+\begin{align}
+& \mathbf{S} = \begin{bmatrix}0 \\g\eta \frac{\partial h}{\partial x} - \frac{\tau_{bx}}{\rho} - f_x\\0 \end{bmatrix}; & \mathbf{T} = \begin{bmatrix}0 \\0 \\g\eta \frac{\partial h}{\partial y} - \frac{\tau_{by}}{\rho} - f_y \end{bmatrix}
+\end{align}
+%
+and $f_x$ and $f_y$ represent the combined Coriolis and vegetative drag forces.
 
 \begin{align}
-& \mathbf{S} = \begin{bmatrix}0 \\g\eta \frac{\partial h}{\partial x} - \frac{g q_x \sqrt{q_x^2 + q_y^2}}{(h+\eta)^2 C^2}\\0 \end{bmatrix}; & \mathbf{T} = \begin{bmatrix}0 \\0 \\g\eta \frac{\partial h}{\partial y} - \frac{g q_y \sqrt{q_x^2 + q_y^2}}{(h+\eta)^2 C^2} \end{bmatrix}
+& \frac{\partial \mathbf{X}}{\partial t} + \frac{\partial \mathbf{F}}{\partial x} = \mathbf{S}; & \frac{\partial \mathbf{X}}{\partial t} + \frac{\partial \mathbf{G}}{\partial y} = \mathbf{T}
 \end{align}
 
+\begin{align}
+& \mathbf{X}_{i,j}^{n+1} = L_x \mathbf{X}_{i,j}^n; & \mathbf{X}_{i,j}^{n+1} = L_y \mathbf{X}_{i,j}^n
+\end{align}
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{CPU Optimization}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{equation}
+\mathbf{X}_{i,j}^{n+2} = L_x L_y L_y L_x \mathbf{X}_{i,j}^n
+\end{equation}
 
-The explicit TVD-MacCormack solution scheme detailed above is particularly computationally efficient, especially when compared to other implicit methods \citep{Liang-06a}. However, the original version of DIVAST-TVD may be considered as a naive implementation in terms of optimization. Therefore, three approaches were taken to improve programme run time, namely: general serial optimizations on a single central processing unit (CPU); parallel processing on multiple CPUs using shared memory; and massively parallel processing on the graphics processing unit (GPU). Combined, these optimizations enabled resolution of fine-scale effects over a large computational domain in this study.
-
-In addition to the following CPU and GPU optimizations, a number of improvements were made to the original code. While not strictly optimizations in the sense that they decreased programme execution time, they none-the-less enhance the functionality and maintainability of the code. 
-
-These `quality-of-life' improvements include converting the code from a mix of Fortran 77 and 95 with GNU extensions, to strict Fortran 2003. This ensured that the code would be fully portable across different compilers and hardware. It was checked using the \texttt{gfortran} compiler option \texttt{-std=f2003}. Pointer arithmetic and operations were also used where applicable in order to reduce the number of lines of code required for certain tasks.
-
-The programme was also moved from a single, monolithic source file to a more modular, distributed system. In this, each logical part of the programme, such as file input and output routines, were assigned to separate modules and files. This results in easier comprehension of programme flow and function and faster programme compilation since only those files that have changed need to be re-compiled. Such a structure also allows additional modules to be quickly added and incorporated into the programme.
-
-Other minor changes include the use of \texttt{implicit none} throughout the code to reduce accidental programming errors. This was enforced using the \texttt{gfortran} compiler option \texttt{-fimplicit-none}. Stronger error checking and more useful error messages and exit codes were also introduced. Finally, the file input routines were modified so that the input data required to run a simulation is now split into multiple files containing various parameters. This results in a smaller overall project size since the larger and more constant data, such as the domain specification or digital elevation data, is no longer duplicated when modifying key model parameters such as run time or monitoring point locations.
-
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsubsection{Serial Optimizations}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-
-
-Cache use (i, j indexes; real4 vs real8; update counters outside of inner loop)
-
-Memory use (allocation and deallocation, intent in/out/inout)
-
-Speed-up table
+\begin{subequations}
+\begin{equation}
+\mathbf{X} = \mathbf{X} - \left(\mathbf{F} - \mathbf{F}\right) \cdot \Delta t / \Delta x + \mathbf{S}
+\end{equation}
+\begin{equation}
+\mathbf{X}
+\end{equation}
+\begin{equation}
+\mathbf{X}
+\end{equation}
+\end{subequations}
 
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsubsection{Parallel Optimizations}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-OpenMP
-
-Speed-up table
-
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{GPU Optimization}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-Important to note that OpenMP may be faster in cases where computational effort per time-step is low (i.e. small grid domains or when turbulent diffusion, vegetative drag are neglected), due to GPU function overhead and host-device bandwidth.

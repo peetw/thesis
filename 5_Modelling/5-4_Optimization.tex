@@ -1,0 +1,202 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Model Optimization}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The explicit TVD-MacCormack solution scheme detailed above is particularly computationally efficient, especially when compared to other implicit methods \citep{Liang-06a}. However, the original version of DIVAST-TVD may be considered as a naive implementation in terms of optimization. Therefore, three approaches were taken to improve programme run time, namely: general serial optimizations on a single central processing unit (CPU); parallel processing on multiple CPUs using shared memory; and massively parallel processing on the graphics processing unit (GPU). Combined, these optimizations enabled resolution of fine-scale effects over a large computational domain in this study.
+
+In addition to the following CPU and GPU optimizations, a number of improvements were made to the original code. While not strictly optimizations in the sense that they decreased programme execution time, they none-the-less enhance the functionality and maintainability of the code. 
+
+These `quality-of-life' improvements include converting the code from a mix of Fortran 77 and 95 with GNU extensions, to strict Fortran 2003. This ensured that the code would be fully portable across different compilers and hardware. It was checked using the \texttt{gfortran} compiler option \texttt{-std=f2003}. Pointer arithmetic and operations were also used where applicable in order to reduce the number of lines of code required for certain tasks.
+
+The programme was also moved from a single, monolithic source file to a more modular, distributed system. In this, each logical part of the programme, such as file input and output routines, were assigned to separate modules and files. This results in easier comprehension of programme flow and function and faster programme compilation since only those files that have changed need to be re-compiled. Such a structure also allows additional modules to be quickly added and incorporated into the programme.
+
+Other minor changes include the use of \texttt{implicit none} throughout the code to reduce accidental programming errors. This was enforced using the \texttt{gfortran} compiler option \texttt{-fimplicit-none}. Stronger error checking and more useful error messages and exit codes were also introduced. Finally, the file input routines were modified so that the input data required to run a simulation is now split into multiple files containing various parameters. This results in a smaller overall project size since the larger and more constant data, such as the domain specification or digital elevation data, is no longer duplicated when modifying key model parameters such as run time or monitoring point locations.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{CPU Optimization}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Serial Optimizations}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+When performing optimization of serial Fortran code, gains can easily be obtained by analysing the order in which nested loops are executed. For example, consider the two code snippets:
+
+\begin{minipage}[b]{0.45\linewidth}
+\begin{lstlisting}[caption={Row-major indexing},label=lst:row-major]
+do i = 1, n
+  do j = 1, n
+    a(i,j) = b(i,j)
+  end do
+end do
+\end{lstlisting}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.45\linewidth}
+\begin{lstlisting}[caption={Column-major indexing},label=lst:col-major]
+do j = 1, n
+  do i = 1, n
+    a(i,j) = b(i,j)
+  end do
+end do
+\end{lstlisting}
+\end{minipage}
+
+Although the two listings are functionally identical, the swapped order of the outer loop in List.~\ref{lst:col-major} will enable more efficient use of the cache on the CPU. This is because Fortran stores arrays in linear memory using column-major order. When the programme requests the value stored at a particular array location, the CPU will also pre-fetch contiguous memory addresses into the CPU cache. Therefore, accessing array elements by varying the left-most subscript with a stride of one will allow the CPU to reuse data already loaded into the cache and minimize the number of comparatively costly memory fetches.
+
+Cache efficiency must also be considered when selecting the level of precision required for each value or array. For example, an array of 4 byte values will be traversed almost twice as fast as its 8 byte counterpart. This is due to the fact that twice as many 4 byte values can be stored in the CPU cache compared to 8 byte values.
+
+Other miscellaneous improvements made to the code include moving loop counters to the outermost loop possible to reduce unnecessary updating; removing inefficient memory allocation and deallocation by pre-allocating memory during programme initialization; and ensuring that each the intent of each subroutine and function argument is explicitly declared so that the compiler can make suitable optimizations.
+
+The impact of the aforementioned serial optimizations was determined by benchmarking the modified code against the original code. The hardware and software used in the benchmarking tests are detailed in Table~\ref{tab:benchmark-hardware-cpu}, while the model parameters for the test case are listed in Table~\ref{tab:benchmark-params}.
+
+\begin{table}[htbp]
+\caption{Hardware and software used to benchmark DIVAST-TVD code.}
+\centering
+\begin{footnotesize}
+\begin{tabular}{lr}
+\toprule
+CPU model & Intel Core i5-2500 \\
+CPU clock frequency & 3.3~GHz \\
+CPU cores / threads & 4 / 4 \\
+CPU cache (L1 / L2 / L3) & 64 / 256 / 6,144~kB \\ \midrule
+Memory & 4~GB DDR3 \\
+Memory clock frequency & 1,333~MHz \\ \midrule
+Operating system & Linux 3.5.0-36 \\
+Compiler & gfortran v4.7.3 \\
+Compiler flags & \texttt{-O3 -mtune=native} \\
+\bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:benchmark-hardware-cpu}
+\end{table}
+
+\begin{table}[htbp]
+\caption{Model parameters used to benchmark DIVAST-TVD code.}
+\centering
+\begin{footnotesize}
+\begin{tabular}{lr}
+\toprule
+Grid cells & 213,526 \\
+Grid size & 1~m \\
+Simulation time & 48~hrs \\
+Time-step & $0.01 \leq \Delta t \leq 1$~s \\
+\bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:benchmark-params}
+\end{table}
+
+The results of the initial benchmarking of the original and optimized serial codes are presented in Table~\ref{tab:benchmark-serial}. It can be seen that even with these relatively modest changes a speed-up of ??? is obtained. It should also be noted that the speed gains were achieved even though the optimized serial code performed slightly more computational work due to new features, such as the drag force and eddy viscosity models detailed above, being added.
+
+\begin{table}[htbp]
+\caption{Benchmarking results for serial DIVAST-TVD code. Speed-ups are calculated relative to original code.}
+\centering
+\begin{footnotesize}
+\begin{tabular}{lcS[table-format=1.2]}
+\toprule
+\multirow{2}{*}{Code} & Duration & \multirow{2}{*}{Speed-up} \\ 
+ & (hh:mm:ss) & \\ \midrule
+Original & 22:41:21 & 1.0 \\
+Serial & 14:00:20 & 1.62 \\
+\bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:benchmark-serial}
+\end{table}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Parallel Optimizations}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Modern CPUs typically have 4 to 16 separate cores that can process instructions and data in parallel. In order to access that parallelism, programme code must be modified to split up its work into chunks or `threads' that then execute individually and in parallel. This is usually implemented using a third-party application programme interface (API). The two most common shared-memory APIs for Fortran are Pthreads and OpenMP. In the case of distributed systems, where multiple processing elements are connected by a network, a message passing API, such as MPI, is required.
+
+In this study, the hardware used to benchmark the optimized codes consisted of a single workstation (Table~\ref{tab:benchmark-hardware-cpu}). Therefore, the system utilized shared memory and the choice of APIs was between Pthreads and OpenMP. The former provides a very low-level API for fine-grained control over individual threads, while the later provides a higher-level API. OpenMP was chosen for this study since it enables rapid development and ease of scalability with regards to thread count. Another advantage of OpenMP is that utilizes comment style pragmas to instruct the compiler and can thus be easily compiled into serial code if required (see List.~\ref{lst:openmp}). This ensures that the code remains portable across parallel and non-parallel architectures.
+
+\begin{lstlisting}[caption={Example parallelization using OpenMP},label=lst:openmp,float=htbp]
+!$omp parallel do private(i,j)
+do j = 1, n
+  do i = 1, n 
+    a(i,j) = b(i,j)
+  end do
+end do
+!$omp end parallel do
+\end{lstlisting}
+
+Although some routines in DIVAST-TVD, such as file input and output, cannot be parallelized, the explicit scheme used to solve the SWEs is particularly amenable to parallelization. However, the maximum speed-up of a programme as a result of parallelization is governed by Amdahl's law:
+%
+\begin{equation}
+S(N) = \frac{1}{\left(1 - P\right) + \frac{P}{N}}
+\label{eq:Amdahl-law}
+\end{equation}
+%
+where $S$ is the speed-up; $N$ is the number of processors; and $P$ is the proportion of the programme which can be parallelized.
+
+In the benchmarking tests carried out herein, four processors were available (Table~\ref{tab:benchmark-hardware-cpu}). Referring to Eq.~\eqref{eq:Amdahl-law} and assuming that roughly 90\% of the DIVAST-TVD code is suitable for parallelization, the maximum achievable speed-up is 3.08. The speed-up compared to the original code, however, should be greater since the serial optimizations detailed above have increased the efficiency of the non-parallelizable sections of the code.
+
+\begin{table}[htbp]
+\caption{Benchmarking results for parallel DIVAST-TVD code.}
+\centering
+\begin{footnotesize}
+\begin{tabular}{lcS[table-format=1.2]}
+\toprule
+\multirow{2}{*}{Code} & Duration & \multirow{2}{*}{Speed-up} \\ 
+ & (hh:mm:ss) & \\ \midrule
+Original & 22:41:21 & 1.0 \\
+Serial & 14:00:20 & 1.62 \\
+Parallel (CPU) & 06:21:45 & 3.57 \\
+\bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:benchmark-parallel}
+\end{table}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{GPU Optimization}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{table}[htbp]
+\caption{Technical specifications of the GPU used to benchmark the GPU optimized DIVAST-TVD code.}
+\centering
+\begin{footnotesize}
+\begin{tabular}{lr}
+\toprule
+Model & Nvidia Quadro 4000 \\
+Core clock frequency & 475~MHz \\
+Memory & 2~GB GDDR5 \\
+Memory clock frequency & 700~MHz \\
+Memory bandwidth & 89.6~GB\hspace{2pt}s\sps{-1} \\
+CUDA cores & 256 \\
+CUDA compute capability & 2.0 \\
+\bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:benchmark-hardware-gpu}
+\end{table}
+
+The execution time and relative speed-up of the GPU optimized code compared to the original code are presented in Table~\ref{tab:benchmark-gpu}. It can be seen that 
+
+\begin{table}[htbp]
+\caption{Benchmarking results for GPU parallelized DIVAST-TVD code.}
+\centering
+\begin{footnotesize}
+\begin{tabular}{lcS[table-format=1.2]}
+\toprule
+\multirow{2}{*}{Code} & Duration & \multirow{2}{*}{Speed-up} \\ 
+ & (hh:mm:ss) & \\ \midrule
+Original & 22:41:21 & 1.0 \\
+Serial & 14:00:20 & 1.62 \\
+Parallel (CPU) & 06:21:45 & 3.57 \\
+Parallel (GPU) & 03:41:37 & 6.14 \\
+\bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:benchmark-gpu}
+\end{table}
+
+Important to note that OpenMP may be faster in cases where computational effort per time-step is low (i.e. small grid domains or when turbulent diffusion, vegetative drag are neglected), due to GPU function overhead and host-device bandwidth.
