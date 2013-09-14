@@ -75,7 +75,52 @@ In this study, the high grid resolution of the computational domain (made possib
 \subsubsection{Drag Force Model}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-Incorporate porosity into continuity and bed friction terms
+The Cauchy drag force model detailed in chapter (\autoref{sec:drag-force}) is incorporated into the SWEs via a drag force term in the momentum equations. The drag forces in the $x$ and $y$ directions respectively are:
+%
+\begin{subequations}
+\label{eq:veg-drag}
+\begin{equation}
+F_x = \frac{1}{2} N C_d A_p \frac{q_x \sqrt{q_x^2 + q_y^2}}{H^2}
+\label{eq:veg-drag-x}
+\end{equation}
+\begin{equation}
+F_y = \frac{1}{2} N C_d A_p \frac{q_y \sqrt{q_x^2 + q_y^2}}{H^2}
+\label{eq:veg-drag-y}
+\end{equation}
+\end{subequations}
+%
+where $N$ is the number of trees per m\sps{2}.
+
+The characteristic drag coefficient \CdAp varies with velocity to mimic the effects of vegetation reconfiguration and is determined as a function of the vegetative Cauchy number:
+%
+\begin{equation}
+C_d A_p = C_{d\chi} A_{p0} \Cy^{\psi / 2}
+\end{equation}
+%
+where $C_{d\chi}$ is the species-specific drag coefficient; $A_{p0}$ is the projected area in still-air; \Cy is the vegetative Cauchy number defined in Eq.~\eqref{eq:???}; and \E is the species-specific Vogel exponent.
+
+The implementation within DIVAST-TVD allows the user to specify a relationship between the flow depth $H$ and projected area $A_{p0}$ for each vegetation type, thus allowing the model to be applied to vegetation in non-submerged conditions.
+
+The blockage effect of the vegetation is accounted for via a porosity term:
+%
+\begin{equation}
+\phi = 1 - N \frac{\pi D^2}{4}
+\end{equation}
+%
+where $D$ is the equivalent cylinder diameter of the submerged portion of the vegetation.
+
+Considering the blockage effect in the SWEs, the conservation of mass equation then becomes:
+%
+\begin{equation}
+\phi \frac{\partial \eta}{\partial t} + \frac{\partial q_x}{\partial x} + \frac{\partial q_y}{\partial y} = 0
+\end{equation}
+%
+while the bed shear stress equation is similarly modified to account for the bed area occupied by the vegetation, \ie in the $x$ direction:
+%
+\begin{equation}
+\tau_{bx} = \phi \frac{\rho g q_x \sqrt{q_x^2 + q_y^2}}{H^2 C^2}
+\end{equation}
+
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -115,55 +160,3 @@ l_h = \kappa \min \left(c_m H, y\right)
 where $c_m$ is an empirical constant set to 1.2; $H$ is the flow depth; and $y$ is the distance to the nearest wall. In the case of river and floodplain modelling, a dry cell is counted as a wall when determining $y$.
 
 More advanced turbulence models, such as the `one-equation' SA or `two-equation' depth-averaged $k$-$\epsilon$ model proposed by \citet{Rastogi-78}, are not implemented in this study due to their higher computational cost. Furthermore, it has been shown that the velocity distributions predicted by the depth-averaged and mixing length models are very similar to those predicted by the $k$-$\epsilon$ model and its variants for simple river channels \citep{Wu-04}.
-
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsubsection{Solution Scheme}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-Describe solution scheme, then refer to Liang-06 paper for details. Specify how Coriolis, veg drag and second order turbulent diffusion terms are discretized (central difference).
-
-
-\begin{equation}
-\frac{\partial \mathbf{X}}{\partial t} + \frac{\partial \mathbf{F}}{\partial x} + \frac{\partial \mathbf{G}}{\partial y} = \mathbf{S} + \mathbf{T}
-\label{eq:}
-\end{equation}
-%
-where:
-%
-\begin{align}
-& \mathbf{X} = \begin{bmatrix}\eta \\q_x \\q_y \end{bmatrix}; & \mathbf{F} = \begin{bmatrix}q_x \\\frac{\beta q_x^2}{h + \eta} + \frac{g\eta^2}{2} + gh\eta\\\frac{\beta q_x q_y}{h + \eta}\end{bmatrix}; & & \mathbf{G} = \begin{bmatrix}q_y \\\frac{\beta q_x q_y}{h + \eta} \\\frac{\beta q_y^2}{h + \eta} + \frac{g\eta^2}{2} + gh\eta\end{bmatrix}
-\end{align}
-%
-\begin{align}
-& \mathbf{S} = \begin{bmatrix}0 \\g\eta \frac{\partial h}{\partial x} - \frac{\tau_{bx}}{\rho} - f_x\\0 \end{bmatrix}; & \mathbf{T} = \begin{bmatrix}0 \\0 \\g\eta \frac{\partial h}{\partial y} - \frac{\tau_{by}}{\rho} - f_y \end{bmatrix}
-\end{align}
-%
-and $f_x$ and $f_y$ represent the combined Coriolis and vegetative drag forces.
-
-\begin{align}
-& \frac{\partial \mathbf{X}}{\partial t} + \frac{\partial \mathbf{F}}{\partial x} = \mathbf{S}; & \frac{\partial \mathbf{X}}{\partial t} + \frac{\partial \mathbf{G}}{\partial y} = \mathbf{T}
-\end{align}
-
-\begin{align}
-& \mathbf{X}_{i,j}^{n+1} = L_x \mathbf{X}_{i,j}^n; & \mathbf{X}_{i,j}^{n+1} = L_y \mathbf{X}_{i,j}^n
-\end{align}
-
-\begin{equation}
-\mathbf{X}_{i,j}^{n+2} = L_x L_y L_y L_x \mathbf{X}_{i,j}^n
-\end{equation}
-
-\begin{subequations}
-\begin{equation}
-\mathbf{X} = \mathbf{X} - \left(\mathbf{F} - \mathbf{F}\right) \cdot \Delta t / \Delta x + \mathbf{S}
-\end{equation}
-\begin{equation}
-\mathbf{X}
-\end{equation}
-\begin{equation}
-\mathbf{X}
-\end{equation}
-\end{subequations}
-
-
-
