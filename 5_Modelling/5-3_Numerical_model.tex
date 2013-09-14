@@ -50,18 +50,25 @@ C = \frac{R_h^{1/6}}{n}
 %
 where $R_h$ is the hydraulic radius and is taken as the flow depth $H$ in wide, open channel flow.
 
+For fully rough, turbulent flows (\ie $\Reyn \gg 1000$), the Chezy coefficient can also be related to the local bed roughness using a modified version of the Colebrook-White equation:
 %
 \begin{equation}
 C = -2 \sqrt{8g} \log_{10} \left(\frac{k_s}{12 H}\right)
 \label{eq:cw-rough}
 \end{equation}
+%
+where $k_s$ is the equivalent sand grain size, or roughness length \citep{Chow-73}.
 
+The advantage of using Eq.~\eqref{eq:cw-rough} is that the Chezy coefficient can be more closely related to the physical properties of the bed surface, such as dunes, ripples or boulders. However, for transitional flows the Chezy coefficient is also dependent on the Reynolds number, \ie:
+%
 \begin{equation}
 C = -2 \sqrt{8g} \log_{10} \left(\frac{k_s}{12 H} + \frac{2.5}{\sqrt{8g} \Reyn} C\right)
 \label{eq:cw-transitional}
 \end{equation}
+%
+where $C$ is solved for in an iterative process.
 
-
+In this study, the high grid resolution of the computational domain (made possible via the optimizations detailed in the next section) enables local differences in water levels, velocities and bed shear stresses due to inclusion or exclusion or Reynolds number effects to be investigated.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
