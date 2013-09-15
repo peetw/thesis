@@ -90,7 +90,7 @@ Time-step & $0.01 \leq \Delta t \leq 1$~s \\
 \label{tab:benchmark-params}
 \end{table}
 
-The results of the initial benchmarking of the original and optimized serial codes are presented in Table~\ref{tab:benchmark-serial}. It can be seen that even with these relatively modest changes a speed-up of ??? is obtained. It should also be noted that the speed gains were achieved even though the optimized serial code performed slightly more computational work due to new features, such as the drag force and eddy viscosity models detailed above, being added.
+The results of the initial benchmarking of the original and optimized serial codes are presented in Table~\ref{tab:benchmark-serial}. It can be seen that even with these relatively modest changes a speed-up of 1.62 is obtained. It should also be noted that the speed gains were achieved even though the optimized serial code performed slightly more computational work due to new features, such as the drag force and eddy viscosity models detailed above, being added.
 
 \begin{table}[htbp]
 \caption{Benchmarking results for serial DIVAST-TVD code. Speed-ups are calculated relative to original code.}
@@ -112,6 +112,15 @@ Serial & 14:00:20 & 1.62 \\
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Parallel Optimizations}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The shift in focus from serial to parallel applications has been motivated by the relative stagnation in the raw clock frequency of CPUs since the beginning of the 21\sps{st} century (Fig.~\ref{fig:CPU-speeds-vs-time}). This is mainly due to problems with heat dissipation and power consumption at high clock speeds. The number of transistors available per area is still currently following Moore's law, however, and the increase in transistor count has been invested into multiple cores on the same CPU microchip.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.75\textwidth]{CPU-speeds-vs-time}
+\caption{Variation in CPU properties over time for the Intel range of CPUs. Reproduced from \cite{Sutter-05}.}
+\label{fig:CPU-speeds-vs-time}
+\end{figure}
 
 Modern CPUs typically have 4 to 16 separate cores that can process instructions and data in parallel. In order to access that parallelism, programme code must be modified to split up its work into chunks or `threads' that then execute individually and in parallel. This is usually implemented using a third-party application programme interface (API). The two most common shared-memory APIs for Fortran are Pthreads and OpenMP. In the case of distributed systems, where multiple processing elements are connected by a network, a message passing API, such as MPI, is required.
 
@@ -155,10 +164,15 @@ Parallel (CPU) & 06:21:45 & 3.57 \\
 \label{tab:benchmark-parallel}
 \end{table}
 
+The results of the parallel optimizations are presented in Table~\ref{tab:benchmark-parallel}. It can be seen that the OpenMP parallelized model was over three and a half times faster than the original model and was 2.2 times quicker than the optimized serial code. The reason that the theoretical speed-up of 3.08 was not obtained is likely due to the overhead of thread creation and work sharing, which can be significant for those loops where the computational effort is low.
+
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{GPU Optimization}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+
 
 \begin{table}[htbp]
 \caption{Technical specifications of the GPU used to benchmark the GPU optimized DIVAST-TVD code.}
@@ -200,3 +214,5 @@ Parallel (GPU) & 03:41:37 & 6.14 \\
 \end{table}
 
 Important to note that OpenMP may be faster in cases where computational effort per time-step is low (i.e. small grid domains or when turbulent diffusion, vegetative drag are neglected), due to GPU function overhead and host-device bandwidth.
+
+Refer to Amdahl's law (max speed-up on 256 cores is 9.66; max theoretical speed-up when N = inf is 10x, assuming 90\% parallelizable)
