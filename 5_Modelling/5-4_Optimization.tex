@@ -171,8 +171,27 @@ The results of the parallel optimizations are presented in Table~\ref{tab:benchm
 \subsection{GPU Optimization}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+In conjunction with the shift from serial to parallel processing, there has been a rise in general-purpose computing on graphics processing units (GPGPU). This is because modern GPUs often exceed the computational power of the CPU that instructs them, due to the massively parallel architecture demanded by complex 3D graphics (Fig.~\ref{fig:CPU-vs-GPU}). However, until recently, the power of such graphics cards was obscured by the need to translate generic computational problems into problems that could be rendered by the OpenGL graphics API.
 
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.75\textwidth]{CPU-vs-GPU}
+\caption{Comparison of processing power between modern Nvidia GPUs and Intel CPUs. Reproduced from \citep{Nvidia-13}.}
+\label{fig:CPU-vs-GPU}
+\end{figure}
 
+To simplify the process of utilizing a GPU's resources, Nvidia released the Compute Unified Device Architecture (CUDA) API for the C language in the spring of 2007. The CUDA API makes it significantly easier to interact with the GPU and provides the necessary tools to communicate between the CPU host and the GPU device.
+
+While there are Fortran interfaces for the CUDA API, they are currently proprietary and therefore the entire DIVAST-TVD code base (excluding the file input/output routines) was translated into the C language to enable the use of the CUDA API in this study. The use of an open-source API, such as OpenCL, was not considered since the CUDA API is optimized specifically for Nvidia GPUs, whereas OpenCL is designed more towards portability. In CUDA terminology, the CPU is called the host and the GPU is called the device. The layout of a CUDA-enabled GPU is shown schematically in Fig~\ref{fig:CUDA-GPU}.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.75\textwidth]{CUDA-GPU}
+\caption{Schematic of a CUDA-enabled GPU. Reproduced from \citep{Nvidia-13}.}
+\label{fig:CUDA-GPU}
+\end{figure}
+
+Each GPU device provides multiple streaming multiprocessors (SMs), that are themselves comprised of individual processors. Once data has been sent from the host to the device, it is stored in the device, or global, memory. Global memory is accessible by all the SMs and has the largest capacity. The SMs can also make use of faster, although smaller, blocks of shared memory that are only visible within each SM. Finally, each processor has a small number of on-board registers that provide rapid access to important variables. The speed at which each processor can access data in the different types of memory is visually represented by the proximity of the memory to the processors in Fig~\ref{fig:CUDA-GPU}. The technical specifications for the Nvidia GPU used herein are presented in Table~\ref{tab:benchmark-hardware-gpu}.
 
 \begin{table}[htbp]
 \caption{Technical specifications of the GPU used to benchmark the GPU optimized DIVAST-TVD code.}
@@ -193,7 +212,23 @@ CUDA compute capability & 2.0 \\
 \label{tab:benchmark-hardware-gpu}
 \end{table}
 
-The execution time and relative speed-up of the GPU optimized code compared to the original code are presented in Table~\ref{tab:benchmark-gpu}. It can be seen that 
+The processors within each SM can run in parallel by independently executing the same sets of operations on different sets of data (otherwise known as SIMD). In CUDA, these operations are defined in `kernels', which loosely correlate to loops or subroutines in a serial application. The kernels are launched from the CPU host and are split into grids of `blocks' on the GPU so that each block is handled by a single SM (Fig~\ref{fig:CUDA-flow}). The blocks are then also split into `threads', where each thread is assigned to one of the SM's processors.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.75\textwidth]{CUDA-flow}
+\caption{Division of work from host to device. Reproduced from \citep{Nvidia-13}.}
+\label{fig:CUDA-flow}
+\end{figure}
+
+In order to minimize costly host-device memory transfers, every subroutine in DIVAST-TVD was rewritten as a device kernel. Combined with the large global memory space (Table~\ref{tab:benchmark-hardware-gpu}), this enabled the entire computation domain to be kept on the device, without the need for host-device memory transfers at every time-step. The overall programme control flow for the GPU optimized version of DIVAST-TVD is shown in Fig.~\ref{fig:DIVAST-GPU-flow}. During the rewriting process, the efficient use of registers, shared memory and global memory was a high priority.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[height=11cm]{DIVAST-GPU-flow}
+\caption{Schematic of the programme control flow for the GPU optimized version of DIVAST-TVD. Items on the left are run on the host, while items on the right are run on the device. The abbreviations `HtoD' and `DtoH' indicate host-device and device-host memory transfers, respectively.}
+\label{fig:DIVAST-GPU-flow}
+\end{figure}
 
 \begin{table}[htbp]
 \caption{Benchmarking results for GPU parallelized DIVAST-TVD code.}
@@ -213,6 +248,6 @@ Parallel (GPU) & 03:41:37 & 6.14 \\
 \label{tab:benchmark-gpu}
 \end{table}
 
-Important to note that OpenMP may be faster in cases where computational effort per time-step is low (i.e. small grid domains or when turbulent diffusion, vegetative drag are neglected), due to GPU function overhead and host-device bandwidth.
+The execution time and relative speed-up of the GPU optimized code compared to the original code are presented in Table~\ref{tab:benchmark-gpu}. It can be seen that the GPU optimized code runs over six times faster than the original code. Referring to Amdahl's law and Table~\ref{tab:benchmark-hardware-gpu}, the maximum theoretical speed-up achievable with 256 cores is 9.66. The slightly lower observed speed-up of 6.14 suggests that the GPU code is memory bound. Although efficient use of registers and shared memory are already employed, future work to utilize texture memory may alleviate this issue.
 
-Refer to Amdahl's law (max speed-up on 256 cores is 9.66; max theoretical speed-up when N = inf is 10x, assuming 90\% parallelizable)
+It is important to note that a purely CPU-based optimization approach, such as OpenMP, may be faster in cases where computational effort per time-step is low (\ie small grid domains), due to GPU function overhead and host-device bandwidth.
