@@ -13,6 +13,8 @@
 \usepackage{siunitx}							% Align table values by decimal point
 \setsecnumdepth{subsection}						% Assign numbers to subsections
 \settocdepth{subsection}						% Include subsections in toc
+\renewcommand{\bibname}{References}				% Change the title of the bibliography
+\makeoddhead{ruled}{}{}{\scshape\rightmark}
 
 % Floats
 \usepackage{graphicx}							% Insert graphics
@@ -75,15 +77,11 @@
 \newcommand{\second}{2\sps{nd}\xspace}
 \newcommand{\third}{3\sps{rd}\xspace}
 
-% Change the title of the bibliography
-\renewcommand{\bibname}{References}
-
-
-\begin{document}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % FRONT MATTER
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
 \frontmatter
 \OnehalfSpacing
 \pagestyle{plain}
@@ -101,6 +99,7 @@
 \SingleSpacing
 \cleardoublepage
 \pagestyle{ruled}
+
 \tableofcontents
 \clearpage
 \listoffigures
