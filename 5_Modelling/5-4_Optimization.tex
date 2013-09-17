@@ -148,7 +148,7 @@ where $S$ is the speed-up; $N$ is the number of processors; and $P$ is the propo
 In the benchmarking tests carried out herein, four processors were available (Table~\ref{tab:benchmark-hardware-cpu}). Referring to Eq.~\eqref{eq:Amdahl-law} and assuming that roughly 90\% of the DIVAST-TVD code is suitable for parallelization, the maximum achievable speed-up is 3.08. The speed-up compared to the original code, however, should be greater since the serial optimizations detailed above have increased the efficiency of the non-parallelizable sections of the code.
 
 \begin{table}[htbp]
-\caption{Benchmarking results for parallel DIVAST-TVD code.}
+\caption{Benchmarking results for CPU parallelized DIVAST-TVD code. Speed-ups are calculated relative to original code.}
 \centering
 \begin{footnotesize}
 \begin{tabular}{lcS[table-format=1.2]}
@@ -231,7 +231,7 @@ In order to minimize costly host-device memory transfers, every subroutine in DI
 \end{figure}
 
 \begin{table}[htbp]
-\caption{Benchmarking results for GPU parallelized DIVAST-TVD code.}
+\caption{Benchmarking results for GPU parallelized DIVAST-TVD code. Speed-ups are calculated relative to original code.}
 \centering
 \begin{footnotesize}
 \begin{tabular}{lcS[table-format=1.2]}
