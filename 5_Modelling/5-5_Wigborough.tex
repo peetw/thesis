@@ -98,8 +98,7 @@ The model was then run as a steady state analysis, with the upstream boundary sp
 \centering
 \sisetup{table-format=2.2}
 \begin{footnotesize}
-\begin{tabular}
-{S[table-format=0.3]SSSSSS[table-format=1.2]S[table-format=1.2]}
+\begin{tabular}{S[table-format=0.3]SSSSSS[table-format=1.2]S[table-format=1.2]}
 \toprule
 {Manning's $n$} & \multicolumn{5}{c}{Cross-section WL (m AOD)} & \multicolumn{2}{c}{Total error} \\ \cmidrule(lr){2-6} \cmidrule(lr){7-8}
 {(\mannings)} & {A} & {B} & {C} & {D} & {E} & {$\epsilon$\sbs{abs} (m)} & {$\epsilon$\sbs{\%} (\%)} \\ \midrule
@@ -134,6 +133,27 @@ n = \frac{1}{21.1} k^{1/6}_s
 \end{equation}
 
 Although derived from gravel bed data and typically limited to wide, shallow flows where the width to depth ratio is greater than 10 \citep{Yen-91}, the Strickler equation none-the-less provided a starting point for the calibration. Substituting the value of $n = 0.033$ from the 1D calibration into Eq.~\eqref{eq:Strickler} produced an equivalent in-channel roughness height of 0.114~m.
+
+
+\begin{table}[htbp]
+\caption{In-channel bed roughness calibration for Lopen Brook using DIVAST-TVD. The total errors $\epsilon$ were calculated as the sum of the errors between the predicted and measured water levels at each of the five cross-sections.}
+\centering
+\sisetup{table-format=2.3}
+\begin{footnotesize}
+\begin{tabular}{S[table-format=1.3]SSSSSS[table-format=1.3]S[table-format=1.2]}
+\toprule
+{$k_s$} & \multicolumn{5}{c}{Cross-section WL (m AOD)} & \multicolumn{2}{c}{Total error} \\ \cmidrule(lr){2-6} \cmidrule(lr){7-8}
+{(m)} & {A} & {B} & {C} & {D} & {E} & {$\epsilon$\sbs{abs} (m)} & {$\epsilon$\sbs{\%} (\%)} \\ \midrule
+0.025 & 21.04 & 20.864 & 20.615 & 20.285 & 19.27 & 0.156 & 0.76 \\
+0.05 & 21.112 & 20.867 & 20.619 & 20.313 & 19.31 & 0.087 & 0.42 \\
+0.075 & 21.144 & 20.865 & 20.626 & 20.33 & 19.33 & 0.165 & 0.81 \\
+0.114 & 21.189 & 20.869 & 20.633 & 20.346 & 19.35 & 0.249 & 1.22 \\
+0.12 & 21.218 & 20.868 & 20.643 & 20.367 & 19.38 & 0.34 & 1.67 \\ \midrule
+{Measured} & 21.1 & 20.9 & 20.6 & 20.3 & 19.3 & {-} & {-} \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:1d-calibration}
+\end{table}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
