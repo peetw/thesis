@@ -102,7 +102,7 @@ The results of the 1D calibration are presented in Table~\ref{tab:1d-calibration
 \subsubsection{2D Calibration}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-During the creation of the Lopen Brook DEM, some cross-section profile accuracy was lost as it was incorporated into the 1~m resolution LiDAR data. Therefore, a second 2D calibration was undertaken in order to ensure that the channel still represented the physical site.
+During the creation of the Lopen Brook DEM, some cross-section profile accuracy was lost as it was incorporated into the 1~m resolution LiDAR data. Therefore, a second 2D calibration was undertaken to ensure that the channel still represented the physical site.
 
 The bed friction module within DIVAST-TVD can represent bed roughness using either Manning's $n$ or roughness height $k_s$. Whilst the use of HEC-RAS in the previous 1D calibration prescribed the use of Manning's $n$ values, the bed roughness height $k_s$ allows a more complex and accurate analysis of bed friction to be performed. Therefore, the Manning's $n$ values from the HEC-RAS analysis were converted to bed roughness heights via the Strickler equation:
 %
@@ -113,6 +113,7 @@ n = \frac{1}{21.1} k^{1/6}_s
 
 Although derived from gravel bed data and typically limited to wide, shallow flows where the width to depth ratio is greater than 10 \citep{Yen-91}, the Strickler equation none-the-less provided a starting point for the calibration. Substituting the value of $n = 0.033$ from the 1D calibration into Eq.~\eqref{eq:Strickler} produced an equivalent in-channel roughness height of 0.114~m.
 
+The model was then run using differing bed roughness values and a steady input flow of 0.12~\cumecs with an open boundary at the downstream end, similarly to the 1D calibration. The channel was initially dry so each model variation was run for 12~hrs before taking water level readings. This gave the model time to achieve a steady flow state. The results of the 2D calibration are presented in Table~\ref{tab:2d-calibration}.
 
 \begin{table}[htbp]
 \caption{In-channel bed roughness 2D calibration for Lopen Brook using DIVAST-TVD. The total errors $\epsilon$ were calculated as the sum of the errors between the predicted and measured water levels at each of the five cross-sections.}
@@ -134,6 +135,12 @@ Although derived from gravel bed data and typically limited to wide, shallow flo
 \label{tab:2d-calibration}
 \end{table}
 
+It can be seen that a roughness length of $k_s = 0.05$~m resulted in the closest match between the measured and predicted water levels at each of the five cross-sections and is therefore used in the following modelling. Unfortunately there is no data available to calibrate the roughness length of the floodplain. However, a value of $k_s = 0.1$~m is assumed to be applicable given the long grass and underbrush at the site (Fig.~\ref{fig:???}). The maximum value for $k_s$ is constrained by the Colebrook-White equation \eqref{eq:cw-rough} and is limited to $k_s < 12 H_{min}$, where $H_{min}$ is the minimum depth allowed during the simulation. In this study, $H_{min} = 0.01$~m and thus both the in-channel and floodplain roughness lengths satisfy the restriction of $k_s \le 0.12$~m.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Boundary Conditions}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %\subsubsection{Turbulence Calibration}
