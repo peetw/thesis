@@ -48,21 +48,14 @@ In total, stage-discharge data for Lopen Brook were collected at five cross-sect
 \label{fig:WB-flow-locations}
 \end{figure}
 
-The procedure used to collect the stage-discharge data can be summarised as:
+The procedure used to collect the stage-discharge data can be summarized as:
 %
 \begin{enumerate}
 	\item Stretch a measuring tape perpendicularly across the channel at the desired location.
 	\item Divide the cross-section into roughly 20 segments of equal width. Note that this may not be possible for smaller streams since the minimum segment width is approximately 15~cm.
 	\item Starting at the left-hand bank (as looking downstream), measure the depth and velocity using a propeller type velocity meter at the pre-determined widths.
-	\item Once the entire cross-section has been measured, the total flow rate can be calculated as the sum of the segments' flow rates (Fig.~\ref{fig:Flow-rate-measurement}).
+	\item Once the entire cross-section has been measured, the total flow rate can be calculated as the sum of the segments' flow rates.
 \end{enumerate}
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.5\textwidth]{Flow-rate-measurement}
-\caption{Calculation of total cross-section flow rate using discrete depth and velocity measurements.}
-\label{fig:Flow-rate-measurement}
-\end{figure}
 
 It should be noted that the stream velocity varies vertically at each point in a stream. To account for this the United States Geological Survey (USGS) method assumes that at points where the depth is less than 2.5~ft (0.76~m), the average velocity occurs at six-tenths of the total depth. Where the stream is deeper than 2.5~ft, the velocity is measured at two-tenths and eight-tenths of the total depth, and the average of the two readings is used as the average velocity at that point \citep{Buchanan-76}.
 
@@ -75,14 +68,7 @@ The depth-velocity measurements and resulting flow rate calculations are present
 
 Initially, a one-dimensional (1D) calibration was performed so that the channel bathymetry and bed roughness could be quickly checked and set to appropriate values, before being more precisely configured in the two-dimensional (2D) DIVAST-TVD model. The software used was HEC-RAS (v4.1.0), which enables one-dimensional steady flow, unsteady flow, sediment transport / mobile bed computations and water temperature modelling of river systems. It is developed by the United States Army Corps of Engineers (USACE) and is freely distributed.
 
-The 63 cross-sections from the channel bathymetry surveying were used to create the HEC-RAS model of Lopen Brook (Fig.~\ref{fig:HEC-RAS-Lopen-Brook}). Extension of the left and right banks to represent the floodplain was not necessary since the flow was contained within the channel during the calibration. To represent bed roughness, HEC-RAS uses three Manning's $n$ values: one for in-channel flow and one each for the left and right banks. An initial in-channel bed roughness of $n = 0.03$ was chosen based on the observed channel properties \citep{Chow-73}.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.75\textwidth]{HEC-RAS-Lopen-Brook}
-\caption{View of 1D Lopen Brook model within HEC-RAS.}
-\label{fig:HEC-RAS-Lopen-Brook}
-\end{figure}
+The 63 cross-sections from the channel bathymetry surveying were used to create the HEC-RAS model of Lopen Brook. Extension of the left and right banks to represent the floodplain was not necessary since the flow was contained within the channel during the calibration. To represent bed roughness, HEC-RAS uses three Manning's $n$ values: one for in-channel flow and one each for the left and right banks. An initial in-channel bed roughness of $n = 0.03$ was chosen based on the observed channel properties \citep{Chow-73}.
 
 The model was then run as a steady state analysis, with the upstream boundary specified as a flow rate of 0.12~\cumecs and the downstream boundary set to a normal depth with a slope of 0.001. After each run the water levels at each of the five cross-sections was inspected and compared with the data in Tables~\ref{tab:WB-flow-upstream-bnd}--\ref{tab:WB-flow-downstream-bnd} respectively. The in-channel roughness was then modified accordingly and the model run again as iterative procedure until the depths were in agreement with the measured stage-discharge data.
 
