@@ -49,4 +49,30 @@ fit f(x) DATA index 1 u ($2/1000.):3 via m,c
 plot	DATA index 1 u ($2/1000.):3 w linespoints lt 1 pt 5 ps 0.75 t "Thalweg", \
 		f(x) w lines lt 0 lc rgb 'grey40' title sprintf("Bed slope 1:%.0f", -1000./m)
 
+
+##################################################################################################################
+# PLOT CALIBRATION DATA
+##################################################################################################################
+
+set output "../images/long-profile-calib.eps"
+
+set size 0.9,0.9
+
+$calib << EOD
+	11.2805,21.1
+	152.685,20.9
+	268.426,20.6
+	452.128,20.3
+	1119.52,19.3
+EOD
+
+fit f(x) DATA index 2 u ($2/1000.):3 via m,c
+fit g(x) DATA index 2 u ($2/1000.):4 via n,d
+
+plot	DATA index 2 u ($2/1000.):3 w linespoints lt 1 pt 5 ps 0.9 t "Thalweg", \
+		f(x) w lines lt 0 lc rgb 'grey40' title sprintf("Bed slope 1:%.0f", -1000./m), \
+		DATA index 2 u ($2/1000.):4 w lines lt 2 t "Water level", \
+		g(x) w lines lt 0 lc rgb 'grey40' title sprintf("WL slope 1:%.0f", -1000./n), \
+		$calib u ($1/1000.):2 w points pt 2 t "WL calibration"
+
 !rm fit.log
