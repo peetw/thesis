@@ -28,9 +28,9 @@ In this study, the barometric pressure and wind shear stress terms in Eq.~\eqref
 The choice of DIVAST-TVD over a more traditional solution scheme, such as the Alternating Direction Implicit (ADI) method, was originally motivated by the need for a shock-capturing model in order to model steep, upper-river catchments where super-critical flows are likely during large flood events. While the final site chosen for modelling in this study is situated towards the upper-catchment, the surrounding floodplain is relatively flat. This suggests that a shock-capturing scheme is less crucial and that a side-centered, ADI approach may be suitable since it is can better represent bed topography and is more accurate at conserving mass during the flooding and drying process; however, considerable programme development had been undertaken on DIVAST-TVD prior to the finalization of the site location.
 
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsubsection{Bed Shear Stress}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Bed Shear Stress}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 The bed shear stress within DIVAST-TVD is represented in the form of a quadratic friction law. In the $x$ direction it is given by:
 %
@@ -71,9 +71,9 @@ where $C$ is solved for in an iterative process.
 In this study, the high grid resolution of the computational domain (made possible via the optimizations detailed in the next section) enables local differences in water levels, velocities and bed shear stresses due to inclusion or exclusion or Reynolds number effects to be investigated.
 
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsubsection{Drag Force Model}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Drag Force Model}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 The Cauchy drag force model detailed in chapter (\autoref{sec:drag-force}) is incorporated into the SWEs via a drag force term in the momentum equations. The drag forces in the $x$ and $y$ directions respectively are:
 %
@@ -123,9 +123,9 @@ while the bed shear stress equation is similarly modified to account for the bed
 
 
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsubsection{Turbulence Model}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Turbulence Model}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 In order to include the turbulent diffusion terms within DIVAST-TVD, a model for the eddy viscosity had to be developed as these terms were originally neglected. Assuming that the turbulent shear stress is dominated by the bottom friction, depth-averaging the eddy viscosity over the flow depth results in the following eddy viscosity model:
 %
