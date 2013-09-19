@@ -4,19 +4,17 @@
 # SETTINGS
 ##################################################################################################################
 
-set terminal postscript eps enhanced size 18cm,8cm font "NimbusRomNo9L-Regu,20"
+set terminal postscript eps enhanced size 5.2,2.5 font "NimbusRomNo9L-Regu,22"
 
 XMAX = 886
 YMAX = 241
 
-set macro
-
+set xlabel "{/NimbusRomNo9L-ReguItal x} (m)"
+set ylabel "{/NimbusRomNo9L-ReguItal y} (m)" offset 1,0
 set xrange [0:XMAX]
 set yrange [0:YMAX]
-set xlabel "{/NimbusRomNo9L-ReguItal x} (m)"
-set ylabel "{/NimbusRomNo9L-ReguItal y} (m)"
-set xtics add ("%g" XMAX)
-set ytics add ("%g" YMAX)
+set xtics add ("%g" XMAX) font ",20"
+set ytics add ("%g" YMAX) font ",20"
 unset key
 
 
@@ -26,8 +24,10 @@ unset key
 
 set output "../images/calib-locations.eps"
 
-ARROW_STYLE = 'nohead lw 2 front'
-LABEL_STYLE = 'font ",30" front'
+set macro
+
+ARROW_STYLE = 'nohead front'
+LABEL_STYLE = 'font ",22" front'
 
 set arrow 1 from 5,195 to 5,175 @ARROW_STYLE
 set arrow 2 from 115,165 to 125,185 @ARROW_STYLE
