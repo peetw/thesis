@@ -9,7 +9,7 @@ set terminal postscript eps enhanced font "NimbusRomNo9L-Regu,34"
 DATA = "../data/xs-upstream-downstream.dat"
 
 set xlabel "{/NimbusRomNo9L-ReguItal x} (m)"
-set ylabel "{/NimbusRomNo9L-ReguItal h} (m AOD)"
+set ylabel "{/NimbusRomNo9L-ReguItal h} (m)"
 set ytics 1
 set key Left reverse box lw 0.5 height 0.75 width -2
 
