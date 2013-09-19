@@ -24,7 +24,7 @@ unset key
 # PLOT
 ##################################################################################################################
 
-set output "../images/WB-flow-locations.eps"
+set output "../images/calib-locations.eps"
 
 ARROW_STYLE = 'nohead lw 2 front'
 LABEL_STYLE = 'font ",30" front'
@@ -41,5 +41,5 @@ set label 3 "C" at 245,165 @LABEL_STYLE
 set label 4 "D" at 340,125 @LABEL_STYLE
 set label 5 "E" at 810,200 @LABEL_STYLE
 
-load "WB-north-arrow.plt"
-load "WB-elev-contours.plt"
+load "north-arrow.plt"
+load "bed-elev-contours.plt"
