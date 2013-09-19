@@ -143,15 +143,24 @@ It can be seen that a roughness length of $k_s = 0.05$~m resulted in the closest
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-%\subsubsection{Turbulence Calibration}
+\subsubsection{Upstream}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-% Calibrate eddy coefficient. Show that turbulence not that important for this site by changing Ce by an order of magnitude from 0.1 to 1 and compare model results.
+In the absence of gauging station data for Lopen Brook, a Revitalized Flood Hydrograph (ReFH) model was run for the catchment to generate flood hydrographs with return periods of 5 to 500 years (Fig.~\ref{fig:flood-hydrographs}). The ReFH model is based on robust hydrological modelling techniques and is considered to be an improvement over the standard Flood Estimation Handbook (FEH) model \citep{Kjeldsen-05}.
 
+\begin{figure}[htbp]
+\centering
+\includegraphics{flood-hydrographs}
+\caption{Flood hydrographs for Lopen Brook.}
+\label{fig:flood-hydrographs}
+\end{figure}
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Boundary Conditions}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+The catchment area used in the ReFH analysis was 18~km\sps{2}, while the rainfall duration was 9.5~hrs. The time to peak was 3.76~hrs and the base discharge was 0.45~\cumecs. The model was run with the upstream boundary set to the base discharge as a steady state analysis for 12~hrs so that
+initial water levels and flow rates could be determined for use in the following simulation scenarios.
 
-~
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Downstream}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+No special treatment of the downstream boundary was required and it was therefore set to an open type boundary where the fluid can flow freely in and out of the domain. This was achieved by setting a zero gradient for the water elevation and flow rates.
 
