@@ -28,7 +28,7 @@ lab(x,y) = ( (x == x0 && y == y0) ? stringcolumn(3) : "")
 ZERO = "x0 = xi - (xa-xi), y0 = yi - (ya-yi), b = b+1"
 SEARCH = "TMP_CNTR index b u 1:(g($1,$2))"
 PLOT = "TMP_CNTR index b u 1:2 w lines lt 1 lw 1.5 lc rgb 'grey'"
-SPACE = "TMP_CNTR index b u 1:2:(ws($1,$2)) w points pt 5 ps 2 lc rgb 'white'"
+SPACE = "TMP_CNTR index b u 1:2:(ws($1,$2)) w points pt 5 ps 2.5 lc rgb 'white'"
 LABEL = "TMP_CNTR index b u 1:2:(lab($1,$2)) w labels tc rgb 'grey50' font ',16'"
 
 
