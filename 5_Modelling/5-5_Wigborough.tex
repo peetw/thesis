@@ -11,12 +11,14 @@ Woodland covers 0.044~km\sps{2} at a planting density of 3~m by 2~m.
 \subsection{Digital Elevation Model}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-DEM creation split into three parts: collection of 1D channel bathymetry; LiDAR data processing; stitching of channel bathymetry into 2D LiDAR data.
+The creation of a digital elevation model (DEM) for the Lopen Brook site was split into three parts: collection of channel bathymetry; processing of remotely sensed ground elevation data; and stitching of the channel bathymetry into the ground elevation data.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Channel Bathymetry}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The channel bathymetry for Lopen Brook was collected during the summer of 2013 in conjunction with Huw Thomas of Forest Research. A total of 62 cross-sections were surveyed using a digital level and levelling staff. Elevation measurements were taken at intervals of roughly 10~cm along each cross-section, providing good resolution of channel features. The upstream and downstream boundary cross-sections for the modelling domain are presented in Fig.~\ref{fig:xs-boundaries}.
 
 \begin{figure}[htbp]
 \centering
@@ -32,6 +34,8 @@ DEM creation split into three parts: collection of 1D channel bathymetry; LiDAR 
 \caption{Surveyed cross-sections: (a) upstream boundary; (b) downstream boundary. Shaded areas show water levels at time of channel surveying.}
 \label{fig:xs-boundaries}
 \end{figure}
+
+The cross-sections were surveyed at a denser spacing at the upstream end of the reach where the floodplain woodland plantations are located. Towards the lower-third of the reach, the channel becomes straighter and more uniform in shape. Therefore, the density of cross-sections at the downstream end was reduced accordingly. The average streamwise distance between each cross-section was 18~m overall. In addition to the channel bathymetry, the water level at each cross-section was also recorded. The channel thalweg and water level long profiles are plot in Fig.~\ref{fig:long-profile-survey}.
 
 \begin{figure}[htbp]
 \centering
@@ -49,13 +53,12 @@ Light Detection and Ranging (LiDAR) is an airborne mapping technique, which uses
 
 Both the Digital Surface Model (DSM) and Digital Terrain Model (DTM) were available. The DTM was selected as the basis for the DEM since it represents the true ground elevation, while the DSM represents the surface elevation, including objects such as vegetation and buildings.
 
-Before incorporating the 1D channel bathymetry into the 2D LiDAR data, the DTM was processed to prepare it for use in the hydrodynamic model. Firstly, the DTM was cropped to enclose the area of interest (\ie Lopen Brook; see Fig.~\ref{???}). A rectangular area roughly 890~m long by 240~m wide and angled at $35^{\circ}$ to the horizontal was chosen as the domain extent. This minimized the domain size and thus the computational effort. The DTM was then interpolated onto the angled grid and the resolution of the DTM was increased to 1~m so that the channel bathymetry could be resolved with greater accuracy.
+Before incorporating the channel bathymetry into the LiDAR data, the DTM was processed to prepare it for use in the hydrodynamic model. Firstly, the DTM was cropped to enclose the area of interest (\ie Lopen Brook; see Fig.~\ref{???}). A rectangular area roughly 890~m long by 240~m wide and angled at $35^{\circ}$ to the horizontal was chosen as the domain extent. This minimized the domain size and thus the computational effort. The DTM was then interpolated onto the angled grid and the resolution of the DTM was increased to 1~m so that the channel bathymetry could be resolved with greater accuracy.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\textwidth]{domain-map}
-\caption{Elevation contour map for the Lopen Brook DEM. Heights are given in metres above Ordnance Datum Newlyn.}
-\label{fig:domain-map}
+\caption{Elevation contour map for the Lopen Brook DEM. Heights are given in metres above Ordnance Datum Newlyn.}\label{fig:domain-map}
 \end{figure}
 
 Once the DTM had been processed, the 1D channel bathymetry data was included into the DTM via a final interpolation. The resulting DEM is represented as an elevation contour map in Fig.~\ref{fig:domain-map}. A radial basis function method was used for the interpolation operations as it provides a more stable and accurate interpolation than an inverse distance weighted approach for large, gradually varying surfaces.
