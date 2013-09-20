@@ -186,7 +186,7 @@ While there are Fortran interfaces for the CUDA API, they are currently propriet
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.75\textwidth]{CUDA-GPU}
+\includegraphics[width=0.7\textwidth]{CUDA-GPU}
 \caption{Schematic of a CUDA-enabled GPU. Reproduced from \citep{Nvidia-13}.}
 \label{fig:CUDA-GPU}
 \end{figure}
@@ -212,20 +212,13 @@ CUDA compute capability & 2.0 \\
 \label{tab:benchmark-hardware-gpu}
 \end{table}
 
-The processors within each SM can run in parallel by independently executing the same sets of operations on different sets of data (otherwise known as SIMD). In CUDA, these operations are defined in `kernels', which loosely correlate to loops or subroutines in a serial application. The kernels are launched from the CPU host and are split into grids of `blocks' on the GPU so that each block is handled by a single SM (Fig.~\ref{fig:CUDA-flow}). The blocks are then also split into `threads', where each thread is assigned to one of the SM's processors.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.75\textwidth]{CUDA-flow}
-\caption{Division of work from host to device. Reproduced from \citep{Nvidia-13}.}
-\label{fig:CUDA-flow}
-\end{figure}
+The processors within each SM can run in parallel by independently executing the same sets of operations on different sets of data (otherwise known as SIMD). In CUDA, these operations are defined in `kernels', which loosely correlate to loops or subroutines in a serial application. The kernels are launched from the CPU host and are split into grids of `blocks' on the GPU so that each block is handled by a single SM. The blocks are then also split into `threads', where each thread is assigned to one of the SM's processors.
 
 In order to minimize costly host-device memory transfers, every subroutine in DIVAST-TVD was rewritten as a device kernel. Combined with the large global memory space (Table~\ref{tab:benchmark-hardware-gpu}), this enabled the entire computation domain to be kept on the device, without the need for host-device memory transfers at every time-step. The overall programme control flow for the GPU optimized version of DIVAST-TVD is shown in Fig.~\ref{fig:DIVAST-GPU-flow}. During the rewriting process, the efficient use of registers, shared memory and global memory was a high priority.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[height=11.25cm]{DIVAST-GPU-flow}
+\includegraphics[height=11.5cm]{DIVAST-GPU-flow}
 \caption{Schematic of the programme control flow for the GPU optimized version of DIVAST-TVD. Items on the left are run on the host, while items on the right are run on the device. The abbreviations `HtoD' and `DtoH' indicate host-device and device-host memory transfers, respectively.}
 \label{fig:DIVAST-GPU-flow}
 \end{figure}
