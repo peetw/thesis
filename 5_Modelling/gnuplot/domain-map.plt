@@ -24,5 +24,7 @@ unset key
 
 set output "../images/domain-map.eps"
 
+set label 1 "Lopen Brook" at 280,125 tc rgb 'grey50' font ",12"
+
 load "north-arrow.plt"
 load "bed-elev-contours.plt"
