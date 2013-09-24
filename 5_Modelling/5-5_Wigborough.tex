@@ -149,14 +149,14 @@ The results of the 1D calibration are presented in Table~\ref{tab:1d-calibration
 
 During the creation of the Lopen Brook DEM, some cross-section profile accuracy was lost as it was incorporated into the 1~m resolution LiDAR data. Therefore, a second 2D calibration was undertaken to ensure that the channel still represented the physical site.
 
-The bed friction module within DIVAST-TVD can represent bed roughness using either Manning's $n$ or roughness height $k_s$. Whilst the use of HEC-RAS in the previous 1D calibration prescribed the use of Manning's $n$ values, the bed roughness height $k_s$ allows a more complex and accurate analysis of bed friction to be performed. Therefore, the Manning's $n$ values from the HEC-RAS analysis were converted to bed roughness heights via the Strickler equation:
+The bed friction module within DIVAST-TVD can represent bed roughness using either Manning's $n$ or roughness height $k_s$. Whilst the use of HEC-RAS in the previous 1D calibration prescribed the use of Manning's $n$ values, the bed roughness height $k_s$ allows a more complex and accurate analysis of bed friction to be performed. Therefore, the Manning's $n$ values from the HEC-RAS analysis are converted to bed roughness heights by equating the Manning's Chezy Eq.~\eqref{eq:chezy-mannings} and Colebrook-White Chezy Eq.~\eqref{eq:cw-rough}:
 %
 \begin{equation}
-n = \frac{1}{21.1} k^{1/6}_s
-\label{eq:Strickler}
+k_s = \frac{12 H}{10^{\left(H^{1/6} / 18 n\right)}}
+\label{eq:ks-mannings}
 \end{equation}
 
-Although derived from gravel bed data and typically limited to wide, shallow flows where the width to depth ratio is greater than 10 \citep{Yen-91}, the Strickler equation none-the-less provided a starting point for the calibration. Substituting the value of $n = 0.033$ from the 1D calibration into Eq.~\eqref{eq:Strickler} produced an equivalent in-channel roughness height of 0.114~m.
+Substituting the value of $n = 0.033$ from the 1D calibration into Eq.~\eqref{eq:ks-mannings} and using an average in-channel flow depth of 0.2~m, produces an equivalent in-channel roughness height of 0.124~m. However, this value is non-physically high compared to the flow depth, and thus the starting roughness length for the calibration is limited to 0.1~m.
 
 The model was then run using differing bed roughness values and a steady input flow of 0.12~\cumecs with an open boundary at the downstream end, similarly to the 1D calibration. The channel was initially dry so each model variation was run for 12~hrs before taking water level readings. This gave the model time to achieve a steady flow state.
 
@@ -169,27 +169,27 @@ The model was then run using differing bed roughness values and a steady input f
 \toprule
 {$k_s$} & \multicolumn{5}{c}{Cross-section WL (m AOD)} & \multicolumn{2}{c}{Total error} \\ \cmidrule(lr){2-6} \cmidrule(lr){7-8}
 {(m)} & {A} & {B} & {C} & {D} & {E} & {$\epsilon$\sbs{abs} (m)} & {$\epsilon$\sbs{\%} (\%)} \\ \midrule
-0.025 & 21.04 & 20.864 & 20.615 & 20.285 & 19.27 & 0.156 & 0.76 \\
-0.05 & 21.112 & 20.867 & 20.619 & 20.313 & 19.31 & 0.087 & 0.42 \\
-0.075 & 21.144 & 20.865 & 20.626 & 20.33 & 19.33 & 0.165 & 0.81 \\
-0.114 & 21.189 & 20.869 & 20.633 & 20.346 & 19.35 & 0.249 & 1.22 \\
-0.12 & 21.218 & 20.868 & 20.643 & 20.367 & 19.38 & 0.34 & 1.67 \\ \midrule
+0.01 & 21.063 & 20.842 & 20.591 & 20.268 & 19.25 & 0.186 & 0.91 \\
+0.025 & 21.09 & 20.866 & 20.601 & 20.295 & 19.274 & 0.076 & 0.37 \\
+0.05 & 21.122 & 20.87 & 20.619 & 20.323 & 19.31 & 0.104 & 0.51 \\
+0.075 & 21.144 & 20.873 & 20.626 & 20.35 & 19.339 & 0.186 & 0.91 \\
+0.1 & 21.189 & 20.889 & 20.633 & 20.406 & 19.355 & 0.294 & 1.44 \\ \midrule
 {Measured} & 21.1 & 20.9 & 20.6 & 20.3 & 19.3 & {-} & {-} \\ \bottomrule
 \end{tabular}
 \end{footnotesize}
 \label{tab:2d-calibration}
 \end{table}
 
-The results of the 2D calibration are presented in Table~\ref{tab:2d-calibration}. It can be seen that a roughness length of $k_s = 0.05$~m resulted in the closest match between the measured and predicted water levels at each of the five cross-sections and is therefore used in the following modelling. The bed elevation and water level long profiles for the calibration where $k_s = 0.05$~m are shown in Fig.~\ref{fig:long-profile-calib}.
+The results of the 2D calibration are presented in Table~\ref{tab:2d-calibration}. It can be seen that a roughness length of $k_s = 0.025$~m resulted in the closest match between the measured and predicted water levels at each of the five cross-sections and is therefore used in the following modelling. The bed elevation and water level long profiles for the calibration where $k_s = 0.025$~m are shown in Fig.~\ref{fig:long-profile-calib}.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics{long-profile-calib}
-\caption{Long profile for Lopen Brook during calibration with $k_s = 0.05$~m. Points refer to original survey cross-section locations.}
+\caption{Long profile for Lopen Brook during calibration with $k_s = 0.025$~m. Points refer to original survey cross-section locations.}
 \label{fig:long-profile-calib}
 \end{figure}
 
-Unfortunately there is no data available to calibrate the roughness length of the floodplain. However, a value of $k_s = 0.1$~m is assumed to be applicable given the long grass and dense underbrush at the site (Fig.~\ref{fig:???}). The maximum value for $k_s$ is constrained by the Colebrook-White equation \eqref{eq:cw-rough} and is limited to $k_s < 12 H_{min}$, where $H_{min}$ is the minimum depth allowed during the simulation. In this study, $H_{min} = 0.01$~m and thus both the in-channel and floodplain roughness lengths satisfy the restriction of $k_s \le 0.12$~m.
+Unfortunately there is no data available to calibrate the roughness length of the floodplain. However, assuming an average floodplain flow depth of 0.25~m and a Manning's $n$ of 0.0275, Eq.~\eqref{eq:ks-mannings} provides a value of $k_s = 0.075$~m. This is assumed to be applicable given the long grass and dense underbrush at the site (Fig.~\ref{fig:???}). The maximum value for $k_s$ is constrained by the Colebrook-White equation \eqref{eq:cw-rough} and is limited to $k_s < 12 H_{min}$, where $H_{min}$ is the minimum depth allowed during the simulation. In this study, $H_{min} = 0.01$~m and thus both the in-channel and floodplain roughness lengths satisfy the restriction of $k_s \le 0.12$~m.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
