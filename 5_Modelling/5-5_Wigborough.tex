@@ -4,31 +4,38 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\begin{landscape}
-\begin{figure}[htbp]
-\centering
-\includegraphics[height=0.85\textheight]{typical-xs}
-\caption{Typical channel cross-section for the upper section of Lopen Brook, looking upstream.}
-\label{fig:typical-xs}
-\end{figure}
+The numerical modelling of riparian woodland in this chapter focuses on one case study site near Wigborough in Somerset, UK. In 2005 the Forestry Commission planted a mixture of native woodland (English oak, alder, birch, poplar, willow, \etc) on the floodplain of Lopen Brook in order to restore woodland that had previously been lost due to agriculture. The woodland covers a region of roughly 0.05~km\sps{2} at a planting density of 3~m by 2~m (equivalent to 1,666 trees per hectare). The impact of the plantation on the flood characteristics on the adjacent Lopen Brook are investigated herein. The location of the case study site is shown in Fig.~\ref{fig:domain-location} and the planning document for the plantation is given in Fig.~\ref{fig:planting-diagram}.
 
-\begin{figure}[htbp]
-\centering
-\includegraphics[height=0.85\textheight]{floodplain-woodland}
-\caption{View of the woodland on the left-hand floodplain of Lopen Brook, looking downstream.}
-\label{fig:floodplain-wodland}
-\end{figure}
-\end{landscape}
-
+\vfill
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\textwidth]{domain-location}
-\caption{Location of the case study site with the modelling domain contained within the rectangle. Green areas indicate woodland and black lines across Lopen Brook show locations of survey cross-sections.}
+\caption{Location of the case study site with the modelling domain contained within the rectangle. Green areas indicate woodland and the black lines on Lopen Brook show locations of survey cross-sections.}
 \label{fig:domain-location}
 \end{figure}
 
-Woodland covers 0.044~km\sps{2} at a planting density of 3~m by 2~m.
+Lopen Brook flows north-east into the River Parrett, which then flows north-west and eventually discharges into the Severn Estuary at Burnham-on-Sea. The 1D model that the EA has constructed for the River Parrett does not extend as far south as Lopen Brook and therefore the River Parrett is excluded from the modelling domain in this study for lack of suitable data. However, the distance between the upstream area of interest (woodland plantation) and the downstream confluence is approximately 500~m and is sufficient to minimize any backwater effects.
+
+The main channel of Lopen Brook varies in width from 1.5~m to 3~m, gradually increasing downstream. The bed is comprised of mud and silt with patches of gravel riffles and in-stream vegetation such as sedges. The banks are relatively steep and covered in grasses and other underbrush. A typical channel cross-section is shown in Fig.\ref{fig:typical-xs}.
+
+During visits to the site in 2012 and 2013 the general characteristics of the trees within the floodplain woodland were assessed. The trees were predominantly singe-stemmed with the height at which they begin to branch typically dependent on their species, but generally ranging from 1~m to 4~m. The range in tree height was similarly dependent on species, with the Poplar being approximately 8~m in height and the Alder roughly 3~m tall. The average main stem diameter at chest height ($\approx 1$~m) was determined from a selection of 20 representative trees and was 6.47~cm. The floodplain itself consists mainly of wild and grazed grass, with clusters of denser underbrush such as nettles and brambles. A photograph of the woodland on the left-hand floodplain is provided in Fig.~\ref{fig:floodplain-wodland}.
+
+\begin{landscape}
+	\begin{figure}[htbp]
+	\centering
+	\includegraphics[height=0.85\textheight]{typical-xs}
+	\caption{Typical channel cross-section for the upper section of Lopen Brook, looking upstream.}
+	\label{fig:typical-xs}
+	\end{figure}
+
+	\begin{figure}[htbp]
+	\centering
+	\includegraphics[height=0.85\textheight]{floodplain-woodland}
+	\caption{View of the woodland on the left-hand floodplain of Lopen Brook, looking downstream.}
+	\label{fig:floodplain-wodland}
+	\end{figure}
+\end{landscape}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -77,7 +84,7 @@ Light Detection and Ranging (LiDAR) is an airborne mapping technique, which uses
 
 Both the Digital Surface Model (DSM) and Digital Terrain Model (DTM) were available. The DTM was selected as the basis for the DEM since it represents the true ground elevation, while the DSM represents the surface elevation, including objects such as vegetation and buildings.
 
-Before incorporating the channel bathymetry into the LiDAR data, the DTM was processed to prepare it for use in the hydrodynamic model. Firstly, the DTM was cropped to enclose the area of interest (\ie Lopen Brook; see Fig.~\ref{???}). A rectangular region roughly 0.215~km\sps{2} in area and angled at $35^{\circ}$ to the horizontal was chosen as the domain extent. This minimized the domain size and thus the computational effort. The DTM was then interpolated onto the angled grid and the resolution of the DTM was increased to 1~m so that the channel bathymetry could be resolved with greater accuracy.
+Before incorporating the channel bathymetry into the LiDAR data, the DTM was processed to prepare it for use in the hydrodynamic model. Firstly, the DTM was cropped to enclose the area of interest (\ie Lopen Brook; see Fig.~\ref{fig:domain-location}). A rectangular region roughly 0.215~km\sps{2} in area and angled at $35^{\circ}$ to the horizontal was chosen as the domain extent. This minimized the domain size and thus the computational effort. The DTM was then interpolated onto the angled grid and the resolution of the DTM was increased to 1~m so that the channel bathymetry could be resolved with greater accuracy.
 
 \begin{figure}[htbp]
 \centering
@@ -213,7 +220,7 @@ The results of the 2D calibration are presented in Table~\ref{tab:2d-calibration
 \label{fig:long-profile-calib}
 \end{figure}
 
-Unfortunately there is no data available to calibrate the roughness length of the floodplain. However, assuming an average floodplain flow depth of 0.25~m and a Manning's $n$ of 0.0275, Eq.~\eqref{eq:ks-mannings} provides a value of $k_s = 0.075$~m. This is assumed to be applicable given the long grass and dense underbrush at the site (Fig.~\ref{fig:???}). The maximum value for $k_s$ is constrained by the Colebrook-White equation \eqref{eq:cw-rough} and is limited to $k_s < 12 H_{min}$, where $H_{min}$ is the minimum depth allowed during the simulation. In this study, $H_{min} = 0.01$~m and thus both the in-channel and floodplain roughness lengths satisfy the restriction of $k_s \le 0.12$~m.
+Unfortunately there is no data available to calibrate the roughness length of the floodplain. However, assuming an average floodplain flow depth of 0.25~m and a Manning's $n$ of 0.0275, Eq.~\eqref{eq:ks-mannings} provides a value of $k_s = 0.075$~m. This is assumed to be applicable given the long grass and occasional underbrush at the site (see Figs.~\ref{fig:typical-xs} and \ref{fig:floodplain-wodland}). The maximum value for $k_s$ is constrained by the Colebrook-White equation \eqref{eq:cw-rough} and is limited to $k_s < 12 H_{min}$, where $H_{min}$ is the minimum depth allowed during the simulation. In this study, $H_{min} = 0.01$~m and thus both the in-channel and floodplain roughness lengths satisfy the restriction of $k_s \le 0.12$~m.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -241,4 +248,3 @@ initial water levels and flow rates could be determined for use in the following
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 No special treatment of the downstream boundary was required and it was therefore set to an open type boundary where the fluid can flow freely in and out of the domain. This was achieved by setting a zero gradient for the water elevation and flow rates.
-
