@@ -11,11 +11,23 @@ The data from the previous section are now used to perform a number of modelling
 \subsection{Scenario 1: No Woodland}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+For open-channel flow, the Reynolds number can be expressed:
+%
+\begin{equation}
+\Reyn = \frac{4 U H}{\nu}
+\end{equation}
+%
+where $U$ is the magnitude of the velocity and $H$ is the flow depth.
+
+As expected, the bed shear stresses become independent of Reynolds number effects in the Chezy calculation at the onset of fully developed turbulent flow ($2,000 < \Reyn < 4,000$). Below this limit the bed shear stresses diverge slightly, with those calculated using a Chezy value incorporating Reynolds number effects being slightly higher than those without. However, this variation is essentially negligible since while the percentage difference may be large, the magnitude of the deviation is minor. For example, at the most reasonable extreme case of $H = 0.5$~m and $\Reyn = 10^3$ ($U = 6.5 \times 10^{-4}$~\mps), the bed shear stresses with and without Reynolds number effects are $\tau_b = 4.52 \times 10^{-6}$~\stress and $\tau_b = 3.53 \times 10^{-6}$~\stress, respectively.
+
+Therefore, it is recommended in this study that Reynolds number effects be neglected in the determination of the bed friction on a vegetated floodplain due to the higher computational cost and negligible impact on flood characteristics. Bed friction Reynolds number effects may play a larger role in models where the flow depth is greater and the bed roughness length is smoother, \eg tidal estuaries or lagoons.
+
 \begin{figure}[htbp]
 \centering
-\includegraphics{chezy-comparison}
-\caption{Comparison of the Chezy values derived with (Eq.~\ref{eq:cw-transitional}) and without (Eq.~\ref{eq:cw-rough}) Reynolds number effects for a range of typical flow depths $H$ on Lopen Brook floodplain. The bed roughness was set to $k_s = 0.075$~m.}
-\label{fig:chezy-comparison}
+\includegraphics{chezy-shear-comparison}
+\caption{Comparison of the bed shear stress derived using Chezy values with (Eq.~\ref{eq:cw-transitional}) and without (Eq.~\ref{eq:cw-rough}) Reynolds number effects for a range of typical flow depths on Lopen Brook floodplain. The bed roughness was set to $k_s = 0.075$~m.}
+\label{fig:chezy-shear-comparison}
 \end{figure}
 
 
