@@ -10,7 +10,7 @@ DATA = "../data/s1-inundation-area.dat"
 OUT = "../images/s1-inundation-area.eps"
 
 set output OUT
-set size 0.85,0.85
+set size 0.75,0.75
 
 set xlabel "{/NimbusRomNo9L-ReguItal Q} (yrs)"
 set ylabel "{/NimbusRomNo9L-ReguItal A_i} (ha)" offset 1,0
