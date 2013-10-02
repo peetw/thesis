@@ -11,7 +11,7 @@ The data from the previous section are now used to perform a number of modelling
 \subsection{Scenario 1: No Woodland}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-To run the first scenario, the model is set up with the woodland areas set to standard floodplain. The model is then run twice for each input flood hydrograph (Q1 to Q100), with the Chezy coefficient switching from including (Eq.~\ref{eq:cw-transitional}) or excluding (Eq.~\ref{eq:cw-rough}) Reynolds number effects. Each model is run for a total simulated time of 48~hrs, which allows the whole domain to reach a steady state after the flood peak has passed. Hereafter, the models utilizing Chezy numbers that include or exclude Reynolds number effects shall be denoted $C_{Re}$ and $C_H$, respectively.
+To run the first scenario, the woodland areas are removed and set to standard floodplain. The model is then run twice for each input flood hydrograph (Q1 to Q100), with the Chezy coefficient switching from including (Eq.~\ref{eq:cw-transitional}) or excluding (Eq.~\ref{eq:cw-rough}) Reynolds number effects. Each model is run for a total simulated time of 48~hrs, which allows the whole domain to reach a steady state after the flood peak has passed. Hereafter, the models utilizing Chezy numbers that include or exclude Reynolds number effects shall be denoted $C_{Re}$ and $C_H$, respectively.
 
 \begin{figure}[htbp]
 \centering
@@ -36,7 +36,7 @@ where $U$ is the magnitude of the velocity and $H$ is the flow depth.
 \label{fig:chezy-shear-comparison}
 \end{figure}
 
-As expected, the bed shear stresses become independent of Reynolds number effects in the Chezy calculation at the onset of fully developed turbulent flow ($2,000 < \Reyn < 4,000$). Below this limit the bed shear stresses diverge slightly, with those calculated using a Chezy value incorporating Reynolds number effects being slightly higher than those without. However, this variation is essentially negligible since while the percentage difference may be large, the magnitude of the deviation is minor. For example, at the most reasonable extreme case of $H = 0.5$~m and $\Reyn = 10^3$ ($U = 6.5 \times 10^{-4}$~\mps), the bed shear stresses with and without Reynolds number effects are $\tau_b = 4.52 \times 10^{-6}$~\stress and $\tau_b = 3.53 \times 10^{-6}$~\stress, respectively.
+As expected, the bed shear stresses become independent of Reynolds number effects in the Chezy calculation at the onset of fully developed turbulent flow ($2,000 < \Reyn < 4,000$). Below this limit the bed shear stresses diverge slightly, with those calculated using a Chezy value incorporating Reynolds number effects being marginally greater than those without. However, this variation is essentially negligible since while the percentage difference may be large, the magnitude of the deviation is minor. For example, at the most reasonable extreme case of $H = 0.5$~m and $\Reyn = 10^3$ ($U = 6.5 \times 10^{-4}$~\mps), the bed shear stresses with and without Reynolds number effects are $\tau_b = 4.52 \times 10^{-6}$~\stress and $\tau_b = 3.53 \times 10^{-6}$~\stress, respectively.
 
 Therefore, it is recommended that Reynolds number effects be neglected in the determination of the bed friction on a vegetated floodplain due to the higher computational cost and negligible impact on flood characteristics. Bed friction Reynolds number effects may play a larger role in models where the flow depth is greater and the bed roughness length is shorter, \eg tidal estuaries or lagoons.
 
