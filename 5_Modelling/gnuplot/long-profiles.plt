@@ -10,8 +10,8 @@ DATA = "../data/long-profiles.csv"
 
 set datafile separator ","
 
-set xlabel "Streamwise distance (km)"
-set ylabel "Elevation (mAOD)"
+set xlabel "{/NimbusRomNo9L-ReguItal x_s} (km)"
+set ylabel "{/NimbusRomNo9L-ReguItal h} (mAOD)"
 set yrange [18.5:21.5]
 set xtics scale 0.5
 set ytics scale 0.5

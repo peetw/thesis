@@ -9,7 +9,7 @@ set terminal pdfcairo monochrome enhanced size 5,3.5 font "NimbusRomNo9L-Regu,34
 DATA = "../data/xs-upstream-downstream.dat"
 
 set xlabel "{/NimbusRomNo9L-ReguItal x} (m)" offset 0,0.5
-set ylabel "{/NimbusRomNo9L-ReguItal h} (m)"
+set ylabel "{/NimbusRomNo9L-ReguItal h} (mAOD)"
 set xtics scale 0.5
 set ytics 1 scale 0.5
 set key Left reverse box lw 0.5 height 0.5 width -1
