@@ -4,22 +4,23 @@
 # SETTINGS
 ##################################################################################################################
 
-set terminal postscript eps enhanced font "NimbusRomNo9L-Regu,22"
+set terminal pdfcairo monochrome enhanced size 4,2.5 font "NimbusRomNo9L-Regu,22" fontscale 0.4
 
 DATA = "../data/s1-inundation-area.dat"
-OUT = "../images/s1-inundation-area.eps"
 
-set output OUT
-set size 0.75,0.75
+set output "../images/s1-inundation-area.pdf"
 
-set xlabel "{/NimbusRomNo9L-ReguItal Q} (yrs)"
+set xlabel "{/NimbusRomNo9L-ReguItal Q} (yrs)" offset 0,0.5
 set ylabel "{/NimbusRomNo9L-ReguItal A_i} (ha)" offset 1,0
 set xrange [1:500]
 set yrange [0:10]
 set logscale x
 set xtic add("%g" 500)
+set xtics scale 0.5
+set ytics scale 0.5
+set pointsize 0.5
+set key left Left reverse box lw 0.5 height 0.5 width 2 samplen 2.5
 
-set key left Left reverse box lw 0.5 height 0.75 width 1.5 samplen 2.5
 
 ##################################################################################################################
 # PLOT

@@ -4,16 +4,20 @@
 # SETTINGS
 ##################################################################################################################
 
-set terminal postscript eps enhanced size 5.2,2.5 font "NimbusRomNo9L-Regu,22"
+set terminal pdfcairo enhanced size 5.2,2.5 font "NimbusRomNo9L-Regu,22" fontscale 0.4
 
 XMAX = 886
 YMAX = 241
 
-set xlabel "{/NimbusRomNo9L-ReguItal x} (m)"
+set lmargin at screen 0.11
+set bmargin at screen 0.17
+set tmargin at screen 0.95
+
+set xlabel "{/NimbusRomNo9L-ReguItal x} (m)" offset 0,0.75
 set ylabel "{/NimbusRomNo9L-ReguItal y} (m)" offset 1,0
 set xrange [0:XMAX]
 set yrange [0:YMAX]
-set xtics add ("%g" XMAX) font ",20"
+set xtics add ("%g" XMAX) font ",20" offset 0,0.25
 set ytics add ("%g" YMAX) font ",20"
 
 
@@ -21,12 +25,12 @@ set ytics add ("%g" YMAX) font ",20"
 # PLOT
 ##################################################################################################################
 
-set output "../images/calib-locations.eps"
+set output "../images/calib-locations.pdf"
 
 set macro
 
 ARROW_STYLE = 'nohead front'
-LABEL_STYLE = 'font ",22" front'
+LABEL_STYLE = 'font ",20" front'
 
 set arrow 1 from 5,195 to 5,175 @ARROW_STYLE
 set arrow 2 from 115,165 to 125,185 @ARROW_STYLE

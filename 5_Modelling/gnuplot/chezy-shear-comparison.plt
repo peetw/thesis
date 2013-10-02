@@ -4,21 +4,16 @@
 # SETTINGS
 ##################################################################################################################
 
-set terminal postscript eps enhanced dl 2 font "NimbusRomNo9L-Regu,22" fontfile "/usr/share/texlive/texmf-dist/fonts/type1/public/txfonts/rtxmi.pfb"
+set terminal pdfcairo monochrome enhanced dashed size 4,2.8 font "NimbusRomNo9L-Regu,22" fontscale 0.4
 
-OUT = "../images/chezy-shear-comparison.eps"
-
-set output OUT
-set size 0.85,0.85
+set output "../images/chezy-shear-comparison.pdf"
 
 set xlabel "{/NimbusRomNo9L-ReguItal Re} (-)"
-set ylabel "{/rtxmi \\034}_{/NimbusRomNo9L-ReguItal b} (N m^{-2})"
-
+set ylabel "{/rtxmi τ}_{/NimbusRomNo9L-ReguItal b} (N m^{-2})"
 set xrange [10**3:10**5]
 set logscale xy
 set format xy "10^{%L}"
-
-set key left Left reverse box lw 0.5 height 0.75 width 1.5
+set key left Left reverse invert box lw 0.5 width 2
 
 
 ##################################################################################################################
