@@ -27,7 +27,7 @@ set ytics add ("%g" YMAX) font ",20"
 
 set output "../images/domain-map.pdf"
 
-set label 1 "Lopen Brook" at 280,125 tc rgb 'grey50' font ",12"
+set label 1 "Lopen Brook" at 280,130 tc rgb 'grey50' font ",14"
 
-load "north-arrow.plt"
-load "bed-elev-contours-labelled.plt"
+load "north-arrow.gnu"
+load "bed-elev-contours-labelled.gnu"
