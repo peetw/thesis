@@ -41,4 +41,4 @@ set label 4 "D" at 340,125 @LABEL_STYLE
 set label 5 "E" at 810,200 @LABEL_STYLE
 
 load "north-arrow.plt"
-load "bed-elev-contours.plt"
+load "bed-elev-contours-labelled.plt"
