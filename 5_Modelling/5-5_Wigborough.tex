@@ -183,7 +183,7 @@ During the creation of the Lopen Brook DEM, some cross-section profile accuracy 
 The bed friction module within DIVAST-TVD can represent bed roughness using either Manning's $n$ or roughness height $k_s$. Whilst the use of HEC-RAS in the previous 1D calibration prescribed the use of Manning's $n$ values, the bed roughness height $k_s$ allows a more complex and accurate analysis of bed friction to be performed. Therefore, the Manning's $n$ values from the HEC-RAS analysis are converted to bed roughness heights by equating the Manning's Chezy Eq.~\eqref{eq:chezy-mannings} and Colebrook-White Chezy Eq.~\eqref{eq:cw-rough}:
 %
 \begin{equation}
-k_s = \frac{12 H}{10^{\left(H^{1/6} / 18 n\right)}}
+k_s = \frac{12 H}{10^{\left(H^{1/6} / 2 \sqrt{8g} n\right)}}
 \label{eq:ks-mannings}
 \end{equation}
 
