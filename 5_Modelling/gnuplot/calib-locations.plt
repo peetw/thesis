@@ -15,7 +15,6 @@ set xrange [0:XMAX]
 set yrange [0:YMAX]
 set xtics add ("%g" XMAX) font ",20"
 set ytics add ("%g" YMAX) font ",20"
-unset key
 
 
 ##################################################################################################################
