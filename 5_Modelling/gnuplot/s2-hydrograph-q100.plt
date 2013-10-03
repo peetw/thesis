@@ -8,7 +8,7 @@ set terminal pdfcairo monochrome enhanced dashed size 3,2 font "NimbusRomNo9L-Re
 
 set output "../images/s2-hydrograph-q100.pdf"
 
-DATA_1 = "../data/s2-hydrographs.dat"
+DATA_1 = "../data/s1-hydrographs.dat"
 DATA_2 = "../data/s2-hydrographs.dat"
 
 set xlabel "{/NimbusRomNo9L-ReguItal t} (hrs)" offset 0,0.5
