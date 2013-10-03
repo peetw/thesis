@@ -7,8 +7,8 @@ DATA = "../data/contours.dat"
 
 # Contour variables
 xi = 0; xa = XMAX; yi = 0; ya = YMAX;
-xl = xi + 0.1*(xa - xi); xh = xa - 0.1*(xa-xi);
-yl = yi + 0.1*(ya - yi); yh = ya - 0.1*(ya-yi);
+xl = xi + 0.075*(xa - xi); xh = xa - 0.075*(xa-xi);
+yl = yi + 0.075*(ya - yi); yh = ya - 0.075*(ya-yi);
 x0 = 0; y0 = 0; b = 0
 
 g(x,y)=(((x > xl && x < xh && y > yl && y < yh) ? (x0 = x, y0 = y) : 1), 1/0)
