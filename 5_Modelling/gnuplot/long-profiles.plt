@@ -33,9 +33,9 @@ fit f(x) DATA index 0 u ($2/1000.):3 via m,c
 fit g(x) DATA index 0 u ($2/1000.):4 via n,d
 
 plot	DATA index 0 u ($2/1000.):3 w linespoints lt 1 pt 5 t "Thalweg", \
-		f(x) w lines lt 0 title sprintf("Bed slope 1:%.0f", -1000./m), \
+		f(x) w lines lt 3 title sprintf("Bed slope 1:%.0f", -1000./m), \
 		DATA index 0 u ($2/1000.):4 w lines lt 2 t "Water level", \
-		g(x) w lines lt 0 title sprintf("WL slope 1:%.0f", -1000./n)
+		g(x) w lines lt 3 title sprintf("WL slope 1:%.0f", -1000./n)
 
 
 ##################################################################################################################
@@ -48,7 +48,7 @@ set output "../images/long-profile-model.pdf"
 fit f(x) DATA index 1 u ($2/1000.):3 via m,c
 
 plot	DATA index 1 u ($2/1000.):3 w linespoints lt 1 pt 5 t "Thalweg", \
-		f(x) w lines lt 0 title sprintf("Bed slope 1:%.0f", -1000./m)
+		f(x) w lines lt 3 title sprintf("Bed slope 1:%.0f", -1000./m)
 
 
 ##################################################################################################################
@@ -70,9 +70,9 @@ fit f(x) DATA index 2 u ($2/1000.):3 via m,c
 fit g(x) DATA index 2 u ($2/1000.):4 via n,d
 
 plot	DATA index 2 u ($2/1000.):3 w linespoints lt 1 pt 5 t "Thalweg", \
-		f(x) w lines lt 0 title sprintf("Bed slope 1:%.0f", -1000./m), \
+		f(x) w lines lt 3 title sprintf("Bed slope 1:%.0f", -1000./m), \
 		DATA index 2 u ($2/1000.):4 w lines lt 2 t "Water level", \
-		g(x) w lines lt 0 title sprintf("WL slope 1:%.0f", -1000./n), \
+		g(x) w lines lt 3 title sprintf("WL slope 1:%.0f", -1000./n), \
 		$calib u ($1/1000.):2 w points pt 2 ps 0.6 t "WL calibration"
 
 !rm fit.log
