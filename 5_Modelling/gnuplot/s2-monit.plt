@@ -107,7 +107,7 @@ plot	for [i=74:92:6] DATA_1 u ($1/3600.):@VEL w @LSTYLE t lab_flood(i), \
 set ylabel "{/rtxmi τ}_b (N m^{-2})" offset 0.5,0
 set yrange [-0.3:2.8]
 set ytics 0,0.5,2.5
-set format y "%g"
+set format xy "%g"
 unset key
 eval lab_plot("g")
 @TB_BMARGIN
@@ -118,7 +118,6 @@ plot	for [i=2:26:6] DATA_1 u ($1/3600.):@SHEAR w @LSTYLE, \
 
 set xlabel "{/NimbusRomNo9L-ReguItal t} (hrs)" offset 0,0.5
 unset ylabel
-set format x "%g"
 set format y ""
 eval lab_plot("h")
 @LR_CMARGIN
@@ -128,7 +127,6 @@ plot	for [i=44:68:6] DATA_1 u ($1/3600.):@SHEAR w @LSTYLE, \
 
 eval lab_plot("i")
 unset xlabel
-set format x ""
 @LR_RMARGIN
 
 plot	for [i=74:92:6] DATA_1 u ($1/3600.):@SHEAR w @LSTYLE, \
