@@ -6,8 +6,8 @@
 
 set terminal pdfcairo enhanced size 5.2,2.5 font "NimbusRomNo9L-Regu,22" fontscale 0.4
 
-XMAX = 886
-YMAX = 241
+XMAX = 885
+YMAX = 240
 
 set lmargin at screen 0.11
 set bmargin at screen 0.17

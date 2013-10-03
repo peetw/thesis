@@ -10,8 +10,8 @@ set output "../images/monit-locations.pdf"
 
 CNTRS = "../data/contours.dat"
 WOODLAND = "../data/woodland-area.dat"
-XMAX = 886
-YMAX = 241
+XMAX = 885
+YMAX = 240
 
 set lmargin at screen 0.11
 set bmargin at screen 0.17

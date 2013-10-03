@@ -8,8 +8,8 @@ set terminal pdfcairo enhanced size 5.2,2.5 font "NimbusRomNo9L-Regu,22" fontsca
 
 CNTRS = "../data/contours.dat"
 
-XMAX = 886
-YMAX = 241
+XMAX = 885
+YMAX = 240
 DPMIN = 0.01
 DPMAX = 2.5
 

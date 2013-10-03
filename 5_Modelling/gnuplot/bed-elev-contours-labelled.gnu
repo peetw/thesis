@@ -4,7 +4,6 @@
 
 # Data files and variables
 DATA = "../data/contours.dat"
-YMAX = 241
 
 # Contour variables
 xi = 0; xa = XMAX; yi = 0; ya = YMAX;
