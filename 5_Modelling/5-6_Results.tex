@@ -96,6 +96,33 @@ Therefore, it is recommended that Reynolds number effects be neglected in the de
 \end{figure}
 
 
+\begin{table}[htbp]
+\caption{Differences in average and maximum flow properties between scenario 1 and scenario 2 for a Q100 flood. Monitoring point locations are split into in-channel (C), woodland (W) and downstream floodplain (F) areas.}
+\centering
+\sisetup{table-format=3.2}
+\begin{footnotesize}
+\begin{tabular}{lSSSSS[table-format=4.2]S[table-format=4.2]}
+\toprule
+\multirow{2}{*}{Location} & {$\Delta H_{avrg}$} & {$\Delta H_{max}$} & {$\Delta U_{avrg}$} & {$\Delta U_{max}$} & {$\Delta \tau_{b_{avrg}}$} & {$\Delta \tau_{b_{max}}$} \\
+ & {(\%)} & {(\%)} & {(\%)} & {(\%)} & {(\%)} & {(\%)} \\ \midrule
+C1 & 0.01 & -0.06 & 0.02 & 0.24 & 0.02 & 0.5 \\
+C2 & -0.02 & 0 & -0.04 & -0.05 & -0.19 & -0.04 \\
+C3 & -0.04 & -0.07 & -0.06 & -0.99 & -0.27 & -2.04 \\
+C4 & -0.01 & -0.07 & -0.03 & 0 & -0.06 & -0.03 \\
+C5 & 0 & 0 & -0.05 & -0.35 & -0.07 & -0.97 \\ \midrule
+W1 & -0.28 & -0.77 & 0.35 & 1.7 & -0.44 & 2.88 \\
+W2 & -0.19 & -0.77 & -2.73 & -4.02 & -12.26 & -13.76 \\
+W3 & -0.67 & -0.33 & -4.89 & -1.42 & -12.04 & -9.25 \\
+W4 & -0.06 & -0.44 & -0.09 & 0.29 & -5.79 & -5.36 \\
+W5 & -0.17 & -0.66 & -1.25 & -2.21 & -10.06 & -10.15 \\ \midrule
+F1 & -0.04 & -0.26 & -0.44 & -0.65 & -0.64 & -1.36 \\
+F2 & -0.06 & -0.37 & 0.02 & -0.29 & -0.02 & -0.73 \\
+F3 & -0.02 & 0 & -0.02 & -0.24 & -0.04 & -0.36 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:s2-monit-q100}
+\end{table}
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{Scenario 3: Short Rotation Coppice}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -119,22 +146,23 @@ Therefore, it is recommended that Reynolds number effects be neglected in the de
 \centering
 \sisetup{table-format=3.2}
 \begin{footnotesize}
-\begin{tabular}{lSSS[table-format=4.2]}
+\begin{tabular}{lSSS[table-format=4.2]SS[table-format=4.2]S[table-format=4.2]}
 \toprule
-{Location} & {$\Delta H_{max}$ (\%)} & {$\Delta U_{max}$ (\%)} & {$\Delta \tau_{b_{max}}$ (\%)} \\ \midrule
-C1 & 0 & 0.4 & 0.75 \\
-C2 & 0.07 & 0.68 & 1.45 \\
-C3 & 0.07 & -3.06 & -5.49 \\
-C4 & -0.07 & -0.31 & -0.56 \\
-C5 & 0 & -1.14 & -2.61 \\ \midrule
-W1 & 0.77 & -1.08 & -60.77 \\
-W2 & 0.77 & 0.08 & -36.13 \\
-W3 & 0.33 & -3.68 & -41.68 \\
-W4 & 0.88 & -5.68 & -42.73 \\
-W5 & 0.98 & -7.1 & -46.16 \\ \midrule
-F1 & 0 & 0.53 & 1.23 \\
-F2 & -0.37 & -0.06 & -0.53 \\
-F3 & 0 & -0.25 & -0.29 \\ \bottomrule
+\multirow{2}{*}{Location} & {$\Delta H_{avrg}$} & {$\Delta H_{max}$} & {$\Delta U_{avrg}$} & {$\Delta U_{max}$} & {$\Delta \tau_{b_{avrg}}$} & {$\Delta \tau_{b_{max}}$} \\
+ & {(\%)} & {(\%)} & {(\%)} & {(\%)} & {(\%)} & {(\%)} \\ \midrule
+C1 & -0.32 & 0 & -0.57 & 0.4 & -0.35 & 0.75 \\
+C2 & -0.31 & 0.07 & -0.48 & 0.68 & -0.28 & 1.45 \\
+C3 & -0.24 & 0.07 & -1.05 & -3.06 & -1.72 & -5.49 \\
+C4 & -0.11 & -0.07 & -0.81 & -0.31 & -0.89 & -0.56 \\
+C5 & -0.04 & 0 & -0.67 & -1.14 & -0.63 & -2.61 \\ \midrule
+W1 & 0.18 & 0.77 & -6.72 & -1.08 & -46.08 & -60.77 \\
+W2 & -0.62 & 0.77 & -2.88 & 0.08 & -37.5 & -36.13 \\
+W3 & -1.57 & 0.33 & -0.15 & -3.68 & -38.14 & -41.68 \\
+W4 & 0.43 & 0.88 & -7.28 & -5.68 & -43.27 & -42.73 \\
+W5 & 0.5 & 0.98 & -10.99 & -7.1 & -49.29 & -46.16 \\ \midrule
+F1 & -0.4 & 0 & -0.79 & 0.53 & -0.66 & 1.23 \\
+F2 & -0.44 & -0.37 & -1.02 & -0.06 & -0.71 & -0.53 \\
+F3 & -0.22 & 0 & -0.34 & -0.25 & -0.45 & -0.29 \\ \bottomrule
 \end{tabular}
 \end{footnotesize}
 \label{tab:s3-monit-q100}
@@ -155,24 +183,25 @@ F3 & 0 & -0.25 & -0.29 \\ \bottomrule
 \begin{table}[htbp]
 \caption{Differences in maximum flow properties between scenario 1 and scenario 4 for a Q100 flood. Monitoring point locations are split into in-channel (C), woodland (W) and downstream floodplain (F) areas.}
 \centering
-\sisetup{table-format=3.2}
+\sisetup{table-format=4.2}
 \begin{footnotesize}
-\begin{tabular}{lSSS[table-format=4.2]}
+\begin{tabular}{lSSSSSS}
 \toprule
-{Location} & {$\Delta H_{max}$ (\%)} & {$\Delta U_{max}$ (\%)} & {$\Delta \tau_{b_{max}}$ (\%)} \\ \midrule
-C1 & -0.13 & -0.79 & -1.69 \\
-C2 & -0.07 & -1.03 & -1.95 \\
-C3 & 0.07 & -5.59 & -10.47 \\
-C4 & 1.44 & -4.56 & -8.33 \\
-C5 & 5.16 & -3.04 & -5.12 \\ \midrule
-W1 & 1.54 & -5.84 & -64.08 \\
-W2 & 0 & -3.88 & -38.2 \\
-W3 & 0.33 & -4.39 & -42.48 \\
-W4 & 0.88 & -7.47 & -44.77 \\
-W5 & 0.98 & -9 & -48.22 \\ \midrule
-F1 & 6.6 & -0.82 & -40.66 \\
-F2 & 36.94 & 3.57 & -27.75 \\
-F3 & 25.37 & 50.69 & 50.57 \\ \bottomrule
+\multirow{2}{*}{Location} & {$\Delta H_{avrg}$} & {$\Delta H_{max}$} & {$\Delta U_{avrg}$} & {$\Delta U_{max}$} & {$\Delta \tau_{b_{avrg}}$} & {$\Delta \tau_{b_{max}}$} \\
+ & {(\%)} & {(\%)} & {(\%)} & {(\%)} & {(\%)} & {(\%)} \\ \midrule
+C1 & -2.36 & -0.13 & 0.94 & -0.79 & 0.94 & -1.69 \\
+C2 & -4.2 & -0.07 & -1.26 & -1.03 & -2.93 & -1.95 \\
+C3 & -4.84 & 0.07 & -2.11 & -5.59 & -5.59 & -10.47 \\
+C4 & -5.08 & 1.44 & -6.4 & -4.56 & -12.92 & -8.33 \\
+C5 & -5.12 & 5.16 & 5.84 & -3.04 & 7.24 & -5.12 \\ \midrule
+W1 & 0.84 & 1.54 & -1.27 & -5.84 & -42.95 & -64.08 \\
+W2 & -1.8 & 0 & -6.21 & -3.88 & -36.58 & -38.2 \\
+W3 & -2.35 & 0.33 & -3.38 & -4.39 & -39.1 & -42.48 \\
+W4 & -1.24 & 0.88 & -10.97 & -7.47 & -45.98 & -44.77 \\
+W5 & -3.86 & 0.98 & -18.1 & -9 & -53.55 & -48.22 \\ \midrule
+F1 & -9.79 & 6.6 & -19.16 & -0.82 & -47.9 & -40.66 \\
+F2 & -45.02 & 36.94 & -46.85 & 3.57 & -65.44 & -27.75 \\
+F3 & -35.8 & 25.37 & -12.17 & 50.69 & -15.24 & 50.57 \\ \bottomrule
 \end{tabular}
 \end{footnotesize}
 \label{tab:s4-monit-q100}
