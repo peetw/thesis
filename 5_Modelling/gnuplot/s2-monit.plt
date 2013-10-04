@@ -20,8 +20,8 @@ set multiplot layout 3,3
 
 lab_plot(s) = sprintf('set label 1 "(%s)" at graph 0.1,0.9 font ",16"', s)
 lab_chan(i) = sprintf("C%i", (i+4)/6)
-lab_veg(i) = sprintf("W%i", (i-38)/6)
-lab_flood(i) = sprintf("F%i", (i-68)/6)
+lab_veg(i) = sprintf("W%i", (i-26)/6)
+lab_flood(i) = sprintf("F%i", (i-56)/6)
 vel(h,e,qx,qy) = (h+e > DPMIN ? sqrt(qx**2 + qy**2) / (h+e) : 0)
 shear(tx,ty) = sqrt(tx**2 + ty**2)
 
@@ -59,14 +59,14 @@ unset ylabel
 set format y ""
 @LR_CMARGIN
 
-plot	for [i=44:68:6] DATA_1 u ($1/3600.):@DP w @LSTYLE, \
-		for [i=44:68:6] DATA_2 u ($1/3600.):@DP w @LSTYLE lc rgb 'grey'
+plot	for [i=32:56:6] DATA_1 u ($1/3600.):@DP w @LSTYLE, \
+		for [i=32:56:6] DATA_2 u ($1/3600.):@DP w @LSTYLE lc rgb 'grey'
 
 eval lab_plot("c")
 @LR_RMARGIN
 
-plot	for [i=74:92:6] DATA_1 u ($1/3600.):@DP w @LSTYLE, \
-		for [i=74:92:6] DATA_2 u ($1/3600.):@DP w @LSTYLE lc rgb 'grey'
+plot	for [i=62:74:6] DATA_1 u ($1/3600.):@DP w @LSTYLE, \
+		for [i=62:74:6] DATA_2 u ($1/3600.):@DP w @LSTYLE lc rgb 'grey'
 
 
 ##################################################################################################################
@@ -90,14 +90,14 @@ unset ylabel
 set format y ""
 @LR_CMARGIN
 
-plot	for [i=44:68:6] DATA_1 u ($1/3600.):@VEL w @LSTYLE t lab_veg(i), \
-		for [i=44:68:6] DATA_2 u ($1/3600.):@VEL w @LSTYLE lc rgb 'grey' t lab_veg(i)
+plot	for [i=32:56:6] DATA_1 u ($1/3600.):@VEL w @LSTYLE t lab_veg(i), \
+		for [i=32:56:6] DATA_2 u ($1/3600.):@VEL w @LSTYLE lc rgb 'grey' t lab_veg(i)
 
 eval lab_plot("f")
 @LR_RMARGIN
 
-plot	for [i=74:92:6] DATA_1 u ($1/3600.):@VEL w @LSTYLE t lab_flood(i), \
-		for [i=74:92:6] DATA_2 u ($1/3600.):@VEL w @LSTYLE lc rgb 'grey' t lab_flood(i)
+plot	for [i=62:74:6] DATA_1 u ($1/3600.):@VEL w @LSTYLE t lab_flood(i), \
+		for [i=62:74:6] DATA_2 u ($1/3600.):@VEL w @LSTYLE lc rgb 'grey' t lab_flood(i)
 
 
 ##################################################################################################################
@@ -122,12 +122,12 @@ set format y ""
 eval lab_plot("h")
 @LR_CMARGIN
 
-plot	for [i=44:68:6] DATA_1 u ($1/3600.):@SHEAR w @LSTYLE, \
-		for [i=44:68:6] DATA_2 u ($1/3600.):@SHEAR w @LSTYLE lc rgb 'grey'
+plot	for [i=32:56:6] DATA_1 u ($1/3600.):@SHEAR w @LSTYLE, \
+		for [i=32:56:6] DATA_2 u ($1/3600.):@SHEAR w @LSTYLE lc rgb 'grey'
 
 eval lab_plot("i")
 unset xlabel
 @LR_RMARGIN
 
-plot	for [i=74:92:6] DATA_1 u ($1/3600.):@SHEAR w @LSTYLE, \
-		for [i=74:92:6] DATA_2 u ($1/3600.):@SHEAR w @LSTYLE lc rgb 'grey'
+plot	for [i=62:74:6] DATA_1 u ($1/3600.):@SHEAR w @LSTYLE, \
+		for [i=62:74:6] DATA_2 u ($1/3600.):@SHEAR w @LSTYLE lc rgb 'grey'
