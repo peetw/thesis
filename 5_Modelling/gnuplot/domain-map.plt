@@ -6,6 +6,9 @@
 
 set terminal pdfcairo enhanced size 5.2,2.5 font "NimbusRomNo9L-Regu,22" fontscale 0.4
 
+set output "../images/domain-map.pdf"
+
+CNTRS = "../data/contours.dat"
 XMAX = 885
 YMAX = 240
 
@@ -24,8 +27,6 @@ set ytics add ("%g" YMAX) font ",20"
 ##################################################################################################################
 # PLOT
 ##################################################################################################################
-
-set output "../images/domain-map.pdf"
 
 set label 1 "Lopen Brook" at 280,130 tc rgb 'grey50' font ",14"
 

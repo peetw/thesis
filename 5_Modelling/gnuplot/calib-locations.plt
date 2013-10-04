@@ -6,9 +6,13 @@
 
 set terminal pdfcairo enhanced size 5.2,2.5 font "NimbusRomNo9L-Regu,22" fontscale 0.4
 
+set output "../images/calib-locations.pdf"
+
+CNTRS = "../data/contours.dat"
 XMAX = 885
 YMAX = 240
 
+set macro
 set lmargin at screen 0.11
 set bmargin at screen 0.17
 set tmargin at screen 0.95
@@ -24,10 +28,6 @@ set ytics add ("%g" YMAX) font ",20"
 ##################################################################################################################
 # PLOT
 ##################################################################################################################
-
-set output "../images/calib-locations.pdf"
-
-set macro
 
 ARROW_STYLE = 'nohead front'
 LABEL_STYLE = 'font ",20" front'
