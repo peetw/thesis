@@ -19,9 +19,9 @@ set cblabel "{/NimbusRomNo9L-ReguItal H} (m)" offset -0.5,0
 set xrange [0:XMAX]
 set yrange [0:YMAX]
 set cbrange [0:DPMAX]
-set xtics add ("%g" XMAX) font ",20" offset 0,0.5
-set ytics add ("%g" YMAX) font ",20"
-set cbtics font ",20" offset -0.5,0
+set xtics add ("%g" XMAX) font ",18" offset 0,0.5
+set ytics add ("%g" YMAX) font ",18"
+set cbtics font ",18" offset -0.5,0
 
 set view map
 set lmargin at screen 0.11

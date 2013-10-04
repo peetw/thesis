@@ -20,15 +20,15 @@ set xlabel "{/NimbusRomNo9L-ReguItal x} (m)" offset 0,0.75
 set ylabel "{/NimbusRomNo9L-ReguItal y} (m)" offset 1,0
 set xrange [0:XMAX]
 set yrange [0:YMAX]
-set xtics add ("%g" XMAX) font ",20" offset 0,0.25
-set ytics add ("%g" YMAX) font ",20"
+set xtics add ("%g" XMAX) font ",18" offset 0,0.25
+set ytics add ("%g" YMAX) font ",18"
 
 
 ##################################################################################################################
 # PLOT
 ##################################################################################################################
 
-set label 1 "Lopen Brook" at 280,130 tc rgb 'grey50' font ",14"
+set label 1 "Lopen Brook" at 270,130 tc rgb 'grey50' font ",15"
 
 load "north-arrow.gnu"
 load "bed-elev-contours-labelled.gnu"

@@ -21,8 +21,8 @@ set xlabel "{/NimbusRomNo9L-ReguItal x} (m)" offset 0,0.75
 set ylabel "{/NimbusRomNo9L-ReguItal y} (m)" offset 1,0
 set xrange [0:XMAX]
 set yrange [0:YMAX]
-set xtics add ("%g" XMAX) font ",20" offset 0,0.25
-set ytics add ("%g" YMAX) font ",20"
+set xtics add ("%g" XMAX) font ",18" offset 0,0.25
+set ytics add ("%g" YMAX) font ",18"
 set style fill transparent pattern 5
 
 
@@ -32,7 +32,7 @@ set style fill transparent pattern 5
 
 load "north-arrow.gnu"
 
-$data << EOD
+$LOCATIONS << EOD
 	70 188 C1
 	248 133 C2
 	356 101 C3
@@ -50,4 +50,4 @@ EOD
 
 plot	CNTRS u 1:2:1 w lines lw 1.5 lc rgb 'grey' notitle, \
 		WOODLAND u 1:2 w filledcurves lc rgb 'grey50' notitle, \
-		$data w labels font ",18" notitle
+		$LOCATIONS w labels font ",18" notitle
