@@ -17,23 +17,23 @@ The numerical modelling of riparian woodland in this chapter focuses on one case
 
 Lopen Brook flows north-east into the River Parrett, which then flows north-west and eventually discharges into the Severn Estuary at Burnham-on-Sea. The 1D model that the EA has constructed for the River Parrett does not extend as far south as Lopen Brook and therefore the River Parrett is excluded from the modelling domain in this study for lack of suitable data. However, the distance between the upstream area of interest (woodland plantation) and the downstream confluence is approximately 500~m and is sufficient to minimize any backwater effects.
 
-The main channel of Lopen Brook varies in width from 1.5~m to 3~m, gradually increasing downstream. The bed is comprised of mud and silt with patches of gravel riffles and in-stream vegetation such as sedges. The banks are relatively steep and covered in grasses and other underbrush. A typical channel cross-section is shown in Fig.\ref{fig:typical-xs}.
+The main channel of Lopen Brook varies in width from 1.5~m to 3~m, gradually increasing downstream. The bed is comprised of mud and silt with patches of gravel riffles and in-stream vegetation such as sedges. The banks are relatively steep and covered in grasses and other underbrush. A typical channel cross-section is shown in Fig.\ref{fig:photo-river}.
 
-During visits to the site in 2012 and 2013 the general characteristics of the trees within the floodplain woodland were assessed. The trees were predominantly singe-stemmed with the height at which they begin to branch typically dependent on their species, but generally ranging from 1~m to 4~m. The range in tree height was similarly dependent on species, with the Poplar being approximately 8~m in height and the Alder roughly 3~m tall. The average main stem diameter at chest height ($\approx 1$~m) was determined from a selection of 20 representative trees and was 6.47~cm. The floodplain itself consists mainly of wild and grazed grass, with clusters of denser underbrush such as nettles and brambles. A photograph of the woodland on the left-hand floodplain is provided in Fig.~\ref{fig:floodplain-wodland}.
+During visits to the site in 2012 and 2013 the general characteristics of the trees within the floodplain woodland were assessed. The trees were predominantly singe-stemmed with the height at which they begin to branch typically dependent on their species, but generally ranging from 1~m to 4~m. The range in tree height was similarly dependent on species, with the Poplar being approximately 8~m in height and the Alder roughly 3~m tall. The average main stem diameter at chest height ($\approx 1$~m) was determined from a selection of 20 representative trees and was 6.47~cm. The floodplain itself consists mainly of wild and grazed grass, with clusters of denser underbrush such as nettles and brambles. A photograph of the woodland on the left-hand floodplain is provided in Fig.~\ref{fig:photo-woodland}.
 
 \begin{landscape}
 	\begin{figure}[htbp]
 	\centering
-	\includegraphics[height=0.85\textheight]{typical-xs}
+	\includegraphics[height=0.85\textheight]{photo-river}
 	\caption{Typical channel cross-section for the upper section of Lopen Brook, looking upstream.}
-	\label{fig:typical-xs}
+	\label{fig:photo-river}
 	\end{figure}
 
 	\begin{figure}[htbp]
 	\centering
-	\includegraphics[height=0.85\textheight]{floodplain-woodland}
+	\includegraphics[height=0.85\textheight]{photo-woodland}
 	\caption{View of the woodland on the left-hand floodplain of Lopen Brook, looking downstream.}
-	\label{fig:floodplain-wodland}
+	\label{fig:photo-woodland}
 	\end{figure}
 \end{landscape}
 
@@ -212,7 +212,7 @@ The results of the 2D calibration are presented in Table~\ref{tab:2d-calibration
 \label{fig:long-profile-calib}
 \end{figure}
 
-Unfortunately there is no data available to calibrate the roughness length of the floodplain. However, assuming an average floodplain flow depth of 0.25~m and a Manning's $n$ of 0.0275, Eq.~\eqref{eq:ks-mannings} provides a value of $k_s = 0.075$~m. This is assumed to be applicable given the long grass and occasional underbrush at the site (see Figs.~\ref{fig:typical-xs} and \ref{fig:floodplain-wodland}). The maximum value for $k_s$ is constrained by the Colebrook-White equation \eqref{eq:cw-rough} and is limited to $k_s < 12 H_{min}$, where $H_{min}$ is the minimum depth allowed during the simulation. In this study, $H_{min} = 0.01$~m and thus both the in-channel and floodplain roughness lengths satisfy the restriction of $k_s \le 0.12$~m.
+Unfortunately there is no data available to calibrate the roughness length of the floodplain. However, assuming an average floodplain flow depth of 0.25~m and a Manning's $n$ of 0.0275, Eq.~\eqref{eq:ks-mannings} provides a value of $k_s = 0.075$~m. This is assumed to be applicable given the long grass and occasional underbrush at the site (see Figs.~\ref{fig:photo-river} and \ref{fig:photo-woodland}). The maximum value for $k_s$ is constrained by the Colebrook-White equation \eqref{eq:cw-rough} and is limited to $k_s < 12 H_{min}$, where $H_{min}$ is the minimum depth allowed during the simulation. In this study, $H_{min} = 0.01$~m and thus both the in-channel and floodplain roughness lengths satisfy the restriction of $k_s \le 0.12$~m.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
