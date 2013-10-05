@@ -111,22 +111,22 @@ set rmargin
 set tmargin
 set bmargin
 
-set size 0.18,0.08
+set size 0.175,0.075
 set origin 0.1,0.8
-set object 1 circle at 0,0.45 size graph 0.03 front fc rgb 'red' fs solid
+set object 1 circle at 0,0.45 size graph 0.04 front fc rgb 'black' fs solid
 plot HYDRO index 0 u ($1/(60.0*60.0)):2 w lines lt 1 lc rgb 'black'
 
-set size 0.18,0.08
+set size 0.175,0.075
 set origin 0.1,0.55
 set object 1 circle at 6,2.329
 plot HYDRO index 0 u ($1/(60.0*60.0)):2 w lines lt 1 lc rgb 'black'
 
-set size 0.18,0.08
+set size 0.175,0.075
 set origin 0.1,0.3
 set object 1 circle at 12,3.873
 plot HYDRO index 0 u ($1/(60.0*60.0)):2 w lines lt 1 lc rgb 'black'
 
-set size 0.18,0.08
+set size 0.175,0.075
 set origin 0.1,0.05
 set object 1 circle at 18,1.618
 plot HYDRO index 0 u ($1/(60.0*60.0)):2 w lines lt 1 lc rgb 'black'
