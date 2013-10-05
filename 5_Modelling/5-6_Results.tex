@@ -4,7 +4,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The data from the previous section are now used to perform a number of modelling scenarios to investigate the hydraulic impact of the floodplain woodland at Lopen Brook. Initially, the flood is allowed to propagate across an empty floodplain without woodland so that baseline flood properties can be determined. This also allows the impact of the choice of bed roughness parameterization (\ie with or without Reynolds number effects) to be discussed. The model is then run for four different scenarios: the existing woodland; replacing the existing woodland with short rotation coppice; expanding the woodland areas to cover the whole floodplain; and a mix of woodland and floodplain storage.
+The data from the previous section are now used to perform a number of modelling scenarios to investigate the hydraulic impact of the floodplain woodland at Lopen Brook. Initially, the flood is allowed to propagate across an empty floodplain without woodland so that baseline flood properties can be determined. This also allows the impact of the choice of bed roughness parameterization (\ie with or without Reynolds number effects) to be discussed. The model is then run for an additional four different scenarios: the existing woodland; replacing the existing woodland with short rotation coppice; expanding the woodland areas to cover the whole floodplain; and a mix of woodland and floodplain storage.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -13,11 +13,13 @@ The data from the previous section are now used to perform a number of modelling
 
 To run the first scenario, the woodland areas are removed and set to standard floodplain. The model is then run twice for each input flood hydrograph (Q1 to Q100), with the Chezy coefficient switching from including (Eq.~\ref{eq:cw-transitional}) or excluding (Eq.~\ref{eq:cw-rough}) Reynolds number effects. Each model is run for a total simulated time of 48~hrs, which allows the whole domain to reach a steady state after the flood peak has passed. Hereafter, the models utilizing Chezy numbers that include or exclude Reynolds number effects shall be denoted $C_{Re}$ and $C_H$, respectively.
 
+Before discussing the differences between the $C_{Re}$ and $C_H$ cases, however, the flood propagation over time is first described. , as illustrated in Fig.~\ref{fig:s1-depths-q5} for a Q5 flood.
+
 \begin{figure}[htbp]
 \centering
-\includegraphics{s1-inundation-area}
-\caption{Total inundation area at each return period for the $C_{Re}$ and $C_H$ cases in scenario 1. The percentage difference between the $C_{Re}$ and $C_H$ cases is also labelled.}
-\label{fig:s1-inundation-area}
+\includegraphics[height=0.9\textheight]{s1-depths-q5}
+\caption{Flood propagation at Lopen Brook for a Q5 flood. Flow depths shown at: (a) $t = 0$~hrs; (b) $t = 6$~hrs; (c) $t = 12$~hrs; and (d) $t = 18$~hrs.}
+\label{fig:s1-depths-q5}
 \end{figure}
 
 \begin{figure}[htbp]
@@ -35,6 +37,12 @@ To run the first scenario, the woodland areas are removed and set to standard fl
 \label{fig:s1-max-depths}
 \end{figure}
 
+\begin{figure}[htbp]
+\centering
+\includegraphics{s1-inundation-area}
+\caption{Total inundation area at each return period for the $C_{Re}$ and $C_H$ cases in scenario 1. The percentage difference between the $C_{Re}$ and $C_H$ cases is also labelled.}
+\label{fig:s1-inundation-area}
+\end{figure}
 
 For open-channel flow, the Reynolds number can be expressed:
 %
