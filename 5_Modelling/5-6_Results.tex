@@ -13,7 +13,7 @@ The data from the previous section are now used to perform a number of modelling
 
 To run the first scenario, the woodland areas are removed and set to standard floodplain. The model is then run twice for each input flood hydrograph (Q1 to Q100), with the Chezy coefficient switching from including (Eq.~\ref{eq:cw-transitional}) or excluding (Eq.~\ref{eq:cw-rough}) Reynolds number effects. Each model is run for a total simulated time of 48~hrs, which allows the whole domain to reach a steady state after the flood peak has passed. Hereafter, the models utilizing Chezy numbers that include or exclude Reynolds number effects shall be denoted $C_{Re}$ and $C_H$, respectively.
 
-Before discussing the differences between the $C_{Re}$ and $C_H$ cases, however, the flood propagation over time is first described. , as illustrated in Fig.~\ref{fig:s1-depths-q5} for a Q5 flood.
+Before discussing the differences between the $C_{Re}$ and $C_H$ cases, the general flood propagation properties are first described. Taking the flood with the lowest modelled return period (Q5), it can be seen from Fig.~\ref{fig:s1-depths-q5} that the water initially spills over from the main channel onto the downstream floodplain ($t = 6$~hrs). After 8~hours, patches of the upstream reach also begin to become inundated on both the left and right floodplains. The maximum overland flow depths occur at around 11~hours, just after the flood peak has passed. The inundation extent at the downstream reach is limited by the comparatively steep valley walls that run parallel to the main channel. The upstream reach, however, is not fully flooded for the Q5 return period, indicating that there is significant additional flood storage capacity given the relatively flat gradient of the floodplain at this point.
 
 \begin{figure}[htbp]
 \centering
@@ -29,6 +29,19 @@ Before discussing the differences between the $C_{Re}$ and $C_H$ cases, however,
 \label{fig:s1-depths-q100}
 \end{figure}
 
+The mode of flood propagation for the Q100 return period (Fig.~\ref{fig:s1-depths-q100}) is similar to that of the Q5 flood. The main differences are that the water overflows onto the upper reach earlier ($t = 6$~hrs) and that the depths on the floodplain are greater. The flood also extends to cover a much larger area of the upstream floodplain. It should be noted that in all of the modelled flood return periods (Q5--Q100) standing water remains on both the upstream and downstream floodplains due to the slightly leveed banks of the main channel.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{s1-hydrographs}
+\caption{Upstream and downstream flood hydrographs for Lopen Brook in scenario 1: (a) Q5; (b) Q10; (c) Q25; (d) Q50; and (e) Q100.}
+\label{fig:s1-hydrographs}
+\end{figure}
+
+The effect of the flow over-topping from the main channel onto the floodplain can be seen in Fig.~\ref{fig:s1-hydrographs}. The hydrographs at the downstream boundary show that the flood peak is delayed by 1~hr and reduced by 17.3\% to 23.2\%. The greatest reduction in peak flood flow at the downstream boundary occurred during the Q100 flood, while the least reduction was observed for the Q5 flood. This is to be expected since the main channel will be able to carry proportionally less of the flow during a larger flood, thus forcing more water out onto the floodplains.
+
+The total inundation area $A_i$ for each modelled flood return period is presented in Fig.~\ref{fig:s1-inundation-area}. It can be seen that the difference in inundation area between the lower return periods (Q5--Q10) is greater than that at the higher return periods (Q50--Q100). This is due to the upper-reach floodplain, which remains relatively dry during the Q5 flood (see Fig.~\ref{fig:s1-depths-q5}), becoming increasingly inundated during the Q10 and Q25 floods. For the Q50 and Q100 return periods, the floodplain flows become deeper rather than expanding since they are constrained by the valley sides.
+
 \begin{figure}[htbp]
 \centering
 \includegraphics{s1-inundation-area}
@@ -36,13 +49,9 @@ Before discussing the differences between the $C_{Re}$ and $C_H$ cases, however,
 \label{fig:s1-inundation-area}
 \end{figure}
 
-For open-channel flow, the Reynolds number can be expressed:
-%
-\begin{equation}
-\Reyn = \frac{4 U H}{\nu}
-\end{equation}
-%
-where $U$ is the magnitude of the velocity and $H$ is the flow depth.
+The differences in inundation area between the $C_{Re}$ and $C_H$ cases are also labelled in Fig.~\ref{fig:s1-inundation-area} for each return period. There appears to be no correlation with return period, but the magnitudes of the differences indicate that the inundation areas are virtually identical between the two cases at each return period. Comparing the flood velocities and bed shear stress from the $C_{Re}$ and $C_H$ cases results in a similar lack of differentiation.
+
+To illustrate the relative impact of including or excluding Reynolds number effects in the bed friction calculation, the variation in bed shear stress with flow Reynolds number is plot in Fig.~\ref{fig:chezy-shear-comparison}. As expected, the bed shear stresses become independent of Reynolds number effects at the onset of fully developed turbulent flow ($2{,}000 < \Reyn < 4{,}000$). Below this limit the bed shear stresses diverge slightly, with those calculated using a Chezy value incorporating Reynolds number effects being marginally greater than those without. However, this variation is essentially negligible since while the percentage difference may be large, the magnitude of the deviation is minor. For example, at the most reasonable extreme case of $H = 0.5$~m and $\Reyn = 10^3$ ($U = 6.5 \times 10^{-4}$~\mps), the bed shear stresses with and without Reynolds number effects are $\tau_b = 4.52 \times 10^{-6}$~\stress and $\tau_b = 3.53 \times 10^{-6}$~\stress, respectively.
 
 \begin{figure}[htbp]
 \centering
@@ -51,16 +60,7 @@ where $U$ is the magnitude of the velocity and $H$ is the flow depth.
 \label{fig:chezy-shear-comparison}
 \end{figure}
 
-As expected, the bed shear stresses become independent of Reynolds number effects in the Chezy calculation at the onset of fully developed turbulent flow ($2,000 < \Reyn < 4,000$). Below this limit the bed shear stresses diverge slightly, with those calculated using a Chezy value incorporating Reynolds number effects being marginally greater than those without. However, this variation is essentially negligible since while the percentage difference may be large, the magnitude of the deviation is minor. For example, at the most reasonable extreme case of $H = 0.5$~m and $\Reyn = 10^3$ ($U = 6.5 \times 10^{-4}$~\mps), the bed shear stresses with and without Reynolds number effects are $\tau_b = 4.52 \times 10^{-6}$~\stress and $\tau_b = 3.53 \times 10^{-6}$~\stress, respectively.
-
-Therefore, it is recommended that Reynolds number effects be neglected in the determination of the bed friction on a vegetated floodplain due to the higher computational cost and negligible impact on flood characteristics. Bed friction Reynolds number effects may play a larger role in models where the flow depth is greater and the bed roughness length is shorter, \eg tidal estuaries or lagoons.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics{s1-hydrographs}
-\caption{Upstream and downstream flood hydrographs for Lopen Brook in scenario 1: (a) Q5; (b) Q10; (c) Q25; (d) Q50; and (e) Q100.}
-\label{fig:s1-hydrographs}
-\end{figure}
+Therefore, it is recommended that Reynolds number effects be neglected in the determination of the bed friction on a vegetated floodplain due to the higher computational cost and negligible impact on flood characteristics. Reynolds number effects may play a larger role in determining the bed friction in models where the flow depth is greater and the bed is smoother, \eg tidal estuaries or lagoons.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
