@@ -9,7 +9,7 @@ set terminal pdfcairo monochrome enhanced dashed size 4,2.8 font "NimbusRomNo9L-
 set output "../images/chezy-shear-comparison.pdf"
 
 set xlabel "{/NimbusRomNo9L-ReguItal Re} (-)"
-set ylabel "{/rtxmi τ}_{/NimbusRomNo9L-ReguItal b} (N m^{-2})"
+set ylabel "{/rtxmi τ}_{/NimbusRomNo9L-ReguItal b} (N m^{-2})" offset -1,0
 set xrange [10**3:10**5]
 set logscale xy
 set format xy "10^{%L}"
