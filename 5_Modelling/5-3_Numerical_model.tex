@@ -75,7 +75,7 @@ In this study, the high grid resolution of the computational domain (made possib
 \subsection{Vegetative Drag Force}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The Cauchy drag force model (\autoref{sec:drag-force}) is incorporated into the SWEs via a drag force term in the momentum equations. The drag forces in the $x$ and $y$ directions respectively are:
+Decoupling the bed friction and drag force, instead of artificially increasing the surface roughness, ensures that the bed shear stress remains physically correct. Therefore, the vegetation in the following case study is incorporated into the SWEs via a drag force term in the momentum equations and a porosity term in the continuity equation. The drag forces in the $x$ and $y$ directions respectively are determined using the Cauchy drag force model (\autoref{sec:drag-force}):
 %
 \begin{subequations}
 \label{eq:veg-drag}
