@@ -8,8 +8,7 @@ set terminal pdfcairo monochrome enhanced dashed size 5.2,6 font "NimbusRomNo9L-
 
 set output "../images/s2-monit-q100.pdf"
 
-DATA_1 = "../data/s1-monit-q100.dat"
-DATA_2 = "../data/s2-monit-q100.dat"
+DATA = "../data/s2-monit-q100.dat"
 DPMIN = 0.01
 
 set macro
@@ -36,7 +35,7 @@ LR_LMARGIN = "set lmargin at screen 0.10; set rmargin at screen 0.39"
 LR_CMARGIN = "set lmargin at screen 0.39; set rmargin at screen 0.68"
 LR_RMARGIN = "set lmargin at screen 0.68; set rmargin at screen 0.97"
 
-LSTYLE="lines lw 2"
+LSTYLE="lines lw 1"
 
 ##################################################################################################################
 # PLOT DEPTH
@@ -51,22 +50,19 @@ eval lab_plot("a")
 @TB_TMARGIN
 @LR_LMARGIN
 
-plot	for [i=2:26:6] DATA_1 u ($1/3600.):@DP w @LSTYLE, \
-		for [i=2:26:6] DATA_2 u ($1/3600.):@DP w @LSTYLE lc rgb 'grey'
+plot for [i=2:26:6] DATA u ($1/3600.):@DP w @LSTYLE
 
 eval lab_plot("b")
 unset ylabel
 set format y ""
 @LR_CMARGIN
 
-plot	for [i=32:56:6] DATA_1 u ($1/3600.):@DP w @LSTYLE, \
-		for [i=32:56:6] DATA_2 u ($1/3600.):@DP w @LSTYLE lc rgb 'grey'
+plot for [i=32:56:6] DATA u ($1/3600.):@DP w @LSTYLE
 
 eval lab_plot("c")
 @LR_RMARGIN
 
-plot	for [i=62:74:6] DATA_1 u ($1/3600.):@DP w @LSTYLE, \
-		for [i=62:74:6] DATA_2 u ($1/3600.):@DP w @LSTYLE lc rgb 'grey'
+plot for [i=62:74:6] DATA u ($1/3600.):@DP w @LSTYLE
 
 
 ##################################################################################################################
@@ -77,27 +73,24 @@ set ylabel "{/NimbusRomNo9L-ReguItal U} (m s^{-1})" offset 0.5,0
 set yrange [-0.1:1.1]
 set ytics 0,0.5,1
 set format y "%g"
-set key Left reverse box lw 0.5 width 1.5 samplen 3 font ",14"
+set key Left reverse box lw 0.5 height 0.25 width 1.5 samplen 3 font ",16"
 eval lab_plot("d")
 @TB_CMARGIN
 @LR_LMARGIN
 
-plot	for [i=2:26:6] DATA_1 u ($1/3600.):@VEL w @LSTYLE t lab_chan(i), \
-		for [i=2:26:6] DATA_2 u ($1/3600.):@VEL w @LSTYLE lc rgb 'grey' t lab_chan(i)
+plot for [i=2:26:6] DATA u ($1/3600.):@VEL w @LSTYLE t lab_chan(i)
 
 eval lab_plot("e")
 unset ylabel
 set format y ""
 @LR_CMARGIN
 
-plot	for [i=32:56:6] DATA_1 u ($1/3600.):@VEL w @LSTYLE t lab_veg(i), \
-		for [i=32:56:6] DATA_2 u ($1/3600.):@VEL w @LSTYLE lc rgb 'grey' t lab_veg(i)
+plot for [i=32:56:6] DATA u ($1/3600.):@VEL w @LSTYLE t lab_veg(i)
 
 eval lab_plot("f")
 @LR_RMARGIN
 
-plot	for [i=62:74:6] DATA_1 u ($1/3600.):@VEL w @LSTYLE t lab_flood(i), \
-		for [i=62:74:6] DATA_2 u ($1/3600.):@VEL w @LSTYLE lc rgb 'grey' t lab_flood(i)
+plot for [i=62:74:6] DATA u ($1/3600.):@VEL w @LSTYLE t lab_flood(i)
 
 
 ##################################################################################################################
@@ -113,8 +106,7 @@ eval lab_plot("g")
 @TB_BMARGIN
 @LR_LMARGIN
 
-plot	for [i=2:26:6] DATA_1 u ($1/3600.):@SHEAR w @LSTYLE, \
-		for [i=2:26:6] DATA_2 u ($1/3600.):@SHEAR w @LSTYLE lc rgb 'grey'
+plot for [i=2:26:6] DATA u ($1/3600.):@SHEAR w @LSTYLE
 
 set xlabel "{/NimbusRomNo9L-ReguItal t} (hrs)" offset 0,0.5
 unset ylabel
@@ -122,12 +114,10 @@ set format y ""
 eval lab_plot("h")
 @LR_CMARGIN
 
-plot	for [i=32:56:6] DATA_1 u ($1/3600.):@SHEAR w @LSTYLE, \
-		for [i=32:56:6] DATA_2 u ($1/3600.):@SHEAR w @LSTYLE lc rgb 'grey'
+plot for [i=32:56:6] DATA u ($1/3600.):@SHEAR w @LSTYLE
 
 eval lab_plot("i")
 unset xlabel
 @LR_RMARGIN
 
-plot	for [i=62:74:6] DATA_1 u ($1/3600.):@SHEAR w @LSTYLE, \
-		for [i=62:74:6] DATA_2 u ($1/3600.):@SHEAR w @LSTYLE lc rgb 'grey'
+plot for [i=62:74:6] DATA u ($1/3600.):@SHEAR w @LSTYLE
