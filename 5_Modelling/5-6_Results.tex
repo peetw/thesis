@@ -67,6 +67,8 @@ Therefore, it is recommended that Reynolds number effects be neglected in the de
 \subsection{Scenario 2: Existing Woodland}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+The second scenario introduces the woodland planted by the FC in 2005, which is modelled using the vegetative drag force described in Eq.~\eqref{eq:veg-drag}. The woodland area is shown in Fig.~\ref{fig:monit-locations} and covers a region of roughly 5~ha at a planting density of 3~m by 2~m (equivalent to 1,666 trees ha\sps{-1}). The woodland is comprised of native species, such as English oak, poplar, willow, birch and alder. Therefore, a mix of the three species (alder, poplar and willow) that were parameterized in the third chapter (\autoref{sec:drag-force}) is used to represent the woodland at Lopen Brook. This was done by randomly assigning one of the three species to each model cell within the woodland area.
+
 \begin{figure}[htbp]
 \centering
 \includegraphics{monit-locations}
@@ -74,12 +76,16 @@ Therefore, it is recommended that Reynolds number effects be neglected in the de
 \label{fig:monit-locations}
 \end{figure}
 
+The model was run with the same conditions as for scenario 1, with the addition of the drag force within the woodland areas. The inundation areas for each of the flood return periods (Q5--Q100) are compared to those from scenario 1 in Fig.~\ref{fig:s2-inundation-area}. It is evident that while the woodland does reduce total inundation area for each of the return periods, the overall effect is very minor (0.03\% to 0.44\%).
+
 \begin{figure}[htbp]
 \centering
-\includegraphics{s2-monit-q100}
-\caption{Comparison of flow depths, velocities and bed shear stresses for a Q100 flood between scenario 1 (black) and scenario 2 (grey) at each of the model monitoring points: in-channel (a,d,g); woodland (b,e,h); and downstream floodplain (c,f,i).}
-\label{fig:s2-monit-q100}
+\includegraphics{s2-inundation-area}
+\caption{Total inundation area at each return period for scenario 1 and scenario 2. The percentage difference between the scenarios is also labelled.}
+\label{fig:s2-inundation-area}
 \end{figure}
+
+Similarly, the woodland had a negligible impact on the downstream flood hydrograph (shown for Q100 in Fig.~\ref{fig:s2-hydrograph-q100}). This is due to a combination of the low planting density and the topography of the case study site. The Lopen Brook floodplain is split into upstream ($x < 400$~m) and downstream ($x > 400$~m) sections with only the main channel conveying flow between the two (see Fig.~\ref{fig:s1-depths-q5}c). As previously discussed, the main channel banks are slightly raised and the flood water does not fully drain from the floodplains. Therefore, the increased resistance provided by the woodland on the upper reach does not translate to a reduction in peak flood flows at the downstream boundary.
 
 \begin{figure}[htbp]
 \centering
@@ -88,6 +94,12 @@ Therefore, it is recommended that Reynolds number effects be neglected in the de
 \label{fig:s2-hydrograph-q100}
 \end{figure}
 
+While the introduction of floodplain woodland in the current configuration may not result in a noticeable change to the flood hydrograph, it is expected that there will be a reduction in flow velocities within the vegetated areas. In order to capture the effects of the woodland on the flow properties, a number of monitoring points are chosen for further inspection. The exact locations are shown in Fig.~\ref{fig:monit-locations} and includes five points within the main channel (C1--C5), five points within the woodland area (W1--W5), and three points on the downstream floodplain (F1--F3).
+
+For brevity, the data for the Q5--Q50 floods are not discussed herein since they are similar in pattern to the Q100 flood. The variation in flow properties at each of the monitoring points over the duration of a Q100 flood is presented in Fig.~\ref{fig:s2-monit-q100}. It can be seen that around 5~cm to 20~cm of water is left standing on the upstream floodplain, while the downstream floodplain is more inundated with 10~cm to 30~cm of water remaining once the flood peak passes.
+
+The velocities within the main channel rise and fall in a similar manner to the flood hydrograph, as might be predicted. On the other hand, the velocities at the woodland monitoring locations show that the water on the upstream floodplains is only flowing during the initial over-topping and expansion period. The monitoring points on the downstream floodplains show a mixture of the two behaviours, with the flow on the southern floodplain (F3) travelling at approximately the same velocity as the main channel for $t > 24$~hrs.
+
 \begin{figure}[htbp]
 \centering
 \includegraphics{s2-monit-q100}
@@ -95,6 +107,9 @@ Therefore, it is recommended that Reynolds number effects be neglected in the de
 \label{fig:s2-monit-q100}
 \end{figure}
 
+A comparison of the flow properties at each of the monitoring points for a Q100 flood between the current scenario and scenario 1 is provided in Table~\ref{tab:s2-monit-q100}. Both the differences between the simulation-average and maximum values are calculated, with negative values indicating a reduction from scenario 1. Overall there is a decrease in nearly every flow property at each of the monitoring sites. However, the magnitude of the reductions for the in-channel and downstream floodplain locations are essentially negligible, with all but two reductions being less than 1\%. 
+
+The reduction in velocities and bed shear stresses within the woodland areas is more significant. For example, the peak velocity at points W1--W5 decreased by 0.29\% to 4.02\% with similar reductions for the average velocities. The peak shear stress at the same points is reduced by up to 13.76\% and the average bed shear stresses are reduced by up to 12.26\%. The flow depths within the woodland areas are much less sensitive, only decreasing by a maximum of 0.77\%. The bed shear stress is more strongly affected by the presence of vegetation since it is dependent on the flow velocity and wetted bed area, both of which are reduced by the vegetation.
 
 \begin{table}[htbp]
 \caption{Differences in average and maximum flow properties between scenario 1 and scenario 2 for a Q100 flood. Monitoring point locations are split into in-channel (C), woodland (W) and downstream floodplain (F) areas.}
@@ -110,10 +125,10 @@ C2 & -0.02 & 0 & -0.04 & -0.05 & -0.19 & -0.04 \\
 C3 & -0.04 & -0.07 & -0.06 & -0.99 & -0.27 & -2.04 \\
 C4 & -0.01 & -0.07 & -0.03 & 0 & -0.06 & -0.03 \\
 C5 & 0 & 0 & -0.05 & -0.35 & -0.07 & -0.97 \\ \midrule
-W1 & -0.28 & -0.77 & 0.35 & 1.7 & -0.44 & 2.88 \\
+W1 & -0.28 & -0.77 & 0.35 & -1.7 & -0.44 & -2.88 \\
 W2 & -0.19 & -0.77 & -2.73 & -4.02 & -12.26 & -13.76 \\
 W3 & -0.67 & -0.33 & -4.89 & -1.42 & -12.04 & -9.25 \\
-W4 & -0.06 & -0.44 & -0.09 & 0.29 & -5.79 & -5.36 \\
+W4 & -0.06 & -0.44 & -0.09 & -0.29 & -5.79 & -5.36 \\
 W5 & -0.17 & -0.66 & -1.25 & -2.21 & -10.06 & -10.15 \\ \midrule
 F1 & -0.04 & -0.26 & -0.44 & -0.65 & -0.64 & -1.36 \\
 F2 & -0.06 & -0.37 & 0.02 & -0.29 & -0.02 & -0.73 \\
@@ -123,9 +138,12 @@ F3 & -0.02 & 0 & -0.02 & -0.24 & -0.04 & -0.36 \\ \bottomrule
 \label{tab:s2-monit-q100}
 \end{table}
 
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{Scenario 3: Short Rotation Coppice}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Upstream woodland doesn't affect downstream hydrograph, but investigate impact of SRC on woodland area velocities and bed shear stresses.
 
 Inundation area for Q100 is 8.55~ha (0.06\% less than scenario 1).
 
