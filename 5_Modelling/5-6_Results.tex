@@ -81,7 +81,7 @@ The model was run with the same conditions as for scenario 1, with the addition 
 \begin{figure}[htbp]
 \centering
 \includegraphics{s2-inundation-area}
-\caption{Total inundation area at each return period for scenario 1 and scenario 2. The percentage difference between the scenarios is also labelled.}
+\caption{Total inundation area at each return period for scenarios 1 and 2. The percentage difference between the scenarios is also labelled.}
 \label{fig:s2-inundation-area}
 \end{figure}
 
@@ -90,7 +90,7 @@ Similarly, the woodland had a negligible impact on the downstream flood hydrogra
 \begin{figure}[htbp]
 \centering
 \includegraphics{s2-hydrograph-q100}
-\caption{Downstream flood hydrographs for scenario 1 and scenario 2 during a Q100 flood.}
+\caption{Downstream flood hydrographs during a Q100 flood for scenarios 1 and 2.}
 \label{fig:s2-hydrograph-q100}
 \end{figure}
 
@@ -109,10 +109,10 @@ The velocities within the main channel rise and fall in a similar manner to the 
 
 A comparison of the flow properties at each of the monitoring points for a Q100 flood between the current scenario and scenario 1 is provided in Table~\ref{tab:s2-monit-q100}. Both the differences between the simulation-average and maximum values are calculated, with negative values indicating a reduction from scenario 1. Overall there is a decrease in nearly every flow property at each of the monitoring sites. However, the magnitude of the reductions for the in-channel and downstream floodplain locations are essentially negligible, with all but two reductions being less than 1\%. 
 
-The reduction in velocities and bed shear stresses within the woodland areas is more significant. For example, the peak velocities at points W1--W5 are decreased by up to 4.02\%, with similar reductions for the average velocities. The peak bed shear stresses at the same points are reduced by up to 13.76\% and the average stresses are reduced by up to 12.26\%. The flow depths within the woodland areas are much less sensitive, only decreasing by a maximum of 0.77\%. The bed shear stress is more strongly affected by the presence of vegetation since it is dependent on the flow velocity and wetted bed area, both of which are modified by the vegetation.
+The reduction in velocities and bed shear stresses within the woodland areas is more significant. For example, the peak velocities at points W1--W5 are decreased by up to 4.02\%, with similar reductions for the average velocities. The peak bed shear stresses at the same points are reduced by up to 13.8\% and the average stresses are reduced by up to 12.3\%. The flow depths within the woodland areas are much less sensitive, only decreasing by a maximum of 0.77\%. The bed shear stress is more strongly affected by the presence of vegetation since it is dependent on the flow velocity and wetted bed area, both of which are modified by the vegetation.
 
 \begin{table}[htbp]
-\caption{Differences in average and maximum flow properties between scenario 1 and scenario 2 for a Q100 flood. Monitoring point locations are split into in-channel (C), woodland (W) and downstream floodplain (F) areas.}
+\caption{Differences in average and maximum flow properties between scenarios 1 and 2 for a Q100 flood. Monitoring point locations are split into in-channel (C), woodland (W) and downstream floodplain (F) areas.}
 \centering
 \sisetup{table-format=3.2}
 \begin{footnotesize}
@@ -143,16 +143,31 @@ F3 & -0.02 & 0 & -0.02 & -0.24 & -0.04 & -0.36 \\ \bottomrule
 \subsection{Scenario 3: Short Rotation Coppice}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-Upstream woodland doesn't affect downstream hydrograph, but investigate impact of SRC on woodland area velocities and bed shear stresses.
+Although the results from the second scenario suggest that increasing the resistance of the upstream floodplain has little effect on the downstream flood hydrograph, the woodland none-the-less reduced local flow velocities and bed shear stresses. To further investigate this phenomenon, the native woodland is replaced by short rotation coppice (SRC), which is typically planted at much greater densities and therefore imposes more resistance to the flood flow.
 
-Inundation area for Q100 is 8.55~ha (0.06\% less than scenario 1).
+The establishment of willow and poplar SRC plantations has more in common with agriculture than forestry. The land is initially ploughed and prepared before planting and, in the UK, the first season's growth is cut back to encourage production of more shoots the following year. The trees are then harvested at periods of 2 to 4~years using specialized machinery. Several of these 2 to 4~year cycles can take place before the crop needs to be replaced due to declining yields.
+
+The wood from SRC is generally used as a low carbon energy source, with the main benefits being a reduced demand for chemical inputs and maintenance when compared to conventional arable crops and an enhancement to local biodiversity \citep{Tubby-02}. Further, it has been shown that SRC may play an important hydrological role in reducing flood risk by reducing water yields up to 50\% when planted in place of grass or arable crops \citep{Hall-96}. As a result of the high water uptake, SRC can also help tackle nitrate and other diffuse pollution \citep{Elowson-94}.
+
+The optimal planting density and harvesting frequency of SRC was examined by \citet{Bullard-02}. The authors considered the yield from planting densities of 8,625 to 111,000 trees ha\sps{-1} and found that a density of 15,625 trees ha\sps{-1} provided the best economic return over the SRC's lifetime. \citet{Defra-04} state that the current best practice for commercial willow SRC crops is a planting pattern consisting of rectangular grids with 0.75~m by 0.59~m spacing and 1.5~m between each twin row for access (Fig.~\ref{fig:src-planting}). This equates to 15,000 trees ha\sps{-1} and, therefore, the same density will be used in this scenario. The parameters required for the modelling of the vegetation will be taken from the \Salix specimens in the third chapter (\autoref{sec:drag-force}), with the exception that the species-specific drag coefficient is raised slightly to $C_{d\chi} = 1.5$ to account for the multi-stem nature of coppiced trees.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[scale=0.8]{src-planting}
+\caption{Optimum planting layout for short rotation coppice. Reproduced from \citet{Tubby-02}.}
+\label{fig:src-planting}
+\end{figure}
+
+The model is run again using the same boundary conditions and parameters as for the first scenario. For brevity, only the Q100 flood is discussed herein since the lower flood return periods follow a similar pattern. The downstream flood hydrograph is presented in Fig.~\ref{fig:s3-hydrograph-q100} for the Q100 case. As predicted, the increased upstream floodplain resistance has a negligible impact on the hydrograph compared to the first scenario. The total inundation area also remains relatively constant, with the inundation area for the Q100 flood being only 0.06\% less than scenario 1.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics{s3-hydrograph-q100}
-\caption{Downstream flood hydrographs for scenario 1 and scenario 3 during a Q100 flood.}
+\caption{Downstream flood hydrographs during a Q100 flood for scenarios 1 and 3.}
 \label{fig:s3-hydrograph-q100}
 \end{figure}
+
+The dense planting pattern for the SRC does, however, have a significant impact on the velocities and bed shear stresses within the woodland areas (Fig.~\ref{fig:s3-monit-q100}). From Table~\ref{tab:s3-monit-q100} it can be seen that the average and maximum velocities are reduced by up to 10.9\% and 7.1\%, respectively. The lower velocities result in greatly reduced bed shear stresses, with the average and maximum bed shear stresses decreasing by up to 53.6\% and 64.1\%, respectively. The reduction is particularly visible at point W4 in Fig.~\ref{fig:s3-monit-q100}, where the peak bed shear stress is cut approximately from 1.15 to 0.65. In turn, this will result in less soil damage or erosion due to sediment transport or scour.
 
 \begin{figure}[htbp]
 \centering
@@ -162,7 +177,7 @@ Inundation area for Q100 is 8.55~ha (0.06\% less than scenario 1).
 \end{figure}
 
 \begin{table}[htbp]
-\caption{Differences in maximum flow properties between scenario 1 and scenario 3 for a Q100 flood. Monitoring point locations are split into in-channel (C), woodland (W) and downstream floodplain (F) areas.}
+\caption{Differences in average and maximum flow properties between scenarios 1 and 3 for a Q100 flood at each of the woodland monitoring points.}
 \centering
 \sisetup{table-format=3.2}
 \begin{footnotesize}
@@ -170,19 +185,11 @@ Inundation area for Q100 is 8.55~ha (0.06\% less than scenario 1).
 \toprule
 \multirow{2}{*}{Location} & {$\Delta H_{avrg}$} & {$\Delta H_{max}$} & {$\Delta U_{avrg}$} & {$\Delta U_{max}$} & {$\Delta \tau_{b_{avrg}}$} & {$\Delta \tau_{b_{max}}$} \\
  & {(\%)} & {(\%)} & {(\%)} & {(\%)} & {(\%)} & {(\%)} \\ \midrule
-C1 & -0.32 & 0 & -0.57 & 0.4 & -0.35 & 0.75 \\
-C2 & -0.31 & 0.07 & -0.48 & 0.68 & -0.28 & 1.45 \\
-C3 & -0.24 & 0.07 & -1.05 & -3.06 & -1.72 & -5.49 \\
-C4 & -0.11 & -0.07 & -0.81 & -0.31 & -0.89 & -0.56 \\
-C5 & -0.04 & 0 & -0.67 & -1.14 & -0.63 & -2.61 \\ \midrule
 W1 & 0.18 & 0.77 & -6.72 & -1.08 & -46.08 & -60.77 \\
-W2 & -0.62 & 0.77 & -2.88 & 0.08 & -37.5 & -36.13 \\
+W2 & -0.62 & 0.77 & -2.88 & -0.08 & -37.5 & -36.13 \\
 W3 & -1.57 & 0.33 & -0.15 & -3.68 & -38.14 & -41.68 \\
 W4 & 0.43 & 0.88 & -7.28 & -5.68 & -43.27 & -42.73 \\
-W5 & 0.5 & 0.98 & -10.99 & -7.1 & -49.29 & -46.16 \\ \midrule
-F1 & -0.4 & 0 & -0.79 & 0.53 & -0.66 & 1.23 \\
-F2 & -0.44 & -0.37 & -1.02 & -0.06 & -0.71 & -0.53 \\
-F3 & -0.22 & 0 & -0.34 & -0.25 & -0.45 & -0.29 \\ \bottomrule
+W5 & 0.5 & 0.98 & -10.99 & -7.1 & -49.29 & -46.16 \\ \bottomrule
 \end{tabular}
 \end{footnotesize}
 \label{tab:s3-monit-q100}
@@ -195,10 +202,12 @@ F3 & -0.22 & 0 & -0.34 & -0.25 & -0.45 & -0.29 \\ \bottomrule
 
 Inundation area for Q100 is 8.82~ha (3.03\% greater than scenario 1)
 
+Flood peak reduction percent and delay time???
+
 \begin{figure}[htbp]
 \centering
 \includegraphics{s4-hydrograph-q100}
-\caption{Downstream flood hydrographs for scenario 1 and scenario 4 during a Q100 flood.}
+\caption{Downstream flood hydrographs during a Q100 flood for scenarios 1 and 4.}
 \label{fig:s4-hydrograph-q100}
 \end{figure}
 
@@ -210,7 +219,7 @@ Inundation area for Q100 is 8.82~ha (3.03\% greater than scenario 1)
 \end{figure}
 
 \begin{table}[htbp]
-\caption{Differences in maximum flow properties between scenario 1 and scenario 4 for a Q100 flood. Monitoring point locations are split into in-channel (C), woodland (W) and downstream floodplain (F) areas.}
+\caption{Differences in average and maximum flow properties between scenarios 1 and 4 for a Q100 flood. Monitoring point locations are split into in-channel (C), woodland (W) and downstream floodplain (F) areas.}
 \centering
 \sisetup{table-format=4.2}
 \begin{footnotesize}
