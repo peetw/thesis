@@ -6,7 +6,7 @@
 
 set terminal pdfcairo enhanced size 5.2,2.5 font "NimbusRomNo9L-Regu,22" fontscale 0.4
 
-set output "../images/domain-map.pdf"
+set output "../images/map-plain.pdf"
 
 CNTRS = "../data/contours.dat"
 XMAX = 885

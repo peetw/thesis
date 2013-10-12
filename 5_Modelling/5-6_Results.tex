@@ -67,13 +67,13 @@ Therefore, it is recommended that Reynolds number effects be neglected in the de
 \subsection{Scenario 2: Existing Woodland}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The second scenario introduces the woodland planted by the FC in 2005, which is modelled using the vegetative drag force described in Eq.~\eqref{eq:veg-drag}. The woodland area is shown in Fig.~\ref{fig:monit-locations} and covers a region of roughly 5~ha at a planting density of 3~m by 2~m (equivalent to 1,666 trees ha\sps{-1}). The woodland is comprised of native species, such as English oak, poplar, willow, birch and alder. Therefore, a mix of the three species (alder, poplar and willow) that were parameterized in the third chapter (\autoref{sec:drag-force}) is used to represent the woodland at Lopen Brook. This was done by randomly assigning one of the three species to each model cell within the woodland area.
+The second scenario introduces the woodland planted by the FC in 2005, which is modelled using the vegetative drag force described in Eq.~\eqref{eq:veg-drag}. The woodland area is shown in Fig.~\ref{fig:map-monit-points} and covers a region of roughly 5~ha at a planting density of 3~m by 2~m (equivalent to 1,666 trees ha\sps{-1}). The woodland is comprised of native species, such as English oak, poplar, willow, birch and alder. Therefore, a mix of the three species (alder, poplar and willow) that were parameterized in the third chapter (\autoref{sec:drag-force}) is used to represent the woodland at Lopen Brook. This was done by randomly assigning one of the three species to each model cell within the woodland area.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics{monit-locations}
+\includegraphics{map-monit-points}
 \caption{Model monitoring points, split into: in-channel (C); woodland (W); and downstream floodplain (F) locations. The woodland extent is marked by the shaded areas.}
-\label{fig:monit-locations}
+\label{fig:map-monit-points}
 \end{figure}
 
 The model was run with the same conditions as for scenario 1, with the addition of the drag force and blockage effect within the woodland areas. The inundation areas for each of the flood return periods (Q5--Q100) are compared to those from scenario 1 in Fig.~\ref{fig:s2-inundation-area}. It is evident that while the woodland does reduce total inundation area for each of the return periods, the overall effect is very minor (0.03\% to 0.44\%).
@@ -94,7 +94,7 @@ Similarly, the woodland had a negligible impact on the downstream flood hydrogra
 \label{fig:s2-hydrograph-q100}
 \end{figure}
 
-While the introduction of floodplain woodland in the current configuration may not result in a noticeable change to the flood hydrograph, it is expected that there will be a reduction in flow velocities within the vegetated areas. In order to capture the effects of the woodland on the flow properties, a number of monitoring points are chosen for further inspection. The exact locations are shown in Fig.~\ref{fig:monit-locations} and includes five points within the main channel (C1--C5), five points within the woodland area (W1--W5), and three points on the downstream floodplain (F1--F3).
+While the introduction of floodplain woodland in the current configuration may not result in a noticeable change to the flood hydrograph, it is expected that there will be a reduction in flow velocities within the vegetated areas. In order to capture the effects of the woodland on the flow properties, a number of monitoring points are chosen for further inspection. The exact locations are shown in Fig.~\ref{fig:map-monit-points} and includes five points within the main channel (C1--C5), five points within the woodland area (W1--W5), and three points on the downstream floodplain (F1--F3).
 
 For brevity, the data for the Q5--Q50 floods are not discussed herein since they are similar in pattern to the Q100 flood. The variation in flow properties at each of the monitoring points over the duration of a Q100 flood is presented in Fig.~\ref{fig:s2-monit-q100}. It can be seen that around 5~cm to 20~cm of water is left standing on the upstream floodplain, while the downstream floodplain is more inundated with 10~cm to 30~cm of water remaining once the flood peak passes.
 
@@ -167,7 +167,7 @@ The model is run again using the same boundary conditions and parameters as for 
 \label{fig:s3-hydrograph-q100}
 \end{figure}
 
-The dense planting pattern for the SRC does, however, have a significant impact on the velocities and bed shear stresses within the woodland areas (Fig.~\ref{fig:s3-monit-q100}). From Table~\ref{tab:s3-monit-q100} it can be seen that the average and maximum velocities are reduced by up to 10.9\% and 7.1\%, respectively. The lower velocities result in greatly reduced bed shear stresses, with the average and maximum bed shear stresses decreasing by up to 53.6\% and 64.1\%, respectively. The reduction is particularly visible at point W4 in Fig.~\ref{fig:s3-monit-q100}, where the peak bed shear stress is cut approximately from 1.15 to 0.65. In turn, this will result in less soil damage or erosion due to sediment transport or scour.
+The dense planting pattern for the SRC does, however, have a significant impact on the velocities and bed shear stresses within the woodland areas (Fig.~\ref{fig:s3-monit-q100}). From Table~\ref{tab:s3-monit-q100} it can be seen that the average and maximum velocities are reduced by up to 10.9\% and 7.1\%, respectively. The lower velocities result in greatly reduced bed shear stresses, with the average and maximum bed shear stresses decreasing by up to 53.6\% and 64.1\%, respectively. The reduction is particularly visible at point W4 in Fig.~\ref{fig:s3-monit-q100}, where the peak bed shear stress is cut approximately from 1.15 to 0.65. In turn, this will result in less soil damage and erosion due to sediment transport or scour.
 
 \begin{figure}[htbp]
 \centering
@@ -199,6 +199,8 @@ W5 & 0.5 & 0.98 & -10.99 & -7.1 & -49.29 & -46.16 \\ \bottomrule
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{Scenario 4: Woodland Expansion}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The previous scenarios have shown that the addition of riparian woodland at Lopen Brook can have a significant impact on local flow properties. However, these effects remain localized and the downstream flow is essentially unaffected. Therefore, the current scenario expands the SRC from the previous scenario so that the entire floodplain is planted with SRC (Fig.~\ref{fig:map-src-expansion}). This assumes that the full area is suitable for planting, but none-the-less it will provide a model for the maximum impact that SRC can achieve at this site.
 
 Inundation area for Q100 is 8.82~ha (3.03\% greater than scenario 1)
 
@@ -261,7 +263,7 @@ Bund was originally 0.5~m high, since then it has subsided, which has been furth
 
 \begin{figure}[htbp]
 \centering
-\includegraphics{domain-map-bund}
+\includegraphics{map-bund}
 \caption{Elevation contour map for the Lopen Brook DEM with the addition of the floodplain bunds. Heights are given in metres above Ordnance Datum Newlyn.}
-\label{fig:domain-map-bund}
+\label{fig:map-bund}
 \end{figure}
