@@ -30,6 +30,10 @@ set style fill transparent pattern 5
 # PLOT
 ##################################################################################################################
 
+set label 1 "Bunds" at 710,220 font ",20"
+set arrow 1 from 755,210 to 805,200 size 10,25 filled
+set arrow 2 from 755,210 to 815,160 size 10,25 filled
+
 load "north-arrow.gnu"
 
 $LOCATIONS << EOD
