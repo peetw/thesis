@@ -33,17 +33,17 @@ LSTYLE="lines lt (i-56)/6 lw 2"
 
 
 ##################################################################################################################
-# PLOT DEPTHS
+# PLOT VELOCITIES
 ##################################################################################################################
 
-set size 0.425,1
 set origin 0,0
-set ylabel "{/NimbusRomNo9L-ReguItal H} (m)" offset 0.75,0
-set ytics 0.2
+set size 0.425,1
+set ylabel "{/NimbusRomNo9L-ReguItal U} (m s^{-1})" offset 0.75,0
+set ytics 0.1
 eval lab_plot("a")
 
-plot	for [i=62:74:6] DATA_1 u ($1/3600.):@DP w @LSTYLE, \
-		for [i=62:74:6] DATA_2 u ($1/3600.):@DP w @LSTYLE lc rgb 'grey'
+plot	for [i=62:74:6] DATA_1 u ($1/3600.):@VEL w @LSTYLE, \
+		for [i=62:74:6] DATA_2 u ($1/3600.):@VEL w @LSTYLE lc rgb 'grey'
 
 
 ##################################################################################################################
@@ -63,8 +63,8 @@ plot	for [i=62:74:6] DATA_1 u ($1/3600.):@SHEAR w @LSTYLE, \
 # PLOT KEY
 ##################################################################################################################
 
-set size 0.15,1
 set origin 0.85,0
+set size 0.15,1
 set yrange [0:1]
 set key Left reverse box lw 0.5 height 0.5 width 2 font ",14"
 unset xlabel
