@@ -9,6 +9,7 @@ set terminal pdfcairo enhanced size 5.2,2.5 font "NimbusRomNo9L-Regu,22" fontsca
 set output "../images/map-bund.pdf"
 
 CNTRS = "../data/contours-bund.dat"
+WOODLAND = "../data/woodland-area.dat"
 XMAX = 885
 YMAX = 240
 
@@ -22,13 +23,31 @@ set xrange [0:XMAX]
 set yrange [0:YMAX]
 set xtics add ("%g" XMAX) font ",18" offset 0,0.25
 set ytics add ("%g" YMAX) font ",18"
+set style fill transparent pattern 5
 
 
 ##################################################################################################################
 # PLOT
 ##################################################################################################################
 
-set label 1 "Lopen Brook" at 270,130 tc rgb 'grey50' font ",15"
-
 load "north-arrow.gnu"
-load "bed-elev-contours-labelled.gnu"
+
+$LOCATIONS << EOD
+	70 188 C1
+	248 133 C2
+	356 101 C3
+	460 131 C4
+	612 113 C5
+	50 160 W1
+	190 185 W2
+	190 110 W3
+	290 75 W4
+	320 150 W5
+	485 100 F1
+	730 180 F2
+	755 140 F3
+EOD
+
+plot	CNTRS u 1:2:1 w lines lw 1.5 lc rgb 'grey' notitle, \
+		WOODLAND u 1:2 w filledcurves lc rgb 'grey50' notitle, \
+		$LOCATIONS w labels font ",18" notitle
