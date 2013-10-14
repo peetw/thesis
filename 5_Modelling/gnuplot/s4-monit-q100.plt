@@ -53,7 +53,7 @@ plot	for [i=62:74:6] DATA_1 u ($1/3600.):@VEL w @LSTYLE, \
 set origin 0.425,0
 set ylabel "{/rtxmi τ}_b (N m^{-2})"
 set ytics 0.4
-eval lab_plot("c")
+eval lab_plot("b")
 
 plot	for [i=62:74:6] DATA_1 u ($1/3600.):@SHEAR w @LSTYLE, \
 		for [i=62:74:6] DATA_2 u ($1/3600.):@SHEAR w @LSTYLE lc rgb 'grey'
