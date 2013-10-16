@@ -24,5 +24,5 @@ set key bottom Left reverse box lw 0.5 width -1 samplen 2 font ",20"
 ##################################################################################################################
 
 plot	DATA index 0 u 1:2 w lines lt 1 t "Bed elevation", \
-		DATA index 0 u 1:($3 == 0 ? NaN : $2+$3) w lines lt 2 t "{/rtxmi η} Scenario 1", \
+		DATA index 0 u 1:($3 == 0 ? NaN : $2+$3) w lines lt 2 t "{/rtxmi η} Scenario 2", \
 		DATA index 1 u 1:($3 == 0 ? NaN : $2+$3) w lines lt 3 lw 2 t "{/rtxmi η} Scenario 5"
