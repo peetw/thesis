@@ -4,58 +4,6 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The experimental data presented in this thesis were obtained from drag force tests undertaken on fully submerged trees at the Canal de Experiencias Hidrodinamicas de El Pardo (\mbox{CEHIPAR}), Madrid. The data were collected over a four week period during the spring of 2008 by members of Cardiff University in collaboration with Technische Universit\"{a}t Braunschweig, Germany, and the University of Natural Resources and Life Sciences, Austria. In total, twenty-one full-scale trees were tested, including five \textit{Alnus glutinosa} (A1--5), four \textit{Populus nigra} (P1--4), and twelve \textit{Salix alba} (S1--12) specimens. This provides a relatively extensive and unique data set upon which the present work is based.
-
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Drag Force Testing}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-The facilities at CEHIPAR include a calm water ship towing tank, with the following dimensions: 320~m long, 12.5~m wide and 6.5~m deep. A towing carriage was mounted on rails running the length of the canal (Fig.~\ref{fig:photo-towing-carriage}) and the speed at which it travelled in either direction could be set with an accuracy of 1~\mmps. The towing carriage had a maximum velocity of 10~\mps and a maximum acceleration of 1~\acc. A dynamometer, consisting of five separate load cells, was suspended underneath the carriage in order to measure the forces and moments in the three Cartesian axes at a rate of 10~Hz and with an accuracy of \num{9.8e-3}~N.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.75\textwidth]{photo-towing-carriage}
-\caption{View of calm water ship towing tank and carriage at the CEHIPAR facilities. Reproduced from \cite{Xavier-09}.}
-\label{fig:photo-towing-carriage}
-\end{figure}
-
-The tree specimens were attached upside down to the dynamometer so that they were fully submerged and were towed with velocities ranging from 0.125~\mps to 6~\mps. Although flood flows rarely reach such high velocities in practice, the large range provides important test cases for any proposed models. The use of fully submerged conditions was necessary due to the experimental facilities, but provides insight into the nature of the deformation of full-scale trees in extreme flow conditions.
-
-To ensure repeatability of results each experiment was carried out twice, \ie specimens were towed in both directions along the towing tank by the carriage. After each run the trees were rotated through 180 degrees in the dynamometer. Sufficient time (5--10 minutes) was also reserved between runs to allow any surface waves or eddies to dissipate before towing again.
-
-The majority of trees were tested first in a foliated and then in a defoliated state. However, during preliminary tests it was observed that the trees exhibited apparent signs of inelastic deformation. It was therefore decided that the trees would be exposed to lower towing velocities while in their foliated state in order to minimize the impact on the subsequent defoliated tests. Additionally, a number of specimens were selected for further testing based on their branch morphology. These trees were only tested in a foliated state and then cut into their constituent stems, which were then tested separately in foliated and defoliated states. This allowed the contribution of the tree's branches to its overall drag force to be investigated. However, it also meant that the original main specimen could not be tested in a defoliated state since it was no longer whole. The sub-branches of the specimens that contained multiple main stems are hereafter denoted using the suffix `B' combined with the number of the respective sub-branch.
-
-When undertaking the drag force testing of a specimen, the length of the towing tank enabled multiple velocity readings to taken during a single run. However, the transition between velocities caused a small peak in the measured force which then subsided, as can be seen in Figure \ref{fig:F-vs-time}. This was due to the acceleration of the carriage as it increased its velocity to the next testing velocity.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=\textwidth]{F-vs-time}
-\caption{Component forces against time for a single run incorporating a number of velocities. Reproduced from \cite{Xavier-09}.}
-\label{fig:F-vs-time}
-\end{figure}
-
-In order to account for the peak at the start of each velocity time series and obtain representative values, a statistical analysis was carried out by Thomas Schonebaum of Technische Universit\"{a}t Braunschweig, Germany. On the basis of the analysis, the force and moment values were averaged over the 20~s period prior to the end of each velocity measurement where the recorded variation was minimal.
-
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Physical Properties}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-The tested trees were sourced at two week intervals from a local floodplain woodland site, rather than an artificial nursery, and were selected to cover a broad range of growth habits \citep{Weissteiner-09}. All trees were brought to the laboratory within five hours and kept with their stems submerged in the water of the canal. From visual inspection, the trees remained fresh and leaf growth was observed to continue for approximately two weeks before obvious signs of decay occurred, at which point the specimens were discarded.
-
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsubsection{Specimen Dimensions}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-Prior to the towing tank tests, the specimens' physical dimensions were measured and recorded. This included the height of the specimen and the diameter of the main stem at each quartile height (\ie basal $d_0$, first-quartile $d_{25}$, mid-stem $d_{50}$, and third-quartile $d_{75}$).
-
-After a specimen had been tested in a foliated state, the foliage was removed and the fresh, or wet leaf mass was recorded using a scale with an accuracy of 0.1~g. The leaf volume was determined by immersing the collected foliage in a known volume of water and recording the volume of water displaced. The foliage was then allowed to dry in a warm oven for at least 24 hours so that the dry leaf mass could be noted. Once a defoliated specimen had finished being tested, it was cut into sections and the wet mass, volume and dry mass of the wood was recorded using the same procedure as for the leaf matter.
-
-The recorded physical properties are presented in Tables~\ref{tab:Specimen-properties-dims}--\ref{tab:Specimen-properties-total} for the \Alnus, \Populus and \Salix specimens. The leaf to wood ratios for the specimens' mass and volume were calculated by dividing the leaf mass and volume by the corresponding wood mass or volume. It should be noted that the experimental time at the \mbox{CEHIPAR} facilities was limited so that not all of the properties could be determined for every specimen.
-
-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Specimen Stiffness}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -74,17 +22,3 @@ For each weight applied to the tree, the corresponding flexural rigidity value w
 where $I\!=\!\frac{\pi r^4}{4}$ is the second moment of area for a circular cross-section of radius~$r$.
 
 Following the above procedure, flexural rigidity properties were calculated from placing weights at both the first-quartile ($EI_{25}$) and mid-stem ($EI_{50}$) heights. These are summarized in Table~\ref{tab:Specimen-elasticity} for the \Alnus, \Populus and \Salix specimens, along with the equivalent modulus of elasticity values. Due to the tapering thickness of the trees' main stems, the average radius $r$ of the stem between the base and the point of loading was used to determine $I$. The modulus of elasticity values reported in Table~\ref{tab:Specimen-elasticity} are consistent with those given in the literature for similar willow specimens \citep{Green-99}.
-
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsubsection{Specimen Projected Area}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-Prior to drag force testing, the specimens were photographed so that their projected area could be determined. The procedure involved placing the specimen securely within a stand (Fig.~\ref{fig:photo-specimen-stand}) set up in front of a large white sheet, before taking photographs at each 90 degree angle and from above using a digital camera. The specimen was aligned in the stand so that `face' of the specimen the direction in which . In this thesis, the 
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=0.33\textwidth]{photo-specimen-stand}
-\caption{Stand used to hold the specimens during photographing at the \mbox{CEHIPAR} facilities.}
-\label{fig:photo-specimen-stand}
-\end{figure}
