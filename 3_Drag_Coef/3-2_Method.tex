@@ -127,6 +127,40 @@ Average & 0.58 & 0.56 & 0.54 & 0.51 & 0.42 \\ \bottomrule
 \label{fig:specimen-Ap}
 \end{figure}
 
+\begin{figure}[htbp]
+\centering
+\subfloat[]{\label{fig:Ap-vs-height-alnus}\includegraphics{Ap-vs-height-alnus}}
+\hfill
+\subfloat[]{\label{fig:Ap-vs-height-populus}\includegraphics{Ap-vs-height-populus}}
+\\
+\hfill
+\subfloat[]{\label{fig:Ap-vs-height-salix}\includegraphics{Ap-vs-height-salix}}
+\hfill{}
+\caption{Distribution of projected area in still air over height for the foliated: (a) \Alnus; (b) \Populus; and (c) \Salix specimens.}
+\label{fig:Ap-vs-height}
+\end{figure}
+
+??? of the form:
+%
+\begin{equation}
+f(x) = A + \frac{B - A}{1 + e^{\left(x-C\right)/D}}
+\end{equation}
+
+\begin{table}[htbp]
+\caption{Parameters for the lines of best fit describing the distribution of projected area over height for the three species.}
+\centering
+\begin{footnotesize}
+\begin{tabular}{lSSSSS}
+\toprule
+{Species} & {A} & {B} & {C} & {D} & {R\sps{2}} \\ \midrule
+\Alnus & 101.1 & -12.4 & 32.7 & 15.6 & 0.933 \\
+\Populus & 102.8 & -6.5 & 43.1 & 15.8 & 0.941 \\
+\Salix & 100.5 & -4.1 & 37.7 & 12 & 0.942 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:Ap-vs-height-params}
+\end{table}
+
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Specimen Leaf Area}

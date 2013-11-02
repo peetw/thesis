@@ -1,0 +1,118 @@
+#!/usr/bin/env gnuplot
+
+##################################################################################################################
+# SETTINGS
+##################################################################################################################
+
+set terminal pdfcairo monochrome enhanced dashed size 2.6,2.3 font "NimbusRomNo9L-Regu,22" fontscale 0.4
+
+DATA = "../data/Ap-vs-height.csv"
+TMP = "tmp.dat"
+
+set macro
+set xlabel "{/NimbusRomNo9L-ReguItal H} (%)" offset 0,0.5
+set ylabel "{/NimbusRomNo9L-ReguItal A_{p0}} (%)" offset 0.75,0
+set xrange [0:100]
+set yrange [0:100]
+set xtics 25 scale 0.5 font ",18"
+set ytics 25 scale 0.5 font ",18"
+set key bottom Left reverse box lw 0.5 height 0.3 width 0.25 samplen 2 font ",18"
+
+lab_eq(A,B,C,D,x,y) = sprintf('set label 1 "f(x) = %.1f %+.1f / (1 + e^{(x-%.1f) / %.1f})" at %f,%f font ",18"', A, B, C, D, x, y)
+
+
+##################################################################################################################
+# PLOT ALNUS FIT
+##################################################################################################################
+
+set datafile separator ","
+set table TMP
+plot	for[i=2:12:5] DATA u 1:i notitle, \
+		for[i=16:21:5] DATA u 1:i notitle
+unset table
+set datafile separator " "
+
+A = 101.1		# Manually adjust
+B = -12.4		# Manually adjust
+C = 32.7		# Values from fit
+D = 15.6		# Values from fit
+f(x) = A + (B-A) / (1 + exp((x-C)/D))	# Sigmoid logistic function, adjusted for scale
+fit f(x) TMP u 1:3 via C,D
+
+SSR = FIT_WSSR
+
+g(x) = mean
+fit g(x) TMP u 1:3 via mean
+
+SST = FIT_WSSR
+R2 = 1 - SSR/SST
+
+set output "../images/Ap-vs-height-alnus.pdf"
+
+plot	TMP u 1:3 w points pt 2 ps 0.5 notitle, \
+		f(x) w lines lt 1 t "R^2 = ".sprintf("%.3f",R2)
+
+
+##################################################################################################################
+# PLOT POPULUS FIT
+##################################################################################################################
+
+set datafile separator ","
+set table TMP
+plot for[i=26:41:5] DATA u 1:i notitle
+unset table
+set datafile separator " "
+
+A = 102.8		# Manually adjust
+B = -6.5		# Manually adjust
+C = 43.1		# Values from fit
+D = 15.8		# Values from fit
+f(x) = A + (B-A) / (1 + exp((x-C)/D))	# Sigmoid logistic function, adjusted for scale
+fit f(x) TMP u 1:3 via C,D
+
+SSR = FIT_WSSR
+
+g(x) = mean
+fit g(x) TMP u 1:3 via mean
+
+SST = FIT_WSSR
+R2 = 1 - SSR/SST
+
+set output "../images/Ap-vs-height-populus.pdf"
+
+plot	TMP u 1:3 w points pt 2 ps 0.5 notitle, \
+		f(x) w lines lt 1 t "R^2 = ".sprintf("%.3f",R2)
+
+
+##################################################################################################################
+# PLOT SALIX FIT
+##################################################################################################################
+
+set datafile separator ","
+set table TMP
+plot for[i=46:101:5] DATA u 1:i notitle
+unset table
+set datafile separator " "
+
+A = 100.5		# Manually adjust
+B = -4.1		# Manually adjust
+C = 37.7		# Values from fit
+D = 12.0		# Values from fit
+f(x) = A + (B-A) / (1 + exp((x-C)/D))	# Sigmoid logistic function, adjusted for scale
+fit f(x) TMP u 1:3 via C,D
+
+SSR = FIT_WSSR
+
+g(x) = mean
+fit g(x) TMP u 1:3 via mean
+
+SST = FIT_WSSR
+R2 = 1 - SSR/SST
+
+set output "../images/Ap-vs-height-salix.pdf"
+
+plot	TMP u 1:3 w points pt 2 ps 0.5 notitle, \
+		f(x) w lines lt 1 t "R^2 = ".sprintf("%.3f",R2)
+
+
+!rm @TMP "fit.log"
