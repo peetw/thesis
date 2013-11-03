@@ -89,7 +89,7 @@ The projected areas for each of the 4 `faces' (here termed north, east, south, a
 \label{fig:specimen-Ap}
 \end{figure}
 
-
+The cumulative vertical distribution of the projected area over the specimens' height can also be calculated. This is achieved by splitting the processed image of each specimen into sub-images of equal height and counting the number of tree pixels within each segment. In this case the images were split into 20 sections to provide projected areas at 5\% increments of the total height. The resulting distributions are illustrated in Fig.~\ref{fig:Ap-vs-height} for each of the species.
 
 \begin{figure}[htbp]
 \captionsetup[subfigure]{labelformat=empty}
@@ -101,18 +101,20 @@ The projected areas for each of the 4 `faces' (here termed north, east, south, a
 \hfill
 \subfloat[]{\label{fig:Ap-vs-height-salix}\includegraphics{Ap-vs-height-salix}}
 \hfill{}
-\caption{Distribution of projected area in still air over height for the foliated: (a) \Alnus; (b) \Populus; and (c) \Salix specimens.}
+\caption{Cumulative vertical distribution of foliated projected area in still air for the: (a) \Alnus; (b) \Populus; and (c) \Salix specimens.}
 \label{fig:Ap-vs-height}
 \end{figure}
 
-??? of the form:
+As might be expected, the cumulative projected areas do not follow a linear trend with increasing percentage height due to the roughly oval profile of the specimens. The lines of best fit shown in Figs.~\ref{fig:Ap-vs-height-alnus}--\ref{fig:Ap-vs-height-salix} are based on a sigmoid function of the form:
 %
 \begin{equation}
-f(x) = A + \frac{B - A}{1 + e^{\left(x-C\right)/D}}
+f(x) = A + \frac{B - A}{1 + \exp\left[(x-C)/D\right]}
 \end{equation}
+%
+where $A$, $B$, $C$, and $D$ are coefficients to be found via regression. The values for these regression coefficients, along with the coefficients of determination, are presented in Table~\ref{tab:Ap-vs-height-params} for each of the species.
 
 \begin{table}[htbp]
-\caption{Parameters for the lines of best fit describing the distribution of projected area over height for the three species.}
+\caption{Regression parameters for the lines of best fit describing the cumulative vertical distribution of projected area for the three species.}
 \centering
 \begin{footnotesize}
 \begin{tabular}{lSSSSS}
