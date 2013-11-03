@@ -18,7 +18,7 @@ set xtics 25 scale 0.5 font ",18"
 set ytics 25 scale 0.5 font ",18"
 set key bottom Left reverse box lw 0.5 height 0.3 width 0.25 samplen 2 font ",18"
 
-lab_eq(A,B,C,D,x,y) = sprintf('set label 1 "f(x) = %.1f %+.1f / (1 + e^{(x-%.1f) / %.1f})" at %f,%f font ",18"', A, B, C, D, x, y)
+lab_plot(s) = sprintf('set label 1 "(%s)" at 7,90 font ",18"', s)
 
 
 ##################################################################################################################
@@ -48,6 +48,7 @@ SST = FIT_WSSR
 R2 = 1 - SSR/SST
 
 set output "../images/Ap-vs-height-alnus.pdf"
+eval lab_plot("a")
 
 plot	TMP u 1:3 w points pt 2 ps 0.5 notitle, \
 		f(x) w lines lt 1 t "R^2 = ".sprintf("%.3f",R2)
@@ -79,6 +80,7 @@ SST = FIT_WSSR
 R2 = 1 - SSR/SST
 
 set output "../images/Ap-vs-height-populus.pdf"
+eval lab_plot("b")
 
 plot	TMP u 1:3 w points pt 2 ps 0.5 notitle, \
 		f(x) w lines lt 1 t "R^2 = ".sprintf("%.3f",R2)
@@ -110,6 +112,7 @@ SST = FIT_WSSR
 R2 = 1 - SSR/SST
 
 set output "../images/Ap-vs-height-salix.pdf"
+eval lab_plot("c")
 
 plot	TMP u 1:3 w points pt 2 ps 0.5 notitle, \
 		f(x) w lines lt 1 t "R^2 = ".sprintf("%.3f",R2)
