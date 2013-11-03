@@ -64,17 +64,17 @@ plot for[i=26:41:5] DATA u 1:i notitle
 unset table
 set datafile separator " "
 
-A = 102.8		# Manually adjust
+A = 101.2		# Manually adjust
 B = -6.5		# Manually adjust
-C = 43.1		# Values from fit
-D = 15.8		# Values from fit
+C = 38.3		# Values from fit
+D = 13.9		# Values from fit
 f(x) = A + (B-A) / (1 + exp((x-C)/D))	# Sigmoid logistic function, adjusted for scale
-fit f(x) TMP u 1:3 via C,D
+fit f(x) TMP index 1::1 u 1:3 via C,D
 
 SSR = FIT_WSSR
 
 g(x) = mean
-fit g(x) TMP u 1:3 via mean
+fit g(x) TMP index 1::1 u 1:3 via mean
 
 SST = FIT_WSSR
 R2 = 1 - SSR/SST
@@ -82,7 +82,8 @@ R2 = 1 - SSR/SST
 set output "../images/Ap-vs-height-populus.pdf"
 eval lab_plot("b")
 
-plot	TMP u 1:3 w points pt 2 ps 0.5 notitle, \
+plot	TMP index 0 u 1:3 w points pt 4 ps 0.5 notitle, \
+		TMP index 1::1 u 1:3 w points pt 2 ps 0.5 notitle, \
 		f(x) w lines lt 1 t "R^2 = ".sprintf("%.3f",R2)
 
 
