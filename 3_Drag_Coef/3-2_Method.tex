@@ -62,15 +62,27 @@ The recorded physical properties are presented in Tables~\ref{tab:Specimen-prope
 \subsubsection{Specimen Projected Area}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-Prior to drag force testing, the specimens were photographed so that their projected area in still air could be determined. The procedure can be summarized as:
+In addition to the measurement of dimensions, the specimens were photographed so that their projected area in still air could be determined. The procedure can be summarized as:
 %
 \begin{enumerate}
 	\item The specimen's stem was securely tied to a metal stand, with the tree orientated such that a red arrow on one of the stand's four bases corresponded to the direction in which the specimen was later towed.
 	\item The stand was then placed directly in front of a large white sheet in order to obscure any background items.
-	\item Red plastic balls of known diameter (62~mm) were then attached to the tops of individual tripods and positioned next to the specimen.
+	\item A red plastic ball of known diameter (62~mm) was then attached to the top of a tripod and positioned next to the specimen.
 	\item The specimen was then photographed using a high resolution digital camera (Canon EOS 400D) and the stand rotated by 90 degrees until each `face' and the plan view had been photographed.
 \end{enumerate}
 
+This was carried out for all of the foliated trees, except for the \Populus specimen P1 which was photographed in a defoliated state. The procedure used here to calculate the projected area of the specimens from the images is as follows:
+%
+\begin{enumerate}
+	\item Isolate the specimen from the background / foreground by selectively removing certain colours and regions using GIMP (v2.8).
+	\item Isolate the red plastic ball from the rest of the image, again using GIMP.
+	\item Determine area per pixel using the known diameter of the red ball.
+	\item Count the number of tree pixels using ImageMagick (v6.8) and multiply by the area per pixel to generate the total projected area in still air.
+\end{enumerate}
+
+
+
+Before and after image in appendix
 
 Hereafter, a zero subscript will be used to denote properties recorded in still air, \ie the projected area in this case will be $A_{p0}$.
 
