@@ -58,14 +58,14 @@ set ytics 50
 
 # Foliated
 @SET_FOL
-plot	for [i=1:21:5] DATA u i:(column(i+1)) w linesp
+plot	for [i=1:21:5] DATA u i:i+1 w linesp
 
 # Defoliated
 @SET_DEFOL
 style(n) = (n+4)/5
 
-plot	for [i=1:1] DATA u i:(column(i+2)) w linesp lt style(i), \
-		for [i=11:21:5] DATA u i:(column(i+2)) w linesp lt style(i)
+plot	for [i=1:1] DATA u i:i+2 w linesp lt style(i), \
+		for [i=11:21:5] DATA u i:i+2 w linesp lt style(i)
 
 # Key
 @SET_KEY
@@ -88,15 +88,15 @@ set ytics 50
 
 # Foliated
 @SET_FOL
-plot	for [i=26:61:5] DATA u i:(column(i+1)) w linesp
+plot	for [i=26:61:5] DATA u i:i+1 w linesp
 
 
 # Defoliated
 @SET_DEFOL
 style(n) = (n-21)/5
 
-plot	for [i=36:46:5] DATA u i:(column(i+2)) w linesp lt style(i), \
-		for [i=56:61:5] DATA u i:(column(i+2)) w linesp lt style(i)
+plot	for [i=36:46:5] DATA u i:i+2 w linesp lt style(i), \
+		for [i=56:61:5] DATA u i:i+2 w linesp lt style(i)
 
 # Key
 @SET_KEY
@@ -122,7 +122,7 @@ set ytics 100
 lines(n) = (n < 9 ? 1 : (n < 17 ? 3 : 0))
 points(n) = (n < 5 ? n : (n < 9 ? n*2-4 : (n < 13 ? n-8 : (n < 17 ? (n-8)*2-4 : n-16))))
 
-plot	for [i=66:156:5] DATA u i:(column(i+1)) w linesp lt lines((i-61)/5) pt points((i-61)/5)
+plot	for [i=66:156:5] DATA u i:i+1 w linesp lt lines((i-61)/5) pt points((i-61)/5)
 
 
 # Defoliated
@@ -130,10 +130,10 @@ plot	for [i=66:156:5] DATA u i:(column(i+1)) w linesp lt lines((i-61)/5) pt poin
 lines(n) = (n < 7 ? 1 : (n < 14 ? 3 : 0))
 points(n) = (n < 5 ? n : (n < 7 ? (n-1)*2 : (n < 8 ? 1 : (n < 14 ? (n-7)*2 : n-13))))
 
-plot	for [i=66:81:5] DATA u i:(column(i+2)) w linesp lt lines((i-61)/5) pt points((i-61)/5), \
-		for [i=91:96:5] DATA u i:(column(i+2)) w linesp lt lines((i-66)/5) pt points((i-66)/5), \
-		for [i=106:111:5] DATA u i:(column(i+2)) w linesp lt lines((i-71)/5) pt points((i-71)/5), \
-		for [i=121:156:5] DATA u i:(column(i+2)) w linesp lt lines((i-76)/5) pt points((i-76)/5)
+plot	for [i=66:81:5] DATA u i:i+2 w linesp lt lines((i-61)/5) pt points((i-61)/5), \
+		for [i=91:96:5] DATA u i:i+2 w linesp lt lines((i-66)/5) pt points((i-66)/5), \
+		for [i=106:111:5] DATA u i:i+2 w linesp lt lines((i-71)/5) pt points((i-71)/5), \
+		for [i=121:156:5] DATA u i:i+2 w linesp lt lines((i-76)/5) pt points((i-76)/5)
 
 # Key
 @SET_KEY
