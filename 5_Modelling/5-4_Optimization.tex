@@ -4,13 +4,13 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The explicit TVD-MacCormack solution scheme detailed above is particularly computationally efficient, especially when compared to other implicit methods \citep{Liang-06a}. However, the original version of DIVAST-TVD may be considered as a naive implementation in terms of optimization. Therefore, three approaches were taken to improve programme run time, namely: general serial optimizations on a single central processing unit (CPU); parallel processing on multiple CPUs using shared memory; and massively parallel processing on the graphics processing unit (GPU). Combined, these optimizations enabled the resolution of fine-scale effects over a large computational domain.
+The explicit TVD-MacCormack solution scheme detailed above is particularly computationally efficient, especially when compared to other implicit methods \citep{Liang-06a}. However, the original version of DIVAST-TVD may be considered as a naive implementation in terms of optimization. Therefore, three approaches were taken to improve program run time, namely: general serial optimizations on a single central processing unit (CPU); parallel processing on multiple CPUs using shared memory; and massively parallel processing on the graphics processing unit (GPU). Combined, these optimizations enabled the resolution of fine-scale effects over a large computational domain.
 
-In addition to the following CPU and GPU optimizations, a number of improvements were made to the original code. While not strictly optimizations in the sense that they decreased programme execution time, they none-the-less enhance the functionality and maintainability of the code. 
+In addition to the following CPU and GPU optimizations, a number of improvements were made to the original code. While not strictly optimizations in the sense that they decreased program execution time, they none-the-less enhance the functionality and maintainability of the code. 
 
 These `quality-of-life' improvements include converting the code from a mix of Fortran 77 and 95 with GNU extensions, to strict Fortran 2003. This ensured that the code would be fully portable across different compilers and hardware. It was checked using the \texttt{gfortran} compiler option \texttt{-std=f2003}. Pointer arithmetic and operations were also used where applicable in order to reduce the number of lines of code required for certain tasks.
 
-The programme was also moved from a single, monolithic source file to a more modular, distributed system. In this, each logical part of the programme, such as file input and output routines, were assigned to separate modules and files. This results in easier comprehension of programme flow and function and faster programme compilation since only those files that have changed need to be re-compiled. Such a structure also allows additional modules to be quickly added and incorporated into the programme.
+The program was also moved from a single, monolithic source file to a more modular, distributed system. In this, each logical part of the program, such as file input and output routines, were assigned to separate modules and files. This results in easier comprehension of program flow and function and faster program compilation since only those files that have changed need to be re-compiled. Such a structure also allows additional modules to be quickly added and incorporated into the program.
 
 Other minor changes include the use of \texttt{implicit none} throughout the code to reduce accidental programming errors. This was enforced using the \texttt{gfortran} compiler option \texttt{-fimplicit-none}. Stronger error checking and more useful error messages and exit codes were also introduced. Finally, the file input routines were modified so that the input data required to run a simulation is now split into multiple files containing various parameters. This results in a smaller overall project size since the larger and more constant data, such as the domain specification or digital elevation data, is no longer duplicated when creating alternate scenarios.
 
@@ -45,11 +45,11 @@ end do
 \end{lstlisting}
 \end{minipage}
 
-Although the two listings are functionally identical, the swapped order of the outer loop in List.~\ref{lst:col-major} will enable more efficient use of the cache on the CPU. This is because Fortran stores arrays in linear memory using column-major order. When the programme requests the value stored at a particular array location, the CPU will also pre-fetch contiguous memory addresses into the CPU cache. Therefore, accessing array elements by varying the left-most subscript with a stride of one will allow the CPU to reuse data already loaded into the cache and minimize the number of comparatively costly memory fetches.
+Although the two listings are functionally identical, the swapped order of the outer loop in List.~\ref{lst:col-major} will enable more efficient use of the cache on the CPU. This is because Fortran stores arrays in linear memory using column-major order. When the program requests the value stored at a particular array location, the CPU will also pre-fetch contiguous memory addresses into the CPU cache. Therefore, accessing array elements by varying the left-most subscript with a stride of one will allow the CPU to reuse data already loaded into the cache and minimize the number of comparatively costly memory fetches.
 
 Cache efficiency must also be considered when selecting the level of precision required for each value or array. For example, an array of 4 byte values will be traversed almost twice as fast as its 8 byte counterpart. This is due to the fact that twice as many 4 byte values can be stored in the CPU cache compared to 8 byte values.
 
-Other miscellaneous improvements made to the code include moving loop counters to the outermost loop possible to reduce unnecessary updating; removing inefficient memory allocation and deallocation by pre-allocating memory during programme initialization; and ensuring that the intent of each subroutine and function argument is explicitly declared so that the compiler can make suitable optimizations.
+Other miscellaneous improvements made to the code include moving loop counters to the outermost loop possible to reduce unnecessary updating; removing inefficient memory allocation and deallocation by pre-allocating memory during program initialization; and ensuring that the intent of each subroutine and function argument is explicitly declared so that the compiler can make suitable optimizations.
 
 The impact of the aforementioned serial optimizations was determined by benchmarking the modified code against the original code. The hardware and software used in the benchmarking tests are detailed in Table~\ref{tab:benchmark-hardware-cpu}, while the model parameters for the test case are listed in Table~\ref{tab:benchmark-params}.
 
@@ -122,7 +122,7 @@ The shift in focus from serial to parallel applications has been motivated by th
 \label{fig:CPU-speeds-vs-time}
 \end{figure}
 
-Modern CPUs typically have 4 to 16 separate cores that can process instructions and data in parallel. In order to access that parallelism, programme code must be modified to split up its work into chunks or `threads' that then execute individually and in parallel. This is usually implemented using a third-party application programme interface (API). The two most common shared-memory APIs for Fortran are Pthreads and OpenMP. In the case of distributed systems, where multiple processing elements are connected by a network, a message passing API, such as MPI, is required.
+Modern CPUs typically have 4 to 16 separate cores that can process instructions and data in parallel. In order to access that parallelism, program code must be modified to split up its work into chunks or `threads' that then execute individually and in parallel. This is usually implemented using a third-party application program interface (API). The two most common shared-memory APIs for Fortran are Pthreads and OpenMP. In the case of distributed systems, where multiple processing elements are connected by a network, a message passing API, such as MPI, is required.
 
 In this study, the hardware used to benchmark the optimized codes consisted of a single workstation (Table~\ref{tab:benchmark-hardware-cpu}). Therefore, the system utilized shared memory and the choice of APIs was between Pthreads and OpenMP. The former provides a very low-level API for fine-grained control over individual threads, while the later provides a higher-level API. OpenMP was chosen for this study since it enables rapid development and ease of scalability with regards to thread count. Another advantage of OpenMP is that utilizes comment style pragmas to instruct the compiler and can thus be easily compiled into serial code if required (see List.~\ref{lst:openmp}). This ensures that the code remains portable across parallel and non-parallel architectures.
 
@@ -136,14 +136,14 @@ end do
 !$omp end parallel do
 \end{lstlisting}
 
-Although some routines in DIVAST-TVD, such as file input and output, cannot be parallelized, the explicit scheme used to solve the SWEs is particularly amenable to parallelization. However, the maximum speed-up of a programme as a result of parallelization is governed by Amdahl's law:
+Although some routines in DIVAST-TVD, such as file input and output, cannot be parallelized, the explicit scheme used to solve the SWEs is particularly amenable to parallelization. However, the maximum speed-up of a program as a result of parallelization is governed by Amdahl's law:
 %
 \begin{equation}
 S(N) = \frac{1}{\left(1 - P\right) + \frac{P}{N}}
 \label{eq:Amdahl-law}
 \end{equation}
 %
-where $S$ is the speed-up; $N$ is the number of processors; and $P$ is the proportion of the programme which can be parallelized.
+where $S$ is the speed-up; $N$ is the number of processors; and $P$ is the proportion of the program which can be parallelized.
 
 In the benchmarking tests carried out herein, four processors were available (Table~\ref{tab:benchmark-hardware-cpu}). Referring to Eq.~\eqref{eq:Amdahl-law} and assuming that roughly 90\% of the DIVAST-TVD code is suitable for parallelization, the maximum achievable speed-up is 3.08. The speed-up compared to the original code, however, should be greater since the serial optimizations detailed above have increased the efficiency of the non-parallelizable sections of the code.
 
@@ -214,12 +214,12 @@ CUDA compute capability & 2.0 \\
 
 The processors within each SM can run in parallel by independently executing the same sets of operations on different sets of data (otherwise known as SIMD). In CUDA, these operations are defined in `kernels', which loosely correlate to loops or subroutines in a serial application. The kernels are launched from the CPU host and are split into grids of `blocks' on the GPU so that each block is handled by a single SM. The blocks are then also split into `threads', where each thread is assigned to one of the SM's processors.
 
-In order to minimize costly host-device memory transfers, every subroutine in DIVAST-TVD was rewritten as a device kernel. Combined with the large global memory space (Table~\ref{tab:benchmark-hardware-gpu}), this enabled the entire computation domain to be kept on the device, without the need for host-device memory transfers at every time-step. The overall programme control flow for the GPU optimized version of DIVAST-TVD is shown in Fig.~\ref{fig:DIVAST-GPU-flow}. During the rewriting process, the efficient use of registers, shared memory and global memory was a high priority.
+In order to minimize costly host-device memory transfers, every subroutine in DIVAST-TVD was rewritten as a device kernel. Combined with the large global memory space (Table~\ref{tab:benchmark-hardware-gpu}), this enabled the entire computation domain to be kept on the device, without the need for host-device memory transfers at every time-step. The overall program control flow for the GPU optimized version of DIVAST-TVD is shown in Fig.~\ref{fig:DIVAST-GPU-flow}. During the rewriting process, the efficient use of registers, shared memory and global memory was a high priority.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[height=11.5cm]{DIVAST-GPU-flow}
-\caption{Schematic of the programme control flow for the GPU optimized version of DIVAST-TVD. Items on the left are run on the host, while items on the right are run on the device. The abbreviations `HtoD' and `DtoH' indicate host-device and device-host memory transfers, respectively.}
+\caption{Schematic of the program control flow for the GPU optimized version of DIVAST-TVD. Items on the left are run on the host, while items on the right are run on the device. The abbreviations `HtoD' and `DtoH' indicate host-device and device-host memory transfers, respectively.}
 \label{fig:DIVAST-GPU-flow}
 \end{figure}
 
