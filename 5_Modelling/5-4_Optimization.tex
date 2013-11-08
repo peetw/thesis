@@ -164,7 +164,7 @@ Parallel (CPU) & 06:21:45 & 3.57 \\
 \label{tab:benchmark-parallel}
 \end{table}
 
-The results of the parallel optimizations are presented in Table~\ref{tab:benchmark-parallel}. It can be seen that the OpenMP parallelized model was over three and a half times faster than the original model and was 2.2 times quicker than the optimized serial code. The reason that the theoretical speed-up of 3.08 was not obtained is likely due to the overhead of thread creation and work sharing, which can be significant for those loops where the computational effort is low.
+The results of the parallel optimizations are presented in Table~\ref{tab:benchmark-parallel}. It can be seen that the OpenMP parallelized model was over three and a half times faster than the original model and was 2.2 times quicker than the optimized serial code. The reason that the maximum theoretical speed-up of 3.08 over the optimized serial code was not obtained is likely due to the overhead of thread creation and work sharing, which can be significant for those loops where the computational effort is low.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
