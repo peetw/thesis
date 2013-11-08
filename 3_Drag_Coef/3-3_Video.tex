@@ -4,7 +4,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-In conjunction with the physical properties that were recorded at the CEHIPAR facilities for each of the specimens, video footage of the trees during the drag force towing tests was also recorded. Underwater cameras were mounted to the towing carriage, such that one was positioned 5~m perpendicular to the specimens, while the other was attached 5~m (???) ahead of the towing carriage (see Fig.~\ref{fig:camera-positions}).
+In conjunction with the physical properties that were recorded at the CEHIPAR facilities for each of the specimens, video footage of the trees during the drag force towing tests was also recorded. Underwater cameras were mounted to the towing carriage, such that one was positioned 5~m perpendicular to the specimens, while the other was attached 5~m ahead of the towing carriage (see Fig.~\ref{fig:camera-positions}). This provides side and front / rear facing footage of the specimens under hydrodynamic loading at varying towing velocities.
 
 \begin{figure}[htbp]
 \centering
@@ -13,11 +13,20 @@ In conjunction with the physical properties that were recorded at the CEHIPAR fa
 \label{fig:camera-positions}
 \end{figure}
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Front Camera}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+In this section, the front and rear facing towing tank videos are analysed to obtain the variation in projected area with towing velocity. The procedure used here for processing the videos can be summarized as:
+%
+\begin{enumerate}
+	\item For each test run video, a frame is taken at the start of the run when the carriage is not moving and then further separate frames are taken at each tested velocity. The frames are only taken once the specimen is observed to have finished reconfiguring due to the towing velocity increase.
+	\item The video frames are then cropped to a rectangle, enclosing only the specimen as bounded by the water surface.
+	\item To reduce pixel noise caused by the low resolution and sensitivity of the underwater camera, an anisotropic bilateral filter is applied using G'MIC (v1.5.5).
+	\item High frequency `contours' are then obtained by splitting the images into low and high frequencies based on a smoothness parameter, again using G'MIC.
+	\item The outline of the specimen at each velocity is then determined by running an edge detection algorithm with a Sobel operator on the high frequency contours using GIMP (v2.8).
+	\item The resulting outlines are then converted to binary images based on a brightness threshold, again using GIMP.
+	\item An `erode' and `dilate' pass is next applied using G'MIC in order to fill any discontinuities in the specimen areas.
+	\item Finally, a particle analysis is performed using ImageJ (v1.47) and any regions not contiguous with the main specimen are removed.
+\end{enumerate}
 
-.
+As opposed to the image analysis in the previous section, where the area per pixel could be determined, there was unfortunately no object to provide dimensional scale in the video footage. Therefore, the sum of black (tree) pixels in each binary image is compared to the pixel sum for the still condition to provide the percentage reduction in projected area at each velocity. Combined with the initial projected area in still air (Fig.~\ref{fig:specimen-Ap}), the true projected area at each velocity can thus be calculated.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
