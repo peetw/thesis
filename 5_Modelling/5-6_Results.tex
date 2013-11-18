@@ -67,7 +67,7 @@ Therefore, it is recommended that Reynolds number effects be neglected in the de
 \subsection{Scenario 2: Existing Woodland}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The second scenario introduces the woodland planted by the Forestry Commission in 2005, which is modelled using the vegetative drag force and porosity terms described in Eqs.~\eqref{eq:veg-drag} and \eqref{eq:veg-porosity} respectively. The woodland area is shown in Fig.~\ref{fig:map-monit-points} and covers a region of roughly 5~ha at a planting density of 3~m by 2~m (equivalent to 1,666 trees ha\sps{-1}). The woodland is comprised of native species, such as English oak, poplar, willow, birch and alder. Therefore, a mix of the three species (alder, poplar and willow) that were parameterized in chapter (\autoref{sec:drag-force}) is used to represent the woodland at Lopen Brook. This was done by randomly assigning one of the three species to each model cell within the woodland area.
+The second scenario introduces the woodland planted by the Forestry Commission in 2005, which is modelled using the vegetative drag force and porosity terms described in Eqs.~\eqref{eq:veg-drag} and \eqref{eq:veg-porosity} respectively. The woodland area is shown in Fig.~\ref{fig:map-monit-points} and covers a region of roughly 5~ha at a planting density of 3~m by 2~m (equivalent to 1,666 trees ha\sps{-1} or $N = 0.1667$~m\sps{-2}).
 
 \begin{figure}[htbp]
 \centering
@@ -76,7 +76,26 @@ The second scenario introduces the woodland planted by the Forestry Commission i
 \label{fig:map-monit-points}
 \end{figure}
 
-The model was run with the same conditions as for scenario 1, with the addition of the drag force and blockage effect within the woodland areas. The inundation areas for each of the flood return periods (Q5--Q100) are compared to those from scenario 1 in Fig.~\ref{fig:s2-inundation-area}. It is evident that while the woodland does reduce total inundation area for each of the return periods, the overall effect is very minor (0.03\% to 0.44\%).
+The woodland at Lopen Brook is comprised of native species, such as English oak, poplar, willow, birch and alder. Therefore, a mix of the three species (alder, poplar and willow) that were parameterized in chapter (\autoref{sec:drag-force}) is used in the model. This was done by randomly assigning one of the three species to each domain cell within the woodland area. The pertinent parameters are summarized in Table~\ref{tab:s2-veg-params}. The variation in \Ap with depth for each species is discretized using the species-averaged sigmoid functions in Table~\ref{tab:Ap-vs-height-params}. The variation in tree width and effective diameter with flow depth is obtained in a similar manner, except using a piecewise linear approximation determined from the still air photograph analysis.
+
+\begin{table}[htbp]
+\caption{Parameters used in the Cauchy model to predict the drag force and porosity of the existing floodplain vegetation at Lopen Brook.}
+\centering
+\sisetup{range-phrase = --}
+\begin{footnotesize}
+\begin{tabular}{lSS[table-format=1.3]S[table-format=1.2]SS[table-format=3.0]S[table-format=-1.3]}
+\toprule
+\multirow{2}{*}{Species} & {$\theta$} & {\Cd} & {$H$} & {$W$} & {$EI$} & {\vogel} \\ 
+ & {(-)} & {(-)} & {(m)} & {(m)} & {(\bstiff)} & {(-)} \\ \midrule
+\alnus & \numrange{0.995}{0.63} & 0.835 & 2.57 & \numrange{0.19}{1.68} & 140 & -0.734 \\
+\populus & \numrange{0.997}{0.608} & 0.854 & 2.92 & \numrange{0.16}{1.73} & 182 & -0.822 \\
+\salix & \numrange{0.998}{0.709} & 1.056 & 3 & \numrange{0.12}{1.49} & 113 & -0.791 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:s2-veg-params}
+\end{table}
+
+The model was run with the same topography and boundary conditions as for scenario 1, with the addition of the drag force and blockage effect within the woodland areas. The inundation areas for each of the flood return periods (Q5--Q100) are compared to those from scenario 1 in Fig.~\ref{fig:s2-inundation-area}. It is evident that while the woodland does reduce total inundation area for each of the return periods, the overall effect is very minor (0.03\% to 0.44\%).
 
 \begin{figure}[htbp]
 \centering
