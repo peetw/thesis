@@ -88,14 +88,17 @@ set ytics 50
 
 # Foliated
 @SET_FOL
-plot	for [i=26:61:5] DATA u i:i+1 w linesp
+style(n) = (n-21)/5
+
+plot	for [i=31:61:5] DATA u i:i+1 w linesp lt style(i)
 
 
 # Defoliated
 @SET_DEFOL
 style(n) = (n-21)/5
 
-plot	for [i=36:46:5] DATA u i:i+2 w linesp lt style(i), \
+plot	for [i=26:26:5] DATA u i:i+2 w linesp lt style(i), \
+		for [i=36:46:5] DATA u i:i+2 w linesp lt style(i), \
 		for [i=56:61:5] DATA u i:i+2 w linesp lt style(i)
 
 # Key
