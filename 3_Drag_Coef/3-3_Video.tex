@@ -33,33 +33,38 @@ As opposed to the image analysis in the previous section, where the area per pix
 \subsection{Front Camera}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-Front facing camera only present for one specimen, initial tests showed a variation of up to 2.66\% in the drag force due to wake effect
+Since the longitudinal camera was fixed in position, both rear and front facing video footage was captured, depending on whether the towing carriage was travelling in a forward or backward direction respectively. However, during initial testing on the foliated willow specimen S1, it was observed that there was a variation of up to 2.66\% in the measured drag force due to wake effects caused by the front facing camera. Therefore, the camera was removed from its mounting in all other tests where the carriage travelled in a backwards direction.
+
+In this study, the front facing footage for the S1 specimen is analysed regardless as the observed variation is deemed to be within acceptable limits. The cropped raw and processed stills for each velocity from the footage for a single backwards-travelling run are presented in Fig.~\ref{fig:vid-front-S1}. The processed binary images were obtained using the fully automated method described above.
 
 \begin{figure}[htbp]
 \centering
-\subfloat[$U = 0$~\mps]{\label{fig:vid-front-S1-0-000}\includegraphics[height=0.15\textheight]{vid-front-S1-0-000}}
+\setkeys{Gin}{height=0.15\textheight}
+\subfloat[$U = 0$~\mps]{\label{fig:vid-front-S1-0-000}\includegraphics{vid-front-S1-0-000}}
 \hfill
-\subfloat[$U = 0.25$~\mps]{\label{fig:vid-front-S1-0-250}\includegraphics[height=0.15\textheight]{vid-front-S1-0-250}}
+\subfloat[$U = 0.25$~\mps]{\label{fig:vid-front-S1-0-250}\includegraphics{vid-front-S1-0-250}}
 \\
-\subfloat[$U = 0.5$~\mps]{\label{fig:vid-front-S1-0-500}\includegraphics[height=0.15\textheight]{vid-front-S1-0-500}}
+\subfloat[$U = 0.5$~\mps]{\label{fig:vid-front-S1-0-500}\includegraphics{vid-front-S1-0-500}}
 \hfill
-\subfloat[$U = 0.75$~\mps]{\label{fig:vid-front-S1-0-750}\includegraphics[height=0.15\textheight]{vid-front-S1-0-750}}
+\subfloat[$U = 0.75$~\mps]{\label{fig:vid-front-S1-0-750}\includegraphics{vid-front-S1-0-750}}
 \\
-\subfloat[$U = 1$~\mps]{\label{fig:vid-front-S1-1-000}\includegraphics[height=0.15\textheight]{vid-front-S1-1-000}}
+\subfloat[$U = 1$~\mps]{\label{fig:vid-front-S1-1-000}\includegraphics{vid-front-S1-1-000}}
 \hfill
-\subfloat[$U = 1.25$~\mps]{\label{fig:vid-front-S1-1-250}\includegraphics[height=0.15\textheight]{vid-front-S1-1-250}}
+\subfloat[$U = 1.25$~\mps]{\label{fig:vid-front-S1-1-250}\includegraphics{vid-front-S1-1-250}}
 \\
-\subfloat[$U = 1.5$~\mps]{\label{fig:vid-front-S1-1-500}\includegraphics[height=0.15\textheight]{vid-front-S1-1-500}}
+\subfloat[$U = 1.5$~\mps]{\label{fig:vid-front-S1-1-500}\includegraphics{vid-front-S1-1-500}}
 \hfill
-\subfloat[$U = 1.75$~\mps]{\label{fig:vid-front-S1-1-750}\includegraphics[height=0.15\textheight]{vid-front-S1-1-750}}
+\subfloat[$U = 1.75$~\mps]{\label{fig:vid-front-S1-1-750}\includegraphics{vid-front-S1-1-750}}
 \caption{Raw and processed frames at each velocity for a single test run of the foliated willow specimen S1. The camera was positioned in front of the specimen as it was towed.}
 \label{fig:vid-front-S1}
 \end{figure}
 
+The resulting variation in projected area with velocity for the foliated willow specimen S1 is shown in Fig.~\ref{fig:Ap-vs-U-front-fol}. The average pixel count is used where towing velocities were repeated during multiple runs, with the error bars showing the minimum and maximum values. As might be expected, the projected area decreases fairly rapidly with velocity and by 1~\mps is reduced to around half its original value. At the highest velocity available in the video footage ($U = 1.75$~\mps), the projected area is reduced by roughly 70\%. From Fig.~\ref{fig:Ap-vs-U-front-fol}, it appears that the rate of the reduction in projected area is greatest at the lower velocities ($U < 0.75$~\mps).
+
 \begin{figure}[htbp]
 \centering
 \includegraphics{Ap-vs-U-front-fol}
-\caption{Variation in projected area with velocity for the foliated willow specimen S1, determined from the front facing video footage. Errorbars show minimum and maximum values where velocities were repeated during multiple runs.}
+\caption{Variation in projected area with velocity for the foliated willow specimen S1, determined from the front facing video footage. Error bars show minimum and maximum values where velocities were repeated during multiple runs.}
 \label{fig:Ap-vs-U-front-fol}
 \end{figure}
 
@@ -80,7 +85,7 @@ Front facing camera only present for one specimen, initial tests showed a variat
 \begin{figure}[htbp]
 \centering
 \includegraphics{Ap-vs-U-rear-fol}
-\caption{Variation in projected area with velocity for the selected foliated specimens, determined from the rear facing video footage. Errorbars show minimum and maximum values where velocities were repeated during multiple runs.}
+\caption{Variation in projected area with velocity for the selected foliated specimens, determined from the rear facing video footage. Error bars show minimum and maximum values where velocities were repeated during multiple runs.}
 \label{fig:Ap-vs-U-rear-fol}
 \end{figure}
 
