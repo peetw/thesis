@@ -43,7 +43,9 @@ plot for [idx in "A3 A5 S1 S4 S6 S6B2"] DATA index idx u 1:2:3:4 w yerrorlines p
 # PLOT REAR DEFOL
 ##################################################################################################################
 
-#DATA = "../data/Ap-Cd-rear-defol.csv"
-#set output "../images/Ap-vs-U-rear-defol.pdf"
+DATA = "../data/Ap-Cd-rear-defol.csv"
+set output "../images/Ap-vs-U-rear-defol.pdf"
+set xrange [0:3]
+set xtics 1
 
-#plot for [idx in "A3"] DATA index idx u 1:2:3:4 w yerrorlines t idx
+plot for [idx in "A1 A3 P1 S1"] DATA index idx u 1:2:3:4 w linespoints ps 0.6 t idx
