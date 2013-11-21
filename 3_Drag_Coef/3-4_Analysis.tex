@@ -1,6 +1,6 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section{Drag Force Analysis}
+\section{Drag Coefficient Relationships}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
@@ -8,44 +8,63 @@
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Impact of Foliage}
+\subsection{Quasi-stiff}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The testing of foliated and defoliated specimens allows the impact of foliage on the overall drag force to be investigated by considering the ratio of the total foliated drag force to the defoliated drag force, \ie $F_{fol} = (F_{tot} - F_{defol}) / F_{tot}$. This analysis showed that as the velocity increases, the percentage of the drag force caused by foliage rapidly decreases until it becomes relatively constant with velocity for a given specimen (Fig.~\ref{fig:foliage-drag}). This suggests that the reconfiguration and streamlining of the foliage (but not necessarily the entire tree) mostly occurs below a certain threshold velocity (see also \citealp{Dittrich-12, Aberle-13}).
+\begin{equation}
+C_{d0} = \frac{2 F}{\rho A_{p0} U^2}
+\label{eq:Cd-quasi-stiff}
+\end{equation}
 
-\begin{figure}[htb]
+\begin{figure}[htbp]
 \captionsetup[subfigure]{labelformat=empty}
 \centering
-\subfloat[]{\label{fig:foliage-drag-alnus}\includegraphics{foliage-drag-alnus}}
+\subfloat[]{\label{fig:Cd0-vs-U-fol}\includegraphics{Cd0-vs-U-fol}}
 \hfill
-\subfloat[]{\label{fig:foliage-drag-populus}\includegraphics{foliage-drag-populus}}
-\\
-\hfill
-\subfloat[]{\label{fig:foliage-drag-salix}\includegraphics{foliage-drag-salix}}
-\hfill{}
-\caption{Proportion of total drag force caused by foliage for the: (a) alder; (b) poplar; and (c) willow specimens.}
-\label{fig:foliage-drag}
+\subfloat[]{\label{fig:Cd0-vs-U-defol}\includegraphics{Cd0-vs-U-defol}}
+\caption{Variation in quasi-stiff drag coefficient with velocity for the: (a) foliated; and (b) defoliated specimens.}
+\label{fig:Cd0-vs-U}
 \end{figure}
 
-From examination of where the effect of foliage begins to become constant with velocity in Fig.~\ref{fig:foliage-drag}, the threshold velocity appears to range from 0.35~\mps to 0.75~\mps. This is in agreement with the findings of \citet{Vastila-13}, who observed that the reconfiguration of foliated \textit{Populus nigra} branches was mostly complete at flow velocities of 0.6~\mps. At velocities below this threshold, the foliage is responsible for a significant proportion (40\% to 75\%) of the total drag force. At higher velocities, the contribution of foliage to the total drag force is reduced and ranges from 10\% to 50\%.
+\begin{equation}
+\Reyn = \frac{U A^{1/2}_{p0}}{\nu}
+\label{eq:Re-Ap}
+\end{equation}
+
+\begin{figure}[htbp]
+\captionsetup[subfigure]{labelformat=empty}
+\centering
+\subfloat[]{\label{fig:Cd0-vs-Re-fol}\includegraphics{Cd0-vs-Re-fol}}
+\hfill
+\subfloat[]{\label{fig:Cd0-vs-Re-defol}\includegraphics{Cd0-vs-Re-defol}}
+\caption{Variation in quasi-stiff drag coefficient with Reynolds number for the: (a) foliated; and (b) defoliated specimens. The projected area in still air was used as the characteristic length scale when calculating the Reynolds number.}
+\label{fig:Cd0-vs-Re}
+\end{figure}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Drag Coefficient Relationships}
+\subsection{Flexible}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-.
+The drag coefficient is calculated as given in Eq.~\eqref{eq:Cd-classical}, \ie the actual projected area
 
+\begin{figure}[htbp]
+\centering
+\includegraphics{Cd-vs-U-front-fol}
+\caption{Variation in drag coefficient with velocity for the foliated willow specimen S1. The projected area was determined from the front-facing video footage.}
+\label{fig:Cd-vs-U-front-fol}
+\end{figure}
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsubsection{Theory}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{figure}[htbp]
+\centering
+\includegraphics{Cd-vs-U-rear-fol}
+\caption{Variation in drag coefficient with velocity for the selected foliated specimens. The projected area was determined from the rear-facing video footage.}
+\label{fig:Cd-vs-U-rear-fol}
+\end{figure}
 
-.
-
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsubsection{Results}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-.
+\begin{figure}[htbp]
+\centering
+\includegraphics{Cd-vs-U-rear-defol}
+\caption{Variation in drag coefficient with velocity for the selected defoliated specimens. The projected area was determined from the rear-facing video footage.}
+\label{fig:Cd-vs-U-rear-defol}
+\end{figure}
