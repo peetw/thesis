@@ -33,6 +33,8 @@ lab_plot(s) = sprintf('set label 1 "(%s)" at screen 0.23,0.875 font ",18"', s)
 
 set output "../images/Cd0-vs-Re-fol.pdf"
 eval lab_plot("a")
+set label 2 "S2" at 1E5,5 center font ",18"
+set arrow 1 from 7.25E4,3.9 to 3E4,1.85
 
 plot	DATA_FOL index 0:4 u 2:3 lt 1 pt 1 notitle, \
 		1/0 w linespoints lt 1 pt 1 t "Alnus", \
@@ -48,6 +50,8 @@ plot	DATA_FOL index 0:4 u 2:3 lt 1 pt 1 notitle, \
 
 set output "../images/Cd0-vs-Re-defol.pdf"
 eval lab_plot("b")
+unset label 2
+unset arrow 1
 
 plot	DATA_DEFOL index "A1" u 2:3 lt 1 pt 1 t "A1", \
 		DATA_DEFOL index "P1" u 2:3 lt 2 pt 4 t "P1", \
