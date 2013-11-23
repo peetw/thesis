@@ -11,10 +11,16 @@ As previously discussed, a common approach for modelling the drag force of veget
 \subsection{Quasi-stiff}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+Knowing the variation in projected area (and thus drag coefficient) with velocity is interesting from a theoretical point of view; however, it has limited scope in current modelling techniques since it is impractical to determine such relationships for every type of vegetation that may be required at each site under modelling consideration. Therefore, a more practical solution is suggested here, whereby only the projected area in still air is required. This metric can be determined on-site via non-destructive photo-analysis methods. The first step is to define a `quasi-stiff' drag coefficient:
+%
 \begin{equation}
 C_{d0} = \frac{2 F}{\rho A_{p0} U^2}
 \label{eq:Cd-quasi-stiff}
 \end{equation}
+%
+where $F$ is the drag force; $\rho$ is the fluid density; $U$ is the flow velocity; and $A_{p0}$ is the projected area in still air for a particular specimen (see Fig.~\ref{fig:specimen-Ap}).
+
+Since the projected area in still air is a constant, the quasi-stiff drag coefficient $C_{d0}$ will also incorporate any effects due to the specimen reconfiguring at higher velocities. The resulting variations in quasi-stiff drag coefficient with velocity are presented in Figs.~\ref{fig:Cd0-vs-U-fol} and \ref{fig:Cd0-vs-U-defol} for the foliated and defoliated specimens, respectively. It should be noted that the projected areas in still air for the defoliated specimens A1 and S1 have been estimated from their one-sided stem area.
 
 \begin{figure}[htbp]
 \captionsetup[subfigure]{labelformat=empty}
@@ -25,6 +31,8 @@ C_{d0} = \frac{2 F}{\rho A_{p0} U^2}
 \caption{Variation in quasi-stiff drag coefficient with velocity for the: (a) foliated; and (b) defoliated specimens.}
 \label{fig:Cd0-vs-U}
 \end{figure}
+
+It can be seen from Fig.~\ref{fig:Cd0-vs-U-fol} that the majority of the foliated specimens follow a similar pattern. The quasi-stiff drag coefficient decreases rapidly with velocity from an initial value of around unity, before the rate of change with velocity slows at higher velocities ($U \approx 0.75$~\mps). There appears to be little variation between species, although the poplar specimens tend to have a lower quasi-stiff drag coefficient. However, while the foliated willow specimen S2 follows the pattern described, the magnitude of its quasi-stiff drag coefficient is almost twice that of the remaining specimens.
 
 \begin{equation}
 \Reyn = \frac{U A^{1/2}_{p0}}{\nu}
@@ -39,6 +47,13 @@ C_{d0} = \frac{2 F}{\rho A_{p0} U^2}
 \subfloat[]{\label{fig:Cd0-vs-Re-defol}\includegraphics{Cd0-vs-Re-defol}}
 \caption{Variation in quasi-stiff drag coefficient with Reynolds number for the: (a) foliated; and (b) defoliated specimens. The projected area in still air was used as the characteristic length scale when calculating the Reynolds number.}
 \label{fig:Cd0-vs-Re}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{Cd0-vs-Re-fit}
+\caption{Lines of best fit for the variation in quasi-stiff drag coefficient with Reynolds number for the foliated willow specimens. The projected area in still air was used as the characteristic length scale when calculating the Reynolds number.}
+\label{fig:Cd0-vs-Re-fit}
 \end{figure}
 
 
