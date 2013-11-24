@@ -93,21 +93,21 @@ plot	TMP index 0 u 1:3 w points pt 4 ps 0.5 notitle, \
 
 set datafile separator ","
 set table TMP
-plot for[i=46:101:5] DATA u 1:i notitle
+plot	for[i=46:101:5] DATA u 1:i notitle
 unset table
 set datafile separator " "
 
-A = 100.5		# Manually adjust
-B = -4.1		# Manually adjust
-C = 37.7		# Values from fit
-D = 12.0		# Values from fit
+A = 100.3		# Manually adjust
+B = -4.6		# Manually adjust
+C = 36.2		# Values from fit
+D = 11.7		# Values from fit
 f(x) = A + (B-A) / (1 + exp((x-C)/D))	# Sigmoid logistic function, adjusted for scale
-fit f(x) TMP u 1:3 via C,D
+fit f(x) TMP u (column(-2) == 1 ? NaN : $1):3 via C,D
 
 SSR = FIT_WSSR
 
 g(x) = mean
-fit g(x) TMP u 1:3 via mean
+fit g(x) TMP u (column(-2) == 1 ? NaN : $1):3 via mean
 
 SST = FIT_WSSR
 R2 = 1 - SSR/SST
@@ -115,7 +115,9 @@ R2 = 1 - SSR/SST
 set output "../images/Ap-vs-height-salix.pdf"
 eval lab_plot("c")
 
-plot	TMP u 1:3 w points pt 2 ps 0.5 notitle, \
+plot	TMP index 0 u 1:3 w points pt 2 ps 0.5 notitle, \
+		TMP index 1 u 1:3 w points pt 4 ps 0.5 notitle, \
+		TMP index 2::1 u 1:3 w points pt 2 ps 0.5 notitle, \
 		f(x) w lines lt 1 t "R^2 = ".sprintf("%.3f",R2)
 
 
