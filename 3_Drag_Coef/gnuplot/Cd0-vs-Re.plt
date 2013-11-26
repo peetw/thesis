@@ -18,7 +18,7 @@ set logscale xy
 set format xy "10^{%L}"
 set xtics scale 0.5 font ",18"
 set ytics scale 0.5 font ",18"
-set key Left reverse box lw 0.5 height 0.3 samplen 3 font ",18"
+set key Left reverse box lw 0.5 height 0.3 width 0.75 samplen 3 font ",18"
 
 set bmargin 2.75
 set style data linespoints
@@ -35,11 +35,11 @@ set output "../images/Cd0-vs-Re-fol.pdf"
 eval lab_plot("a")
 
 plot	DATA_FOL index 0:4 u 2:3 lt 1 pt 1 notitle, \
-		1/0 w linespoints lt 1 pt 1 t "Alnus", \
+		1/0 w linespoints lt 1 pt 1 t "Alder", \
 		DATA_FOL index 5:7 u 2:3 lt 2 pt 4 notitle, \
-		1/0 w linespoints lt 2 pt 4 t "Populus", \
+		1/0 w linespoints lt 2 pt 4 t "Poplar", \
 		DATA_FOL index 8::1 u 2:3 lt 3 pt 6 notitle, \
-		1/0 w linespoints lt 3 pt 6 t "Salix"
+		1/0 w linespoints lt 3 pt 6 t "Willow"
 
 
 ##################################################################################################################
@@ -48,7 +48,6 @@ plot	DATA_FOL index 0:4 u 2:3 lt 1 pt 1 notitle, \
 
 set output "../images/Cd0-vs-Re-defol.pdf"
 eval lab_plot("b")
-set key width 0.75
 
 plot	DATA_DEFOL index "A1" u 2:3 lt 1 pt 1 t "A1", \
 		DATA_DEFOL index "P1" u 2:3 lt 2 pt 4 t "P1", \
