@@ -49,18 +49,18 @@ RSQ_pow = 1 - SSR/SST
 # LOG REGR
 ##################################################################################################################
 
-f_log(x) = K_log * log(x) + b_log
+#f_log(x) = K_log * log(x) + b_log
 
-K_log = -0.25
-b_log = 5
-fit f_log(x) DATA index 8::1 u 2:3 via K_log,b_log
-SSR = FIT_WSSR
+#K_log = -0.25
+#b_log = 5
+#fit f_log(x) DATA index 8::1 u 2:3 via K_log,b_log
+#SSR = FIT_WSSR
 
-mean = 1
-fit g(x) DATA index 8::1 u 2:3 via mean
-SST = FIT_WSSR
+#mean = 1
+#fit g(x) DATA index 8::1 u 2:3 via mean
+#SST = FIT_WSSR
 
-RSQ_log = 1 - SSR/SST
+#RSQ_log = 1 - SSR/SST
 
 
 ##################################################################################################################
@@ -92,7 +92,6 @@ RSQ_exp = 1 - SSR/SST
 
 plot	DATA index 8::1 u 2:3 lt 3 pt 6 notitle, \
 		f_pow(x) w lines lt 1 lw 2 t sprintf("Power\t\t(R^2 = %.2f)", RSQ_pow), \
-		f_log(x) w lines lt 2 lw 2 t sprintf("Logarithmic\t(R^2 = %.2f)", RSQ_log), \
 		f_exp(x) w lines lt 4 lw 2 t sprintf("Exponential\t(R^2 = %.2f)", RSQ_exp)
 
 !rm fit.log
