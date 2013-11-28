@@ -47,7 +47,7 @@ where $\nu$ is the kinematic viscosity of the fluid; and $A_{p0}$ is the project
 
 The use of the projected area in still air as the characteristic length scale differs from the typical Reynolds number definition for vegetation, where either the flow depth or stem diameter are utilized. However, it is proposed here since the stem diameter provides no information on the remaining portion of the plant or tree. Further, the exclusive use of the projected area in still air minimizes the number of parameters required.
 
-The variation in quasi-stiff drag coefficient is re-plot against the area Reynolds number \eqref{eq:Re-Ap} in Figs.~\ref{fig:Cd0-vs-Re-fol} and \ref{fig:Cd0-vs-Re-defol} for the foliated and defoliated specimens, respectively. It can be seen that the foliated alder and poplar specimens collapse onto roughly a single line for their respective species, implying that the current definition of the Reynolds number is a useful metric. However, the willow specimens are not so tightly grouped and there appears to be less of a definite relationship between the quasi-stiff drag coefficient and the area Reynolds number.
+The variation in quasi-stiff drag coefficient is re-plot against the area Reynolds number \eqref{eq:Re-Ap} in Figs.~\ref{fig:Cd0-vs-Re-fol} and \ref{fig:Cd0-vs-Re-defol} for the foliated and defoliated specimens, respectively. It can be seen that the foliated alder and poplar specimens collapse onto roughly a single line for their respective species, implying that the current definition of the Reynolds number is a useful metric. However, the willow specimens are not so tightly grouped and there appears to be less of a singular relationship between the quasi-stiff drag coefficient and the area Reynolds number.
 
 \begin{figure}[htbp]
 \captionsetup[subfigure]{labelformat=empty}
@@ -74,9 +74,35 @@ C_{d0} =
 \label{eq:Cd0-Re}
 \end{equation}
 %
-where $C$ is a constant value, equal to the initial value for $C_{d0}$; $\Reyn_t$ is a threshold Reynolds number; $\alpha$ is a power law coefficient; and $p$ is a power to be found through regression analysis.
+where $\Reyn_t$ is a threshold Reynolds number; $C$ is a constant value, equal to the initial value for $C_{d0}$; $\alpha$ is a power law coefficient; and $p$ is a power to be found through regression analysis.
 
-The model assumes that the quasi-stiff drag coefficient does not increase dramatically at low Reynolds numbers due to viscous skin friction (see Fig.~\ref{fig:Cd-vs-Re} for $\Reyn < 100$), since these effects would not be of practical interest when modelling floodplain vegetation where the Reynolds numbers are typically much greater. In order to find values for $C$, $\Reyn_t$, $\alpha$ and $p$ for each of the three species, a regression analysis was applied in an iterative fashion. At each iteration the threshold Reynolds number $\Reyn_t$ was increased, up to an arbitrary limit of $\Reyn = \num{3e5}$, determined from visual inspection of Fig.~\ref{fig:Cd0-vs-Re-fol}. Once complete, the parameters from the regression analysis with the greatest coefficient of determination \Rsq were selected. Regression analyses were not applied to the defoliated specimens due to the small sample size.
+The model assumes that the quasi-stiff drag coefficient does not increase dramatically at low Reynolds numbers due to viscous skin friction (see Fig.~\ref{fig:Cd-vs-Re} for $\Reyn < 100$), since these effects would not be of practical interest when modelling floodplain vegetation where the Reynolds numbers are typically much greater. In order to find values for $\Reyn_t$, $C$, $\alpha$ and $p$ for each of the three species, a regression analysis was applied in an iterative fashion. At each iteration the threshold Reynolds number $\Reyn_t$ was increased, up to an arbitrary limit of $\Reyn = \num{3e5}$, determined from visual inspection of Fig.~\ref{fig:Cd0-vs-Re-fol}. Once complete, the parameters from the regression analysis with the greatest coefficient of determination \Rsq were selected (see Table~\ref{tab:Cd0-vs-Re-params}). Regression analyses were not applied to the defoliated specimens due to the small sample sizes for each species.
+
+\begin{table}[htbp]
+\caption{Regression parameters for the proposed model describing the variation in quasi-stiff drag coefficient with Reynolds number for the foliated specimens.}
+\centering
+\begin{footnotesize}
+\begin{tabular}{lSS[table-format=1.3]S[table-format=3]S[table-format=-1.3]S[table-format=1.3]}
+\toprule
+{Species} & $\Reyn_t$ & $C$ & $\alpha$ & $p$ & \Rsq \\ \midrule
+\alnus & \num{7e4} & 0.959 & 531 & -0.59 & 0.884 \\
+\populus & \num{7e4} & 0.678 & 141 & -0.493 & 0.791 \\
+\salix & \num{5e4} & 0.883 & 379 & -0.554 & 0.689 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:Cd0-vs-Re-params}
+\end{table}
+
+From Table~\ref{tab:Cd0-vs-Re-params}, it can be seen that the threshold area Reynolds number is similar across the three species and corresponds to a velocity of roughly 0.15~\mps, which agrees with the variation shown in Fig.~\ref{fig:Cd0-vs-U-fol} and \ref{fig:Cd0-vs-Re-fol}. The power to which the Reynolds number is raised in Eq.~\eqref{eq:Cd0-Re} is also fairly consistent, only varying between $-0.49$ and $-0.59$ for the poplar and alder species, respectively. However, the coefficient of determination varies quite significantly between the species, with there being a good fit for the alder specimens and a somewhat average fit for the willow specimens. The sample size for the alder species is smaller than that for the willow, so it is hard to conclude whether the discrepancy is due to physical processes or sample size. The relationships none-the-less capture the main variation in quasi-stiff drag coefficient, as illustrated in Fig.~\ref{fig:Cd0-vs-Re-fit} for the foliated willow specimens.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{Cd0-vs-Re-fit}
+\caption{Proposed model for the variation in quasi-stiff drag coefficient with Reynolds number for the foliated willow specimens. The projected area in still air was used as the characteristic length scale when calculating the Reynolds number.}
+\label{fig:Cd0-vs-Re-fit}
+\end{figure}
+
+Although the power law described in Eq.~\eqref{eq:Cd0-Re} is asymptotic with the $x$ axis (\ie $C_{d0} > 0$), it is expected that the quasi-stiff drag coefficient becomes independent of the Reynolds number for $\Reyn \gg \num{1e6}$, similar to the effect for isolated cylinders \citep{Douglas-05}. However, this is not incorporated into the current model since it is unlikely that riparian flood flows under modelling consideration will achieve such high Reynolds numbers ($U_{max} = 4$~\mps for the foliated specimens tested in this study).
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
