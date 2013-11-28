@@ -125,7 +125,7 @@ C^{*}_{d} =
 		C^{*}_{d0} &:\quad \Reyn \le \Reyn_t\\
 		\alpha \Reyn^{p} &:\quad \Reyn > \Reyn_t
 	\end{cases}
-\label{eq:Cd0-Re}
+\label{eq:Cd0-Re-model}
 \end{equation}
 %
 where $\Reyn_t$ is a threshold Reynolds number; $C^{*}_{d0}$ is a constant value, equal to the initial value for $C^{*}_{d}$; $\alpha$ is a power law coefficient; and $p$ is a power to be found through regression analysis.
@@ -147,7 +147,7 @@ The model assumes that the quasi-stiff drag coefficient does not increase dramat
 \label{tab:Cd0-vs-Re-params}
 \end{table}
 
-From Table~\ref{tab:Cd0-vs-Re-params}, it can be seen that the threshold area Reynolds number is very similar across the three species and corresponds to a velocity of roughly 0.2~\mps, which agrees with the variation shown in Figs.~\ref{fig:Cd0-vs-U-fol} and \ref{fig:Cd0-vs-Re-fol}. The power to which the Reynolds number is raised in Eq.~\eqref{eq:Cd0-Re} is also fairly consistent, only ranging between $-0.54$ and $-0.67$. However, the value for $\alpha$ varies quite significantly between the species, with there being an order of magnitude difference between the poplar specimens and the other two species. The sample sizes for the alder and poplar species are smaller than that for the willow, so it is hard to conclude whether the discrepancy is due to physical processes, differences in species' homogeneity, or sample size.
+From Table~\ref{tab:Cd0-vs-Re-params}, it can be seen that the threshold area Reynolds number is very similar across the three species and corresponds to a velocity of roughly 0.2~\mps, which agrees with the variation shown in Figs.~\ref{fig:Cd0-vs-U-fol} and \ref{fig:Cd0-vs-Re-fol}. The power to which the Reynolds number is raised in Eq.~\eqref{eq:Cd0-Re-model} is also fairly consistent, only ranging between $-0.54$ and $-0.67$. However, the value for $\alpha$ varies quite significantly between the species, with there being an order of magnitude difference between the poplar specimens and the other two species. The sample sizes for the alder and poplar species are smaller than that for the willow, so it is hard to conclude whether the discrepancy is due to physical processes, differences in species' homogeneity, or sample size.
 
 The relationships none-the-less capture the main variation in quasi-stiff drag coefficient, with the coefficient of determination ranging from 0.819 to 0.923. The resulting relationship for the foliated willow specimens is illustrated in Fig.~\ref{fig:Cd0-vs-Re-fit}.
 
@@ -158,7 +158,7 @@ The relationships none-the-less capture the main variation in quasi-stiff drag c
 \label{fig:Cd0-vs-Re-fit}
 \end{figure}
 
-Although the power law described in Eq.~\eqref{eq:Cd0-Re} is asymptotic with the $x$ axis (\ie $C^{*}_{d} > 0$), it is expected that the quasi-stiff drag coefficient becomes independent of the Reynolds number for $\Reyn \gg \num{1e6}$, similar to the effect for isolated cylinders \citep{Douglas-05}. However, this is not incorporated into the current model since it is unlikely that riparian flood flows under modelling consideration will achieve such high Reynolds numbers ($U_{max} = 4$~\mps for the foliated specimens tested in this study).
+Although the power law described in Eq.~\eqref{eq:Cd0-Re-model} is asymptotic with the $x$ axis (\ie $C^{*}_{d} > 0$), it is expected that the quasi-stiff drag coefficient becomes independent of the Reynolds number for $\Reyn \gg \num{1e6}$, similar to the effect for isolated cylinders \citep{Douglas-05}. However, this is not incorporated into the current model since it is unlikely that riparian flood flows under modelling consideration will achieve such high Reynolds numbers ($U_{max} = 4$~\mps for the foliated specimens tested in this study).
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
