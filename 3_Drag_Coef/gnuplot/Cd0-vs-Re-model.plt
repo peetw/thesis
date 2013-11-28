@@ -29,9 +29,9 @@ specimen(i) = system(sprintf("awk -F, 'NR == 1 {print $%i}' %s", i, DATA))
 Ap(i) = real(system(sprintf("awk -F, '$1 == \"%s\" {print $2}' %s | sed 's/NULL/NaN/'", specimen(i), AP_DATA)))
 Re(i,U) = U * sqrt(Ap(i)) / 1.3E-6
 
-Cd_alnus(Re) = (Re <= 7E4 ? 0.959 : 531 * Re**-0.59)
-Cd_populus(Re) = (Re <= 7E4 ? 0.678 : 141 * Re**-0.493)
-Cd_salix(Re) = (Re <= 5E4 ? 0.883 : 379 * Re**-0.554)
+Cd_alnus(Re) = (Re <= 9E4 ? 0.994 : 1640 * Re**-0.661)
+Cd_populus(Re) = (Re <= 9E4 ? 0.756 : 294 * Re**-0.540)
+Cd_salix(Re) = (Re <= 1E4 ? 0.891 : 2004 * Re**-0.671)
 
 F_alnus(i,U) = 0.5 * 1000 * Cd_alnus(Re(i,U)) * Ap(i) * U**2
 F_populus(i,U) = 0.5 * 1000 * Cd_populus(Re(i,U)) * Ap(i) * U**2
