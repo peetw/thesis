@@ -11,7 +11,7 @@ DATA_DEFOL = "../data/Cd0-vs-U-Re-defol.csv"
 set datafile separator ","
 
 set xlabel "{/NimbusRomNo9L-ReguItal Re} (-)" offset 0,0.6
-set ylabel "{/NimbusRomNo9L-ReguItal C_{d}}_0 (-)" offset 1,0
+set ylabel "{/NimbusRomNo9L-ReguItal C@^{*}_{d}} (-)" offset 1,0
 set xrange [1E4:1E7]
 set yrange [1E-2:1E1]
 set logscale xy

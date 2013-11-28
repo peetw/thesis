@@ -12,7 +12,7 @@ DATA = "../data/Cd0-vs-U-Re-fol.csv"
 set datafile separator ","
 
 set xlabel "{/NimbusRomNo9L-ReguItal Re} (-)" offset 0,0.5
-set ylabel "{/NimbusRomNo9L-ReguItal C_{d}}_0 (-)" offset 0.5,0
+set ylabel "{/NimbusRomNo9L-ReguItal C@^{*}_{d}} (-)" offset 0.5,0
 set xrange [1E4:1E7]
 set yrange [1E-2:1E1]
 set logscale xy
