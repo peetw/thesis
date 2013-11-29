@@ -11,14 +11,14 @@ As previously discussed, a common approach for modelling the drag force of veget
 \subsection{Flexible}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The quantification of the reconfiguration that the tested specimens underwent with increasing hydrodynamic load is presented in the previous section and allows the variation in drag coefficient with velocity to be explicitly calculated using Eq.~\eqref{eq:Cd-classical}.
+The quantification of the reconfiguration that the tested specimens underwent with increasing hydrodynamic load is presented in the previous section. The resulting variation in projected area with towing velocity thus allows the drag coefficient to be explicitly calculated using Eq.~\eqref{eq:Cd-classical}. The specimens are again divided into groups depending on the available video footage (\ie front-facing foliated, and foliated and defoliated rear-facing analyses).
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Foliated}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-stuff
+Taking the variation in projected area from the front-facing camera for the single willow specimen S1, the variation in drag coefficient is plot in Fig.~\ref{fig:Cd-vs-U-front-fol}. The error bars do not represent the error with respect to the exact value, but are indicators of the minimum and maximum values obtained when velocities were repeated and filmed during multiple runs.
 
 \begin{figure}[htbp]
 \centering
@@ -27,6 +27,12 @@ stuff
 \label{fig:Cd-vs-U-front-fol}
 \end{figure}
 
+It can be seen that the drag coefficient is relatively constant, even at higher velocities where significant reconfiguration of the willow specimen S1 was observed (Fig.~\ref{fig:vid-front-S1}). This is somewhat surprising since it might be expected that the proportion of pressure to skin friction drag would change as the specimen becomes more deformed or `streamlined'. Assuming that the skin friction coefficient is a magnitude of order smaller than the pressure drag coefficient, this would then result in a reduction in the overall drag coefficient $C_d$.
+
+Unfortunately it is difficult to determine the accuracy of the method used to obtain the variation in projected area (and thus drag coefficient), since only one specimen was recorded using the front-facing camera. It is noted though that the reported magnitude of around unity is very similar to the value for an isolated cylinder at comparable Reynolds numbers. This value is also typically used in modelling studies when calculating the vegetative drag force. However, such models do not generally take into account the reduction in projected area for flexible vegetation (\eg Figs.~\ref{fig:Ap-vs-U-front-fol}--\ref{fig:Ap-vs-U-rear-defol}) and therefore cannot accurately predict the variation in drag force with velocity.
+
+In addition to the data from the front-facing video camera, the variation in projected area for a number of the foliated specimens was previously determined from the rear-facing video footage (Fig.~\ref{fig:Ap-vs-U-rear-fol}). The resulting variation in drag coefficient with towing velocity is presented in Fig.~\ref{fig:Cd-vs-U-rear-fol}.
+
 \begin{figure}[htbp]
 \centering
 \includegraphics{Cd-vs-U-rear-fol}
@@ -34,10 +40,14 @@ stuff
 \label{fig:Cd-vs-U-rear-fol}
 \end{figure}
 
+In contrast with the front-facing data, the rear-facing analysis shows that the drag coefficient does indeed decrease with increasing velocity (Fig.~\ref{fig:Cd-vs-U-rear-fol}). The initial drag coefficient for the majority of the specimens ($C_d \approx 1.1$) is similar to the initial value for the foliated willow specimen S1 from the front-facing analysis (Fig.~\ref{fig:Cd-vs-U-front-fol}). However, the drag coefficient decreases rapidly with velocity until a `threshold' of $U \approx 1$~\mps, beyond which the drag coefficient is relatively constant and ranges from 0.33 to 0.54, depending on the specimen. This behaviour is more consistent with the previously discussed proportions of pressure and skin friction drag.
+
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Defoliated}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+.
 
 \begin{figure}[htbp]
 \centering
@@ -115,7 +125,7 @@ Although there are a limited number of specimens for which the defoliated projec
 \subsubsection{Model}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-For an empirical model, the curves in Figs.~\ref{fig:Cd0-vs-U-fol} and \ref{fig:Cd0-vs-U-defol} suggest that a power law relationship between the quasi-stiff drag coefficient and velocity (and thus Reynolds number) would be appropriate. However, negative-power laws are unbounded at the lower end (\ie asymptotic with the $y$ axis), which results in non-physically large drag coefficients at low velocities. The use of an exponential law would remedy this problem, since they are bounded at the lower end, although they also tend to decay much faster than power law relationships.
+For an empirical model, the curves in Figs.~\ref{fig:Cd0-vs-U-fol} and \ref{fig:Cd0-vs-U-defol} suggest that a power law relationship between the quasi-stiff drag coefficient and velocity (and thus Reynolds number) would be appropriate. However, negative-power laws are unbounded at the lower end (\ie asymptotic with the $y$ axis), which results in non-physical drag coefficients at low velocities. The use of an exponential law would remedy this problem, since they are bounded at the lower end, although they also tend to decay much faster than power law relationships.
 
 A possible solution would be to combine the two relationships; however, the exponential law can be approximated with a constant value at lower Reynolds numbers, thus reducing the complexity of any empirical relationship. Therefore, the following model is proposed:
 %
@@ -178,4 +188,4 @@ As can be seen, the drag force predictions are in good agreement with the measur
 
 Although relationships for the defoliated specimens were not determined, it is expected that similar results could be achieved given larger sample sizes, as the variation in quasi-stiff drag coefficient with area Reynolds number appears to follow a similar pattern to that of the foliated specimens (Fig.~\ref{fig:Cd0-vs-Re}).
 
-It also remains to be seen whether the proposed model is applicable for vegetation under partially submerged conditions. Certainly, a relationship for the variation in projected area with flow depth $h$, for a specimen of height $H$, is already given in Table~\ref{tab:Ap-vs-height-params}. In principle, the reduction in projected area for $h < H$ would result in a lower area Reynolds number and thus a higher, or constant, quasi-stiff drag coefficient for a given velocity. This would reflect the delayed transition to a `flexible' response as a result of the reduced drag forces. Further testing is encouraged to investigate the effect of partial submergence on the proposed $C^*_d$--$Re$ relationships.
+It also remains to be seen whether the proposed model is applicable for vegetation under partially submerged conditions. Certainly, a relationship for the variation in projected area with flow depth $h$, for a specimen of height $H$, is already given in Table~\ref{tab:Ap-vs-height-params}. In principle, the reduction in projected area for $h < H$ would result in a lower area Reynolds number and thus a higher, or constant, quasi-stiff drag coefficient for a given velocity. This would reflect the delayed transition to a `flexible' response as a result of the reduced drag forces. Further testing is encouraged though to investigate the effect of partial submergence on the proposed $C^*_d$--$Re$ relationships.
