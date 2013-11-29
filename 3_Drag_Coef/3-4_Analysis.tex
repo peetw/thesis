@@ -54,11 +54,11 @@ stuff
 Knowing the variation in projected area (and thus drag coefficient) with velocity is interesting from a theoretical point of view; however, it has limited scope in current modelling techniques since it is impractical to determine such relationships for every type of vegetation that may be required at each site under modelling consideration. Therefore, a more practical solution is suggested here, whereby only the projected area in still air is required. This metric can be determined on-site via non-destructive photo-analysis methods. The first step is to define a `quasi-stiff' drag coefficient:
 %
 \begin{equation}
-C^{*}_{d} = \frac{2 F}{\rho A_{p0} U^2}
+C^*_d = \frac{2 F}{\rho A_{p0} U^2}
 \label{eq:Cd-quasi-stiff}
 \end{equation}
 %
-where $F$ is the drag force; $\rho$ is the fluid density; $U$ is the flow velocity; and $A_{p0}$ is the projected area in still air for a particular specimen (see Fig.~\ref{fig:specimen-Ap}). Since the projected area in still air is a constant, the quasi-stiff drag coefficient $C^{*}_{d}$ will also incorporate any effects due to the specimen reconfiguring at higher velocities.
+where $F$ is the drag force; $\rho$ is the fluid density; $U$ is the flow velocity; and $A_{p0}$ is the projected area in still air for a particular specimen (see Fig.~\ref{fig:specimen-Ap}). Since the projected area in still air is a constant, the quasi-stiff drag coefficient $C^*_d$ will also incorporate any effects due to the specimen reconfiguring at higher velocities.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Variation With Velocity}
@@ -78,7 +78,7 @@ The resulting variations in quasi-stiff drag coefficient with velocity are prese
 
 It can be seen from Fig.~\ref{fig:Cd0-vs-U-fol} that the majority of the foliated specimens follow a similar pattern. The quasi-stiff drag coefficient decreases rapidly with velocity from an initial value of around unity, before the rate of change with velocity slows at higher velocities ($U \approx 0.75$~\mps). There appears to be little variation between species, although the poplar specimens tend to have a lower quasi-stiff drag coefficient overall.
 
-When considering the defoliated specimens (Fig.~\ref{fig:Cd0-vs-U-defol}), it is apparent that the variation in quasi-stiff drag coefficient for those specimens where the projected area in still air was directly measured (P1 and S2), is different to the two specimens (A1 and S1) where the projected area was estimated. For the specimens P1 and S2, the rate of reduction in quasi-stiff drag coefficient is greatest only after a `threshold' velocity has been reached ($U \approx 0.5$~\mps), which implies that there is minimal reconfiguration below this velocity. On the other hand, the rate of reduction and also magnitude of the quasi-stiff drag coefficient for the specimens A1 and S1 is somewhat lower, with an initial value of $C^{*}_{d} \approx 0.6$ for S1. This suggests that the factor used to convert the one-sided stem area to a projected area may have been too high. However, there is insufficient data to revise it in this study.
+When considering the defoliated specimens (Fig.~\ref{fig:Cd0-vs-U-defol}), it is apparent that the variation in quasi-stiff drag coefficient for those specimens where the projected area in still air was directly measured (P1 and S2), is different to the two specimens (A1 and S1) where the projected area was estimated. For the specimens P1 and S2, the rate of reduction in quasi-stiff drag coefficient is greatest only after a `threshold' velocity has been reached ($U \approx 0.5$~\mps), which implies that there is minimal reconfiguration below this velocity. On the other hand, the rate of reduction and also magnitude of the quasi-stiff drag coefficient for the specimens A1 and S1 is somewhat lower, with an initial value of $C^*_d \approx 0.6$ for S1. This suggests that the factor used to convert the one-sided stem area to a projected area may have been too high. However, there is insufficient data to revise it in this study.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -120,7 +120,7 @@ For an empirical model, the curves in Figs.~\ref{fig:Cd0-vs-U-fol} and \ref{fig:
 A possible solution would be to combine the two relationships; however, the exponential law can be approximated with a constant value at lower Reynolds numbers, thus reducing the complexity of any empirical relationship. Therefore, the following model is proposed:
 %
 \begin{equation}
-C^{*}_{d} =
+C^*_d =
 	\begin{cases}
 		C^{*}_{d0} &:\quad Re \le Re_t\\
 		\alpha Re^{p} &:\quad Re > Re_t
@@ -128,7 +128,7 @@ C^{*}_{d} =
 \label{eq:Cd0-Re-model}
 \end{equation}
 %
-where $Re_t$ is a threshold Reynolds number; $C^{*}_{d0}$ is a constant value, equal to the initial value for $C^{*}_{d}$; $\alpha$ is a power law coefficient; and $p$ is a power to be found through regression analysis.
+where $Re_t$ is a threshold Reynolds number; $C^*_{d0}$ is a constant value, equal to the initial value for $C^*_d$; $\alpha$ is a power law coefficient; and $p$ is a power to be found through regression analysis.
 
 The model assumes that the quasi-stiff drag coefficient does not increase dramatically at low Reynolds numbers due to viscous skin friction (see Fig.~\ref{fig:Cd-vs-Re} for $Re < 100$), since these effects would not be of practical interest when modelling floodplain vegetation where the Reynolds numbers are typically much greater. In order to find values for $Re_t$, $C^{*}_{d0}$, $\alpha$ and $p$ for each of the three species, a regression analysis was applied in an iterative fashion. At each iteration the threshold Reynolds number $Re_t$ was increased, up to an arbitrary limit of $Re = \num{3e5}$, determined from visual inspection of Fig.~\ref{fig:Cd0-vs-Re-fol}. Once complete, the parameters from the regression analysis with the greatest coefficient of determination $R^2$ were selected (see Table~\ref{tab:Cd0-vs-Re-params}). Regression analyses were not applied to the defoliated specimens due to the small sample size for each species.
 
@@ -158,14 +158,14 @@ The relationships none-the-less capture the main variation in quasi-stiff drag c
 \label{fig:Cd0-vs-Re-fit}
 \end{figure}
 
-Although the power law described in Eq.~\eqref{eq:Cd0-Re-model} is asymptotic with the $x$ axis (\ie $C^{*}_{d} > 0$), it is expected that the quasi-stiff drag coefficient becomes independent of the Reynolds number for $Re \gg \num{1e6}$, similar to the effect for isolated cylinders \citep{Douglas-05}. However, this is not incorporated into the current model since it is unlikely that riparian flood flows under modelling consideration will achieve such high Reynolds numbers ($U_\textnormal{max} = 4$~\mps for the foliated specimens tested in this study).
+Although the power law described in Eq.~\eqref{eq:Cd0-Re-model} is asymptotic with the $x$ axis (\ie $C^*_d > 0$), it is expected that the quasi-stiff drag coefficient becomes independent of the Reynolds number for $Re \gg \num{1e6}$, similar to the effect for isolated cylinders \citep{Douglas-05}. However, this is not incorporated into the current model since it is unlikely that riparian flood flows under modelling consideration will achieve such high Reynolds numbers ($U_\textnormal{max} = 4$~\mps for the foliated specimens tested in this study).
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Results}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The species-specific relationships determined above for the quasi-stiff drag coefficient can be used to predict the variation in drag force. The towing velocity $U$ and projected area in still air $A_{p0}$, along with the species-specific coefficients from Table~\ref{tab:Cd0-vs-Re-params}, are used to determine the quasi-stiff drag coefficient $C^{*}_{d}$, which is then substituted into Eq.~\eqref{eq:Cd-quasi-stiff} to provide the drag force. The resulting drag force predictions are shown against the measured drag forces in Fig.~\ref{fig:Cd0-vs-Re-model}, for the foliated alder, poplar and willow specimens.
+The species-specific relationships determined above for the quasi-stiff drag coefficient can be used to predict the variation in drag force. The towing velocity $U$ and projected area in still air $A_{p0}$, along with the species-specific coefficients from Table~\ref{tab:Cd0-vs-Re-params}, are used to determine the quasi-stiff drag coefficient $C^*_d$, which is then substituted into Eq.~\eqref{eq:Cd-quasi-stiff} to provide the drag force. The resulting drag force predictions are shown against the measured drag forces in Fig.~\ref{fig:Cd0-vs-Re-model}, for the foliated alder, poplar and willow specimens.
 
 \begin{figure}[htbp]
 \centering
@@ -178,4 +178,4 @@ As can be seen, the drag force predictions are in good agreement with the measur
 
 Although relationships for the defoliated specimens were not determined, it is expected that similar results could be achieved given larger sample sizes, as the variation in quasi-stiff drag coefficient with area Reynolds number appears to follow a similar pattern to that of the foliated specimens (Fig.~\ref{fig:Cd0-vs-Re}).
 
-It also remains to be seen whether the proposed model is applicable for vegetation under partially submerged conditions. Certainly, a relationship for the variation in projected area with flow depth $h$, for a specimen of height $H$, is already given in Table~\ref{tab:Ap-vs-height-params}. In principle, the reduction in projected area for $h < H$ would result in a lower area Reynolds number and thus a higher, or constant, quasi-stiff drag coefficient for a given velocity. This would reflect the delayed transition to a `flexible' response as a result of the reduced drag forces. Further testing is encouraged to investigate the effect of partial submergence on the proposed $C^{*}_{d}$--$Re$ relationships.
+It also remains to be seen whether the proposed model is applicable for vegetation under partially submerged conditions. Certainly, a relationship for the variation in projected area with flow depth $h$, for a specimen of height $H$, is already given in Table~\ref{tab:Ap-vs-height-params}. In principle, the reduction in projected area for $h < H$ would result in a lower area Reynolds number and thus a higher, or constant, quasi-stiff drag coefficient for a given velocity. This would reflect the delayed transition to a `flexible' response as a result of the reduced drag forces. Further testing is encouraged to investigate the effect of partial submergence on the proposed $C^*_d$--$Re$ relationships.

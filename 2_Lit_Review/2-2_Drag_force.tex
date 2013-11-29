@@ -7,13 +7,13 @@
 When a fluid flow occurs past an immersed body it exerts a force on that object. For flows over a plane surface parallel to the direction of the free stream, such as a thin flat plate, the force is due to the shear stress caused by the viscous interaction between the fluid and the surface. This is usually known as the skin friction drag. In the case where the surface of the body is not completely parallel to the direction of the flow, there is an additional drag force arising from changes in pressure over the surface. This is termed the pressure drag. It is also referred to as the form drag since the magnitude of the force is dependent on the shape of the object. The total drag, often termed the profile drag, is therefore the sum of these two forces:
 %
 \begin{equation}
-F = F_{sf} + F_{P}
+F = F_S + F_P
 \label{eq:Total-drag}
 \end{equation}
 %
-where $F$ is the total drag force; $F_{sf}$ is the drag due to skin friction; and $F_{P}$ is the drag due to pressure.
+where $F$ is the total drag force; $F_S$ is the drag due to skin friction; and $F_P$ is the drag due to pressure.
 
-The two components in Eq.~\eqref{eq:Total-drag} that make up the total drag force can be determined analytically by integrating around the surface of the body. Fig.~\ref{fig:Skin-friction-pressure-comps} illustrates the shear stress $\tau{}_{0}$ and fluid pressure $P_{s}$ acting on an element d$s$ of an object's surface $S$ with an approach velocity of $U_{0}$.
+The two components in Eq.~\eqref{eq:Total-drag} that make up the total drag force can be determined analytically by integrating around the surface of the body. Fig.~\ref{fig:Skin-friction-pressure-comps} illustrates the shear stress $\tau_0$ and fluid pressure $P_s$ acting on an element d$s$ of an object's surface $S$ with an approach velocity of $U_0$.
 
 \begin{figure}[htbp]
 \centering
@@ -25,14 +25,14 @@ The two components in Eq.~\eqref{eq:Total-drag} that make up the total drag forc
 The skin friction drag is obtained by integrating the parallel component of the tangential shear force over the surface of the object, \ie:
 %
 \begin{equation}
-F_{sf} = \oint \tau{}_{0} \sin \theta \: \mathrm{d}s
+F_S = \oint \tau_0 \sin \theta \: \textnormal{d}s
 \label{eq:Skin-friction-drag-analytical}
 \end{equation}
 
 Likewise, the pressure drag can be calculated by integrating the parallel component of the pressure force over the surface of the object, \ie:
 %
 \begin{equation}
-F_{P} = \oint P_{s} \cos \theta \: \mathrm{d}s
+F_P = \oint P_s \cos \theta \: \textnormal{d}s
 \label{eq:Pressure-drag-analytical}
 \end{equation}
 
@@ -50,7 +50,7 @@ The relative proportion of friction and pressure drag that accounts for the tota
 Although Eqs.~\eqref{eq:Skin-friction-drag-analytical} and \eqref{eq:Pressure-drag-analytical} give the analytical solutions to the two components of the total drag force, they are of little use in practice since they require detailed knowledge of the distribution of pressure and shear stress around the object. Therefore, the total drag force is usually determined experimentally and is related to certain parameters via the following expression:
 %
 \begin{equation}
-F = \frac{1}{2} \rho C_{d} A u^{2}
+F = \frac{1}{2} \rho C_d A u^2
 \label{eq:Classical-drag}
 \end{equation}
 %
@@ -86,63 +86,63 @@ Fig.~\ref{fig:Boundary-layer} details the key features of the boundary layer, wh
 Considering the boundary layer control volume in Fig.~\ref{fig:Boundary-layer-control}, the force in the $x$ direction is given by:
 %
 \begin{equation}
-\mathrm{d} f_{x} = P \delta - \left(P + \frac{\mathrm{d}P}{\mathrm{d}x} \mathrm{d}x \right) (\delta + \mathrm{d} \delta) + \left(P + \frac{1}{2} \frac{\mathrm{d}P}{\mathrm{d}x} \mathrm{d}x\right) \mathrm{d} \delta - \tau_{0} \mathrm{d}x
+\textnormal{d} f_x = P \delta - \left(P + \frac{\textnormal{d}P}{\textnormal{d}x} \textnormal{d}x \right) (\delta + \textnormal{d} \delta) + \left(P + \frac{1}{2} \frac{\textnormal{d}P}{\textnormal{d}x} \textnormal{d}x\right) \textnormal{d} \delta - \tau_0 \textnormal{d}x
 \end{equation}
 %
-where $\tau_{0}$ is the shear stress at the surface, \ie from Newton's viscosity law:
+where $\tau_0$ is the shear stress at the surface, \ie from Newton's viscosity law:
 %
 \begin{equation}
-\tau_{0} = \mu \left(\frac{\partial u}{\partial y}\right)_{y=0}
+\tau_0 = \mu \left(\frac{\partial u}{\partial y}\right)_{y=0}
 \label{eq:Shear-stress-wall}
 \end{equation}
 
 After cancelling terms and rearranging, the force can be written as:
 %
 \begin{equation}
-\mathrm{d}f_{x} = - \left(\delta \frac{\mathrm{d}P}{\mathrm{d}x} + \tau_{0}\right) \mathrm{d}x
+\textnormal{d}f_x = - \left(\delta \frac{\textnormal{d}P}{\textnormal{d}x} + \tau_0\right) \textnormal{d}x
 \label{eq:Control-volume-force}
 \end{equation}
 
 Referring to Fig.~\ref{fig:Boundary-layer-control}, the influx of momentum into the control volume through AB is:
 %
 \begin{equation}
-\int_{0}^{\delta} \rho u^{2} \:\mathrm{d}y
+\int^{\delta}_{0} \rho u^2 \:\textnormal{d}y
 \end{equation}
 
 Likewise, the corresponding momentum flux for the side ED is:
 %
 \begin{equation}
-\int_{0}^{\delta} \rho u^{2} \:\mathrm{d}y + \frac{\mathrm{d}}{\mathrm{d}x} \left( \int_{0}^{\delta} \rho u^{2} \:\mathrm{d}y \right) \mathrm{d}x
+\int^{\delta}_{0} \rho u^2 \:\textnormal{d}y + \frac{\textnormal{d}}{\textnormal{d}x} \left( \int^{\delta}_{0} \rho u^2 \:\textnormal{d}y \right) \textnormal{d}x
 \end{equation}
 
 Since the flow is steady, the mass flow across BC must equal the difference in mass flow across AB and ED, \ie:
 %
 \begin{equation}
-\frac{\mathrm{d}}{\mathrm{d}x} \left( \int_{0}^{\delta} \rho u \:\mathrm{d}y \right) \mathrm{d}x
+\frac{\textnormal{d}}{\textnormal{d}x} \left( \int^{\delta}_{0} \rho u \:\textnormal{d}y \right) \textnormal{d}x
 \end{equation}
 
 Therefore, since BC is outside of the boundary layer and the velocity is equal to that of the main stream, the momentum flux across BC can be expressed:
 %
 \begin{equation}
-u_{m} \frac{\mathrm{d}}{\mathrm{d}x} \left( \int_{0}^{\delta} \rho u \:\mathrm{d}y \right) \mathrm{d}x
+u_m \frac{\textnormal{d}}{\textnormal{d}x} \left( \int^{\delta}_{0} \rho u \:\textnormal{d}y \right) \textnormal{d}x
 \end{equation}
 %
-where $u_{m}$ is the velocity of the main stream.
+where $u_m$ is the velocity of the main stream.
 
 The total rate of change in momentum in the $x$ direction can now be determined as the difference in momentum flux between the side AC (AB+BC) and the side ED:
 %
 \begin{equation}
 \begin{split}
-\left[\int_{0}^{\delta} \rho u^{2} \:\mathrm{d}y + \frac{\mathrm{d}}{\mathrm{d}x} \left(\int_{0}^{\delta} \rho u^{2} \:\mathrm{d}y \right) \mathrm{d}x \right] - \left[\int_{0}^{\delta} \rho u^{2} \:\mathrm{d}y + u_{m} \frac{\mathrm{d}}{\mathrm{d}x} \left(\int_{0}^{\delta} \rho u \:\mathrm{d}y \right) \mathrm{d}x \right]
-\\ = \frac{\mathrm{d}}{\mathrm{d}x} \left(\int_{0}^{\delta} \rho u^{2} \:\mathrm{d}y \right) \mathrm{d}x - u_{m} \frac{\mathrm{d}}{\mathrm{d}x} \left(\int_{0}^{\delta} \rho u \:\mathrm{d}y \right) \mathrm{d}x
+\left[\int^{\delta}_{0} \rho u^2 \:\textnormal{d}y + \frac{\textnormal{d}}{\textnormal{d}x} \left(\int^{\delta}_{0} \rho u^2 \:\textnormal{d}y \right) \textnormal{d}x \right] - \left[\int^{\delta}_{0} \rho u^2 \:\textnormal{d}y + u_m \frac{\textnormal{d}}{\textnormal{d}x} \left(\int^{\delta}_{0} \rho u \:\textnormal{d}y \right) \textnormal{d}x \right] \\
+= \frac{\textnormal{d}}{\textnormal{d}x} \left(\int^{\delta}_{0} \rho u^2 \:\textnormal{d}y \right) \textnormal{d}x - u_m \frac{\textnormal{d}}{\textnormal{d}x} \left(\int^{\delta}_{0} \rho u \:\textnormal{d}y \right) \textnormal{d}x
 \end{split}
 \label{eq:Control-volume-momentum}
 \end{equation}
 
-Finally, equating the force and the rate of change of momentum for the control volume (Eqs. \ref{eq:Control-volume-force} and \ref{eq:Control-volume-momentum}) and dividing through by $\mathrm{d}x$ yields:
+Finally, equating the force and the rate of change of momentum for the control volume (Eqs. \ref{eq:Control-volume-force} and \ref{eq:Control-volume-momentum}) and dividing through by $\textnormal{d}x$ yields:
 %
 \begin{equation}
--\delta \frac{\mathrm{d}P}{\mathrm{d}x} - \tau_{0} = \frac{\mathrm{d}}{\mathrm{d}x} \left(\int_{0}^{\delta} \rho u^{2} \:\mathrm{d}y \right) - u_{m} \frac{\mathrm{d}}{\mathrm{d}x} \left(\int_{0}^{\delta} \rho u \:\mathrm{d}y \right)
+-\delta \frac{\textnormal{d}P}{\textnormal{d}x} - \tau_0 = \frac{\textnormal{d}}{\textnormal{d}x} \left(\int^{\delta}_{0} \rho u^2 \:\textnormal{d}y \right) - u_m \frac{\textnormal{d}}{\textnormal{d}x} \left(\int^{\delta}_{0} \rho u \:\textnormal{d}y \right)
 \label{eq:Von-Karman-momentum}
 \end{equation}
 
@@ -186,16 +186,16 @@ where $R$ is the radius of the pipe and the exponent $n$ varies slightly with th
 For turbulent flows with higher Reynolds numbers ($Re > \num{3e6}$), there are two important empirical equations. Firstly, in the viscous sub-layer adjacent to the boundary, there is a relationship known as the law of the wall:
 %
 \begin{equation}
-\frac{u}{u_{*}} = \frac{y u_{*}}{\nu}
+\frac{u}{u_*} = \frac{y u_*}{\nu}
 \label{eq:Law-of-the-wall}
 \end{equation}
 %
-where $u_{*} = \sqrt{\tau_{0} / \rho}$ is known as the friction or shear velocity.
+where $u_* = \sqrt{\tau_0 / \rho}$ is known as the friction or shear velocity.
 
 Above the viscous sub-layer, the shear stress can no longer be assumed to be constant over the depth and a logarithmic velocity law applies:
 %
 \begin{equation}
-\frac{u}{u_{*}} = \frac{1}{\alpha} \ln \left( \frac{y u_{*}}{\nu} \right) + B
+\frac{u}{u_*} = \frac{1}{\alpha} \ln \left( \frac{y u_*}{\nu} \right) + B
 \label{eq:Log-law}
 \end{equation}
 
@@ -208,7 +208,7 @@ This equation is of wide application and has been confirmed experimentally, with
 \label{fig:Boundary-layer-velocity-profile}
 \end{figure}
 
-To summarize, a comparison of typical laminar and turbulent boundary layer velocity profiles is shown in Fig.~\ref{fig:Boundary-layer-velocity-profile}. The difference in shape between the laminar and turbulent velocity profiles can be explained by the fact that turbulent layers are better at exchanging velocity and momentum, which results in a more uniform velocity profile. A consequence of this is a steeper velocity gradient near the surface and thus an increase in friction drag since the magnitude of the viscous shear stress $\tau_{0}$ is dependent on the vertical velocity gradient (Eq.~\ref{eq:Shear-stress-wall}).
+To summarize, a comparison of typical laminar and turbulent boundary layer velocity profiles is shown in Fig.~\ref{fig:Boundary-layer-velocity-profile}. The difference in shape between the laminar and turbulent velocity profiles can be explained by the fact that turbulent layers are better at exchanging velocity and momentum, which results in a more uniform velocity profile. A consequence of this is a steeper velocity gradient near the surface and thus an increase in friction drag since the magnitude of the viscous shear stress $\tau_0$ is dependent on the vertical velocity gradient (Eq.~\ref{eq:Shear-stress-wall}).
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -265,11 +265,11 @@ The equation used to determine the total drag (Eq.~\ref{eq:Classical-drag}) is b
 The value of the drag coefficient for a particular object is determined experimentally using Eq.~\eqref{eq:Classical-drag}:
 %
 \begin{equation}
-C_{d} = \frac{F}{\frac{1}{2} \rho A_{p} U^{2}}
+C_d = \frac{F}{\frac{1}{2} \rho A_p U^2}
 \label{eq:Cd-classical}
 \end{equation}
 
-From Eq.~\eqref{eq:Cd-classical} it can be seen that the drag coefficient is indeed the ratio of the measured drag force $F$ and the ideal fluid force due to the dynamic pressure $\frac{1}{2} \rho U^{2}$ acting over the projected area $A_p$. Since it is the ratio of two forces, the drag coefficient is the same for two dynamically similar flows and is, therefore, independent of the size of the object (although not of its shape) and is a function of the Reynolds number. Fig.~\ref{fig:Cd-vs-Re} illustrates how the value of the drag coefficient varies with the Reynolds number for a selection of two-dimensional bodies; the thick line represents an infinitely long, smooth circular cylinder held with its long axis perpendicular to the flow.
+From Eq.~\eqref{eq:Cd-classical} it can be seen that the drag coefficient is indeed the ratio of the measured drag force $F$ and the ideal fluid force due to the dynamic pressure $\frac{1}{2} \rho U^2$ acting over the projected area $A_p$. Since it is the ratio of two forces, the drag coefficient is the same for two dynamically similar flows and is, therefore, independent of the size of the object (although not of its shape) and is a function of the Reynolds number. Fig.~\ref{fig:Cd-vs-Re} illustrates how the value of the drag coefficient varies with the Reynolds number for a selection of two-dimensional bodies; the thick line represents an infinitely long, smooth circular cylinder held with its long axis perpendicular to the flow.
 
 \begin{figure}[htbp]
 \centering
@@ -311,6 +311,6 @@ At a Reynolds number of around $Re = 90$, the fixed eddies start to break away f
 \label{fig:Vortex-street}
 \end{figure}
 
-The vortex street does not persist as the Reynolds number increases, however, since the vortices are subject to high levels of shear stress and tend to disappear at around $Re = \num{3e4}$. Instead the wake widens and becomes highly turbulent, causing the drag coefficient to rise to a local maximum of roughly $C_{d} = 1.2$. The pressure drag now dominates the total drag force and the effect of skin friction is insignificant.
+The vortex street does not persist as the Reynolds number increases, however, since the vortices are subject to high levels of shear stress and tend to disappear at around $Re = \num{3e4}$. Instead the wake widens and becomes highly turbulent, causing the drag coefficient to rise to a local maximum of roughly $C_d = 1.2$. The pressure drag now dominates the total drag force and the effect of skin friction is insignificant.
 
 For high Reynolds numbers, \ie $Re > \num{2e5}$, the boundary layer before separation becomes turbulent and the separation point S, which had moved upstream, shifts back downstream (Fig.~\ref{fig:Flow-past-cylinder-e}). The repositioning of the separation point narrows the wake considerably and causes a sharp drop in the drag coefficient. The Reynolds number at which the transition from a laminar to turbulent boundary layer occurs is influenced by the free stream turbulence and the surface roughness of the object. This can be observed in the dimples on a golf ball which increase the surface roughness and encourage a turbulent boundary layer to form, thus reducing the drag and enabling the ball to fly further.
