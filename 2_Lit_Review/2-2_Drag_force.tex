@@ -181,9 +181,9 @@ However, the determination of the velocity profile within a turbulent boundary l
 \label{eq:Power-law-distribution}
 \end{equation}
 %
-where $R$ is the radius of the pipe and the exponent $n$ varies slightly with the Reynolds number \Reyn such that $n = 6$ at a Reynolds number of $\Reyn = 4 \times 10^{3}$ and increases to $n = 10$ when $\Reyn = 3.2 \times 10^{6}$. The equation can be also be applied to non-pipe flow by replacing the radius $R$ with the flow depth. In particular, a value of $n = 7$ is employed in many hydrodynamic models \citep{Chant-05} and is therefore termed the seventh power law velocity distribution.
+where $R$ is the radius of the pipe and the exponent $n$ varies slightly with the Reynolds number $Re$ such that $n = 6$ at a Reynolds number of $Re = 4 \times 10^{3}$ and increases to $n = 10$ when $Re = 3.2 \times 10^{6}$. The equation can be also be applied to non-pipe flow by replacing the radius $R$ with the flow depth. In particular, a value of $n = 7$ is employed in many hydrodynamic models \citep{Chant-05} and is therefore termed the seventh power law velocity distribution.
 
-For turbulent flows with higher Reynolds numbers ($\Reyn > 3 \times 10^{6}$), there are two important empirical equations. Firstly, in the viscous sub-layer adjacent to the boundary, there is a relationship known as the law of the wall:
+For turbulent flows with higher Reynolds numbers ($Re > 3 \times 10^{6}$), there are two important empirical equations. Firstly, in the viscous sub-layer adjacent to the boundary, there is a relationship known as the law of the wall:
 %
 \begin{equation}
 \frac{u}{u_{*}} = \frac{y u_{*}}{\nu}
@@ -248,7 +248,7 @@ For flow around a bluff body in the absence of viscosity there would be no bound
 \subsection{Drag Coefficient}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The equation used to determine the total drag (Eq.~\ref{eq:Classical-drag}) is based on an idealized situation where the fluid comes to a complete stop over the projected area of the body and the force on the rigid or bluff object is completely due to stagnation pressure over the whole front area. Since no real object exactly corresponds to this behaviour, a drag coefficient \Cd is introduced. This drag coefficient is the ratio of drag for any real object to that of the ideal object and incorporates the effects of both skin friction and pressure drag. For instance, the ideal plate shown in Fig.~\ref{fig:Ideal-plate} would have a drag coefficient of 1, while the actual plate, depicted in Fig.~\ref{fig:Real-plate}, experiences additional drag due to a suction pressure on the rear face as the fluid flows around it and subsequently has a higher drag coefficient of around 1.15 \citep{Shames-03}.
+The equation used to determine the total drag (Eq.~\ref{eq:Classical-drag}) is based on an idealized situation where the fluid comes to a complete stop over the projected area of the body and the force on the rigid or bluff object is completely due to stagnation pressure over the whole front area. Since no real object exactly corresponds to this behaviour, a drag coefficient $C_d$ is introduced. This drag coefficient is the ratio of drag for any real object to that of the ideal object and incorporates the effects of both skin friction and pressure drag. For instance, the ideal plate shown in Fig.~\ref{fig:Ideal-plate} would have a drag coefficient of 1, while the actual plate, depicted in Fig.~\ref{fig:Real-plate}, experiences additional drag due to a suction pressure on the rear face as the fluid flows around it and subsequently has a higher drag coefficient of around 1.15 \citep{Shames-03}.
 
 
 \begin{figure}[htbp]
@@ -268,12 +268,12 @@ C_{d} = \frac{F}{\frac{1}{2} \rho A_{p} U^{2}}
 \label{eq:Cd-classical}
 \end{equation}
 
-From Eq.~\eqref{eq:Cd-classical} it can be seen that the drag coefficient is indeed the ratio of the measured drag force $F$ and the ideal fluid force due to the dynamic pressure $\frac{1}{2} \rho U^{2}$ acting over the projected area \Ap. Since it is the ratio of two forces, the drag coefficient is the same for two dynamically similar flows and is, therefore, independent of the size of the object (although not of its shape) and is a function of the Reynolds number. Fig.~\ref{fig:Cd-vs-Re} illustrates how the value of the drag coefficient varies with the Reynolds number for a selection of two-dimensional bodies; the thick line represents an infinitely long, smooth circular cylinder held with its long axis perpendicular to the flow.
+From Eq.~\eqref{eq:Cd-classical} it can be seen that the drag coefficient is indeed the ratio of the measured drag force $F$ and the ideal fluid force due to the dynamic pressure $\frac{1}{2} \rho U^{2}$ acting over the projected area $A_p$. Since it is the ratio of two forces, the drag coefficient is the same for two dynamically similar flows and is, therefore, independent of the size of the object (although not of its shape) and is a function of the Reynolds number. Fig.~\ref{fig:Cd-vs-Re} illustrates how the value of the drag coefficient varies with the Reynolds number for a selection of two-dimensional bodies; the thick line represents an infinitely long, smooth circular cylinder held with its long axis perpendicular to the flow.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\textwidth]{Cd-vs-Re_(Massey_2006)}
-\caption{Variation of drag coefficient \Cd with Reynolds number \Reyn for two-dimensional objects. Reproduced from \citet[pp. 330]{Massey-06}.}
+\caption{Variation in drag coefficient with Reynolds number for two-dimensional objects. Reproduced from \citet[pp. 330]{Massey-06}.}
 \label{fig:Cd-vs-Re}
 \end{figure}
 
@@ -281,16 +281,16 @@ The effect of streamlining is clearly shown in Fig.~\ref{fig:Cd-vs-Re}, where th
 
 \begin{figure}[htbp]
 \centering
-\subfloat[$\Reyn < 0.5$]{\label{fig:Flow-past-cylinder-a}\includegraphics[width=0.3\textwidth]{Flow_past_cylinder_a_(Douglas_2005)}}
+\subfloat[$Re < 0.5$]{\label{fig:Flow-past-cylinder-a}\includegraphics[width=0.3\textwidth]{Flow_past_cylinder_a_(Douglas_2005)}}
 \hfill
-\subfloat[$2 < \Reyn < 30$]{\label{fig:Flow-past-cylinder-b}\includegraphics[width=0.3\textwidth]{Flow_past_cylinder_b_(Douglas_2005)}}
+\subfloat[$2 < Re < 30$]{\label{fig:Flow-past-cylinder-b}\includegraphics[width=0.3\textwidth]{Flow_past_cylinder_b_(Douglas_2005)}}
 \hfill
-\subfloat[$90 < \Reyn < 10^3$]{\label{fig:Flow-past-cylinder-c}\includegraphics[width=0.3\textwidth]{Flow_past_cylinder_c_(Douglas_2005)}}
+\subfloat[$90 < Re < 10^3$]{\label{fig:Flow-past-cylinder-c}\includegraphics[width=0.3\textwidth]{Flow_past_cylinder_c_(Douglas_2005)}}
 \\
 \hfill
-\subfloat[$10^3 < \Reyn < 2 \times 10^5$]{\label{fig:Flow-past-cylinder-d}\includegraphics[width=0.3\textwidth]{Flow_past_cylinder_d_(Douglas_2005)}}
+\subfloat[$10^3 < Re < 2 \times 10^5$]{\label{fig:Flow-past-cylinder-d}\includegraphics[width=0.3\textwidth]{Flow_past_cylinder_d_(Douglas_2005)}}
 \hfill
-\subfloat[$\Reyn > 2 \times 10^5$]{\label{fig:Flow-past-cylinder-e}\includegraphics[width=0.3\textwidth]{Flow_past_cylinder_e_(Douglas_2005)}}
+\subfloat[$Re > 2 \times 10^5$]{\label{fig:Flow-past-cylinder-e}\includegraphics[width=0.3\textwidth]{Flow_past_cylinder_e_(Douglas_2005)}}
 \hfill{}
 \caption{Varying flow structure around a cylinder for different Reynolds numbers. Reproduced from \citet[pp. 408]{Douglas-05}.}
 \label{fig:Flow-past-cylinder}
@@ -298,9 +298,9 @@ The effect of streamlining is clearly shown in Fig.~\ref{fig:Cd-vs-Re}, where th
 
 The first image in Fig.~\ref{fig:Flow-past-cylinder} corresponds to conditions that are characterized as Stokes flow, \ie the inertial forces are negligible compared with the viscous forces. In this region the boundary layer remains attached to the body as the flow passes the object, in a similar fashion to ideal flow, and skin friction accounts for almost all of the total drag. Note that the drag coefficient here is very large to compensate for the reduction in the dynamic pressure force in Eq.~\eqref{eq:Cd-classical} due to the low momentum of the fluid.
 
-Once the Reynolds number of the flow increases beyond $\Reyn = 2$, the boundary layer begins to separate from the body at the point S (Fig.~\ref{fig:Flow-past-cylinder-b}) and two fixed eddies, rotating in opposite directions, form behind the cylinder. Pressure drag starts to contribute a larger share of the total force and the drag coefficient becomes proportional to the square of the velocity.
+Once the Reynolds number of the flow increases beyond $Re = 2$, the boundary layer begins to separate from the body at the point S (Fig.~\ref{fig:Flow-past-cylinder-b}) and two fixed eddies, rotating in opposite directions, form behind the cylinder. Pressure drag starts to contribute a larger share of the total force and the drag coefficient becomes proportional to the square of the velocity.
 
-At a Reynolds number of around $\Reyn = 90$, the fixed eddies start to break away from alternate sides of the cylinder and get washed downstream. As the Reynolds number increases the frequency at which the eddies detach from the cylinder also increases until, at about $\Reyn = 200$, the shedding is continuous and a vortex street is developed, as shown in Fig.~\ref{fig:Vortex-street}. This is often known as a von K\'{a}rm\'{a}n vortex street and at this point the pressure drag accounts for 75\% to 90\% of the total drag \citep{Douglas-05,Massey-06}.
+At a Reynolds number of around $Re = 90$, the fixed eddies start to break away from alternate sides of the cylinder and get washed downstream. As the Reynolds number increases the frequency at which the eddies detach from the cylinder also increases until, at about $Re = 200$, the shedding is continuous and a vortex street is developed, as shown in Fig.~\ref{fig:Vortex-street}. This is often known as a von K\'{a}rm\'{a}n vortex street and at this point the pressure drag accounts for 75\% to 90\% of the total drag \citep{Douglas-05,Massey-06}.
 
 \begin{figure}[htbp]
 \centering
@@ -309,6 +309,6 @@ At a Reynolds number of around $\Reyn = 90$, the fixed eddies start to break awa
 \label{fig:Vortex-street}
 \end{figure}
 
-The vortex street does not persist as the Reynolds number increases, however, since the vortices are subject to high levels of shear stress and tend to disappear at around $\Reyn = 3 \times 10^4$. Instead the wake widens and becomes highly turbulent, causing the drag coefficient to rise to a local maximum of roughly $C_{d} = 1.2$. The pressure drag now dominates the total drag force and the effect of skin friction is insignificant.
+The vortex street does not persist as the Reynolds number increases, however, since the vortices are subject to high levels of shear stress and tend to disappear at around $Re = 3 \times 10^4$. Instead the wake widens and becomes highly turbulent, causing the drag coefficient to rise to a local maximum of roughly $C_{d} = 1.2$. The pressure drag now dominates the total drag force and the effect of skin friction is insignificant.
 
-For high Reynolds numbers, \ie $\Reyn > 2 \times 10^5$, the boundary layer before separation becomes turbulent and the separation point S, which had moved upstream, shifts back downstream (Fig.~\ref{fig:Flow-past-cylinder-e}). The repositioning of the separation point narrows the wake considerably and causes a sharp drop in the drag coefficient. The Reynolds number at which the transition from a laminar to turbulent boundary layer occurs is influenced by the free stream turbulence and the surface roughness of the object. This can be observed in the dimples on a golf ball which increase the surface roughness and encourage a turbulent boundary layer to form, thus reducing the drag and enabling the ball to fly further.
+For high Reynolds numbers, \ie $Re > 2 \times 10^5$, the boundary layer before separation becomes turbulent and the separation point S, which had moved upstream, shifts back downstream (Fig.~\ref{fig:Flow-past-cylinder-e}). The repositioning of the separation point narrows the wake considerably and causes a sharp drop in the drag coefficient. The Reynolds number at which the transition from a laminar to turbulent boundary layer occurs is influenced by the free stream turbulence and the surface roughness of the object. This can be observed in the dimples on a golf ball which increase the surface roughness and encourage a turbulent boundary layer to form, thus reducing the drag and enabling the ball to fly further.
