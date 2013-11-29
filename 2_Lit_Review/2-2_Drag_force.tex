@@ -181,9 +181,9 @@ However, the determination of the velocity profile within a turbulent boundary l
 \label{eq:Power-law-distribution}
 \end{equation}
 %
-where $R$ is the radius of the pipe and the exponent $n$ varies slightly with the Reynolds number $Re$ such that $n = 6$ at a Reynolds number of $Re = 4 \times 10^{3}$ and increases to $n = 10$ when $Re = 3.2 \times 10^{6}$. The equation can be also be applied to non-pipe flow by replacing the radius $R$ with the flow depth. In particular, a value of $n = 7$ is employed in many hydrodynamic models \citep{Chant-05} and is therefore termed the seventh power law velocity distribution.
+where $R$ is the radius of the pipe and the exponent $n$ varies slightly with the Reynolds number $Re$ such that $n = 6$ at a Reynolds number of $Re = \num{4e3}$ and increases to $n = 10$ when $Re = \num{3.2e6}$. The equation can be also be applied to non-pipe flow by replacing the radius $R$ with the flow depth. In particular, a value of $n = 7$ is employed in many hydrodynamic models \citep{Chant-05} and is therefore termed the seventh power law velocity distribution.
 
-For turbulent flows with higher Reynolds numbers ($Re > 3 \times 10^{6}$), there are two important empirical equations. Firstly, in the viscous sub-layer adjacent to the boundary, there is a relationship known as the law of the wall:
+For turbulent flows with higher Reynolds numbers ($Re > \num{3e6}$), there are two important empirical equations. Firstly, in the viscous sub-layer adjacent to the boundary, there is a relationship known as the law of the wall:
 %
 \begin{equation}
 \frac{u}{u_{*}} = \frac{y u_{*}}{\nu}
@@ -253,9 +253,10 @@ The equation used to determine the total drag (Eq.~\ref{eq:Classical-drag}) is b
 
 \begin{figure}[htbp]
 \centering
-\subfloat[Ideal]{\label{fig:Ideal-plate}\includegraphics[width=0.45\textwidth]{Cd_flat_plate_a}}
+\setkeys{Gin}{width=0.45\textwidth}
+\subfloat[Ideal]{\label{fig:Ideal-plate}\includegraphics{Cd_flat_plate_a}}
 \hfill
-\subfloat[Actual]{\label{fig:Real-plate}\includegraphics[width=0.45\textwidth]{Cd_flat_plate_b}}
+\subfloat[Actual]{\label{fig:Real-plate}\includegraphics{Cd_flat_plate_b}}
 \caption{Stagnation pressure for flow around: (a) an idealized plate; (b) a real plate.}
 \label{fig:Stagnation-pressure}
 \end{figure}
@@ -281,16 +282,17 @@ The effect of streamlining is clearly shown in Fig.~\ref{fig:Cd-vs-Re}, where th
 
 \begin{figure}[htbp]
 \centering
-\subfloat[$Re < 0.5$]{\label{fig:Flow-past-cylinder-a}\includegraphics[width=0.3\textwidth]{Flow_past_cylinder_a_(Douglas_2005)}}
+\setkeys{Gin}{width=0.3\textwidth}
+\subfloat[$Re<0.5$]{\label{fig:Flow-past-cylinder-a}\includegraphics{Flow_past_cylinder_a_(Douglas_2005)}}
 \hfill
-\subfloat[$2 < Re < 30$]{\label{fig:Flow-past-cylinder-b}\includegraphics[width=0.3\textwidth]{Flow_past_cylinder_b_(Douglas_2005)}}
+\subfloat[$2<Re<30$]{\label{fig:Flow-past-cylinder-b}\includegraphics{Flow_past_cylinder_b_(Douglas_2005)}}
 \hfill
-\subfloat[$90 < Re < 10^3$]{\label{fig:Flow-past-cylinder-c}\includegraphics[width=0.3\textwidth]{Flow_past_cylinder_c_(Douglas_2005)}}
+\subfloat[$90<Re<10^3$]{\label{fig:Flow-past-cylinder-c}\includegraphics{Flow_past_cylinder_c_(Douglas_2005)}}
 \\
 \hfill
-\subfloat[$10^3 < Re < 2 \times 10^5$]{\label{fig:Flow-past-cylinder-d}\includegraphics[width=0.3\textwidth]{Flow_past_cylinder_d_(Douglas_2005)}}
+\subfloat[$10^3<Re<\num{2e5}$]{\label{fig:Flow-past-cylinder-d}\includegraphics{Flow_past_cylinder_d_(Douglas_2005)}}
 \hfill
-\subfloat[$Re > 2 \times 10^5$]{\label{fig:Flow-past-cylinder-e}\includegraphics[width=0.3\textwidth]{Flow_past_cylinder_e_(Douglas_2005)}}
+\subfloat[$Re>\num{2e5}$]{\label{fig:Flow-past-cylinder-e}\includegraphics{Flow_past_cylinder_e_(Douglas_2005)}}
 \hfill{}
 \caption{Varying flow structure around a cylinder for different Reynolds numbers. Reproduced from \citet[pp. 408]{Douglas-05}.}
 \label{fig:Flow-past-cylinder}
@@ -309,6 +311,6 @@ At a Reynolds number of around $Re = 90$, the fixed eddies start to break away f
 \label{fig:Vortex-street}
 \end{figure}
 
-The vortex street does not persist as the Reynolds number increases, however, since the vortices are subject to high levels of shear stress and tend to disappear at around $Re = 3 \times 10^4$. Instead the wake widens and becomes highly turbulent, causing the drag coefficient to rise to a local maximum of roughly $C_{d} = 1.2$. The pressure drag now dominates the total drag force and the effect of skin friction is insignificant.
+The vortex street does not persist as the Reynolds number increases, however, since the vortices are subject to high levels of shear stress and tend to disappear at around $Re = \num{3e4}$. Instead the wake widens and becomes highly turbulent, causing the drag coefficient to rise to a local maximum of roughly $C_{d} = 1.2$. The pressure drag now dominates the total drag force and the effect of skin friction is insignificant.
 
-For high Reynolds numbers, \ie $Re > 2 \times 10^5$, the boundary layer before separation becomes turbulent and the separation point S, which had moved upstream, shifts back downstream (Fig.~\ref{fig:Flow-past-cylinder-e}). The repositioning of the separation point narrows the wake considerably and causes a sharp drop in the drag coefficient. The Reynolds number at which the transition from a laminar to turbulent boundary layer occurs is influenced by the free stream turbulence and the surface roughness of the object. This can be observed in the dimples on a golf ball which increase the surface roughness and encourage a turbulent boundary layer to form, thus reducing the drag and enabling the ball to fly further.
+For high Reynolds numbers, \ie $Re > \num{2e5}$, the boundary layer before separation becomes turbulent and the separation point S, which had moved upstream, shifts back downstream (Fig.~\ref{fig:Flow-past-cylinder-e}). The repositioning of the separation point narrows the wake considerably and causes a sharp drop in the drag coefficient. The Reynolds number at which the transition from a laminar to turbulent boundary layer occurs is influenced by the free stream turbulence and the surface roughness of the object. This can be observed in the dimples on a golf ball which increase the surface roughness and encourage a turbulent boundary layer to form, thus reducing the drag and enabling the ball to fly further.

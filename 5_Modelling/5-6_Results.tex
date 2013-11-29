@@ -51,7 +51,7 @@ The total inundation area $A_i$ for each modelled flood return period is present
 
 The differences in inundation area between the $C_{Re}$ and $C_H$ cases for each return period are also labelled in Fig.~\ref{fig:s1-inundation-area}. There appears to be no correlation with return period, but the magnitudes of the differences indicate that the inundation areas are virtually identical between the two cases at each return period. Comparing the flood velocities and bed shear stress from the $C_{Re}$ and $C_H$ cases results in a similar lack of differentiation.
 
-To illustrate the relative impact of including or excluding Reynolds number effects in the bed friction calculation, the variation in bed shear stress with flow Reynolds number is plot in Fig.~\ref{fig:chezy-shear-comparison}. As expected, the bed shear stresses become independent of Reynolds number effects at the onset of fully developed turbulent flow ($2{,}000 < Re < 4{,}000$). Below this limit the bed shear stresses diverge slightly, with those calculated using a Chezy value incorporating Reynolds number effects being marginally greater than those without. However, this variation is essentially negligible since while the percentage difference may be large, the magnitude of the deviation is minor. For example, at the most reasonable extreme case of $H = 0.5$~m and $Re = 10^3$ ($U = 6.5 \times 10^{-4}$~\mps), the bed shear stresses with and without Reynolds number effects are $\tau_b = 4.52 \times 10^{-6}$~\stress and $\tau_b = 3.53 \times 10^{-6}$~\stress, respectively.
+To illustrate the relative impact of including or excluding Reynolds number effects in the bed friction calculation, the variation in bed shear stress with flow Reynolds number is plot in Fig.~\ref{fig:chezy-shear-comparison}. As expected, the bed shear stresses become independent of Reynolds number effects at the onset of fully developed turbulent flow ($2000 < Re < 4000$). Below this limit the bed shear stresses diverge slightly, with those calculated using a Chezy value incorporating Reynolds number effects being marginally greater than those without. However, this variation is essentially negligible since while the percentage difference may be large, the magnitude of the deviation is minor. For example, at the most reasonable extreme case of $H = 0.5$~m and $Re = 10^3$ ($U = \num{6.5e-4}$~\mps), the bed shear stresses with and without Reynolds number effects are $\tau_b = \num{4.52e-6}$~\stress and $\tau_b = \num{3.53e-6}$~\stress, respectively.
 
 \begin{figure}[htbp]
 \centering
@@ -67,7 +67,7 @@ Therefore, it is recommended that Reynolds number effects be neglected in the de
 \subsection{Scenario 2: Existing Woodland}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The second scenario introduces the woodland planted by the Forestry Commission in 2005, which is modelled using the vegetative drag force and porosity terms described in Eqs.~\eqref{eq:veg-drag} and \eqref{eq:veg-porosity} respectively. The woodland area is shown in Fig.~\ref{fig:map-monit-points} and covers a region of roughly 5~ha at a planting density of 3~m by 2~m (equivalent to 1,666 trees ha\sps{-1} or $N = 0.1667$~m\sps{-2}).
+The second scenario introduces the woodland planted by the Forestry Commission in 2005, which is modelled using the vegetative drag force and porosity terms described in Eqs.~\eqref{eq:veg-drag} and \eqref{eq:veg-porosity} respectively. The woodland area is shown in Fig.~\ref{fig:map-monit-points} and covers a region of roughly 5~ha at a planting density of 3~m by 2~m (equivalent to 1,666 trees \perhectare or $N = 0.1667$~m$^{-2}$).
 
 \begin{figure}[htbp]
 \centering
@@ -130,7 +130,7 @@ The reduction in velocities and bed shear stresses within the woodland areas is 
 \begin{footnotesize}
 \begin{tabular}{lSSSSS[table-format=4.2]S[table-format=4.2]}
 \toprule
-\multirow{2}{*}{Location} & {$\Delta H_{avrg}$} & {$\Delta H_{max}$} & {$\Delta U_{avrg}$} & {$\Delta U_{max}$} & {$\Delta \tau_{b_{avrg}}$} & {$\Delta \tau_{b_{max}}$} \\
+\multirow{2}{*}{Location} & {$\Delta H_\textnormal{avrg}$} & {$\Delta H_\textnormal{max}$} & {$\Delta U_\textnormal{avrg}$} & {$\Delta U_\textnormal{max}$} & {$\Delta \tau_{b_\textnormal{avrg}}$} & {$\Delta \tau_{b_\textnormal{max}}$} \\
  & {(\%)} & {(\%)} & {(\%)} & {(\%)} & {(\%)} & {(\%)} \\ \midrule
 C1 & 0.01 & -0.06 & 0.02 & 0.24 & 0.02 & 0.5 \\
 C2 & -0.02 & 0 & -0.04 & -0.05 & -0.19 & -0.04 \\
@@ -161,7 +161,7 @@ The establishment of willow and poplar SRC plantations has more in common with a
 
 The wood from SRC is generally used as a low carbon energy source, with the main benefits being a reduced demand for chemical inputs and maintenance when compared to conventional arable crops and an enhancement to local biodiversity \citep{Tubby-02}. Further, it has been shown that SRC may play an important hydrological role in reducing flood risk by reducing water yields up to 50\% when planted in place of grass or arable crops \citep{Hall-96}. As a result of the high water uptake, SRC can also help tackle nitrate and other diffuse pollution \citep{Elowson-94}.
 
-The optimal planting density and harvesting frequency of SRC was examined by \citet{Bullard-02}. The authors considered the yield from planting densities of 8,625 to 111,000 trees ha\sps{-1} and found that a density of 15,625 trees ha\sps{-1} provided the best economic return over the SRC's lifetime. \citet{Defra-04} state that the current best practice for commercial willow SRC crops is a planting pattern consisting of rectangular grids with 0.75~m by 0.59~m spacing and 1.5~m between each twin row for access. This equates to 15,000 trees ha\sps{-1} ($N = 1.5$~m\sps{-2}) and, therefore, the same density will be used in this scenario. The parameters required for the modelling of the vegetation will be taken from the willow specimens in Table~\ref{tab:s2-veg-params}, with the exception that the species-specific drag coefficient is raised slightly to $C_{d\chi} = 1.5$ to account for the multi-stem nature of coppiced trees.
+The optimal planting density and harvesting frequency of SRC was examined by \citet{Bullard-02}. The authors considered the yield from planting densities of 8,625 to 111,000 trees \perhectare and found that a density of 15,625 trees \perhectare provided the best economic return over the SRC's lifetime. \citet{Defra-04} state that the current best practice for commercial willow SRC crops is a planting pattern consisting of rectangular grids with 0.75~m by 0.59~m spacing and 1.5~m between each twin row for access. This equates to 15,000 trees \perhectare ($N = 1.5$~m$^{-2}$) and, therefore, the same density will be used in this scenario. The parameters required for the modelling of the vegetation will be taken from the willow specimens in Table~\ref{tab:s2-veg-params}, with the exception that the species-specific drag coefficient is raised slightly to $C_{d\chi} = 1.5$ to account for the multi-stem nature of coppiced trees.
 
 The model is run again using the same topography and boundary conditions as for the first scenario. For brevity, only the Q100 flood is discussed herein since the lower flood return periods follow a similar pattern. As predicted, the increased upstream floodplain resistance has a negligible impact on the hydrograph compared to the first scenario. The total inundation area also remains relatively constant, with the inundation area for the Q100 flood being only 0.06\% less than scenario 1.
 
@@ -181,7 +181,7 @@ The dense planting pattern for the SRC does, however, have a significant impact 
 \begin{footnotesize}
 \begin{tabular}{lSSS[table-format=4.2]SS[table-format=4.2]S[table-format=4.2]}
 \toprule
-\multirow{2}{*}{Location} & {$\Delta H_{avrg}$} & {$\Delta H_{max}$} & {$\Delta U_{avrg}$} & {$\Delta U_{max}$} & {$\Delta \tau_{b_{avrg}}$} & {$\Delta \tau_{b_{max}}$} \\
+\multirow{2}{*}{Location} & {$\Delta H_\textnormal{avrg}$} & {$\Delta H_\textnormal{max}$} & {$\Delta U_\textnormal{avrg}$} & {$\Delta U_\textnormal{max}$} & {$\Delta \tau_{b_\textnormal{avrg}}$} & {$\Delta \tau_{b_\textnormal{max}}$} \\
  & {(\%)} & {(\%)} & {(\%)} & {(\%)} & {(\%)} & {(\%)} \\ \midrule
 W1 & 0.18 & 0.77 & -6.72 & -1.08 & -46.08 & -60.77 \\
 W2 & -0.62 & 0.77 & -2.88 & -0.08 & -37.5 & -36.13 \\
@@ -227,7 +227,7 @@ Indeed, when comparing the flow depths at each of the monitoring points to those
 \begin{footnotesize}
 \begin{tabular}{lSSSSSS}
 \toprule
-\multirow{2}{*}{Location} & {$\Delta H_{avrg}$} & {$\Delta H_{max}$} & {$\Delta U_{avrg}$} & {$\Delta U_{max}$} & {$\Delta \tau_{b_{avrg}}$} & {$\Delta \tau_{b_{max}}$} \\
+\multirow{2}{*}{Location} & {$\Delta H_\textnormal{avrg}$} & {$\Delta H_\textnormal{max}$} & {$\Delta U_\textnormal{avrg}$} & {$\Delta U_\textnormal{max}$} & {$\Delta \tau_{b_\textnormal{avrg}}$} & {$\Delta \tau_{b_\textnormal{max}}$} \\
  & {(\%)} & {(\%)} & {(\%)} & {(\%)} & {(\%)} & {(\%)} \\ \midrule
 C1 & -0.3 & 0 & -0.7 & -0.56 & -0.69 & -1.08 \\
 C2 & -0.21 & 0.07 & -0.66 & -0.6 & -0.65 & -1.27 \\
@@ -312,7 +312,7 @@ As a result of the increased flow depths, the inundation area for the current sc
 \begin{footnotesize}
 \begin{tabular}{lSSSSSS}
 \toprule
-\multirow{2}{*}{Location} & {$\Delta H_{avrg}$} & {$\Delta H_{max}$} & {$\Delta U_{avrg}$} & {$\Delta U_{max}$} & {$\Delta \tau_{b_{avrg}}$} & {$\Delta \tau_{b_{max}}$} \\
+\multirow{2}{*}{Location} & {$\Delta H_\textnormal{avrg}$} & {$\Delta H_\textnormal{max}$} & {$\Delta U_\textnormal{avrg}$} & {$\Delta U_\textnormal{max}$} & {$\Delta \tau_{b_\textnormal{avrg}}$} & {$\Delta \tau_{b_\textnormal{max}}$} \\
  & {(\%)} & {(\%)} & {(\%)} & {(\%)} & {(\%)} & {(\%)} \\ \midrule
 C1 & 0.75 & 0.06 & -1.3 & -0.23 & -2.29 & -0.44 \\
 C2 & 1.67 & -0.07 & -2.52 & -0.45 & -4.49 & -0.78 \\

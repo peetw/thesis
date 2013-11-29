@@ -10,7 +10,7 @@ DATA = "../data/F-vs-U.csv"
 set datafile separator ","
 
 set xlabel "{/NimbusRomNo9L-ReguItal U} (m s^{-1})" offset 0,0.5
-set ylabel "{/NimbusRomNo9L-ReguItal F_{fol}} (%)" offset 1.5,0
+set ylabel "{/NimbusRomNo9L-ReguItal F}_{fol} (%)" offset 1.5,0
 set xrange [0:4]
 set yrange [0:100]
 set xtics 1 scale 0.5 font ",18"
