@@ -4,14 +4,14 @@
 # SETTINGS
 ##################################################################################################################
 
-set terminal pdfcairo monochrome enhanced dashed size 4,3 font "NimbusRomNo9L-Regu,22" fontscale 0.4
+set terminal pdfcairo monochrome enhanced dashed size 3.6,2.5 font "NimbusRomNo9L-Regu,22" fontscale 0.4
 
 DATA = "../data/Ap-Cd-front-fol.csv"
 DATA_DEFOL = "../data/Cd0-vs-U-Re-defol.csv"
 set datafile separator ","
 
 set xlabel "{/NimbusRomNo9L-ReguItal U} (m s^{-1})" offset 0,0.6
-set ylabel "{/NimbusRomNo9L-ReguItal C_{d}} (-)" offset 1.5,0
+set ylabel "{/NimbusRomNo9L-ReguItal C_{d}} (-)" offset 1.25,0
 set xrange [0:3]
 set yrange [0:1.5]
 set xtics 1 scale 0.5 font ",18"
