@@ -14,22 +14,17 @@
 \setsecnumdepth{subsection}						% Assign numbers to subsections
 \settocdepth{subsection}						% Include subsections in toc
 \renewcommand{\bibname}{References}				% Change the title of the bibliography
-\makeoddhead{ruled}{}{}{\scshape\rightmark}
+\makeoddhead{ruled}{}{}{\scshape\rightmark}		% Use smallcaps for page header
 \usepackage{pdflscape}							% Insert landscape pages
 
 % Floats
 \usepackage{graphicx}							% Insert graphics
-\usepackage{epstopdf}							% Convert eps images to pdf for use with pdflatex
 \usepackage[caption=false]{subfig}				% Subfigures
-\usepackage{rotating}							% Rotate figs and tables
-\usepackage{pbox}								% Use in tables to force line break in cell
-\usepackage[para]{threeparttable}				% Put footnotes in tables
 \usepackage{multirow}							% Merge table rows
 \usepackage{listings}							% Plainer code listings, but more flexibility
 \lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,language=[03]Fortran,frame=lines}
 
 % Misc
-\usepackage{fixltx2e}							% Include for \textsubscript{}
 \usepackage{xspace}								% Adds space after \commands
 \usepackage[hidelinks,bookmarksnumbered=true]{hyperref}	% Include hyperlinks
 \renewcommand{\chapterautorefname}{\S}			% Use section symbol for section referencing
