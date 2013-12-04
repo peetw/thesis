@@ -127,7 +127,7 @@ Although there are a limited number of specimens for which the defoliated projec
 \subsubsection{Model}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-For an empirical model, the curves in Figs.~\ref{fig:Cd0-vs-U-fol} and \ref{fig:Cd0-vs-U-defol} suggest that a power law relationship between the quasi-stiff drag coefficient and velocity (and thus Reynolds number) would be appropriate. However, negative-power laws are unbounded at the lower end (\ie asymptotic with the $y$ axis), which results in non-physical drag coefficients at low velocities. The use of an exponential law would remedy this problem, since they are bounded at the lower end, although they also tend to decay much faster than power law relationships.
+For an empirical model, the curves in Figs.~\ref{fig:Cd0-vs-U-fol} and \ref{fig:Cd0-vs-U-defol} suggest that a power-law relationship between the quasi-stiff drag coefficient and velocity (and thus Reynolds number) would be appropriate. However, negative-power laws are unbounded at the lower end (\ie asymptotic with the $y$ axis), which results in non-physical drag coefficients at low velocities. The use of an exponential law would remedy this problem, since they are bounded at the lower end, although they also tend to decay much faster than power-law relationships.
 
 A possible solution would be to combine the two relationships; however, the exponential law can be approximated with a constant value at lower Reynolds numbers, thus reducing the complexity of any empirical relationship. Therefore, the following model is proposed:
 %
@@ -140,7 +140,7 @@ C^*_d =
 \label{eq:Cd0-Re-model}
 \end{equation}
 %
-where $Re_t$ is a threshold Reynolds number; $C^*_{d0}$ is a constant value, equal to the initial value for $C^*_d$; $\alpha$ is a power law coefficient; and $p$ is a power to be found through regression analysis.
+where $Re_t$ is a threshold Reynolds number; $C^*_{d0}$ is a constant value, equal to the initial value for $C^*_d$; $\alpha$ is a power-law coefficient; and $p$ is a power to be found through regression analysis.
 
 The model assumes that the quasi-stiff drag coefficient does not increase dramatically at low Reynolds numbers due to viscous skin friction (see Fig.~\ref{fig:Cd-vs-Re} for $Re < 100$), since these effects would not be of practical interest when modelling floodplain vegetation where the Reynolds numbers are typically much greater. In order to find values for $Re_t$, $C^{*}_{d0}$, $\alpha$ and $p$ for each of the three species, a regression analysis was applied in an iterative fashion. At each iteration the threshold Reynolds number $Re_t$ was increased, up to an arbitrary limit of $Re = \num{3e5}$, determined from visual inspection of Fig.~\ref{fig:Cd0-vs-Re-fol}. Once complete, the parameters from the regression analysis with the greatest coefficient of determination $R^2$ were selected (see Table~\ref{tab:Cd0-vs-Re-params}). Regression analyses were not applied to the defoliated specimens due to the small sample size for each species.
 
