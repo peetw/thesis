@@ -27,13 +27,18 @@
 % Misc
 \usepackage{xspace}								% Adds space after \commands
 \usepackage[hidelinks,bookmarksnumbered=true]{hyperref}	% Include hyperlinks
+\hypersetup{
+	pdfauthor={Peter Whittaker},
+    pdftitle={Modelling the Hydrodynamic Drag Force of Flexible Riparian Woodland},
+    pdfkeywords={Drag force; reconfiguration; full-scale vegetation; riparian trees; Vogel exponent; hydrodynamic modelling}
+}
+\usepackage[all]{hypcap}						% Force hyperlinks to point to start of floats
 \renewcommand{\chapterautorefname}{\S}			% Use section symbol for section referencing
 \renewcommand{\sectionautorefname}{\S}
 \renewcommand{\subsectionautorefname}{\S}
 \renewcommand{\subsubsectionautorefname}{\S}
-\usepackage[all]{hypcap}						% Force hyperlinks to point to start of floats
 
-% Graphics path
+% Graphics paths
 \graphicspath{{0_Front/images/}{1_Introduction/images/}{2_Lit_Review/images/}{3_Drag_Coef/images/}{4_Drag_Model/images/}{5_Modelling/images/}{7_Appendix/images/}}
 
 % My commands
@@ -115,22 +120,22 @@
 \chapter{Investigating the Drag Coefficient of Flexible Vegetation}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \label{sec:drag-coef}
-\input{3_Drag_Coef/3-1_Introduction}
-\input{3_Drag_Coef/3-2_Method}
-\input{3_Drag_Coef/3-3_Video}
-\input{3_Drag_Coef/3-4_Analysis}
-\input{3_Drag_Coef/3-5_Summary}
+%\input{3_Drag_Coef/3-1_Introduction}
+%\input{3_Drag_Coef/3-2_Method}
+%\input{3_Drag_Coef/3-3_Video}
+%\input{3_Drag_Coef/3-4_Analysis}
+%\input{3_Drag_Coef/3-5_Summary}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \chapter{Predicting the Drag and Reconfiguration of Riparian Trees}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \label{sec:drag-force}
-%\input{4_Drag_Model/4-1_Introduction}
-%\input{4_Drag_Model/4-2_Drag_force}
-%\input{4_Drag_Model/4-3_Cauchy_model}
-%\input{4_Drag_Model/4-4_Results}
-%\input{4_Drag_Model/4-5_Discussion}
+\input{4_Drag_Model/4-1_Introduction}
+\input{4_Drag_Model/4-2_Drag_force}
+\input{4_Drag_Model/4-3_Cauchy_model}
+\input{4_Drag_Model/4-4_Results}
+\input{4_Drag_Model/4-5_Discussion}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
