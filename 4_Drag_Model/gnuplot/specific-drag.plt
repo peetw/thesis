@@ -15,8 +15,8 @@ RESET = 'set xlabel "{/NimbusRomNo9L-ReguItal U} (m s^{-1})"; \
 	set ylabel "{/NimbusRomNo9L-ReguItal F} / {/NimbusRomNo9L-ReguItal U}^2  (N / m^{2}s^{-2})"; \
 	set xrange [0.1:10]; \
 	set yrange [1:1000]; \
-	set xtics scale 0.5; \
-	set ytics scale 0.5; \
+	set xtics scale 0.85; \
+	set ytics scale 0.85; \
 	set logscale xy; \
 	set border; \
 	set multiplot; \
