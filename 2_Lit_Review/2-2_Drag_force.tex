@@ -8,50 +8,50 @@ When a fluid flow occurs past an immersed body it exerts a force on that object.
 %
 \begin{equation}
 F = F_S + F_P
-\label{eq:Total-drag}
+\label{eq:total-drag}
 \end{equation}
 %
 where $F$ is the total drag force; $F_S$ is the drag due to skin friction; and $F_P$ is the drag due to pressure.
 
-The two components in Eq.~\eqref{eq:Total-drag} that make up the total drag force can be determined analytically by integrating around the surface of the body. Fig.~\ref{fig:Skin-friction-pressure-comps} illustrates the shear stress $\tau_0$ and fluid pressure $P_s$ acting on an element d$s$ of an object's surface $S$ with an approach velocity of $U_0$.
+The two components in Eq.~\eqref{eq:total-drag} that make up the total drag force can be determined analytically by integrating around the surface of the body. Fig.~\ref{fig:drag-components} illustrates the shear stress $\tau_0$ and fluid pressure $P_s$ acting on an element d$s$ of an object's surface $S$ with an approach velocity of $U_0$.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.75\textwidth]{Drag_components_(Douglas_2005)}
 \caption{Skin friction and pressure components of profile drag on an immersed object. Reproduced from \citet[pp. 398]{Douglas-05}.}
-\label{fig:Skin-friction-pressure-comps}
+\label{fig:drag-components}
 \end{figure}
 
 The skin friction drag is obtained by integrating the parallel component of the tangential shear force over the surface of the object, \ie:
 %
 \begin{equation}
 F_S = \oint \tau_0 \sin \theta \: \textnormal{d}s
-\label{eq:Skin-friction-drag-analytical}
+\label{eq:skin-friction-drag-analytical}
 \end{equation}
 
 Likewise, the pressure drag can be calculated by integrating the parallel component of the pressure force over the surface of the object, \ie:
 %
 \begin{equation}
 F_P = \oint P_s \cos \theta \: \textnormal{d}s
-\label{eq:Pressure-drag-analytical}
+\label{eq:pressure-drag-analytical}
 \end{equation}
 
 
-The relative proportion of friction and pressure drag that accounts for the total drag is dependent on the shape of the object and its orientation in the fluid stream. For example, a thin flat plate held parallel to the flow, as shown in Fig.~\ref{fig:Streamlined-vs-bluff}a, will experience a drag force that is almost entirely due to skin friction. On the other hand, if the same plate is rotated so that its surface is perpendicular to the flow, as shown in Fig.~\ref{fig:Streamlined-vs-bluff}b, the skin friction will become negligible and the pressure drag will dominate.
+The relative proportion of friction and pressure drag that accounts for the total drag is dependent on the shape of the object and its orientation in the fluid stream. For example, a thin flat plate held parallel to the flow, as shown in Fig.~\ref{fig:streamlined-vs-bluff}a, will experience a drag force that is almost entirely due to skin friction. On the other hand, if the same plate is rotated so that its surface is perpendicular to the flow, as shown in Fig.~\ref{fig:streamlined-vs-bluff}b, the skin friction will become negligible and the pressure drag will dominate.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.75\textwidth]{Streamlined_vs_bluff_(Douglas_2005)}
 \caption{Streamlines for: (a) streamlined object; (b) bluff object. Reproduced from \citet[pp. 398]{Douglas-05}.}
-\label{fig:Streamlined-vs-bluff}
+\label{fig:streamlined-vs-bluff}
 \end{figure}
 
 
-Although Eqs.~\eqref{eq:Skin-friction-drag-analytical} and \eqref{eq:Pressure-drag-analytical} give the analytical solutions to the two components of the total drag force, they are of little use in practice since they require detailed knowledge of the distribution of pressure and shear stress around the object. Therefore, the total drag force is usually determined experimentally and is related to certain parameters via the following expression:
+Although Eqs.~\eqref{eq:skin-friction-drag-analytical} and \eqref{eq:pressure-drag-analytical} give the analytical solutions to the two components of the total drag force, they are of little use in practice since they require detailed knowledge of the distribution of pressure and shear stress around the object. Therefore, the total drag force is usually determined experimentally and is related to certain parameters via the following expression:
 %
 \begin{equation}
 F = \frac{1}{2} \rho C_d A u^2
-\label{eq:Classical-drag}
+\label{eq:drag-classical}
 \end{equation}
 %
 where $\rho$ is the density of the fluid; $C_d$ is the dimensionless drag coefficient; $A$ is the reference area of the body; and $u$ is the reference velocity.
@@ -71,19 +71,19 @@ The boundary layer is a consequence of the `no-slip condition', which states tha
 \centering
 \includegraphics[width=0.75\textwidth]{Boundary_layer_details_(Shames_2003)}
 \caption{Boundary layer features. Reproduced from \citet[pp. 632]{Shames-03}.}
-\label{fig:Boundary-layer}
+\label{fig:boundary-layer}
 \end{figure}
 
-Fig.~\ref{fig:Boundary-layer} details the key features of the boundary layer, whose thickness is denoted $\delta$. As the flow comes into contact with the plate a laminar region is formed, which then thickens until it becomes unstable and a turbulent layer develops. The short length where the change occurs is known as the transition zone and is dependent on the Reynolds number, surface roughness and turbulence intensity of the main stream. Underneath the turbulent boundary layer there is a very thin viscous sub-layer, in which the flow is essentially laminar since the turbulent fluctuations are suppressed at the surface. The thickness of the boundary layer and the shear stress at the surface can be investigated by the application of the momentum equation.
+Fig.~\ref{fig:boundary-layer} details the key features of the boundary layer, whose thickness is denoted $\delta$. As the flow comes into contact with the plate a laminar region is formed, which then thickens until it becomes unstable and a turbulent layer develops. The short length where the change occurs is known as the transition zone and is dependent on the Reynolds number, surface roughness and turbulence intensity of the main stream. Underneath the turbulent boundary layer there is a very thin viscous sub-layer, in which the flow is essentially laminar since the turbulent fluctuations are suppressed at the surface. The thickness of the boundary layer and the shear stress at the surface can be investigated by the application of the momentum equation.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.75\textwidth]{Boundary_layer_control_volume_(Massey_2006)}
 \caption{Boundary layer control volume. Reproduced from \citet[pp. 304]{Massey-06}.}
-\label{fig:Boundary-layer-control}
+\label{fig:boundary-layer-control}
 \end{figure}
 
-Considering the boundary layer control volume in Fig.~\ref{fig:Boundary-layer-control}, the force in the $x$ direction is given by:
+Considering the boundary layer control volume in Fig.~\ref{fig:boundary-layer-control}, the force in the $x$ direction is given by:
 %
 \begin{equation}
 \textnormal{d} f_x = P \delta - \left(P + \frac{\textnormal{d}P}{\textnormal{d}x} \textnormal{d}x \right) (\delta + \textnormal{d} \delta) + \left(P + \frac{1}{2} \frac{\textnormal{d}P}{\textnormal{d}x} \textnormal{d}x\right) \textnormal{d} \delta - \tau_0 \textnormal{d}x
@@ -93,17 +93,17 @@ where $\tau_0$ is the shear stress at the surface, \ie from Newton's viscosity l
 %
 \begin{equation}
 \tau_0 = \mu \left(\frac{\partial u}{\partial y}\right)_{y=0}
-\label{eq:Shear-stress-wall}
+\label{eq:shear-stress-wall}
 \end{equation}
 
 After cancelling terms and rearranging, the force can be written as:
 %
 \begin{equation}
 \textnormal{d}f_x = - \left(\delta \frac{\textnormal{d}P}{\textnormal{d}x} + \tau_0\right) \textnormal{d}x
-\label{eq:Control-volume-force}
+\label{eq:control-volume-force}
 \end{equation}
 
-Referring to Fig.~\ref{fig:Boundary-layer-control}, the influx of momentum into the control volume through AB is:
+Referring to Fig.~\ref{fig:boundary-layer-control}, the influx of momentum into the control volume through AB is:
 %
 \begin{equation}
 \int^{\delta}_{0} \rho u^2 \:\textnormal{d}y
@@ -136,41 +136,41 @@ The total rate of change in momentum in the $x$ direction can now be determined 
 \left[\int^{\delta}_{0} \rho u^2 \:\textnormal{d}y + \frac{\textnormal{d}}{\textnormal{d}x} \left(\int^{\delta}_{0} \rho u^2 \:\textnormal{d}y \right) \textnormal{d}x \right] - \left[\int^{\delta}_{0} \rho u^2 \:\textnormal{d}y + u_m \frac{\textnormal{d}}{\textnormal{d}x} \left(\int^{\delta}_{0} \rho u \:\textnormal{d}y \right) \textnormal{d}x \right] \\
 = \frac{\textnormal{d}}{\textnormal{d}x} \left(\int^{\delta}_{0} \rho u^2 \:\textnormal{d}y \right) \textnormal{d}x - u_m \frac{\textnormal{d}}{\textnormal{d}x} \left(\int^{\delta}_{0} \rho u \:\textnormal{d}y \right) \textnormal{d}x
 \end{split}
-\label{eq:Control-volume-momentum}
+\label{eq:control-volume-momentum}
 \end{equation}
 
-Finally, equating the force and the rate of change of momentum for the control volume (Eqs. \ref{eq:Control-volume-force} and \ref{eq:Control-volume-momentum}) and dividing through by $\textnormal{d}x$ yields:
+Finally, equating the force and the rate of change of momentum for the control volume (Eqs. \ref{eq:control-volume-force} and \ref{eq:control-volume-momentum}) and dividing through by $\textnormal{d}x$ yields:
 %
 \begin{equation}
 -\delta \frac{\textnormal{d}P}{\textnormal{d}x} - \tau_0 = \frac{\textnormal{d}}{\textnormal{d}x} \left(\int^{\delta}_{0} \rho u^2 \:\textnormal{d}y \right) - u_m \frac{\textnormal{d}}{\textnormal{d}x} \left(\int^{\delta}_{0} \rho u \:\textnormal{d}y \right)
-\label{eq:Von-Karman-momentum}
+\label{eq:von-karman-momentum}
 \end{equation}
 
-Eq.~\eqref{eq:Von-Karman-momentum} is known as the general form of the von K\'{a}rm\'{a}n momentum integral equation and it is applicable to laminar, transitional and turbulent boundary layers \citep{Schlichting-79}. However, in order for the equation to be solved, knowledge of the function describing how the velocity $u$ varies with the depth within the boundary layer $y$ is required.
+Eq.~\eqref{eq:von-karman-momentum} is known as the general form of the von K\'{a}rm\'{a}n momentum integral equation and it is applicable to laminar, transitional and turbulent boundary layers \citep{Schlichting-79}. However, in order for the equation to be solved, knowledge of the function describing how the velocity $u$ varies with the depth within the boundary layer $y$ is required.
 
 
 For steady flow over a flat plate, \citet{Blasius-1908} showed that for laminar boundary layers the velocity distribution could be represented via:
 %
 \begin{equation}
 ff'' + 2f''' = 0
-\label{eq:Blasius}
+\label{eq:blasius}
 \end{equation}
 %
 where $f$ is the dimensionless stream function such that $f'(\eta) = u / U$, in which $\eta$ is the dimensionless co-ordinate $y / \delta$. The above equation has the following boundary conditions:
 %
 \begin{equation}
 \eta = 0: \; f = 0, \; f' = 0; \quad \eta = \infty: \; f' = 1
-\label{eq:Blasius-boundary}
+\label{eq:blasius-boundary}
 \end{equation}
 
-Eq.~\eqref{eq:Blasius} is known as the Blasius equation and has been confirmed experimentally (\eg \citet{Zijnen-24}, \citet{Burgers-25} and \citet{Hansen-28}). The velocity distribution obtained by \citet{Nikuradse-42} for a flat plate in a stream of air is presented in Fig.~\ref{fig:Laminar-boundary-velocity-profile} and shows particularly good agreement with Blasius's equation.
+Eq.~\eqref{eq:blasius} is known as the Blasius equation and has been confirmed experimentally (\eg \citet{Zijnen-24}, \citet{Burgers-25} and \citet{Hansen-28}). The velocity distribution obtained by \citet{Nikuradse-42} for a flat plate in a stream of air is presented in Fig.~\ref{fig:laminar-boundary-velocity-profile} and shows particularly good agreement with Blasius's equation.
 
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.7\textwidth]{Laminar_boundary_velocity_profile_(Schlichting_1979)}
 \caption{Velocity distribution in a laminar boundary layer on a flat plate, as measured by \citet{Nikuradse-42}. Reproduced from \citet[pp. 142]{Schlichting-79}.}
-\label{fig:Laminar-boundary-velocity-profile}
+\label{fig:laminar-boundary-velocity-profile}
 \end{figure}
 
 
@@ -178,7 +178,7 @@ However, the determination of the velocity profile within a turbulent boundary l
 %
 \begin{equation}
 \frac{u}{U} = \left( \frac{y}{R} \right)^{\frac{1}{n}}
-\label{eq:Power-law-distribution}
+\label{eq:power-law-distribution}
 \end{equation}
 %
 where $R$ is the radius of the pipe and the exponent $n$ varies slightly with the Reynolds number $Re$ such that $n = 6$ at a Reynolds number of $Re = \num{4e3}$ and increases to $n = 10$ when $Re = \num{3.2e6}$. The equation can be also be applied to non-pipe flow by replacing the radius $R$ with the flow depth. In particular, a value of $n = 7$ is employed in many hydrodynamic models \citep{Chant-05} and is therefore termed the seventh power-law velocity distribution.
@@ -187,7 +187,7 @@ For turbulent flows with higher Reynolds numbers ($Re > \num{3e6}$), there are t
 %
 \begin{equation}
 \frac{u}{u_*} = \frac{y u_*}{\nu}
-\label{eq:Law-of-the-wall}
+\label{eq:law-of-the-wall}
 \end{equation}
 %
 where $u_* = \sqrt{\tau_0 / \rho}$ is known as the friction or shear velocity.
@@ -196,7 +196,7 @@ Above the viscous sub-layer, the shear stress can no longer be assumed to be con
 %
 \begin{equation}
 \frac{u}{u_*} = \frac{1}{\alpha} \ln \left( \frac{y u_*}{\nu} \right) + B
-\label{eq:Log-law}
+\label{eq:log-law}
 \end{equation}
 
 This equation is of wide application and has been confirmed experimentally, with Nikuradse finding that for smooth pipes $\alpha = 0.4$ and $B = 5.5$ \citep{Schlichting-79}.
@@ -205,36 +205,36 @@ This equation is of wide application and has been confirmed experimentally, with
 \centering
 \includegraphics[width=0.75\textwidth]{Boundary_layer_velocity_profile_(Massey_2006)}
 \caption{Typical velocity distributions in laminar and turbulent boundary layers on a flat plate. Reproduced from \citet[pp. 300]{Massey-06}.}
-\label{fig:Boundary-layer-velocity-profile}
+\label{fig:boundary-layer-velocity-profile}
 \end{figure}
 
-To summarize, a comparison of typical laminar and turbulent boundary layer velocity profiles is shown in Fig.~\ref{fig:Boundary-layer-velocity-profile}. The difference in shape between the laminar and turbulent velocity profiles can be explained by the fact that turbulent layers are better at exchanging velocity and momentum, which results in a more uniform velocity profile. A consequence of this is a steeper velocity gradient near the surface and thus an increase in friction drag since the magnitude of the viscous shear stress $\tau_0$ is dependent on the vertical velocity gradient (Eq.~\ref{eq:Shear-stress-wall}).
+To summarize, a comparison of typical laminar and turbulent boundary layer velocity profiles is shown in Fig.~\ref{fig:boundary-layer-velocity-profile}. The difference in shape between the laminar and turbulent velocity profiles can be explained by the fact that turbulent layers are better at exchanging velocity and momentum, which results in a more uniform velocity profile. A consequence of this is a steeper velocity gradient near the surface and thus an increase in friction drag since the magnitude of the viscous shear stress $\tau_0$ is dependent on the vertical velocity gradient (Eq.~\ref{eq:shear-stress-wall}).
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{Pressure Drag}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-In the previous section, which dealt only with flow over flat plates, the pressure gradient outside the boundary layer was assumed to be constant. However, the boundary layer is affected considerably if the pressure varies in the direction of flow, with important implications for the drag force exerted on an immersed object. This can be demonstrated in the flow over a curved surface, as illustrated in Fig.~\ref{fig:Curved-surface-separation}.
+In the previous section, which dealt only with flow over flat plates, the pressure gradient outside the boundary layer was assumed to be constant. However, the boundary layer is affected considerably if the pressure varies in the direction of flow, with important implications for the drag force exerted on an immersed object. This can be demonstrated in the flow over a curved surface, as illustrated in Fig.~\ref{fig:curved-surface-separation}.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=\textwidth]{Curved_surface_separation_(Massey_2006)}
 \caption{Pressure variation and boundary layer separation for flow over a curved surface. Reproduced from \citet[pp. 321]{Massey-06}.}
-\label{fig:Curved-surface-separation}
+\label{fig:curved-surface-separation}
 \end{figure}
 
-As the fluid is deflected around the curved surface, it is accelerated over the section A to C and then decelerates as it passes from C to E. According to Bernoulli's equation, the change in velocity is matched by a change in the pressure. Thus, the boundary layer from A to C feels a negative pressure gradient while from C onwards there is a positive pressure gradient. The decreasing pressure on the boundary layer from A to C exerts a net forward force and is therefore termed a favourable pressure gradient. However, the increasing pressure beyond C opposes the flow and is said to be an adverse pressure gradient. The fluid nearest the surface in the boundary layer has such low momentum that this adverse pressure gradient can bring the fluid to a halt and the velocity gradient at the surface becomes zero. The position at which this occurs (D in Fig.~\ref{fig:Curved-surface-separation}) is known as the separation point. Downstream of the separation point the flow close to the surface is further affected by the adverse pressure gradient and actually reverses. The flow is no longer able to follow the contour of the object and the boundary layer deflects away from the surface \citep{Schlichting-79}.
+As the fluid is deflected around the curved surface, it is accelerated over the section A to C and then decelerates as it passes from C to E. According to Bernoulli's equation, the change in velocity is matched by a change in the pressure. Thus, the boundary layer from A to C feels a negative pressure gradient while from C onwards there is a positive pressure gradient. The decreasing pressure on the boundary layer from A to C exerts a net forward force and is therefore termed a favourable pressure gradient. However, the increasing pressure beyond C opposes the flow and is said to be an adverse pressure gradient. The fluid nearest the surface in the boundary layer has such low momentum that this adverse pressure gradient can bring the fluid to a halt and the velocity gradient at the surface becomes zero. The position at which this occurs (D in Fig.~\ref{fig:curved-surface-separation}) is known as the separation point. Downstream of the separation point the flow close to the surface is further affected by the adverse pressure gradient and actually reverses. The flow is no longer able to follow the contour of the object and the boundary layer deflects away from the surface \citep{Schlichting-79}.
 
 
-The separation of the boundary layer is always accompanied by the formation of vortices and a large, energy dissipating wake. Since it is caused by the presence of an adverse pressure gradient, it is primarily associated with bluff bodies such as cylinders and spheres. Fig.~\ref{fig:Flow-regimes} presents the main flow regimes around an immersed body, including the position of the separation point and the wake.
+The separation of the boundary layer is always accompanied by the formation of vortices and a large, energy dissipating wake. Since it is caused by the presence of an adverse pressure gradient, it is primarily associated with bluff bodies such as cylinders and spheres. Fig.~\ref{fig:flow-regimes} presents the main flow regimes around an immersed body, including the position of the separation point and the wake.
 
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.9\textwidth]{Flow_regimes_(Douglas_2005)}
 \caption{Flow regimes around an immersed body. Reproduced from \citet[pp. 396]{Douglas-05}.}
-\label{fig:Flow-regimes}
+\label{fig:flow-regimes}
 \end{figure}
 
 
@@ -248,21 +248,21 @@ For flow around a bluff body in the absence of viscosity there would be no bound
 \subsection{Drag Coefficient}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The equation used to determine the total drag (Eq.~\ref{eq:Classical-drag}) is based on an idealized situation where the fluid comes to a complete stop over the projected area of the body and the force on the rigid or bluff object is completely due to stagnation pressure over the whole front area. Since no real object exactly corresponds to this behaviour, a drag coefficient $C_d$ is introduced. This drag coefficient is the ratio of drag for any real object to that of the ideal object and incorporates the effects of both skin friction and pressure drag. For instance, the ideal plate shown in Fig.~\ref{fig:Ideal-plate} would have a drag coefficient of 1, while the actual plate, depicted in Fig.~\ref{fig:Real-plate}, experiences additional drag due to a suction pressure on the rear face as the fluid flows around it and subsequently has a higher drag coefficient of around 1.15 \citep{Shames-03}.
+The equation used to determine the total drag (Eq.~\ref{eq:drag-classical}) is based on an idealized situation where the fluid comes to a complete stop over the projected area of the body and the force on the rigid or bluff object is completely due to stagnation pressure over the whole front area. Since no real object exactly corresponds to this behaviour, a drag coefficient $C_d$ is introduced. This drag coefficient is the ratio of drag for any real object to that of the ideal object and incorporates the effects of both skin friction and pressure drag. For instance, the ideal plate shown in Fig.~\ref{fig:ideal-plate} would have a drag coefficient of 1, while the actual plate, depicted in Fig.~\ref{fig:real-plate}, experiences additional drag due to a suction pressure on the rear face as the fluid flows around it and subsequently has a higher drag coefficient of around 1.15 \citep{Shames-03}.
 
 
 \begin{figure}[htbp]
 \centering
 \setkeys{Gin}{width=0.45\textwidth}
-\subfloat[Ideal]{\label{fig:Ideal-plate}\includegraphics{Cd_flat_plate_a}}
+\subfloat[Ideal]{\label{fig:ideal-plate}\includegraphics{Cd_flat_plate_a}}
 \hfill
-\subfloat[Actual]{\label{fig:Real-plate}\includegraphics{Cd_flat_plate_b}}
+\subfloat[Actual]{\label{fig:real-plate}\includegraphics{Cd_flat_plate_b}}
 \caption{Stagnation pressure for flow around: (a) an idealized plate; (b) a real plate.}
-\label{fig:Stagnation-pressure}
+\label{fig:stagnation-pressure}
 \end{figure}
 
 
-The value of the drag coefficient for a particular object is determined experimentally using Eq.~\eqref{eq:Classical-drag}:
+The value of the drag coefficient for a particular object is determined experimentally using Eq.~\eqref{eq:drag-classical}:
 %
 \begin{equation}
 C_d = \frac{F}{\frac{1}{2} \rho A_p U^2}
@@ -278,39 +278,39 @@ From Eq.~\eqref{eq:Cd-classical} it can be seen that the drag coefficient is ind
 \label{fig:Cd-vs-Re}
 \end{figure}
 
-The effect of streamlining is clearly shown in Fig.~\ref{fig:Cd-vs-Re}, where the drag coefficient of the streamlined strut is much lower than that of the bluff body (plate perpendicular to the flow). Lengthening the tail of the strut reduces the pressure drag, but also increases skin friction, making the optimum tail length the point at which the total drag is at a minimum. For a regular object, such as the circular cylinder, the drag coefficient displays a number of distinct regimes. These are summarized below in Fig.~\ref{fig:Flow-past-cylinder}.
+The effect of streamlining is clearly shown in Fig.~\ref{fig:Cd-vs-Re}, where the drag coefficient of the streamlined strut is much lower than that of the bluff body (plate perpendicular to the flow). Lengthening the tail of the strut reduces the pressure drag, but also increases skin friction, making the optimum tail length the point at which the total drag is at a minimum. For a regular object, such as the circular cylinder, the drag coefficient displays a number of distinct regimes. These are summarized below in Fig.~\ref{fig:flow-past-cylinder}.
 
 \begin{figure}[htbp]
 \centering
 \setkeys{Gin}{width=0.3\textwidth}
-\subfloat[$Re<0.5$]{\label{fig:Flow-past-cylinder-a}\includegraphics{Flow_past_cylinder_a_(Douglas_2005)}}
+\subfloat[$Re<0.5$]{\label{fig:flow-past-cylinder-a}\includegraphics{Flow_past_cylinder_a_(Douglas_2005)}}
 \hfill
-\subfloat[$2<Re<30$]{\label{fig:Flow-past-cylinder-b}\includegraphics{Flow_past_cylinder_b_(Douglas_2005)}}
+\subfloat[$2<Re<30$]{\label{fig:flow-past-cylinder-b}\includegraphics{Flow_past_cylinder_b_(Douglas_2005)}}
 \hfill
-\subfloat[$90<Re<10^3$]{\label{fig:Flow-past-cylinder-c}\includegraphics{Flow_past_cylinder_c_(Douglas_2005)}}
+\subfloat[$90<Re<10^3$]{\label{fig:flow-past-cylinder-c}\includegraphics{Flow_past_cylinder_c_(Douglas_2005)}}
 \\
 \hfill
-\subfloat[$10^3<Re<\num{2e5}$]{\label{fig:Flow-past-cylinder-d}\includegraphics{Flow_past_cylinder_d_(Douglas_2005)}}
+\subfloat[$10^3<Re<\num{2e5}$]{\label{fig:flow-past-cylinder-d}\includegraphics{Flow_past_cylinder_d_(Douglas_2005)}}
 \hfill
-\subfloat[$Re>\num{2e5}$]{\label{fig:Flow-past-cylinder-e}\includegraphics{Flow_past_cylinder_e_(Douglas_2005)}}
+\subfloat[$Re>\num{2e5}$]{\label{fig:flow-past-cylinder-e}\includegraphics{Flow_past_cylinder_e_(Douglas_2005)}}
 \hfill{}
 \caption{Varying flow structure around a cylinder for different Reynolds numbers. Reproduced from \citet[pp. 408]{Douglas-05}.}
-\label{fig:Flow-past-cylinder}
+\label{fig:flow-past-cylinder}
 \end{figure}
 
-The first image in Fig.~\ref{fig:Flow-past-cylinder} corresponds to conditions that are characterized as Stokes flow, \ie the inertial forces are negligible compared with the viscous forces. In this region the boundary layer remains attached to the body as the flow passes the object, in a similar fashion to ideal flow, and skin friction accounts for almost all of the total drag. Note that the drag coefficient here is very large to compensate for the reduction in the dynamic pressure force in Eq.~\eqref{eq:Cd-classical} due to the low momentum of the fluid.
+The first image in Fig.~\ref{fig:flow-past-cylinder} corresponds to conditions that are characterized as Stokes flow, \ie the inertial forces are negligible compared with the viscous forces. In this region the boundary layer remains attached to the body as the flow passes the object, in a similar fashion to ideal flow, and skin friction accounts for almost all of the total drag. Note that the drag coefficient here is very large to compensate for the reduction in the dynamic pressure force in Eq.~\eqref{eq:Cd-classical} due to the low momentum of the fluid.
 
-Once the Reynolds number of the flow increases beyond $Re = 2$, the boundary layer begins to separate from the body at the point S (Fig.~\ref{fig:Flow-past-cylinder-b}) and two fixed eddies, rotating in opposite directions, form behind the cylinder. Pressure drag starts to contribute a larger share of the total force and the drag coefficient becomes proportional to the square of the velocity.
+Once the Reynolds number of the flow increases beyond $Re = 2$, the boundary layer begins to separate from the body at the point S (Fig.~\ref{fig:flow-past-cylinder-b}) and two fixed eddies, rotating in opposite directions, form behind the cylinder. Pressure drag starts to contribute a larger share of the total force and the drag coefficient becomes proportional to the square of the velocity.
 
-At a Reynolds number of around $Re = 90$, the fixed eddies start to break away from alternate sides of the cylinder and get washed downstream. As the Reynolds number increases the frequency at which the eddies detach from the cylinder also increases until, at about $Re = 200$, the shedding is continuous and a vortex street is developed, as shown in Fig.~\ref{fig:Vortex-street}. This is often known as a von K\'{a}rm\'{a}n vortex street and at this point the pressure drag accounts for 75\% to 90\% of the total drag \citep{Douglas-05,Massey-06}.
+At a Reynolds number of around $Re = 90$, the fixed eddies start to break away from alternate sides of the cylinder and get washed downstream. As the Reynolds number increases the frequency at which the eddies detach from the cylinder also increases until, at about $Re = 200$, the shedding is continuous and a vortex street is developed, as shown in Fig.~\ref{fig:vortex-street}. This is often known as a von K\'{a}rm\'{a}n vortex street and at this point the pressure drag accounts for 75\% to 90\% of the total drag \citep{Douglas-05,Massey-06}.
 
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.75\textwidth]{Vortex_street_(Douglas_2005)}
 \caption{Typical proportions of a von K\'{a}rm\'{a}n vortex street. Reproduced from \citet[pp. 409]{Douglas-05}.}
-\label{fig:Vortex-street}
+\label{fig:vortex-street}
 \end{figure}
 
 The vortex street does not persist as the Reynolds number increases, however, since the vortices are subject to high levels of shear stress and tend to disappear at around $Re = \num{3e4}$. Instead the wake widens and becomes highly turbulent, causing the drag coefficient to rise to a local maximum of roughly $C_d = 1.2$. The pressure drag now dominates the total drag force and the effect of skin friction is insignificant.
 
-For high Reynolds numbers, \ie $Re > \num{2e5}$, the boundary layer before separation becomes turbulent and the separation point S, which had moved upstream, shifts back downstream (Fig.~\ref{fig:Flow-past-cylinder-e}). The repositioning of the separation point narrows the wake considerably and causes a sharp drop in the drag coefficient. The Reynolds number at which the transition from a laminar to turbulent boundary layer occurs is influenced by the free stream turbulence and the surface roughness of the object. This can be observed in the dimples on a golf ball which increase the surface roughness and encourage a turbulent boundary layer to form, thus reducing the drag and enabling the ball to fly further.
+For high Reynolds numbers, \ie $Re > \num{2e5}$, the boundary layer before separation becomes turbulent and the separation point S, which had moved upstream, shifts back downstream (Fig.~\ref{fig:flow-past-cylinder-e}). The repositioning of the separation point narrows the wake considerably and causes a sharp drop in the drag coefficient. The Reynolds number at which the transition from a laminar to turbulent boundary layer occurs is influenced by the free stream turbulence and the surface roughness of the object. This can be observed in the dimples on a golf ball which increase the surface roughness and encourage a turbulent boundary layer to form, thus reducing the drag and enabling the ball to fly further.

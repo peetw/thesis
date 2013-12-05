@@ -6,7 +6,7 @@
 
 set terminal pdfcairo monochrome enhanced dashed size 3.6,2.5 font "NimbusRomNo9L-Regu,22" fontscale 0.4
 
-set output "../images/Cauchy-regr.pdf"
+set output "../images/cauchy-regr.pdf"
 
 DATA = "../data/F-vs-U.csv"
 set datafile separator comma

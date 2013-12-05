@@ -6,7 +6,7 @@
 
 set terminal pdfcairo monochrome enhanced dashed size 3,2 font "NimbusRomNo9L-Regu,22" fontscale 0.4
 
-set output "../images/Cauchy-schematic.pdf"
+set output "../images/cauchy-schematic.pdf"
 
 set xrange [0:5]
 set yrange [0:2.75]

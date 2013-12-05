@@ -140,12 +140,12 @@ Although some routines in DIVAST-TVD, such as file input and output, cannot be p
 %
 \begin{equation}
 S(N) = \frac{1}{\left(1 - P\right) + \frac{P}{N}}
-\label{eq:Amdahl-law}
+\label{eq:amdahl-law}
 \end{equation}
 %
 where $S$ is the speed-up; $N$ is the number of processors; and $P$ is the proportion of the program which can be parallelized.
 
-In the benchmarking tests carried out herein, four processors were available (Table~\ref{tab:benchmark-hardware-cpu}). Referring to Eq.~\eqref{eq:Amdahl-law} and assuming that roughly 90\% of the DIVAST-TVD code is suitable for parallelization, the maximum achievable speed-up is 3.08. The speed-up compared to the original code, however, should be greater since the serial optimizations detailed above have increased the efficiency of the non-parallelizable sections of the code.
+In the benchmarking tests carried out herein, four processors were available (Table~\ref{tab:benchmark-hardware-cpu}). Referring to Eq.~\eqref{eq:amdahl-law} and assuming that roughly 90\% of the DIVAST-TVD code is suitable for parallelization, the maximum achievable speed-up is 3.08. The speed-up compared to the original code, however, should be greater since the serial optimizations detailed above have increased the efficiency of the non-parallelizable sections of the code.
 
 \begin{table}[htbp]
 \caption{Benchmarking results for CPU parallelized DIVAST-TVD code. Speed-ups are calculated relative to original code.}
