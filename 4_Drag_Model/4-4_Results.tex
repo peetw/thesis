@@ -75,7 +75,7 @@ Average & 0.917 & 0.241 & -0.797 & 1.312 & 0.379 & -0.867 \\ \bottomrule
 \label{tab:cauchy-regr-EI50}
 \end{table}
 
-Compare $C_d$ to $C^*_{d0}$, but ultimately use $C^*_{d0}$ since larger sample sizes. Same with vogel exp. In all cases $\psi_{Ca}$ more negative than $\psi$, because initial quadratic response (where $\psi = 0$) is not included in $\psi_{Ca}$ regression analysis. Shown by $U_t > U_\textnormal{min}$ in all cases.
+Compare $C_d$ to $C^*_{d0}$, but ultimately use $C^*_{d0}$ since larger sample sizes. Same with vogel exp. In all cases $\psi_{Ca}$ more negative than $\psi$, because initial quadratic response (where $\psi = 0$) is not included in $\psi_{Ca}$ regression analysis. Shown by $U_t > U_\textnormal{min}$ in all cases. However, use $\psi$ rather than $\psi_{Ca}$ since it is easier to calculate in future experiments / more examples already in literature.
 
 \begin{figure}[htbp]
 \centering
@@ -85,5 +85,35 @@ Compare $C_d$ to $C^*_{d0}$, but ultimately use $C^*_{d0}$ since larger sample s
 \end{figure}
 
 clearly see smooth transition from `stiff' quadratic response for $U < U_t$ to `flexible' response for $U > U_t$ (Fig.~\ref{fig:cauchy-regr}).
+
+Reconfiguration number and scaled Cauchy number reference \citep{Gosselin-10b}:
+%
+\begin{equation}
+\mathcal{R} = \frac{2F}{\rho C_{d\chi} A_{p0} U^2}
+\label{eq:reconfiguration}
+\end{equation}
+
+\begin{equation}
+\widetilde{Ca} = C_{d\chi} Ca
+\label{eq:cauchy-scaled}
+\end{equation}
+
+$\mathcal{R} = f(\widetilde{Ca})$
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{cauchy-reconf-EI25-fol}
+\caption{Variation in reconfiguration number with (a) Cauchy number and (b) scaled Cauchy number, for the foliated specimens. The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
+\label{fig:cauchy-reconf-EI25-fol}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{cauchy-reconf-EI25-defol}
+\caption{Variation in reconfiguration number with (a) Cauchy number and (b) scaled Cauchy number, for the defoliated specimens. The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
+\label{fig:cauchy-reconf-EI25-defol}
+\end{figure}
+
+results similar for the $EI_{50}$ case.
 
 \clearpage
