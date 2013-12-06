@@ -42,7 +42,7 @@ plot	DATA_FOL index 0:4 u 1:2 pt 1 t "Alder", \
 
 set output "../images/cauchy-pred-EI25-defol.pdf"
 
-plot	DATA_FOL index 0 u 1:2 pt 1 t "A1", \
-		DATA_FOL index 1 u 1:2 pt 4 t "P1", \
-		DATA_FOL index 2 u 1:2 pt 6 t "S2", \
+plot	DATA_DEFOL index 0 u 1:2 pt 1 t "A1", \
+		DATA_DEFOL index 1 u 1:2 pt 4 t "P1", \
+		DATA_DEFOL index 2 u 1:2 pt 6 t "S2", \
 		f(x) w lines lt 2 t "1:1 agreement"
