@@ -35,7 +35,7 @@ C_d A_p = C_{d\chi} A_{p0} Ca^{\psi/2}
 %
 where $C_{d\chi}$ is a species-specific drag coefficient, equivalent to the initial quasi-stiff drag coefficient $C^*_{d0}$ (see Eq.~\ref{eq:Cd0-Re-model}); and $A_{p0}$ is the projected area in still air.
 
-In Eq.~\eqref{eq:cauchy-CdAp}, it is possible that the characteristic drag coefficient $C_d A_p$ can exceed its initial value $C_{d\chi} A_{p0}$ when the Cauchy number is less than unity and the Vogel exponent is less than zero. In order to prevent this non-physical situation, a limiter is placed on the Cauchy number so that no deformation occurs in the model when the Cauchy number is less than unity:
+In Eq.~\eqref{eq:cauchy-CdAp}, it is possible that the characteristic drag coefficient $C_d A_p$ can exceed its initial value $C_{d\chi} A_{p0}$ when the Cauchy number and Vogel exponent are less than unity and zero, respectively. In order to prevent this non-physical situation, a limiter is placed on the Cauchy number so that no deformation occurs in the model when the Cauchy number is less than unity:
 %
 \begin{equation}
 Ca = \max (1, Ca)
