@@ -142,7 +142,7 @@ C^*_d =
 %
 where $Re_t$ is a threshold Reynolds number; $C^*_{d0}$ is a constant value, equal to the initial value for $C^*_d$; $\alpha$ is a power-law coefficient; and $p$ is a power to be found through regression analysis.
 
-The model assumes that the quasi-stiff drag coefficient does not increase dramatically at low Reynolds numbers due to viscous skin friction (see Fig.~\ref{fig:Cd-vs-Re} for $Re < 100$), since these effects would not be of practical interest when modelling floodplain vegetation where the Reynolds numbers are typically much greater. In order to find values for $Re_t$, $C^{*}_{d0}$, $\alpha$ and $p$ for each of the three species, a regression analysis was applied in an iterative fashion. At each iteration the threshold Reynolds number $Re_t$ was increased, up to an arbitrary limit of $Re = \num{3e5}$, determined from visual inspection of Fig.~\ref{fig:Cd0-vs-Re-fol}. Once complete, the parameters from the regression analysis with the greatest coefficient of determination $R^2$ were selected (see Table~\ref{tab:Cd0-vs-Re-params-fol}). The parameters from the defoliated regression analysis are presented in Table~\ref{tab:Cd0-vs-Re-params-defol}, although the sample sizes are very small (one or two specimens from each species).
+The model assumes that the quasi-stiff drag coefficient does not increase dramatically at low Reynolds numbers due to viscous skin friction (see Fig.~\ref{fig:Cd-vs-Re} for $Re < 100$), since these effects would not be of practical interest when modelling floodplain vegetation where the Reynolds numbers are typically much greater. In order to find values for $Re_t$, $C^{*}_{d0}$, $\alpha$ and $p$ for each of the three species, a regression analysis was applied in an iterative fashion. At each iteration the threshold Reynolds number $Re_t$ was increased, up to an arbitrary limit of $Re = \num{3e5}$, determined from visual inspection of Fig.~\ref{fig:Cd0-vs-Re-fol}. Once complete, the parameters from the regression analysis with the greatest coefficient of determination $R^2$ were selected (see Table~\ref{tab:Cd0-vs-Re-params-fol}). The parameters from the defoliated regression analysis are presented in Table~\ref{tab:Cd0-vs-Re-params-defol}, although the sample sizes are very small since the projected area in still air is only available for four defoliated specimens.
 
 \begin{table}[htbp]
 \caption{Regression parameters for the proposed model describing the variation in quasi-stiff drag coefficient with Reynolds number for the foliated specimens. The number of data points $N$ used in each regression analysis is also given.}
@@ -178,7 +178,26 @@ Although the power law described in Eq.~\eqref{eq:Cd0-Re-model} is asymptotic wi
 \subsubsection{Results}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The species-specific relationships determined above for the quasi-stiff drag coefficient can be used to predict the variation in drag force. The towing velocity $U$ and projected area in still air $A_{p0}$, along with the species-specific coefficients from Table~\ref{tab:Cd0-vs-Re-params-fol}, are used to determine the quasi-stiff drag coefficient $C^*_d$, which is then substituted into Eq.~\eqref{eq:Cd-quasi-stiff} to provide the drag force. The resulting drag force predictions are shown against the measured drag forces in Fig.~\ref{fig:Cd0-vs-Re-model}, for the foliated alder, poplar and willow specimens.
+Before using the proposed model, it will be informative to predict the drag force using a traditional constant drag coefficient approach, in order to provide a benchmark. The species-specific drag coefficients (Tables~\ref{tab:Cd0-vs-Re-params-fol} and \ref{tab:Cd0-vs-Re-params-fol}), and the projected areas in still air $A_{p0}$ are substituted into Eq.~\eqref{eq:drag-classical} to determine the drag force at each tested velocity. The average errors between the measured and predicted drag forces for the foliated and defoliated specimens are presented in Table~\ref{tab:classical-drag-error}.
+
+\begin{table}[htbp]
+\caption{Average errors for drag force predictions based on a constant drag coefficient, for the foliated and defoliated specimens. The number of data points $N$ used to calculate the average errors is also given.}
+\centering
+\sisetup{table-format=3.1}
+\begin{footnotesize}
+\begin{tabular}{lSS[table-format=3]SS[table-format=2]}
+\toprule
+ & \multicolumn{2}{c}{Foliated} & \multicolumn{2}{c}{Defoliated} \\ \cmidrule(lr){2-3} \cmidrule(lr){4-5}
+{Species} & {$\epsilon_{\%}$} & {$N$} & {$\epsilon_{\%}$} & {$N$} \\ \midrule
+\alnus & 195.9 & 39 & 104.7 & 10 \\
+\populus & 224.6 & 28 & 73.7 & 8 \\
+\salix & 261.3 & 101 & 321.5 & 23 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:classical-drag-error}
+\end{table}
+
+The species-specific relationships determined above for the quasi-stiff drag coefficient can now be used to predict the variation in drag force. The species-specific regression parameters from Table~\ref{tab:Cd0-vs-Re-params-fol} are used to determine the quasi-stiff drag coefficient $C^*_d$, which is then substituted into Eq.~\eqref{eq:Cd-quasi-stiff}, along with the towing velocity $U$ and projected area in still air $A_{p0}$, to provide the drag force. The resulting drag force predictions are shown against the measured drag forces in Fig.~\ref{fig:Cd0-vs-Re-model} for the foliated alder, poplar and willow specimens.
 
 \begin{figure}[htbp]
 \centering
@@ -187,7 +206,7 @@ The species-specific relationships determined above for the quasi-stiff drag coe
 \label{fig:Cd0-vs-Re-model}
 \end{figure}
 
-As can be seen, the drag force predictions are in good agreement with the measured values, even over the broad range of towing velocities tested in this study ($0.125 \le U \le 4$~\mps for the foliated specimens). For the foliated alder, poplar and willow specimens, the average errors between the predicted and measured drag forces are 14.6\%, 17.4\% and 27.5\%, respectively. The low average errors represent a significant improvement over a traditional constant $C_d$ approach, where the drag force predictions would be many times greater than the expected drag force at higher velocities. Furthermore, the relationships require only one physical property ($A_{p0}$) to be measured in the field, with the addition of the species-specific coefficients from Table~\ref{tab:Cd0-vs-Re-params-fol}.
+As can be seen, the drag force predictions are in good agreement with the measured values, even over the broad range of towing velocities tested in this study ($0.125 \le U \le 4$~\mps for the foliated specimens). For the foliated alder, poplar and willow specimens, the average errors between the predicted and measured drag forces are 14.6\%, 17.4\% and 27.5\%, respectively. The low average errors represent an order of magnitude improvement over a traditional constant $C_d$ approach, where the drag force predictions would be many times greater than the expected drag force at higher velocities (Table~\ref{tab:classical-drag-error}). Furthermore, the relationships require only one physical property ($A_{p0}$) to be measured in the field, with the addition of the species-specific coefficients from Table~\ref{tab:Cd0-vs-Re-params-fol}.
 
 Although model parameters for the defoliated specimens were determined (Table~\ref{tab:Cd0-vs-Re-params-defol}), model predictions are not presented here due to the small sample sizes. It is expected that similar results to the foliated case could be achieved given larger sample sizes, as the variation in quasi-stiff drag coefficient with area Reynolds number appears to follow a similar pattern to that of the foliated specimens (Fig.~\ref{fig:Cd0-vs-Re}).
 
