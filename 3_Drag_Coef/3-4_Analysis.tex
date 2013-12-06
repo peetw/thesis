@@ -145,16 +145,16 @@ where $Re_t$ is a threshold Reynolds number; $C^*_{d0}$ is a constant value, equ
 The model assumes that the quasi-stiff drag coefficient does not increase dramatically at low Reynolds numbers due to viscous skin friction (see Fig.~\ref{fig:Cd-vs-Re} for $Re < 100$), since these effects would not be of practical interest when modelling floodplain vegetation where the Reynolds numbers are typically much greater. In order to find values for $Re_t$, $C^{*}_{d0}$, $\alpha$ and $p$ for each of the three species, a regression analysis was applied in an iterative fashion. At each iteration the threshold Reynolds number $Re_t$ was increased, up to an arbitrary limit of $Re = \num{3e5}$, determined from visual inspection of Fig.~\ref{fig:Cd0-vs-Re-fol}. Once complete, the parameters from the regression analysis with the greatest coefficient of determination $R^2$ were selected (see Table~\ref{tab:Cd0-vs-Re-params-fol}). The parameters from the defoliated regression analysis are presented in Table~\ref{tab:Cd0-vs-Re-params-defol}, although the sample sizes are very small (one or two specimens from each species).
 
 \begin{table}[htbp]
-\caption{Regression parameters for the proposed model describing the variation in quasi-stiff drag coefficient with Reynolds number for the foliated specimens.}
+\caption{Regression parameters for the proposed model describing the variation in quasi-stiff drag coefficient with Reynolds number for the foliated specimens. The number of data points $N$ used in each regression analysis is also given.}
 \centering
 \sisetup{table-format=1.3, group-separator={,}, group-minimum-digits=3}
 \begin{footnotesize}
-\begin{tabular}{lS[table-format=1e1]SS[table-format=4]S[table-format=-1.3]S}
+\begin{tabular}{lS[table-format=1e1]SS[table-format=4]S[table-format=-1.3]SS[table-format=3]}
 \toprule
-{Species} & {$Re_t$} & {$C^{*}_{d0}$} & {$\alpha$} & {$p$} & {$R^2$} \\ \midrule
-\alnus & 9e4 & 0.994 & 1640 & -0.661 & 0.923 \\
-\populus & 9e4 & 0.756 & 294 & -0.54 & 0.916 \\
-\salix & 1e5 & 0.891 & 2004 & -0.671 & 0.819 \\ \bottomrule
+{Species} & {$Re_t$} & {$C^{*}_{d0}$} & {$\alpha$} & {$p$} & {$R^2$} & {$N$} \\ \midrule
+\alnus & 9e4 & 0.994 & 1640 & -0.661 & 0.923 & 39 \\
+\populus & 9e4 & 0.756 & 294 & -0.54 & 0.916 & 28 \\
+\salix & 1e5 & 0.891 & 2004 & -0.671 & 0.819 & 101 \\ \bottomrule
 \end{tabular}
 \end{footnotesize}
 \label{tab:Cd0-vs-Re-params-fol}
