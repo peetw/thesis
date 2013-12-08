@@ -1,4 +1,5 @@
 *.doc*
+*.html
 *.log
 *.md
 *.pdf
