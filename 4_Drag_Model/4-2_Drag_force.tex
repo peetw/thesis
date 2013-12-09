@@ -11,7 +11,7 @@ In this section, the force-velocity data sets collected during the experimental 
 \subsection{Impact of Foliage}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The testing of foliated and defoliated specimens allows the impact of foliage on the overall drag force to be investigated by considering the ratio of the total foliated drag force to the defoliated drag force, \ie $F_\textnormal{fol} = (F_\textnormal{tot} - F_\textnormal{defol}) / F_\textnormal{tot}$. This analysis showed that as the velocity increases, the percentage of the drag force caused by foliage rapidly decreases until it becomes relatively constant with velocity for a given specimen (Fig.~\ref{fig:foliage-drag}). This suggests that the reconfiguration and streamlining of the foliage (but not necessarily the entire tree) mostly occurs below a certain threshold velocity (see also \citealp{Dittrich-12, Aberle-13}).
+The testing of foliated and defoliated specimens allows the impact of foliage on the overall drag force to be investigated by considering the ratio of the total foliated drag force to the defoliated drag force, \ie $F_\textnormal{fol} = (F_\textnormal{tot} - F_\textnormal{defol}) / F_\textnormal{tot}$. This analysis shows that as the velocity increases, the percentage of the drag force caused by foliage rapidly decreases until it becomes relatively constant with velocity for a given specimen (Fig.~\ref{fig:foliage-drag}). This suggests that the reconfiguration and streamlining of the foliage (but not necessarily the entire tree) mostly occurs below a certain threshold velocity (see also \citealp{Dittrich-12, Aberle-13}).
 
 \begin{figure}[htbp]
 \captionsetup[subfigure]{labelformat=empty}
@@ -71,10 +71,11 @@ The variation in the characteristic drag coefficient $C_d A_p$ can also be infer
 The reduction in $C_d A_p$ with increasing velocity is also consistent with the results in \autoref{sec:drag-coef}, where both the drag coefficient and projected area were found to decrease with increasing velocity due to the reconfiguration of the specimens.
 
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Vogel Exponent Values}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-
-
-The coefficient of determination $R^2$ was greater than 0.990 for the foliated specimens, while for the defoliated specimens $R^2 > 0.972$, thus verifying the regression as a suitable approximation.
+In order to calculate values for the Vogel exponents, a power-law regression analysis was applied to the force-velocity data sets of the foliated and defoliated specimens. The full range of velocities was used, rather than considering only velocities above a certain threshold, due to the subjectivity of specifying such a threshold. The resulting Vogel exponents and respective velocity ranges are presented in Tables~\ref{tab:vogel-exp-alnus}--\ref{tab:vogel-exp-salix}, with the species-averaged values given in Table~\ref{tab:vogel-exp-stats}. The coefficient of determination $R^2$ was greater than 0.99 for the foliated specimens, while for the defoliated specimens $R^2 > 0.97$, thus verifying the power law as a suitable approximation.
 
 \begin{table}[htbp]
 \caption{Vogel exponents obtained from a power-law regression on the full force-velocity data sets for the foliated and defoliated alder specimens. The velocity ranges used in the regression analyses are also given.}
@@ -153,7 +154,6 @@ S12 & 0.125 & 2 & -0.797 & 0.125 & 6 & -0.843 \\ \bottomrule
 \label{tab:vogel-exp-salix}
 \end{table}
 
-
 \begin{table}[htbp]
 \caption{Species-averaged Vogel exponents obtained from a power-law regression on the full force-velocity data sets for the foliated and defoliated specimens. The standard deviations around the averaged values are also given.}
 \centering
@@ -172,6 +172,7 @@ All specimens & -0.794 & 0.11 & -0.791 & 0.135 \\ \bottomrule
 \label{tab:vogel-exp-stats}
 \end{table}
 
+Before discussing the Vogel exponent, it is noted that the terms `greater' and `lesser' in this context refer to the magnitude of the exponent, rather than its absolute value, since a more negative exponent implies a greater degree of reconfiguration. For instance, an exponent of $\psi = -0.75$ is said to be greater than an exponent of $\psi = -0.50$. The Vogel exponents and the corresponding species-averaged values are also illustrated in Fig.~\ref{fig:vogel-exp}.
 
 \begin{figure}[htbp]
 \centering
@@ -180,13 +181,24 @@ All specimens & -0.794 & 0.11 & -0.791 & 0.135 \\ \bottomrule
 \label{fig:vogel-exp}
 \end{figure}
 
+From Tables~\ref{tab:vogel-exp-alnus}--\ref{tab:vogel-exp-salix}, it can be seen that the Vogel exponents obtained here are roughly similar in magnitude, with the minimum and maximum values being $-0.46$ and $-1.05$, respectively. It might be expected that the Vogel exponents for the foliated specimens would be greater than those for the defoliated specimens (\ie $\psi_\textnormal{fol}$ more negative than $\psi_\textnormal{defol}$) since the addition of foliage significantly increases the total drag force, and thus reconfiguration, for a given velocity (Fig.~\ref{fig:foliage-drag}). Indeed, this is found to be the case for the majority of the alder specimens (Table~\ref{tab:vogel-exp-alnus}). However, for the alder specimen A1 and the majority of the poplar and willow specimens, the opposite is found to be true ($\psi_\textnormal{fol}$ is less negative than $\psi_\textnormal{defol}$).
+
+The reason for this behaviour is that for the majority of the alder specimens, the maximum towing velocities were equal for the foliated and defoliated states (\ie $U_\textnormal{max,fol} = U_\textnormal{max,defol}$). On the other hand, the alder specimen A1 and the majority of the poplar and willow specimens were tested to higher velocities when in a defoliated state. Therefore, the regression analyses for those specimens included more points at higher velocities, where $\psi \approx -1$ (Figs.~\ref{fig:specific-drag-alnus}--\ref{fig:specific-drag-salix}), than the foliated analyses and the resulting Vogel exponents are correspondingly more negative.
+
+Considering the species individually, it can be seen from Table~\ref{tab:vogel-exp-stats} and Fig.~\ref{fig:vogel-exp} that the alder specimens tend to have a Vogel exponent that is less negative than the other two species. This behaviour is especially evident when the alder specimens are in a defoliated state, with the exponents of the trees A3, A4 and A5 accounting for three of the least negative exponents overall. The results thus suggest that the alder specimen are less flexible than the poplar and willow specimens currently tested. However, the alder specimens actually had the lowest (\ie most flexible) average $E_{25}$ and $E_{50}$ values (Table~\ref{tab:specimen-elasticity}).
+
+This may seem contradictory, but, as previously discussed, is most likely a result of the generally lower $U_\textnormal{max}$ values obtained for the alder specimens compared to the poplar and willow species (Tables~\ref{tab:vogel-exp-alnus}--\ref{tab:vogel-exp-salix}). In addition, the variation could be due to branch morphology and the distribution of flexural rigidity over the entire tree. For example, while the alder specimens had more flexible main stems ($EI_{25}$ and $EI_{50}$ values), their outer branches may have been thicker and thus less flexible than those of the poplar and willow specimens. The mode of reconfiguration is also likely to differ between species, therefore further altering the Vogel exponent.
+
+Regardless of these issues, the Vogel values calculated here are consistent with those reported in the literature. For example, \citet{Vastila-13} tested arrays of foliated \populus branches in a tilting flume and evaluated an average Vogel exponent of $-1.03$ using the full velocity range (0.03~\mps to 0.61~\mps). This is close to the value of $\psi = -1.0$ for the foliated poplar specimen P1, although the average exponent for the foliated poplar specimens in the present study is lower at $-0.799$ (Table~\ref{tab:vogel-exp-stats}). The difference may be due to the fact that only one specimen at a time was tested in the current study, as opposed to the arrays of branches utilized in the aforementioned study. Further, the difference in scale (trees versus small branches) and range of testing velocities between the two studies could be responsible for some variation.
+
+\citet{Vastila-13} summarized additional exponent values from similar experiments \citep{Jarvela-04a, Jarvela-06b, Schoneboom-10} involving \textit{Salix caprea} ($\psi = -0.57$), \textit{Salix triandra x viminalis} ($\psi = -0.90$), and artificial branches ($\psi = -0.74$). These values are in good agreement with those presented here for the \salix (white willow) specimens.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Physical Property Correlation}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-In order to investigate whether the Vogel exponent may be predicted \textit{a priori}, linear regression analyses were performed for the variation in Vogel exponent with the specimens' physical properties, including: height $H$; diameter of the main stem at each quartile height (\ie basal $d_0$, first-quartile $d_{25}$, mid-stem $d_{50}$, and third-quartile $d_{75}$); total and wood-only wet and dry masses $M$; total and wood-only volumes $V$; main-stem Young's modulus $E$; and main-stem flexural rigidity $EI$. The resulting coefficients of determination are presented in Table~\ref{tab:vogel-exp-correlation} for all of the specimens combined and in Table~\ref{tab:vogel-exp-correlation-species} for the individual species.
+In order to investigate whether the Vogel exponent may be predicted \textit{a priori}, linear regression analyses were performed with respect to the specimens' physical properties, including: height $H$; diameter of the main stem at each quartile height (\ie basal $d_0$, first-quartile $d_{25}$, mid-stem $d_{50}$, and third-quartile $d_{75}$); total and wood-only wet and dry masses $M$; total and wood-only volumes $V$; main-stem Young's modulus $E$; and main-stem flexural rigidity $EI$. The resulting coefficients of determination are presented in Table~\ref{tab:vogel-exp-correlation} for all of the specimens combined and in Table~\ref{tab:vogel-exp-correlation-species} for the individual species.
 
 \begin{table}[htbp]
 \caption{Coefficients of determination obtained from linear regression analyses of the variation in Vogel exponent with the specimens' physical properties. The number of data points $N$ used in each regression analysis is also given.}
