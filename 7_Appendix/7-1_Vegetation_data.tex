@@ -384,3 +384,53 @@ $EI_{50}$ (\bstiff) & 0.65 & 5 & 0.14 & 4 & 0.51 & 6 & 0.04 & 5 & 0.65 & 13 & 0 
 \end{footnotesize}
 \label{tab:vogel-exp-correlation-species}
 \end{table}
+
+
+\begin{table}[htbp]
+\caption{Cauchy model parameters, determined from a regression analysis on the full force-velocity data sets for the foliated and defoliated specimens. The value for $EI_{50}$ was used as the flexural rigidity term. A dash indicates that not all the necessary physical properties were available in order to perform the regression analysis.}
+\centering
+\sisetup{table-format=1.3}
+\begin{footnotesize}
+\begin{tabular}{lSSS[table-format=-1.3]SSS[table-format=-1.3]}
+\toprule
+ & \multicolumn{3}{c}{Foliated} & \multicolumn{3}{c}{Defoliated} \\ \cmidrule(lr){2-4} \cmidrule(lr){5-7}
+\multirow{2}{*}{Specimen} & {$C_{d\chi}$} & {$U_t$} & {$\psi_{Ca}$} & {$C_{d\chi}$} & {$U_t$} & {$\psi_{Ca}$} \\
+ & {(-)} & {(\mps)} & {(-)} & {(-)} & {(\mps)} & {(-)} \\ \midrule
+A1 & 0.641 & 0.199 & -0.683 & 1.031 & 0.338 & -0.785 \\
+A2 & 1.016 & 0.19 & -0.818 & {-} & {-} & {-} \\
+A3 & 0.54 & 0.293 & -0.788 & {-} & {-} & {-} \\
+A4 & 0.876 & 0.234 & -0.781 & {-} & {-} & {-} \\
+A5 & 1.245 & 0.118 & -0.614 & {-} & {-} & {-} \\ \midrule
+Average & 0.864 & 0.207 & -0.737 & 1.031 & 0.338 & -0.785 \\ \midrule
+P1 & {-} & {-} & {-} & 2.291 & 0.267 & -1.029 \\
+P2 & 0.993 & 0.176 & -0.833 & {-} & {-} & {-} \\
+P3 & 0.717 & 0.178 & -0.722 & {-} & {-} & {-} \\
+P4 & 0.586 & 0.339 & -0.897 & {-} & {-} & {-} \\ \midrule
+Average & 0.765 & 0.231 & -0.817 & 2.291 & 0.267 & -1.029 \\ \midrule
+S2 & {-} & {-} & {-} & 1.312 & 0.379 & -0.867 \\
+S3 & 0.832 & 0.288 & -0.555 & {-} & {-} & {-} \\
+S4 & 1.01 & 0.23 & -0.805 & {-} & {-} & {-} \\
+S8 & 1.159 & 0.135 & -0.837 & {-} & {-} & {-} \\
+S10 & 0.704 & 0.362 & -0.834 & {-} & {-} & {-} \\
+S11 & 1.149 & 0.15 & -0.944 & {-} & {-} & {-} \\
+S12 & 0.646 & 0.283 & -0.805 & {-} & {-} & {-} \\ \midrule
+Average & 0.917 & 0.241 & -0.797 & 1.312 & 0.379 & -0.867 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:cauchy-regr-EI50}
+\end{table}
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{cauchy-pred-EI50-fol}
+\caption{Drag force as predicted using the Cauchy model for the foliated specimens. The value of $EI_{50}$ was used for the flexural rigidity term in the Cauchy number calculation.}
+\label{fig:cauchy-pred-EI50-fol}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{cauchy-pred-EI50-defol}
+\caption{Drag force as predicted using the Cauchy model for the defoliated specimens. The value of $EI_{50}$ was used for the flexural rigidity term in the Cauchy number calculation.}
+\label{fig:cauchy-pred-EI50-defol}
+\end{figure}
