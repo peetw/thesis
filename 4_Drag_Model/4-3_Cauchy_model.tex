@@ -4,9 +4,14 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-In the third chapter (\autoref{sec:drag-coef}), an empirical relationship for the variation in drag coefficient with the Reynolds number was proposed. However, $\alpha$ determined from regression analysis rather than physical reasoning.
+In the third chapter (\autoref{sec:drag-coef}), an empirical relationship for the variation in drag coefficient with the Reynolds number was proposed. However, while the model resulted in improved drag force predictions for the flexible specimens presented here, the parameters $Re_t$ and $\alpha$ were determined from regression analyses rather than physical reasoning. This makes it difficult to determine whether such a model would be applicable to vegetation of a different scale or morphology, for example grasses, crops or marine organisms. In this section, therefore, a new model for the drag force of flexible vegetation is proposed, based on the physical processes that occur during aero- and hydro-dynamic loading.
 
-As stated previously, the drag force response of full-scale flexible vegetation is governed by an array of complex interactions. In order to parameterize this response in terms of the vegetation's physical properties, it is assumed that the drag force $F$ is dependent on the velocity $U$, density $\rho$ and kinematic viscosity $\nu$ of the fluid, along with the vegetation's projected area $A_p$ and modulus of elasticity $E$. According to the $\Pi$ theorem of \citet{Buckingham-14}, this system can be described by three dimensionless numbers. Here, we choose the drag coefficient, Reynolds number and the Cauchy number:
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Theory}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In order to parameterize the complex flow-body interactions experienced by flexible vegetation, it is assumed that the drag force $F$ is dependent on the velocity $U$, density $\rho$ and kinematic viscosity $\nu$ of the fluid, along with the vegetation's projected area $A_p$ and modulus of elasticity $E$. According to the $\Pi$ theorem of \citet{Buckingham-14}, this system can be described by three dimensionless numbers. Here, we choose the drag coefficient, Reynolds number and the Cauchy number:
 %
 \begin{align}
 & C_d = \frac{2 F}{\rho A_p U^2}; & Re = \frac{A^{1/2}_p U}{\nu}; & & Ca = \frac{\rho U^2}{E}
@@ -22,7 +27,7 @@ Ca = \frac{\rho U^2 A_{p0} H W}{EI}
 \label{eq:cauchy-number}
 \end{equation}
 %
-where $A_{p0}$ is the object's projected area in still air; and $H$ and $W$ are the object's height and width, both measured from the object's undisturbed condition, \ie in still air.
+where $I$ is the second moment of area of the main stem; $A_{p0}$ is the projected area in still air; and $H$ and $W$ are the specimen's height and width, both measured from the specimen's undisturbed condition, \ie in still air.
 
 While this `vegetative' Cauchy number has not been investigated for full-scale flexible vegetation before, \citet{Luhar-11} predicted the drag force and posture of idealized seagrasses and marine macroalgae with high accuracy using an approach based on the vegetations' Cauchy number and buoyancy. In their analysis, the Cauchy number was parameterized similarly to Eq.~\eqref{eq:cauchy-number}, except that the square of the specimens' length was used in place of the product of the specimens' height and width. The modification proposed here reflects the change in morphology from slender grasses to full-scale trees.
 
