@@ -31,7 +31,7 @@ where $I$ is the second moment of area of the main stem; $A_{p0}$ is the project
 
 While this `vegetative' Cauchy number has not been investigated for full-scale flexible vegetation before, \citet{Luhar-11} predicted the drag force and posture of idealized seagrasses and marine macroalgae with high accuracy using an approach based on the vegetations' Cauchy number and buoyancy. In their analysis, the Cauchy number was parameterized similarly to Eq.~\eqref{eq:cauchy-number}, except that the square of the specimens' length was used in place of the product of the specimens' height and width. The modification proposed here reflects the change in morphology from slender grasses to full-scale trees.
 
-\citet{Gosselin-10b} and \citet{Gosselin-11} also described the reconfiguration in terms of the Cauchy number in drag force studies on flexible plates and fibres. The authors define a separate reconfiguration number $\mathcal{R}$ that compares the measured drag force to that of an equivalent rigid object with the same geometry:
+In drag force studies on flexible plates and fibres, \citet{Gosselin-10b} and \citet{Gosselin-11} also described the reconfiguration in terms of the Cauchy number. The authors define a separate reconfiguration number $\mathcal{R}$ that compares the measured drag force to that of an equivalent rigid object with the same geometry:
 %
 \begin{equation}
 \mathcal{R} = \frac{2F}{\rho C_d A_{p0} U^2}
@@ -49,7 +49,7 @@ If buoyancy and Reynolds number effects are assumed to be negligible, it follows
 
 From Fig.~\ref{fig:cauchy-reconf-EI25} it can be seen that the variation follows the expected behaviour, \ie that the drag force on the specimens only deviates away from the rigid approximation once the specimens begin to reconfigure ($Ca > 1$). This thus suggests that the parameterization of the `vegetative' Cauchy number in Eq.~\eqref{eq:cauchy-number} is valid. The results for the case where the mid-stem flexural stiffness $EI_{50}$ values are utilized are very similar and are therefore not included here. It should be noted that the variation for the defoliated alder specimen A1 does not collapse onto the same curve as the other two defoliated specimens. This is most likely due to the projected area in still air for this specimen being estimated from its total one-sided stem area, rather than being directly measured from photographic analysis.
 
-In the previous chapter (\autoref{sec:drag-coef}), it was shown that the measured drag force deviates away from the rigid approximation due to the reduction in projected area and drag coefficient with increasing velocity (Figs.~\ref{fig:Ap-vs-U-front-fol}--\ref{fig:Cd-vs-U-rear-defol}). Since the reconfiguration number is dependent on both the projected area and drag coefficient, it follows that, for flexible vegetation, the variation in characteristic drag coefficient $C_d A_p$ is a function of the Cauchy number \citep{Langre-08}, \ie $C_d A_p = f(Ca)$. For this model, the dimensionless Cauchy number in Eq.~\eqref{eq:cauchy-number} is rearranged and raised to an arbitrary power. This power is then identical to the Vogel exponent $\psi$ in Eq.~\eqref{eq:vogel-exponent} and the characteristic drag coefficient can be expressed:
+In the previous chapter (\autoref{sec:drag-coef}), it was shown that the measured drag force deviates away from the rigid approximation due to the reduction in projected area and drag coefficient with increasing velocity (Figs.~\ref{fig:Ap-vs-U-front-fol}--\ref{fig:Cd-vs-U-rear-defol}). Since the reconfiguration number $\mathcal{R}$ is dependent on both the projected area and drag coefficient, it follows that, for flexible vegetation, the variation in characteristic drag coefficient $C_d A_p$ is a function of the Cauchy number \citep{Langre-08}, \ie $C_d A_p = f(Ca)$. For this model, the dimensionless Cauchy number in Eq.~\eqref{eq:cauchy-number} is rearranged and raised to an arbitrary power. This power is then identical to the Vogel exponent $\psi$ in Eq.~\eqref{eq:vogel-exponent} and the characteristic drag coefficient can be expressed:
 %
 \begin{equation}
 C_d A_p = C_{d\chi} A_{p0} Ca^{\psi/2}
@@ -65,7 +65,7 @@ Ca = \max (1, Ca)
 \label{eq:cauchy-max}
 \end{equation}
 
-The `threshold' velocity at which the vegetative Cauchy number becomes less than unity can be determined by rearranging Eq.~\eqref{eq:cauchy-number}:
+The `threshold' velocity at which the vegetative Cauchy number is equal to unity can be determined by rearranging Eq.~\eqref{eq:cauchy-number}:
 %
 \begin{equation}
 U_t = \sqrt{\frac{EI}{\rho A_{p0} H W}}
