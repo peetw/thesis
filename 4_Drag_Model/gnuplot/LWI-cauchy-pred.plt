@@ -15,7 +15,7 @@ set xrange [0:1]
 set yrange [0:2]
 set xtics 0.25 scale 0.5 font ",18"
 set ytics scale 0.5 font ",18"
-set key left Left reverse box lw 0.5 height 0.3 width -0.5 samplen 2.5 font ",16" autotitle columnheader maxrows 4
+set key left Left reverse box lw 0.5 height 0.3 width -0.5 samplen 2.5 font ",16" maxrows 4
 set pointsize 0.6
 set bmargin 3
 set style data linespoints
