@@ -12,7 +12,7 @@ DATA = "../data/specimen-Ap.csv"
 set datafile separator ","
 
 set xlabel "Specimen" offset 0,0.5
-set ylabel "{/NimbusRomNo9L-ReguItal A_{p0}} (m^2)" offset 1,0
+set ylabel "{/NimbusRomNo9L-ReguItal A_p}_0 (m^2)" offset 1,0
 set xrange [0:24]
 set xtics rotate by -45 scale 0.5 font ",18"
 set ytics 0.4 scale 0.5

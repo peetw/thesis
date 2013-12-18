@@ -11,7 +11,7 @@ TMP = "tmp.dat"
 
 set macro
 set xlabel "{/NimbusRomNo9L-ReguItal H} (%)" offset 0,0.5
-set ylabel "{/NimbusRomNo9L-ReguItal A_{p0}} (%)" offset 0.75,0
+set ylabel "{/NimbusRomNo9L-ReguItal A_p}_0 (%)" offset 0.75,0
 set xrange [0:100]
 set yrange [0:100]
 set xtics 25 scale 0.5 font ",18"
