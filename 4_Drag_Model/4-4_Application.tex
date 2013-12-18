@@ -7,6 +7,12 @@
 In this section, the previously derived Cauchy model is verified using independent data from an experimental flume study of the drag force behaviour of natural and artificial plants. The physical properties of the plants, along with the species-specific parameters from the previous section, are input into the Cauchy model and the resulting drag force predictions compared to the measured drag forces. This provides a key scale-independence test for the Cauchy model, which was shown to be applicable for the full-scale trees in this study (Table~\ref{tab:cauchy-error}).
 
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Experimental Data}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Leichtwei\ss-Institut f\"{u}r Wasserbau (LWI), Technische Universit\"{a}t Braunschweig, Germany. \citep{Schoneboom-09,Schoneboom-11,Dittrich-12}
+
 \begin{figure}[htbp]
 \centering
 \subfloat[$h = 12$~cm]{\label{fig:LWI-populus-h12}\includegraphics[scale=0.45]{LWI-populus-h12}}
@@ -15,6 +21,25 @@ In this section, the previously derived Cauchy model is verified using independe
 \caption{Plant height and width in still water for the artificial poplar from the LWI experiments during: (a) partially submerged; and (b) fully submerged flow conditions.}
 \label{fig:LWI-populus}
 \end{figure}
+
+\begin{table}[htbp]
+\caption{Physical properties for the natural (N) and artificial (A) plants from the LWI experiments. A dash indicates data was not recorded.}
+\centering
+\sisetup{table-format=3.1}
+\begin{footnotesize}
+\begin{tabular}{lSS[table-format=2]S[table-format=2.1]S[table-format=1.2e1]S[table-format=1.2e-2]}
+\toprule
+\multirow{2}{*}{Specimen} & {$A_{p0}$} & {$H$} & {$W$} & {$E$} & {$I$} \\
+ & {(cm\sps{2})} & {(cm)} & {(cm)} & {(\stress)} & {(m\sps{4})} \\ \midrule
+Willow (N) & 205.3 & 37 & {-} & {-} & {-} \\
+Willow (A) & {-} & 20 & {-} & {-} & {-} \\
+Poplar (N) & 154.3 & 24 & {-} & {-} & {-} \\
+Poplar (A) & 147.6 & 23 & 20.2 & 6.97e9 & 3.98e-12 \\
+Sedge (A) & 86.2 & 20 & {-} & {-} & {-} \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:LWI-specimen-params}
+\end{table}
 
 
 \begin{table}[htbp]
@@ -27,8 +52,7 @@ In this section, the previously derived Cauchy model is verified using independe
  & \multicolumn{3}{c}{Partially sub.} & \multicolumn{3}{c}{Fully sub.} \\ \cmidrule(lr){2-4} \cmidrule(lr){5-7}
 \multirow{2}{*}{Specimen} & {$U_\textnormal{min}$} & {$U_\textnormal{max}$} & {$\psi$} & {$U_\textnormal{min}$} & {$U_\textnormal{max}$} & {$\psi$} \\
  & {(\mps)} & {(\mps)} & {(-)} & {(\mps)} & {(\mps)} & {(-)} \\ \midrule
-Willow (N) & {-} & {-} & {-} & 0.198 & 0.675 & -0.77 \\
-Willow 2 (N) & 0.218 & 0.888 & -1 & 0.198 & 0.957 & -0.677 \\
+Willow (N) & 0.218 & 0.888 & -1 & 0.198 & 0.957 & -0.677 \\
 Willow (A) & 0.218 & 0.888 & -0.446 & 0.198 & 0.957 & -1.133 \\
 Poplar (N) & 0.218 & 0.888 & -0.467 & 0.198 & 0.957 & -0.679 \\
 Poplar (A) & 0.218 & 0.888 & -0.51 & 0.198 & 0.957 & -0.883 \\
@@ -40,6 +64,12 @@ Sedge (A) & 0.218 & 0.888 & -1.085 & 0.198 & 0.957 & -1.175 \\ \bottomrule
 
 It is also interesting to note that the Vogel exponents determined here differ slightly from those reported in \citet{Dittrich-12} for the fully-submerged natural and artificial willow and poplar specimens. This is due to the authors using a linear least squares regression analysis after transforming the force-velocity data onto log-log space, whereas in this study a non-linear least squares regression analysis based on the Levenberg-Marquardt algorithm is utilized. The method used here is marginally more accurate, with $R^2 \ge 0.986$ compared to $R^2 \approx 0.98$ given in \citet{Dittrich-12}. This highlights the need for consistent and robust regression methodologies across studies when dealing with power laws \citep{Clauset-09}.
 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Model Predictions}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The projected area in still water $A_{p0}$ for the partially and fully submerged conditions is $94.8$~cm\sps{2} and $147.6$~cm\sps{2}, respectively. The stem diameter is 3~mm
 
 \begin{figure}[htbp]
 \centering
