@@ -97,7 +97,18 @@ where $C_{d\chi}$ is a species-specific drag coefficient; $A_{p0}$ is the projec
 \subsection{Results}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-Cauchy model regression analysis: $EI_{25}$ case $R^2 > 0.993$ foliated and $R^2 > 0.984$ defoliated; $EI_{50}$ case $R^2 > 0.993$ foliated and $R^2 > 0.977$ defoliated.
+Now that a new drag force model for flexible vegetation has been defined, it is applied to the experimental data detailed in the previous chapter (\autoref{sec:drag-coef}). The only parameters in Eq.~\eqref{eq:cauchy-drag} that cannot be determined from a simple site inspection are the species-specific drag coefficient $C_{d\chi}$ and the species-specific Vogel exponent $\psi$. It is hoped that eventually sufficient data will have been collected that these may be taken from the literature. At present, however, drag force data for full-scale trees and other flexible vegetation is scarce. Therefore, a regression analysis using Eq.~\eqref{eq:cauchy-drag} is performed on the full force-velocity data sets for each of the foliated and defoliated specimens. 
+
+The resulting values for $C_{d\chi}$, $\psi$, and the threshold velocity $U_t$, are presented in Tables~\ref{tab:cauchy-regr-EI25} and \ref{tab:cauchy-regr-EI50} for the $EI_{25}$ and $EI_{50}$ cases, respectively. In all cases, the coefficient of determination $R^2$ for the regression analyses was greater than $0.977$. The Cauchy model regression using $EI_{25}$ is also demonstrated in Fig.~\ref{fig:cauchy-regr} for the foliated willow specimen S10. The results for the remaining specimens and the $EI_{50}$ case are very similar in nature and are thus not illustrated here.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{cauchy-regr}
+\caption{Cauchy model regression for the foliated willow specimen S10. The value for $EI_{25}$ was used as the flexural rigidity term.}
+\label{fig:cauchy-regr}
+\end{figure}
+
+Inspecting Fig.~\ref{fig:cauchy-regr}, it can be seen that the Cauchy model accurately handles the transition from a `stiff' quadratic response at lower velocities ($U < U_t$), to a more linear `flexible' response at higher velocities ($U > U_t$). The advantage of the current model is that the threshold velocity is calculated automatically from the physical properties of the specimen (see Eq.~\ref{eq:cauchy-threshold}), rather than having to be specified manually in a subjective manner.
 
 \begin{table}[htbp]
 \caption{Cauchy model parameters, determined from a regression analysis on the full force-velocity data sets for the foliated and defoliated specimens. The value for $EI_{25}$ was used as the flexural rigidity term. A dash indicates that not all the necessary physical properties were available in order to perform the regression analysis.}
@@ -133,17 +144,12 @@ Average & 0.215 & 0.968 & -0.79 & 0.348 & 1.408 & -0.866 \\ \bottomrule
 \label{tab:cauchy-regr-EI25}
 \end{table}
 
+In the following discussion, the Vogel exponents obtained from the current regression analysis will be denoted $\psi_{Ca}$ in order to avoid confusion with those determined from the full velocity range (Tables~\ref{tab:vogel-exp-alnus}--\ref{tab:vogel-exp-salix}). Comparing the Vogel exponents calculated here with those obtained from the full velocity range, it can be seen that, in all cases, $\psi_{Ca}$ is more negative than $\psi$. This is because the Cauchy model utilizes a standard squared-velocity relationship at low velocities where there is minimal reconfiguration (Fig.~\ref{fig:cauchy-regr}). Indeed, this is can be seen by the fact that, for all specimens, the threshold velocity is greater than the minimum velocity used in the full-velocity regression ($U_t > U_\textnormal{min}$). Therefore, $\psi_{Ca}$ does not include the initial response where $\psi \approx 0$ and is thus more negative.
 
-Compare $C_{d\chi}$ to $C^*_{d0}$, but ultimately use $C^*_{d0}$ since larger sample sizes. Same with vogel exp. In all cases $\psi_{Ca}$ more negative than $\psi$, because initial quadratic response (where $\psi = 0$) is not included in $\psi_{Ca}$ regression analysis. Shown by $U_t > U_\textnormal{min}$ in all cases. However, use $\psi$ rather than $\psi_{Ca}$ since it is easier to calculate in future experiments / more examples already in literature.
 
-\begin{figure}[htbp]
-\centering
-\includegraphics{cauchy-regr}
-\caption{Cauchy model regression for the foliated willow specimen S10. The value for $EI_{25}$ was used as the flexural rigidity term.}
-\label{fig:cauchy-regr}
-\end{figure}
 
-clearly see smooth transition from `stiff' quadratic response for $U < U_t$ to `flexible' response for $U > U_t$ (Fig.~\ref{fig:cauchy-regr}).
+
+Compare $C_{d\chi}$ to $C^*_{d0}$, but ultimately use $C^*_{d0}$ since larger sample sizes. However, use $\psi$ rather than $\psi_{Ca}$ since it is easier to calculate in future experiments / more examples already in literature and the difference between the values is relatively minor being less than 4.6\% and 6.6\% for the foliated and defoliated specimens, respectively.
 
 
 
