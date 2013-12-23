@@ -56,6 +56,12 @@ Sedge (A) & 20 & 24.3 & 86.2 & {-} & {-} \\ \bottomrule
 \end{table}
 
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Data Comparison}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Although only the artificial poplar had sufficient physical property data recorded to enable the Cauchy model (Eq.~\ref{eq:cauchy-drag}) to be utilized, a generic power-law regression can still be applied to the force-velocity data of the remaining LWI specimens. This allows values for the Vogel exponent to be determined and compared to those previously found for the specimens in this study. The results from the power-law regression analyses on the full force-velocity ranges are summarized in Table~\ref{tab:LWI-vogel-exp}.
+
 \begin{table}[htbp]
 \caption{Vogel exponents obtained from a power-law regression on the LWI data sets for the partially and fully submerged specimens. Both the natural (N) and artificial (A) plants are included. The velocity ranges used in the regression analyses are also given.}
 \centering
@@ -76,7 +82,11 @@ Sedge (A) & 0.218 & 0.888 & -1.085 & 0.198 & 0.957 & -1.175 \\ \bottomrule
 \label{tab:LWI-vogel-exp}
 \end{table}
 
-It is also interesting to note that the Vogel exponents determined here differ slightly from those reported in \citet{Dittrich-12} for the fully-submerged natural and artificial willow and poplar specimens. This is due to the authors using a linear least squares regression analysis after transforming the force-velocity data onto log-log space, whereas in this study a non-linear least squares regression analysis based on the Levenberg-Marquardt algorithm is utilized. The method used here is marginally more accurate, with $R^2 \ge 0.986$ compared to $R^2 \approx 0.98$ given in \citet{Dittrich-12}. This highlights the need for consistent and robust regression methodologies across studies when dealing with power laws \citep{Clauset-09}.
+It can be seen that, apart from the natural willow specimen, the Vogel exponent is greater (\ie more negative) when the specimens are fully submerged. This is consistent with the idea that the Vogel exponent is a measure of the rate of reconfiguration; a specimen will deform more for a given velocity when fully submerged than compared to when it is partially submerged, since the bending moment acting on the main stem will be greater due to the increased drag force and lever arm length. The reason that the Vogel exponent for the natural willow specimen is greater when partially submerged is perhaps due to experimental error. For example, there is a slight bump in the fully submerged drag force for this specimen at $U \approx 0.8$~\mps (see Fig.\ref{fig:LWI-F-vs-U-h25}). The small number of specimens tested at the LWI facilities, however, makes it difficult to determine whether this exception is an error or an unknown physical phenomenon. 
+
+Examining the Vogel exponent values for the fully submerged natural poplar and willow LWI specimens (Table~\ref{tab:LWI-vogel-exp}), it can be seen that there is general agreement with the values determined for the foliated poplar and willow specimens in this study (Tables~\ref{tab:vogel-exp-populus} and \ref{tab:vogel-exp-salix}, respectively). The Vogel exponent for the LWI poplar is closer to the species-averaged values in Table~\ref{tab:vogel-exp-stats} than the value for the LWI willow is. However, as previously discussed, the Vogel exponent for the fully submerged natural willow from the LWI experiments may have been affected by experimental error.
+
+It is also interesting to note that the Vogel exponents determined here for the fully-submerged willow and poplar LWI specimens differ slightly from those reported in \citet{Dittrich-12}. This is due to the authors using a linear least squares regression analysis after transforming the force-velocity data onto log-log space, whereas in this study a non-linear least squares regression analysis based on the Levenberg-Marquardt algorithm is utilized. The method used here is marginally more accurate, with $R^2 \ge 0.986$ compared to $R^2 \approx 0.98$ given in \citet{Dittrich-12}. This highlights the need for consistent and robust regression methodologies across studies when dealing with power laws \citep{Clauset-09}.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
