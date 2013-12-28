@@ -1,9 +1,6 @@
-*.doc*
-*.html
 *.log
 *.md
 *.pdf
-*.tmp
-*.sh
 bak/
+scripts/
 useful/
