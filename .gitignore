@@ -1,6 +1,13 @@
+*.aux
+*.bbl
+*.blg
+*.lof
 *.log
+*.lot
 *.md
+*.out
 *.pdf
+*.toc
 bak/
 scripts/
 useful/
