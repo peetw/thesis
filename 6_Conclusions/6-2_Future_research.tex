@@ -31,4 +31,6 @@ As with the empirical drag coefficient model from the third chapter, the model p
 \subsubsection{Numerical Modelling of Riparian Woodland}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-.
+The optimization of an existing two-dimensional hydrodynamic numerical modelling software resulted in significant speed-ups. Even greater reductions in model run times could be achieved by optimizing the serial (\ie non-graphics card) sections of the C++ code using the OpenMP parallel processing API. To create a modern modelling suite, the optimized software could easily be integrated with the open-source data visualization package Paraview and a graphical user interface could be generated using Qt, a platform-agnostic UI development framework.
+
+Considerable effort was made during the flood modelling of the Lopen Brook case study to ensure that the in-channel bathymetry and LiDAR data were correctly meshed together and that the resulting digital elevation model was well formed. However, while calibration data was available for the main channel, it was not possible to calibrate the bed roughness values chosen for the floodplain. Future modelling of the Lopen Brook site would benefit from detailed surveys enabling these values to be properly calibrated. Furthermore, it is hoped that velocity meters placed on the floodplain of Lopen Brook during the summer of 2013 will capture velocity data during a flood event so that the numerical and digital elevation models can be validated.
