@@ -20,7 +20,7 @@ exit 1
 }
 
 # Default values
-grep_opts="--colour=auto -r"
+grep_opts="--colour=auto -rn"
 ext="tex"
 
 # Process command line options
