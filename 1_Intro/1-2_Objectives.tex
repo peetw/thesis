@@ -4,4 +4,31 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-.
+The overarching aim of this thesis is to assess how riparian woodland affects the flood characteristics of natural river systems. More specifically, the impact of such woodland on typical and extreme fluvial flood events will be investigated using numerical modelling. This research is necessary to further extend existing knowledge and assist policy-makers in making key decisions regarding land use and flood risk management.
+
+The research to be undertaken can be broken into the following sub-objectives:
+%
+\begin{enumerate}
+	\item Collate and catalogue a unique experimental data set consisting of drag force and physical property measurements for a large number of foliated and defoliated full-scale trees.
+	\item Develop and test new empirical and theoretical models, using the aforementioned data set, to accurately predict the variation in drag force with flow velocity for flexible vegetation.
+	\item Program the drag force models into an existing computational fluid dynamics solution scheme and optimize the code to take advantage of recent advances in heterogeneous computing.
+	\item Select a suitable case study site and obtain relevant data, such as terrain elevation levels, woodland type, channel bathymetry and flow gauging.
+	\item Numerically model the impact of riparian woodland on the flooding characteristics of the chosen site for floods with return periods of up to 1:100 years.
+\end{enumerate}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Thesis Layout}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Given the aims and objectives outlined above, this thesis is split into two main sections: experimental data analysis and model development; and numerical modelling of the flooding processes at a riparian case study site. Synopses for each of the chapters in this thesis are provided in the following paragraphs.
+
+An overview of the current literature with respect to the aero- and hydro-dynamic modelling of trees and other vegetation is given in the second chapter (\autoref{sec:lit-review}). The topics explored include: a general background to aero- and hydro-dynamic drag force; existing models for predicting the drag force of rigid and flexible vegetation under emergent and submerged flow conditions; and previous numerical modelling studies involving vegetated flows.
+
+The third chapter (\autoref{sec:drag-coef}) begins the first of the two main themes and introduces the experimental data set. In addition to the drag force and physical property data, derived properties such as projected area, stem area and leaf area index are obtained from digital photographs and videos that were captured during the experimental procedure. This is achieved for each of the specimens using sophisticated image analysis techniques and provides unique insight into the deformation of flexible vegetation under hydrodynamic loading. A novel empirical model is then proposed to predict the specimens' drag coefficients, and thus drag forces, based on the specimens' projected areas and general flow properties.
+
+The experimental data are further analysed in the fourth chapter (\autoref{sec:drag-force}), which continues the first of the two main themes in this thesis. The variation in drag force with velocity for the specimens is examined in closer detail, as is the impact of foliage on the specimens' drag characteristics. Comparisons to previous studies involving flexible vegetation are also investigated. A dimensional analysis is then undertaken in order to parameterize the complex interactions that occur during aero- and hydro-dynamic loading of flexible vegetation. Strong emphasis is placed on accurately representing the deformation of the specimens by considering their flexural rigidity. A new and generic drag force model, incorporating the key parameters from the dimensional analysis, is then developed and tested on the experimental data set introduced in the previous chapter. The model is shown to be several orders of magnitude more accurate than conventional approaches and is validated as being scale-invariant by testing against an independent data set.
+
+The fifth chapter (\autoref{sec:modelling}) contains the research relevant to the second of the two main themes in this thesis. It begins by revising the underlying equations of motion for a fluid and the numerical scheme used here to solve those equations. The drag force model from the previous chapter is then inserted into an existing computational fluid dynamics code. General optimizations, both serial and parallel, are performed and the code is refactored to enable it to run on heterogeneous computing systems. The case study site is then introduced and the numerical model set up and subsequently calibrated against flow gauging data. To assess the impact of riparian woodland on the flood characteristics of the site, a number of different scenarios are modelled, including: removing all woodland from the floodplains; utilizing the existing riparian woodland; replacing the existing woodland with short rotation coppice plantations; expanding the short rotation coppices to cover the full extent of the floodplains; and mixing woodland and floodplain storage by introducing earthen bunds at the downstream boundary.
+
+Finally, a summary of the main findings in this thesis and suggested areas for future research are presented in chapter (\autoref{sec:conclusion}).
