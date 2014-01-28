@@ -20,7 +20,7 @@ exit 1
 }
 
 # Default values
-grep_opts="--colour=auto -rn"
+grep_opts="--colour=always -rn"
 ext="tex"
 
 # Process command line options
@@ -54,7 +54,7 @@ if [ "$#" -lt 1 ]; then
 fi
 
 if [ "$full_search" ]; then
-	grep $grep_opts --include="*\.$ext" "$1"
+	grep $grep_opts --include="*\.$ext" "$1" | sort
 else
-	grep $grep_opts --include="*\.$ext" --exclude-dir="bak" "$1"
+	grep $grep_opts --include="*\.$ext" --exclude-dir="bak" "$1" | sort
 fi
