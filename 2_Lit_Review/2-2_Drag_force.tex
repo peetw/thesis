@@ -4,7 +4,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-When a fluid flow occurs past an immersed body it exerts a force on that object. For flows over a plane surface parallel to the direction of the free stream, such as a thin flat plate, the force is due to the shear stress caused by the viscous interaction between the fluid and the surface. This is usually known as the skin friction drag. In the case where the surface of the body is not completely parallel to the direction of the flow, there is an additional drag force arising from changes in pressure over the surface. This is termed the pressure drag. It is also referred to as the form drag since the magnitude of the force is dependent on the shape of the object. The total drag, often termed the profile drag, is therefore the sum of these two forces:
+When there is relative motion between a fluid and an immersed body, the fluid will exert a force on that object. For flows over a plane surface parallel to the direction of the free stream, such as a thin flat plate, the force is due to the shear stress caused by the viscous interaction between the fluid and the surface. This is usually known as the skin friction drag. In the case where the surface of the body is not completely parallel to the direction of the flow, there is an additional drag force arising from changes in pressure over the surface. This is termed the pressure drag. It is also referred to as the form drag since the magnitude of the force is dependent on the shape of the object. The total drag, often termed the profile drag, is therefore the sum of these two forces:
 %
 \begin{equation}
 F = F_S + F_P
@@ -36,7 +36,6 @@ F_P = \oint P_s \cos \theta \: \textnormal{d}s
 \label{eq:pressure-drag-analytical}
 \end{equation}
 
-
 The relative proportion of friction and pressure drag that accounts for the total drag is dependent on the shape of the object and its orientation in the fluid stream. For example, a thin flat plate held parallel to the flow, as shown in Fig.~\ref{fig:streamlined-vs-bluff}a, will experience a drag force that is almost entirely due to skin friction. On the other hand, if the same plate is rotated so that its surface is perpendicular to the flow, as shown in Fig.~\ref{fig:streamlined-vs-bluff}b, the skin friction will become negligible and the pressure drag will dominate.
 
 \begin{figure}[htbp]
@@ -45,7 +44,6 @@ The relative proportion of friction and pressure drag that accounts for the tota
 \caption{Streamlines for: (a) streamlined object; (b) bluff object. Reproduced from \citet[pp. 398]{Douglas-05}.}
 \label{fig:streamlined-vs-bluff}
 \end{figure}
-
 
 Although Eqs.~\eqref{eq:skin-friction-drag-analytical} and \eqref{eq:pressure-drag-analytical} give the analytical solutions to the two components of the total drag force, they are of little use in practice since they require detailed knowledge of the distribution of pressure and shear stress around the object. Therefore, the total drag force is usually determined experimentally and is related to certain parameters via the following expression:
 %
@@ -148,7 +146,6 @@ Finally, equating the force and the rate of change of momentum for the control v
 
 Eq.~\eqref{eq:von-karman-momentum} is known as the general form of the von K\'{a}rm\'{a}n momentum integral equation and it is applicable to laminar, transitional and turbulent boundary layers \citep{Schlichting-79}. However, in order for the equation to be solved, knowledge of the function describing how the velocity $u$ varies with the depth within the boundary layer $y$ is required.
 
-
 For steady flow over a flat plate, \citet{Blasius-1908} showed that for laminar boundary layers the velocity distribution could be represented via:
 %
 \begin{equation}
@@ -165,14 +162,12 @@ where $f$ is the dimensionless stream function such that $f'(\eta) = u / U$, in 
 
 Eq.~\eqref{eq:blasius} is known as the Blasius equation and has been confirmed experimentally (\eg \citet{Zijnen-24}, \citet{Burgers-25} and \citet{Hansen-28}). The velocity distribution obtained by \citet{Nikuradse-42} for a flat plate in a stream of air is presented in Fig.~\ref{fig:laminar-boundary-velocity-profile} and shows particularly good agreement with Blasius's equation.
 
-
 \begin{figure}[htbp]
 \centering
 \includegraphics[width=0.7\textwidth]{Laminar_boundary_velocity_profile_(Schlichting_1979)}
 \caption{Velocity distribution in a laminar boundary layer on a flat plate, as measured by \citet{Nikuradse-42}. Reproduced from \citet[pp. 142]{Schlichting-79}.}
 \label{fig:laminar-boundary-velocity-profile}
 \end{figure}
-
 
 However, the determination of the velocity profile within a turbulent boundary layer is considerably more difficult. A popular approach based on data gained from pipe flow experiments carried out by Nikuradse is the assumption of a power-law velocity distribution:
 %
@@ -226,9 +221,7 @@ In the previous section, which dealt only with flow over flat plates, the pressu
 
 As the fluid is deflected around the curved surface, it is accelerated over the section A to C and then decelerates as it passes from C to E. According to Bernoulli's equation, the change in velocity is matched by a change in the pressure. Thus, the boundary layer from A to C feels a negative pressure gradient while from C onwards there is a positive pressure gradient. The decreasing pressure on the boundary layer from A to C exerts a net forward force and is therefore termed a favourable pressure gradient. However, the increasing pressure beyond C opposes the flow and is said to be an adverse pressure gradient. The fluid nearest the surface in the boundary layer has such low momentum that this adverse pressure gradient can bring the fluid to a halt and the velocity gradient at the surface becomes zero. The position at which this occurs (D in Fig.~\ref{fig:curved-surface-separation}) is known as the separation point. Downstream of the separation point the flow close to the surface is further affected by the adverse pressure gradient and actually reverses. The flow is no longer able to follow the contour of the object and the boundary layer deflects away from the surface \citep{Schlichting-79}.
 
-
 The separation of the boundary layer is always accompanied by the formation of vortices and a large, energy dissipating wake. Since it is caused by the presence of an adverse pressure gradient, it is primarily associated with bluff bodies such as cylinders and spheres. Fig.~\ref{fig:flow-regimes} presents the main flow regimes around an immersed body, including the position of the separation point and the wake.
-
 
 \begin{figure}[htbp]
 \centering
@@ -236,7 +229,6 @@ The separation of the boundary layer is always accompanied by the formation of v
 \caption{Flow regimes around an immersed body. Reproduced from \citet[pp. 396]{Douglas-05}.}
 \label{fig:flow-regimes}
 \end{figure}
-
 
 The flow in the wake is highly turbulent and large scale eddies dissipate energy at a high rate, resulting in a drop in pressure in the wake. The difference in pressure between the front of the object, where the stagnation pressure is high, and the rear of the object, where the pressure in the wake is low, therefore exerts a force on the body in the direction of the flow. It is this force that is called the pressure drag.
 
@@ -250,7 +242,6 @@ For flow around a bluff body in the absence of viscosity there would be no bound
 
 The equation used to determine the total drag (Eq.~\ref{eq:drag-classical}) is based on an idealized situation where the fluid comes to a complete stop over the projected area of the body and the force on the rigid or bluff object is completely due to stagnation pressure over the whole front area. Since no real object exactly corresponds to this behaviour, a drag coefficient $C_d$ is introduced. This drag coefficient is the ratio of drag for any real object to that of the ideal object and incorporates the effects of both skin friction and pressure drag. For instance, the ideal plate shown in Fig.~\ref{fig:ideal-plate} would have a drag coefficient of 1, while the actual plate, depicted in Fig.~\ref{fig:real-plate}, experiences additional drag due to a suction pressure on the rear face as the fluid flows around it and subsequently has a higher drag coefficient of around 1.15 \citep{Shames-03}.
 
-
 \begin{figure}[htbp]
 \centering
 \setkeys{Gin}{width=0.45\textwidth}
@@ -260,7 +251,6 @@ The equation used to determine the total drag (Eq.~\ref{eq:drag-classical}) is b
 \caption{Stagnation pressure for flow around: (a) an idealized plate; (b) a real plate.}
 \label{fig:stagnation-pressure}
 \end{figure}
-
 
 The value of the drag coefficient for a particular object is determined experimentally using Eq.~\eqref{eq:drag-classical}:
 %
