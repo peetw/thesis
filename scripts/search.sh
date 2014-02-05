@@ -53,6 +53,11 @@ if [ "$#" -lt 1 ]; then
 	viewHelp "Please specify a search pattern"
 fi
 
+# Search in main directory
+SCRIPT_DIR="$(cd "$(dirname "$0")"; pwd -P)"
+BASE_DIR="$(dirname "$SCRIPT_DIR")"
+cd "$BASE_DIR"
+
 if [ "$full_search" ]; then
 	grep $grep_opts --include="*\.$ext" "$1" | sort
 else

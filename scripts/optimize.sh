@@ -1,7 +1,9 @@
 #!/bin/sh
 
-INPUT="/home/peet/Documents/Thesis/Thesis.pdf"
-OUTPUT="/home/peet/Documents/Thesis/optimized.pdf"
+SCRIPT_DIR="$(cd "$(dirname "$0")"; pwd -P)"
+BASE_DIR="$(dirname "$SCRIPT_DIR")"
+INPUT="$BASE_DIR/Thesis.pdf"
+OUTPUT="$BASE_DIR/optimized.pdf"
 TMP=$(mktemp)
 METADATA=$(mktemp)
 

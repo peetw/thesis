@@ -21,8 +21,10 @@ exit 1
 # Default values
 OLD="HEAD~1"
 NEW="HEAD"
-INPUT="/home/peet/Documents/Thesis/Thesis.tex"
-OUTPUT="/home/peet/Documents/Thesis/changes.pdf"
+SCRIPT_DIR="$(cd "$(dirname "$0")"; pwd -P)"
+BASE_DIR="$(dirname "$SCRIPT_DIR")"
+INPUT="$BASE_DIR/Thesis.tex"
+OUTPUT="$BASE_DIR/changes.pdf"
 
 # Process command line options
 while getopts ":o:n:h" opt; do

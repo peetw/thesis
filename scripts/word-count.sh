@@ -18,10 +18,12 @@ exit 1
 }
 
 # Default values
-DIR="/home/peet/Documents/Thesis"
-PDF="$DIR/Thesis.pdf"
-TEX="$DIR/Thesis.tex"
-HTML="$DIR/useful/word-count.html"
+SCRIPT_DIR="$(cd "$(dirname "$0")"; pwd -P)"
+BASE_DIR="$(dirname "$SCRIPT_DIR")"
+PDF="$BASE_DIR/Thesis.pdf"
+TEX="$BASE_DIR/Thesis.tex"
+mkdir -p "$BASE_DIR/useful"
+HTML="$BASE_DIR/useful/word-count.html"
 
 parseResult () {
 	LINES=$(echo "$1" | awk '{print $1}')

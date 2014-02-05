@@ -9,7 +9,7 @@ import matplotlib.pyplot as plt
 import datetime
 
 # Output directory and filename for graph
-OUT_DIR = os.path.join(os.sep, "home", "peet", "Documents", "Thesis", "useful")
+OUT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.realpath(__file__))), "useful")
 PDF_FILE = os.path.join(OUT_DIR, "git-stats.pdf")
 
 # Create output directory if not exist
@@ -81,7 +81,7 @@ f.suptitle("Thesis source code stats", fontsize=16)
 ax1.plot(data['Date_time'], data['Total_lines'], label='Total lines')
 ax1.plot(data['Date_time'], data['Total_insertions'], label='Total insertions')
 ax1.plot(data['Date_time'], data['Total_deletions'], label='Total deletions')
-ax1.set_xlim(left=datetime.date(2012,9,1).toordinal())
+ax1.set_xlim(left=datetime.date(2012,10,1).toordinal())
 ax1.set_ylabel("Lines of code")
 ax1.legend(loc='upper left', fontsize=12)
 
