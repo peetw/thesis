@@ -55,6 +55,29 @@ The non-quadratic force-velocity relationship for flexible vegetation has also b
 For example, the reconfiguration and hydrodynamic drag of flexible macro-algae was investigated by \citet{Boller-06}. The drag force, projected area, and shape of \textit{Chondrus crispus} specimens were recorded in a flume for velocities up to 2~\mps. The change in a specimen's projected area with increasing velocity was found to contribute more to the reduction of the drag force than the change in the drag coefficient. A empirical model for the drag force was developed which assumed that the reduction in projected area and drag coefficient followed an exponential decay. The exponential relationship was chosen by the authors as it was claimed to give the best correlation. However, while the drag force predicted by the model was closer to the measured force than the classical drag equation, there was still significant deviation from the measured force for the majority of specimens.
 
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Vogel Exponent}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The extent to which the vegetation reconfigures and the drag force deviates from the squared velocity relationship (Eq.~\ref{eq:drag-classical}), has often been expressed in terms of a Vogel exponent $\psi$. The idea was first introduced by \citet{Vogel-84} and later studied by, for example, \citet{Gaylord-94} and \citet{Gosselin-11}. The Vogel exponent was originally devised in order to investigate the drag force response of vegetation in regions of large deformation, \ie above a certain threshold velocity. In general terms and not considering the dependency of $C_d$ on $Re$, the Vogel exponent modifies the power to which the velocity is raised in the classical drag formula, so that:
+%
+\begin{equation}
+F \propto U^{2+\psi}
+\label{eq:vogel-exponent}
+\end{equation}
+%
+with most reported values of $\psi$ ranging between $-0.2$ and $-1.2$ \citep{Langre-12}. For a rigid object or plant $\psi = 0$ and Eq.~\eqref{eq:vogel-exponent} returns to a classical squared relation, while a value of $\psi = -1$ would indicate a linear force-velocity relationship. \citet{Alben-02} and \citet{Langre-08} showed that for flexible fibres, scaling predicts an exponent of $\psi = -2/3$, with similar values reported for individual leaves \citep{Albayrak-12}.
+
+The Vogel exponent concept is also represented in the work of \citet{Jarvela-04a}, who proposed that the form resistance factor $f''$ for just submerged vegetation is dependent on the leaf area index (LAI) and certain species-specific parameters:
+%
+\begin{equation}
+f'' = 4 C_{d\chi} LAI \left(\frac{U}{U_\chi}\right)^\chi
+\label{eq:form-factor-chi}
+\end{equation}
+%
+where $C_{d\chi}$ is a species-specific drag coefficient; $\chi$ is also unique to a particular species and accounts for the reconfiguration of flexible vegetation; and $U_\chi$ is a scaling value included to ensure dimensional homogeneity, equal to the lowest velocity used in determining $\chi$. It can be found from rearranging Eqs.~(\ref{eq:form-factor}) and \eqref{eq:form-factor-chi} that the $\chi$ value is equivalent to the Vogel exponent, \ie $F \sim U^{2+\chi}$ \citep{Aberle-13}.
+
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{Numerical Modelling Studies}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
