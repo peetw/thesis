@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
 <svg
-   xmlns:ooo="http://xml.openoffice.org/svg/export"
    xmlns:dc="http://purl.org/dc/elements/1.1/"
    xmlns:cc="http://creativecommons.org/ns#"
    xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
@@ -8,1124 +9,1457 @@
    xmlns="http://www.w3.org/2000/svg"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   version="1.2"
-   width="125mm"
-   height="75mm"
-   viewBox="0 0 12500 7500"
-   preserveAspectRatio="xMidYMid"
-   fill-rule="evenodd"
-   clip-path="url(#presentation_clip_path)"
-   stroke-width="28.222"
-   stroke-linejoin="round"
-   xml:space="preserve"
-   id="svg2"
+   width="443"
+   height="266"
+   id="svg3324"
+   version="1.1"
    inkscape:version="0.48.4 r9939"
-   sodipodi:docname="camera-positions.svg"><metadata
-     id="metadata627"><rdf:RDF><cc:Work
-         rdf:about=""><dc:format>image/svg+xml</dc:format><dc:type
-           rdf:resource="http://purl.org/dc/dcmitype/StillImage" /></cc:Work></rdf:RDF></metadata><sodipodi:namedview
+   sodipodi:docname="drawing.svg">
+  <defs
+     id="defs3326">
+    <pattern
+       id="pattern1"
+       x="7400"
+       y="3400"
+       width="702"
+       height="702"
+       patternUnits="userSpaceOnUse">
+      <g
+         transform="translate(-7400,-3400)"
+         id="g104">
+        <line
+           fill="rgb(0,0,0)"
+           stroke="rgb(0,0,0)"
+           x1="7456"
+           y1="3592"
+           x2="7585"
+           y2="3463"
+           id="line106" />
+        <line
+           fill="rgb(0,0,0)"
+           stroke="rgb(0,0,0)"
+           x1="7410"
+           y1="3788"
+           x2="7754"
+           y2="3444"
+           id="line108" />
+        <line
+           fill="rgb(0,0,0)"
+           stroke="rgb(0,0,0)"
+           x1="7773"
+           y1="3425"
+           x2="7790"
+           y2="3408"
+           id="line110" />
+        <line
+           fill="rgb(0,0,0)"
+           stroke="rgb(0,0,0)"
+           x1="7417"
+           y1="3931"
+           x2="7948"
+           y2="3400"
+           id="line112" />
+        <line
+           fill="rgb(0,0,0)"
+           stroke="rgb(0,0,0)"
+           x1="7503"
+           y1="3995"
+           x2="8019"
+           y2="3479"
+           id="line114" />
+        <line
+           fill="rgb(0,0,0)"
+           stroke="rgb(0,0,0)"
+           x1="7590"
+           y1="4058"
+           x2="8083"
+           y2="3565"
+           id="line116" />
+        <line
+           fill="rgb(0,0,0)"
+           stroke="rgb(0,0,0)"
+           x1="7707"
+           y1="4091"
+           x2="8099"
+           y2="3699"
+           id="line118" />
+        <line
+           fill="rgb(0,0,0)"
+           stroke="rgb(0,0,0)"
+           x1="7934"
+           y1="4014"
+           x2="8005"
+           y2="3943"
+           id="line120" />
+      </g>
+    </pattern>
+  </defs>
+  <sodipodi:namedview
+     id="base"
      pagecolor="#ffffff"
      bordercolor="#666666"
-     borderopacity="1"
-     objecttolerance="10"
-     gridtolerance="10"
-     guidetolerance="10"
-     inkscape:pageopacity="0"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
+     inkscape:zoom="1.979899"
+     inkscape:cx="155.17216"
+     inkscape:cy="185.54322"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
      inkscape:window-width="1920"
      inkscape:window-height="1005"
-     id="namedview625"
-     showgrid="false"
-     inkscape:zoom="1.8455424"
-     inkscape:cx="168.84221"
-     inkscape:cy="163.78878"
      inkscape:window-x="0"
      inkscape:window-y="25"
-     inkscape:window-maximized="1"
-     inkscape:current-layer="id17" /><defs
-     class="ClipPathGroup"
-     id="defs4"><clipPath
-       id="presentation_clip_path"
-       clipPathUnits="userSpaceOnUse"><rect
-         x="0"
-         y="0"
-         width="12500"
-         height="7500"
-         id="rect7" /></clipPath></defs><defs
-     class="TextShapeIndex"
-     id="defs9"><g
-       ooo:slide="id1"
-       ooo:id-list="id3 id4 id5 id6 id7 id8 id9 id10 id11 id12 id13 id14 id15 id16 id17 id18 id19 id20 id21 id22 id23 id24 id25 id26 id27 id28 id29 id30 id31 id32 id33 id34 id35 id36 id37 id38 id39 id40 id41 id42 id43 id44 id45 id46 id47 id48 id49 id50 id51 id52 id53 id54 id55 id56"
-       id="g11" /></defs><defs
-     class="EmbeddedBulletChars"
-     id="defs13"><g
-       id="bullet-char-template(57356)"
-       transform="scale(0.00048828125,-0.00048828125)"><path
-         d="M 580,1141 L 1163,571 580,0 -4,571 580,1141 Z"
-         id="path16" /></g><g
-       id="bullet-char-template(57354)"
-       transform="scale(0.00048828125,-0.00048828125)"><path
-         d="M 8,1128 L 1137,1128 1137,0 8,0 8,1128 Z"
-         id="path19" /></g><g
-       id="bullet-char-template(10146)"
-       transform="scale(0.00048828125,-0.00048828125)"><path
-         d="M 174,0 L 602,739 174,1481 1456,739 174,0 Z M 1358,739 L 309,1346 659,739 1358,739 Z"
-         id="path22" /></g><g
-       id="bullet-char-template(10132)"
-       transform="scale(0.00048828125,-0.00048828125)"><path
-         d="M 2015,739 L 1276,0 717,0 1260,543 174,543 174,936 1260,936 717,1481 1274,1481 2015,739 Z"
-         id="path25" /></g><g
-       id="bullet-char-template(10007)"
-       transform="scale(0.00048828125,-0.00048828125)"><path
-         d="M 0,-2 C -7,14 -16,27 -25,37 L 356,567 C 262,823 215,952 215,954 215,979 228,992 255,992 264,992 276,990 289,987 310,991 331,999 354,1012 L 381,999 492,748 772,1049 836,1024 860,1049 C 881,1039 901,1025 922,1006 886,937 835,863 770,784 769,783 710,716 594,584 L 774,223 C 774,196 753,168 711,139 L 727,119 C 717,90 699,76 672,76 641,76 570,178 457,381 L 164,-76 C 142,-110 111,-127 72,-127 30,-127 9,-110 8,-76 1,-67 -2,-52 -2,-32 -2,-23 -1,-13 0,-2 Z"
-         id="path28" /></g><g
-       id="bullet-char-template(10004)"
-       transform="scale(0.00048828125,-0.00048828125)"><path
-         d="M 285,-33 C 182,-33 111,30 74,156 52,228 41,333 41,471 41,549 55,616 82,672 116,743 169,778 240,778 293,778 328,747 346,684 L 369,508 C 377,444 397,411 428,410 L 1163,1116 C 1174,1127 1196,1133 1229,1133 1271,1133 1292,1118 1292,1087 L 1292,965 C 1292,929 1282,901 1262,881 L 442,47 C 390,-6 338,-33 285,-33 Z"
-         id="path31" /></g><g
-       id="bullet-char-template(9679)"
-       transform="scale(0.00048828125,-0.00048828125)"><path
-         d="M 813,0 C 632,0 489,54 383,161 276,268 223,411 223,592 223,773 276,916 383,1023 489,1130 632,1184 813,1184 992,1184 1136,1130 1245,1023 1353,916 1407,772 1407,592 1407,412 1353,268 1245,161 1136,54 992,0 813,0 Z"
-         id="path34" /></g><g
-       id="bullet-char-template(8226)"
-       transform="scale(0.00048828125,-0.00048828125)"><path
-         d="M 346,457 C 273,457 209,483 155,535 101,586 74,649 74,723 74,796 101,859 155,911 209,963 273,989 346,989 419,989 480,963 531,910 582,859 608,796 608,723 608,648 583,586 532,535 482,483 420,457 346,457 Z"
-         id="path37" /></g><g
-       id="bullet-char-template(8211)"
-       transform="scale(0.00048828125,-0.00048828125)"><path
-         d="M -4,459 L 1135,459 1135,606 -4,606 -4,459 Z"
-         id="path40" /></g></defs><defs
-     class="TextEmbeddedBitmaps"
-     id="defs42" /><g
-     id="g44"><g
-       id="id2"
-       class="Master_Slide"><g
-         id="bg-id2"
-         class="Background" /><g
-         id="bo-id2"
-         class="BackgroundObjects" /></g></g><g
-     class="SlideGroup"
-     id="g49"><g
-       id="g51"><g
-         id="id1"
-         class="Slide"
-         clip-path="url(#presentation_clip_path)"><g
-           class="Page"
-           id="g54"><g
-             class="Group"
-             id="g56"><g
-               class="com.sun.star.drawing.TextShape"
-               id="g58"><g
-                 id="id3"><text
-                   class="TextShape"
-                   id="text61"><tspan
-                     class="TextParagraph"
-                     font-size="353px"
-                     font-weight="400"
-                     id="tspan63"
-                     font-family="Nimbus Roman No9 L, serif"><tspan
-                       class="TextPosition"
-                       x="2101"
-                       y="6372"
-                       id="tspan65"><tspan
-                         id="tspan67"
-                         stroke="none"
-                         fill="rgb(0,0,0)">Forward</tspan></tspan></tspan></text>
-</g></g><g
-               class="com.sun.star.drawing.LineShape"
-               id="g69"><g
-                 id="id4"><path
-                   d="M 4000,6500 L 1430,6500"
-                   id="path72"
-                   style="stroke-width:20.00000121;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 1000,6500 L 1450,6650 1450,6350 1000,6500 Z"
-                   id="path74"
-                   stroke="none"
-                   fill="rgb(0,0,0)" /></g></g><g
-               class="com.sun.star.drawing.TextShape"
-               id="g76"><g
-                 id="id5"><text
-                   class="TextShape"
-                   id="text79"><tspan
-                     class="TextParagraph"
-                     font-size="353px"
-                     font-weight="400"
-                     id="tspan81"
-                     font-family="Nimbus Roman No9 L, serif"><tspan
-                       class="TextPosition"
-                       x="9185"
-                       y="6373"
-                       id="tspan83"><tspan
-                         id="tspan85"
-                         stroke="none"
-                         fill="rgb(0,0,0)">Backward</tspan></tspan></tspan></text>
-</g></g><g
-               class="com.sun.star.drawing.LineShape"
-               id="g87"><g
-                 id="id6"><path
-                   d="M 8500,6500 L 11070,6500"
-                   id="path90"
-                   style="stroke-width:20.00000121;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 11500,6500 L 11050,6350 11050,6650 11500,6500 Z"
-                   id="path92"
-                   stroke="none"
-                   fill="rgb(0,0,0)" /></g></g></g><g
-             class="Group"
-             id="g94"><g
-               class="com.sun.star.drawing.CustomShape"
-               id="g96"><g
-                 id="id7"><g
-                   id="g99"><defs
-                     id="defs101"><pattern
-                       id="pattern1"
-                       x="7400"
-                       y="3400"
-                       width="702"
-                       height="702"
-                       patternUnits="userSpaceOnUse"><g
-                         transform="translate(-7400,-3400)"
-                         id="g104"><line
-                           fill="rgb(0,0,0)"
-                           stroke="rgb(0,0,0)"
-                           x1="7456"
-                           y1="3592"
-                           x2="7585"
-                           y2="3463"
-                           id="line106" /><line
-                           fill="rgb(0,0,0)"
-                           stroke="rgb(0,0,0)"
-                           x1="7410"
-                           y1="3788"
-                           x2="7754"
-                           y2="3444"
-                           id="line108" /><line
-                           fill="rgb(0,0,0)"
-                           stroke="rgb(0,0,0)"
-                           x1="7773"
-                           y1="3425"
-                           x2="7790"
-                           y2="3408"
-                           id="line110" /><line
-                           fill="rgb(0,0,0)"
-                           stroke="rgb(0,0,0)"
-                           x1="7417"
-                           y1="3931"
-                           x2="7948"
-                           y2="3400"
-                           id="line112" /><line
-                           fill="rgb(0,0,0)"
-                           stroke="rgb(0,0,0)"
-                           x1="7503"
-                           y1="3995"
-                           x2="8019"
-                           y2="3479"
-                           id="line114" /><line
-                           fill="rgb(0,0,0)"
-                           stroke="rgb(0,0,0)"
-                           x1="7590"
-                           y1="4058"
-                           x2="8083"
-                           y2="3565"
-                           id="line116" /><line
-                           fill="rgb(0,0,0)"
-                           stroke="rgb(0,0,0)"
-                           x1="7707"
-                           y1="4091"
-                           x2="8099"
-                           y2="3699"
-                           id="line118" /><line
-                           fill="rgb(0,0,0)"
-                           stroke="rgb(0,0,0)"
-                           x1="7934"
-                           y1="4014"
-                           x2="8005"
-                           y2="3943"
-                           id="line120" /></g></pattern></defs><path
-                     style="fill:url(#pattern1);fill-opacity:1.0"
-                     d="M 7462,3632 C 7449,3545 7510,3463 7571,3463 7590,3463 7609,3471 7626,3484 7641,3445 7670,3421 7703,3421 7724,3422 7747,3434 7763,3455 7775,3420 7800,3400 7826,3400 7849,3400 7869,3414 7882,3437 7897,3414 7919,3400 7943,3400 7981,3400 8013,3436 8020,3487 8056,3502 8083,3548 8083,3601 8083,3618 8081,3633 8076,3648 8091,3674 8101,3706 8101,3739 8101,3813 8059,3876 8005,3887 8005,3958 7963,4014 7911,4014 7893,4014 7877,4007 7862,3994 7848,4056 7805,4101 7756,4101 7720,4101 7686,4074 7666,4033 7647,4049 7657,4058 7602,4058 7557,4058 7515,4025 7494,3972 7442,3971 7415,3928 7415,3875 7415,3851 7422,3828 7434,3810 7412,3794 7400,3763 7400,3728 7400,3678 7427,3637 7462,3632 L 7462,3632 Z M 7400,3400 L 7400,3400 Z M 8101,4101 L 8101,4101 Z"
-                     id="path122" /></g><path
-                   d="M 7462,3632 C 7449,3545 7510,3463 7571,3463 7590,3463 7609,3471 7626,3484 7641,3445 7670,3421 7703,3421 7724,3422 7747,3434 7763,3455 7775,3420 7800,3400 7826,3400 7849,3400 7869,3414 7882,3437 7897,3414 7919,3400 7943,3400 7981,3400 8013,3436 8020,3487 8056,3502 8083,3548 8083,3601 8083,3618 8081,3633 8076,3648 8091,3674 8101,3706 8101,3739 8101,3813 8059,3876 8005,3887 8005,3958 7963,4014 7911,4014 7893,4014 7877,4007 7862,3994 7848,4056 7805,4101 7756,4101 7720,4101 7686,4074 7666,4033 7647,4049 7657,4058 7602,4058 7557,4058 7515,4025 7494,3972 7442,3971 7415,3928 7415,3875 7415,3851 7422,3828 7434,3810 7412,3794 7400,3763 7400,3728 7400,3678 7427,3637 7462,3632 Z"
-                   id="path124"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7400,3400 L 7400,3400 Z"
-                   id="path126"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 8101,4101 L 8101,4101 Z"
-                   id="path128"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7462,3632 C 7463,3640 7466,3649 7467,3657"
-                   id="path130"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7400,3400 L 7400,3400 Z"
-                   id="path132"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 8101,4101 L 8101,4101 Z"
-                   id="path134"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7626,3484 C 7633,3490 7642,3498 7648,3507"
-                   id="path136"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7400,3400 L 7400,3400 Z"
-                   id="path138"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 8101,4101 L 8101,4101 Z"
-                   id="path140"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7763,3455 C 7761,3461 7759,3470 7757,3477"
-                   id="path142"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7400,3400 L 7400,3400 Z"
-                   id="path144"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 8101,4101 L 8101,4101 Z"
-                   id="path146"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7882,3437 C 7877,3445 7875,3455 7871,3465"
-                   id="path148"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7400,3400 L 7400,3400 Z"
-                   id="path150"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 8101,4101 L 8101,4101 Z"
-                   id="path152"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 8020,3487 C 8020,3493 8024,3506 8022,3509"
-                   id="path154"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7400,3400 L 7400,3400 Z"
-                   id="path156"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 8101,4101 L 8101,4101 Z"
-                   id="path158"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 8076,3648 C 8070,3665 8063,3679 8052,3691"
-                   id="path160"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7400,3400 L 7400,3400 Z"
-                   id="path162"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 8101,4101 L 8101,4101 Z"
-                   id="path164"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 8005,3887 C 8008,3860 7993,3795 7951,3771"
-                   id="path166"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7400,3400 L 7400,3400 Z"
-                   id="path168"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 8101,4101 L 8101,4101 Z"
-                   id="path170"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7862,3994 C 7864,3983 7865,3973 7866,3963"
-                   id="path172"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7400,3400 L 7400,3400 Z"
-                   id="path174"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 8101,4101 L 8101,4101 Z"
-                   id="path176"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7666,4033 C 7661,4024 7658,4014 7655,4004"
-                   id="path178"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7400,3400 L 7400,3400 Z"
-                   id="path180"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 8101,4101 L 8101,4101 Z"
-                   id="path182"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7494,3972 C 7500,3971 7506,3969 7512,3966"
-                   id="path184"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7400,3400 L 7400,3400 Z"
-                   id="path186"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 8101,4101 L 8101,4101 Z"
-                   id="path188"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7434,3810 C 7445,3818 7457,3826 7475,3823"
-                   id="path190"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7400,3400 L 7400,3400 Z"
-                   id="path192"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 8101,4101 L 8101,4101 Z"
-                   id="path194"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /></g></g><g
-               class="com.sun.star.drawing.CustomShape"
-               id="g196"><g
-                 id="id8"><path
-                   d="M 6862,4130 L 6850,4130 6799,4130"
-                   id="path199"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6748,4130 L 6697,4130"
-                   id="path201"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6646,4130 L 6595,4130"
-                   id="path203"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6544,4130 L 6493,4130"
-                   id="path205"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6442,4130 L 6391,4130"
-                   id="path207"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6340,4130 L 6289,4130"
-                   id="path209"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6238,4130 L 6187,4130"
-                   id="path211"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6136,4130 L 6100,4130 6100,4115"
-                   id="path213"
-                   style="stroke-linejoin:miter;stroke-linecap:butt"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6100,4064 L 6100,4013"
-                   id="path215"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6100,3962 L 6100,3911"
-                   id="path217"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6100,3860 L 6100,3809"
-                   id="path219"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6100,3758 L 6100,3707"
-                   id="path221"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6100,3656 L 6100,3605"
-                   id="path223"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6100,3554 L 6100,3503"
-                   id="path225"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6100,3452 L 6100,3401"
-                   id="path227"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6130,3380 L 6181,3380"
-                   id="path229"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6232,3380 L 6283,3380"
-                   id="path231"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6334,3380 L 6385,3380"
-                   id="path233"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6436,3380 L 6487,3380"
-                   id="path235"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6538,3380 L 6589,3380"
-                   id="path237"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6640,3380 L 6691,3380"
-                   id="path239"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6742,3380 L 6793,3380"
-                   id="path241"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6844,3380 L 6895,3380"
-                   id="path243"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6946,3380 L 6997,3380"
-                   id="path245"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7048,3380 L 7099,3380"
-                   id="path247"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7150,3380 L 7201,3380"
-                   id="path249"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7252,3380 L 7303,3380"
-                   id="path251"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7354,3380 L 7405,3380"
-                   id="path253"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7456,3380 L 7507,3380"
-                   id="path255"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7558,3380 L 7600,3380 7600,3389"
-                   id="path257"
-                   style="stroke-linejoin:miter;stroke-linecap:square"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7600,3440 L 7600,3491"
-                   id="path259"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7600,3542 L 7600,3593"
-                   id="path261"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7600,3644 L 7600,3695"
-                   id="path263"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7600,3746 L 7600,3797"
-                   id="path265"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7600,3848 L 7600,3899"
-                   id="path267"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7600,3950 L 7600,4001"
-                   id="path269"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7600,4052 L 7600,4103"
-                   id="path271"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7576,4130 L 7525,4130"
-                   id="path273"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7474,4130 L 7423,4130"
-                   id="path275"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7372,4130 L 7321,4130"
-                   id="path277"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7270,4130 L 7219,4130"
-                   id="path279"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7168,4130 L 7117,4130"
-                   id="path281"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7066,4130 L 7015,4130"
-                   id="path283"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 6964,4130 L 6913,4130"
-                   id="path285"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /></g></g><g
-               class="com.sun.star.drawing.CustomShape"
-               id="g287"><g
-                 id="id9"><path
-                   d="M 7750,3700 C 7778,3700 7800,3722 7800,3750 7800,3778 7778,3800 7750,3800 7722,3800 7700,3778 7700,3750 7700,3722 7722,3700 7750,3700 Z M 7700,3700 L 7700,3700 Z M 7801,3801 L 7801,3801 Z"
-                   id="path290"
-                   stroke="none"
-                   fill="rgb(0,0,0)" /><path
-                   d="M 7750,3700 C 7778,3700 7800,3722 7800,3750 7800,3778 7778,3800 7750,3800 7722,3800 7700,3778 7700,3750 7700,3722 7722,3700 7750,3700 Z"
-                   id="path292"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7700,3700 L 7700,3700 Z"
-                   id="path294"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /><path
-                   d="M 7801,3801 L 7801,3801 Z"
-                   id="path296"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /></g></g><g
-               class="com.sun.star.drawing.LineShape"
-               id="g298"><g
-                 id="id10"><path
-                   d="M 7700,3750 L 7300,3750"
-                   id="path301"
-                   style="stroke-width:20.00000121;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /></g></g><g
-               class="com.sun.star.drawing.CustomShape"
-               id="g303"><g
-                 id="id11"><path
-                   d="M 7300,3850 L 7200,3850 7200,3650 7400,3650 7400,3850 7300,3850 Z"
-                   id="path306"
-                   stroke="none"
-                   fill="rgb(0,0,0)" /><path
-                   d="M 7300,3850 L 7200,3850 7200,3650 7400,3650 7400,3850 7300,3850 Z"
-                   id="path308"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /></g></g></g><g
-             class="com.sun.star.drawing.TextShape"
-             id="g310"><g
-               id="id12"><text
-                 class="TextShape"
-                 id="text313"><tspan
-                   class="TextParagraph"
-                   font-size="353px"
-                   font-weight="400"
-                   id="tspan315"
-                   font-family="Nimbus Roman No9 L, serif"><tspan
-                     class="TextPosition"
-                     x="8154"
-                     y="1972"
-                     id="tspan317"><tspan
-                       id="tspan319"
-                       stroke="none"
-                       fill="rgb(0,0,0)">Specimen</tspan></tspan></tspan></text>
-</g></g><g
-             class="com.sun.star.drawing.TextShape"
-             id="g321"><g
-               id="id13"><text
-                 class="TextShape"
-                 id="text324"><tspan
-                   class="TextParagraph"
-                   font-size="353px"
-                   font-weight="400"
-                   id="tspan326"
-                   font-family="Nimbus Roman No9 L, serif"><tspan
-                     class="TextPosition"
-                     x="2588"
-                     y="2351"
-                     id="tspan328"><tspan
-                       id="tspan330"
-                       stroke="none"
-                       fill="rgb(0,0,0)">Dynamometer</tspan></tspan></tspan></text>
-</g></g><g
-             class="com.sun.star.drawing.TextShape"
-             id="g332"><g
-               id="id14"><text
-                 class="TextShape"
-                 id="text335"><tspan
-                   class="TextParagraph"
-                   font-size="353px"
-                   font-weight="400"
-                   id="tspan337"
-                   font-family="Nimbus Roman No9 L, serif"><tspan
-                     class="TextPosition"
-                     x="671"
-                     y="3862"
-                     id="tspan339"><tspan
-                       id="tspan341"
-                       stroke="none"
-                       fill="rgb(0,0,0)">Tank walls</tspan></tspan></tspan></text>
-</g></g><g
-             class="com.sun.star.drawing.TextShape"
-             id="g343"><g
-               id="id15"><text
-                 class="TextShape"
-                 id="text346"><tspan
-                   class="TextParagraph"
-                   font-size="353px"
-                   font-weight="400"
-                   id="tspan348"
-                   font-family="Nimbus Roman No9 L, serif"><tspan
-                     class="TextPosition"
-                     x="3100"
-                     y="4544"
-                     id="tspan350"><tspan
-                       id="tspan352"
-                       stroke="none"
-                       fill="rgb(0,0,0)">Towing </tspan></tspan><tspan
-                     class="TextPosition"
-                     x="3081"
-                     y="4972"
-                     id="tspan354"><tspan
-                       id="tspan356"
-                       stroke="none"
-                       fill="rgb(0,0,0)">carriage</tspan></tspan></tspan></text>
-</g></g><g
-             class="com.sun.star.drawing.TextShape"
-             id="g358"><g
-               id="id16"><text
-                 class="TextShape"
-                 id="text361"><tspan
-                   class="TextParagraph"
-                   font-size="353px"
-                   font-weight="400"
-                   id="tspan363"
-                   font-family="Nimbus Roman No9 L, serif"><tspan
-                     class="TextPosition"
-                     x="8882"
-                     y="5072"
-                     id="tspan365"><tspan
-                       id="tspan367"
-                       stroke="none"
-                       fill="rgb(0,0,0)">Side camera</tspan></tspan></tspan></text>
-</g></g><g
-             class="com.sun.star.drawing.TextShape"
-             id="g369"><g
-               id="id17"><text
-                 class="TextShape"
-                 id="text372"
-                 x="-550.03406"
-                 y="26.105251"
-                 style="font-size:12px"><tspan
-                   class="TextParagraph"
-                   font-size="353px"
-                   font-weight="400"
-                   id="tspan374"
-                   style="font-size:353px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Nimbus Roman No9 L;-inkscape-font-specification:Nimbus Roman No9 L"><tspan
-                     class="TextPosition"
-                     x="9412.9668"
-                     y="3077.1052"
-                     id="tspan376"
-                     style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;fill:#000000;stroke:none;font-family:Nimbus Roman No9 L;-inkscape-font-specification:Nimbus Roman No9 L">Front / rear camera</tspan></tspan></text>
-</g></g><g
-             class="com.sun.star.drawing.LineShape"
-             id="g380"><g
-               id="id18"><path
-                 d="M 4700,2500 L 6520,3683"
-                 id="path383"
-                 style="stroke-width:5.00000016;stroke-miterlimit:4;stroke-dasharray:none"
-                 stroke="rgb(0,0,0)"
-                 fill="none" /><path
-                 d="M 6700,3800 L 6552,3614 6470,3740 6700,3800 Z"
-                 id="path385"
-                 stroke="none"
-                 fill="rgb(0,0,0)" /></g></g><g
-             class="com.sun.star.drawing.LineShape"
-             id="g387"><g
-               id="id19"><path
-                 d="M 1400,4000 L 376,6699"
-                 id="path390"
-                 style="stroke-width:5.00000016;stroke-miterlimit:4;stroke-dasharray:none"
-                 stroke="rgb(0,0,0)"
-                 fill="none" /><path
-                 d="M 300,6900 L 450,6716 310,6663 300,6900 Z"
-                 id="path392"
-                 stroke="none"
-                 fill="rgb(0,0,0)" /></g></g><g
-             class="com.sun.star.drawing.LineShape"
-             id="g394"><g
-               id="id20"><path
-                 d="M 1400,3500 L 376,801"
-                 id="path397"
-                 style="stroke-width:5.00000016;stroke-miterlimit:4;stroke-dasharray:none"
-                 stroke="rgb(0,0,0)"
-                 fill="none" /><path
-                 d="M 300,600 L 310,837 450,784 300,600 Z"
-                 id="path399"
-                 stroke="none"
-                 fill="rgb(0,0,0)" /></g></g><g
-             class="Group"
-             id="g401"><g
-               class="Group"
-               id="g403"><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g405"><g
-                   id="id21"><path
-                     d="M 5250,250 L 5250,7250"
-                     id="path408"
-                     style="stroke-width:30.00000182;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g410"><g
-                   id="id22"><path
-                     d="M 7250,250 L 7250,7250"
-                     id="path413"
-                     style="stroke-width:30.00000182;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g415"><g
-                   id="id23"><path
-                     d="M 5500,250 L 5500,7250"
-                     id="path418"
-                     style="stroke-width:30.00000182;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g420"><g
-                   id="id24"><path
-                     d="M 7000,250 L 7000,7250"
-                     id="path423"
-                     style="stroke-width:30.00000182;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g></g><g
-               class="Group"
-               id="g425"><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g427"><g
-                   id="id25"><path
-                     d="M 5500,6550 L 7000,6550"
-                     id="path430"
-                     style="stroke-width:20.00000121;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g432"><g
-                   id="id26"><path
-                     d="M 5500,6450 L 7000,6450"
-                     id="path435"
-                     style="stroke-width:20.00000121;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g437"><g
-                   id="id27"><path
-                     d="M 5500,5450 L 7000,5450"
-                     id="path440"
-                     style="stroke-width:20.00000121;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g442"><g
-                   id="id28"><path
-                     d="M 5500,4350 L 7000,4350"
-                     id="path445"
-                     style="stroke-width:20.00000121;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g447"><g
-                   id="id29"><path
-                     d="M 5500,4250 L 7000,4250"
-                     id="path450"
-                     style="stroke-width:20.00000121;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g452"><g
-                   id="id30"><path
-                     d="M 5500,3150 L 7000,3150"
-                     id="path455"
-                     style="stroke-width:20.00000121;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g457"><g
-                   id="id31"><path
-                     d="M 5500,5350 L 7000,5350"
-                     id="path460"
-                     style="stroke-width:20.00000121;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g462"><g
-                   id="id32"><path
-                     d="M 5500,3250 L 7000,3250"
-                     id="path465"
-                     style="stroke-width:20.00000121;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g467"><g
-                   id="id33"><path
-                     d="M 5500,2150 L 7000,2150"
-                     id="path470"
-                     style="stroke-width:20.00000121;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g472"><g
-                   id="id34"><path
-                     d="M 5500,2050 L 7000,2050"
-                     id="path475"
-                     style="stroke-width:20.00000121;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g477"><g
-                   id="id35"><path
-                     d="M 5500,950 L 7000,950"
-                     id="path480"
-                     style="stroke-width:20.00000121;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g482"><g
-                   id="id36"><path
-                     d="M 5500,1050 L 7000,1050"
-                     id="path485"
-                     style="stroke-width:20.00000121;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g></g></g><g
-             class="com.sun.star.drawing.LineShape"
-             id="g487"><g
-               id="id37"><path
-                 d="M 4400,4700 L 4985,4700"
-                 id="path490"
-                 style="stroke-width:5.00000016;stroke-miterlimit:4;stroke-dasharray:none"
-                 stroke="rgb(0,0,0)"
-                 fill="none" /><path
-                 d="M 5200,4700 L 4975,4625 4975,4775 5200,4700 Z"
-                 id="path492"
-                 stroke="none"
-                 fill="rgb(0,0,0)" /></g></g><g
-             class="Group"
-             id="g494"><g
-               class="Group"
-               id="g496"><g
-                 class="com.sun.star.drawing.CustomShape"
-                 id="g498"><g
-                   id="id38"><path
-                     d="M 7750,5355 L 7700,5355 7700,5205 7800,5205 7800,5355 7750,5355 Z"
-                     id="path501"
-                     stroke="none"
-                     fill="rgb(0,0,0)" /><path
-                     d="M 7750,5355 L 7700,5355 7700,5205 7800,5205 7800,5355 7750,5355 Z"
-                     id="path503"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g><g
-                 class="com.sun.star.drawing.CustomShape"
-                 id="g505"><g
-                   id="id39"><path
-                     d="M 7710,5120 L 7791,5120 7770,5201 7730,5201 7710,5120 Z M 7710,5120 L 7710,5120 Z M 7791,5201 L 7791,5201 Z"
-                     id="path508"
-                     stroke="none"
-                     fill="rgb(0,0,0)" /><path
-                     d="M 7710,5120 L 7791,5120 7770,5201 7730,5201 7710,5120 Z"
-                     id="path510"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /><path
-                     d="M 7710,5120 L 7710,5120 Z"
-                     id="path512"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /><path
-                     d="M 7791,5201 L 7791,5201 Z"
-                     id="path514"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g></g><g
-               class="Group"
-               id="g516"><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g518"><g
-                   id="id40"><path
-                     d="M 7700,5300 L 7250,5300"
-                     id="path521"
-                     style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g><g
-                 class="com.sun.star.drawing.LineShape"
-                 id="g523"><g
-                   id="id41"><path
-                     d="M 7700,5270 L 7250,5270"
-                     id="path526"
-                     style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g></g></g><g
-             class="com.sun.star.drawing.LineShape"
-             id="g528"><g
-               id="id42"><path
-                 d="M 8800,5000 L 8209,5148"
-                 id="path531"
-                 style="stroke-width:5.00000016;stroke-miterlimit:4;stroke-dasharray:none"
-                 stroke="rgb(0,0,0)"
-                 fill="none" /><path
-                 d="M 8000,5200 L 8236,5218 8200,5073 8000,5200 Z"
-                 id="path533"
-                 stroke="none"
-                 fill="rgb(0,0,0)" /></g></g><g
-             class="com.sun.star.drawing.LineShape"
-             id="g535"><g
-               id="id43"><path
-                 d="M 8800,2100 L 8119,3121"
-                 id="path538"
-                 style="stroke-width:5.00000016;stroke-miterlimit:4;stroke-dasharray:none"
-                 stroke="rgb(0,0,0)"
-                 fill="none" /><path
-                 d="M 8000,3300 L 8187,3154 8062,3071 8000,3300 Z"
-                 id="path540"
-                 stroke="none"
-                 fill="rgb(0,0,0)" /></g></g><g
-             class="Group"
-             id="g542"><g
-               class="com.sun.star.drawing.LineShape"
-               id="g544"><g
-                 id="id44"><path
-                   d="M 250,500 L 5250,500"
-                   id="path547"
-                   style="stroke-width:40.00000215;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /></g></g><g
-               class="com.sun.star.drawing.LineShape"
-               id="g549"><g
-                 id="id45"><path
-                   d="M 7250,500 L 12250,500"
-                   id="path552"
-                   style="stroke-width:40.00000215;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /></g></g><g
-               class="com.sun.star.drawing.LineShape"
-               id="g554"><g
-                 id="id46"><path
-                   d="M 5500,500 L 7000,500"
-                   id="path557"
-                   style="stroke-width:40.00000215;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /></g></g></g><g
-             class="Group"
-             id="g559"><g
-               class="com.sun.star.drawing.LineShape"
-               id="g561"><g
-                 id="id47"><path
-                   d="M 250,7000 L 5250,7000"
-                   id="path564"
-                   style="stroke-width:40.00000215;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /></g></g><g
-               class="com.sun.star.drawing.LineShape"
-               id="g566"><g
-                 id="id48"><path
-                   d="M 7250,7000 L 12250,7000"
-                   id="path569"
-                   style="stroke-width:40.00000215;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /></g></g><g
-               class="com.sun.star.drawing.LineShape"
-               id="g571"><g
-                 id="id49"><path
-                   d="M 5500,7000 L 7000,7000"
-                   id="path574"
-                   style="stroke-width:40.00000215;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /></g></g></g><g
-             class="com.sun.star.drawing.LineShape"
-             id="g576"><g
-               id="id50"><path
-                 d="M 10700,3200 L 9698,3617"
-                 id="path579"
-                 style="stroke-width:5.00000016;stroke-miterlimit:4;stroke-dasharray:none"
-                 stroke="rgb(0,0,0)"
-                 fill="none" /><path
-                 d="M 9500,3700 L 9737,3683 9679,3544 9500,3700 Z"
-                 id="path581"
-                 stroke="none"
-                 fill="rgb(0,0,0)" /></g></g><g
-             class="Group"
-             id="g583"><g
-               class="Group"
-               id="g585"><g
-                 class="com.sun.star.drawing.CustomShape"
-                 id="g587"><g
-                   id="id51"><path
-                     d="M 9368,3750 L 9368,3800 9218,3800 9218,3700 9368,3700 9368,3750 Z"
-                     id="path590"
-                     stroke="none"
-                     fill="rgb(0,0,0)" /><path
-                     d="M 9368,3750 L 9368,3800 9218,3800 9218,3700 9368,3700 9368,3750 Z"
-                     id="path592"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g><g
-                 class="com.sun.star.drawing.CustomShape"
-                 id="g594"><g
-                   id="id52"><path
-                     d="M 9133,3790 L 9133,3709 9214,3730 9214,3770 9133,3790 Z M 9133,3790 L 9133,3790 Z M 9214,3709 L 9214,3709 Z"
-                     id="path597"
-                     stroke="none"
-                     fill="rgb(0,0,0)" /><path
-                     d="M 9133,3790 L 9133,3709 9214,3730 9214,3770 9133,3790 Z"
-                     id="path599"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /><path
-                     d="M 9133,3790 L 9133,3790 Z"
-                     id="path601"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /><path
-                     d="M 9214,3709 L 9214,3709 Z"
-                     id="path603"
-                     stroke="rgb(0,0,0)"
-                     fill="none" /></g></g></g><g
-               class="com.sun.star.drawing.LineShape"
-               id="g605"><g
-                 id="id53"><path
-                   d="M 9290,3600 L 7250,3600"
-                   id="path608"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /></g></g><g
-               class="com.sun.star.drawing.LineShape"
-               id="g610"><g
-                 id="id54"><path
-                   d="M 9320,3570 L 7250,3570"
-                   id="path613"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /></g></g><g
-               class="com.sun.star.drawing.LineShape"
-               id="g615"><g
-                 id="id55"><path
-                   d="M 9290,3700 L 9290,3600"
-                   id="path618"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /></g></g><g
-               class="com.sun.star.drawing.LineShape"
-               id="g620"><g
-                 id="id56"><path
-                   d="M 9320,3700 L 9320,3570"
-                   id="path623"
-                   style="stroke-width:10.00000061;stroke-miterlimit:4;stroke-dasharray:none"
-                   stroke="rgb(0,0,0)"
-                   fill="none" /></g></g></g></g></g></g></g></svg>
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata3329">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(0,-786.36217)">
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="Group"
+       id="g56">
+      <g
+         class="com.sun.star.drawing.TextShape"
+         id="g58">
+        <g
+           id="id3">
+          <text
+             class="TextShape"
+             id="text61">
+            <tspan
+               style="font-size:353px;font-weight:400;font-family:'Nimbus Roman No9 L, serif'"
+               class="TextParagraph"
+               font-size="353px"
+               font-weight="400"
+               id="tspan63">
+              <tspan
+                 class="TextPosition"
+                 x="2101"
+                 y="6372"
+                 id="tspan65">
+                <tspan
+                   style="fill:#000000;stroke:none"
+                   id="tspan67">Forward</tspan>
+              </tspan>
+            </tspan>
+          </text>
+        </g>
+      </g>
+      <g
+         class="com.sun.star.drawing.LineShape"
+         id="g69">
+        <g
+           id="id4">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 4000,6500 -2570,0"
+             id="path72"
+             style="fill:none;stroke:#000000;stroke-width:20.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          <path
+             style="fill:#000000;stroke:none"
+             inkscape:connector-curvature="0"
+             d="m 1000,6500 450,150 0,-300 -450,150 z"
+             id="path74" />
+        </g>
+      </g>
+      <g
+         class="com.sun.star.drawing.TextShape"
+         id="g76">
+        <g
+           id="id5">
+          <text
+             class="TextShape"
+             id="text79">
+            <tspan
+               style="font-size:353px;font-weight:400;font-family:'Nimbus Roman No9 L, serif'"
+               class="TextParagraph"
+               font-size="353px"
+               font-weight="400"
+               id="tspan81">
+              <tspan
+                 class="TextPosition"
+                 x="9185"
+                 y="6373"
+                 id="tspan83">
+                <tspan
+                   style="fill:#000000;stroke:none"
+                   id="tspan85">Backward</tspan>
+              </tspan>
+            </tspan>
+          </text>
+        </g>
+      </g>
+      <g
+         class="com.sun.star.drawing.LineShape"
+         id="g87">
+        <g
+           id="id6">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 8500,6500 2570,0"
+             id="path90"
+             style="fill:none;stroke:#000000;stroke-width:20.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          <path
+             style="fill:#000000;stroke:none"
+             inkscape:connector-curvature="0"
+             d="m 11500,6500 -450,-150 0,300 450,-150 z"
+             id="path92" />
+        </g>
+      </g>
+    </g>
+    <path
+       inkscape:connector-curvature="0"
+       d="m 264.44488,915.18107 c -0.46063,-3.08268 1.70079,-5.98819 3.86221,-5.98819 0.67323,0 1.34645,0.28346 1.94882,0.74409 0.53149,-1.38189 1.55905,-2.23228 2.72834,-2.23228 0.7441,0.0354 1.55906,0.46063 2.12599,1.20473 0.42519,-1.24016 1.31102,-1.94882 2.23228,-1.94882 0.81496,0 1.52362,0.49606 1.98425,1.31102 0.5315,-0.81496 1.31103,-1.31102 2.16142,-1.31102 1.34646,0 2.48031,1.27559 2.72835,3.08267 1.27559,0.5315 2.23228,2.16142 2.23228,4.03937 0,0.60237 -0.0709,1.13386 -0.24803,1.66536 0.53149,0.92126 0.88582,2.05512 0.88582,3.22441 0,2.62204 -1.48818,4.85433 -3.40157,5.24409 0,2.51575 -1.48819,4.5 -3.33071,4.5 -0.63779,0 -1.20472,-0.24803 -1.73622,-0.70866 -0.49606,2.19685 -2.01968,3.79134 -3.75591,3.79134 -1.27559,0 -2.48031,-0.95669 -3.18897,-2.40945 -0.67323,0.56693 -0.3189,0.88583 -2.26772,0.88583 -1.59449,0 -3.08267,-1.16929 -3.82677,-3.04725 -1.84252,-0.0354 -2.79921,-1.55905 -2.79921,-3.43701 0,-0.85039 0.24803,-1.66535 0.67323,-2.30314 -0.77953,-0.56693 -1.20473,-1.66536 -1.20473,-2.90552 0,-1.77165 0.95669,-3.22441 2.19685,-3.40157 z"
+       id="path124"
+       style="fill:none;stroke:#000000;stroke-width:0.35433075;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 262.24803,906.9606 0,0 z"
+       id="path126" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 287.08661,931.79918 0,0 z"
+       id="path128" />
+    <path
+       inkscape:connector-curvature="0"
+       d="m 264.44488,915.18107 c 0.0354,0.28346 0.14173,0.60236 0.17717,0.88583"
+       id="path130"
+       style="fill:none;stroke:#000000;stroke-width:0.35433075;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 262.24803,906.9606 0,0 z"
+       id="path132" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 287.08661,931.79918 0,0 z"
+       id="path134" />
+    <path
+       inkscape:connector-curvature="0"
+       d="m 270.25591,909.93697 c 0.24803,0.2126 0.56692,0.49607 0.77952,0.81497"
+       id="path136"
+       style="fill:none;stroke:#000000;stroke-width:0.35433075;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 262.24803,906.9606 0,0 z"
+       id="path138" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 287.08661,931.79918 0,0 z"
+       id="path140" />
+    <path
+       inkscape:connector-curvature="0"
+       d="m 275.11024,908.90942 c -0.0709,0.21259 -0.14174,0.53149 -0.2126,0.77952"
+       id="path142"
+       style="fill:none;stroke:#000000;stroke-width:0.35433075;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 262.24803,906.9606 0,0 z"
+       id="path144" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 287.08661,931.79918 0,0 z"
+       id="path146" />
+    <path
+       inkscape:connector-curvature="0"
+       d="m 279.32677,908.27162 c -0.17716,0.28346 -0.24803,0.6378 -0.38976,0.99213"
+       id="path148"
+       style="fill:none;stroke:#000000;stroke-width:0.35433075;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 262.24803,906.9606 0,0 z"
+       id="path150" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 287.08661,931.79918 0,0 z"
+       id="path152" />
+    <path
+       inkscape:connector-curvature="0"
+       d="m 284.21654,910.04327 c 0,0.2126 0.14173,0.67323 0.0709,0.77953"
+       id="path154"
+       style="fill:none;stroke:#000000;stroke-width:0.35433075;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 262.24803,906.9606 0,0 z"
+       id="path156" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 287.08661,931.79918 0,0 z"
+       id="path158" />
+    <path
+       inkscape:connector-curvature="0"
+       d="m 286.20079,915.748 c -0.2126,0.60236 -0.46063,1.09842 -0.8504,1.52362"
+       id="path160"
+       style="fill:none;stroke:#000000;stroke-width:0.35433075;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 262.24803,906.9606 0,0 z"
+       id="path162" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 287.08661,931.79918 0,0 z"
+       id="path164" />
+    <path
+       inkscape:connector-curvature="0"
+       d="m 283.68504,924.2165 c 0.1063,-0.95669 -0.4252,-3.25984 -1.91339,-4.11023"
+       id="path166"
+       style="fill:none;stroke:#000000;stroke-width:0.35433075;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 262.24803,906.9606 0,0 z"
+       id="path168" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 287.08661,931.79918 0,0 z"
+       id="path170" />
+    <path
+       inkscape:connector-curvature="0"
+       d="m 278.61811,928.00784 c 0.0709,-0.38976 0.1063,-0.74409 0.14173,-1.09843"
+       id="path172"
+       style="fill:none;stroke:#000000;stroke-width:0.35433075;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 262.24803,906.9606 0,0 z"
+       id="path174" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 287.08661,931.79918 0,0 z"
+       id="path176" />
+    <path
+       inkscape:connector-curvature="0"
+       d="m 271.67323,929.38973 c -0.17717,-0.3189 -0.28347,-0.67323 -0.38977,-1.02756"
+       id="path178"
+       style="fill:none;stroke:#000000;stroke-width:0.35433075;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 262.24803,906.9606 0,0 z"
+       id="path180" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 287.08661,931.79918 0,0 z"
+       id="path182" />
+    <path
+       inkscape:connector-curvature="0"
+       d="m 265.57874,927.22831 c 0.2126,-0.0354 0.4252,-0.1063 0.6378,-0.2126"
+       id="path184"
+       style="fill:none;stroke:#000000;stroke-width:0.35433075;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 262.24803,906.9606 0,0 z"
+       id="path186" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 287.08661,931.79918 0,0 z"
+       id="path188" />
+    <path
+       inkscape:connector-curvature="0"
+       d="m 263.45276,921.48816 c 0.38976,0.28346 0.81496,0.56692 1.45275,0.46063"
+       id="path190"
+       style="fill:none;stroke:#000000;stroke-width:0.35433075;stroke-miterlimit:4;stroke-dasharray:none" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 262.24803,906.9606 0,0 z"
+       id="path192" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.03543307"
+       inkscape:connector-curvature="0"
+       d="m 287.08661,931.79918 0,0 z"
+       id="path194" />
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="com.sun.star.drawing.CustomShape"
+       id="g196">
+      <g
+         id="id8">
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6862,4130 -12,0 -51,0"
+           id="path199" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6748,4130 -51,0"
+           id="path201" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6646,4130 -51,0"
+           id="path203" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6544,4130 -51,0"
+           id="path205" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6442,4130 -51,0"
+           id="path207" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6340,4130 -51,0"
+           id="path209" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6238,4130 -51,0"
+           id="path211" />
+        <path
+           inkscape:connector-curvature="0"
+           d="m 6136,4130 -36,0 0,-15"
+           id="path213"
+           style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-linejoin:miter" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6100,4064 0,-51"
+           id="path215" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6100,3962 0,-51"
+           id="path217" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6100,3860 0,-51"
+           id="path219" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6100,3758 0,-51"
+           id="path221" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6100,3656 0,-51"
+           id="path223" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6100,3554 0,-51"
+           id="path225" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6100,3452 0,-51"
+           id="path227" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6130,3380 51,0"
+           id="path229" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6232,3380 51,0"
+           id="path231" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6334,3380 51,0"
+           id="path233" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6436,3380 51,0"
+           id="path235" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6538,3380 51,0"
+           id="path237" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6640,3380 51,0"
+           id="path239" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6742,3380 51,0"
+           id="path241" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6844,3380 51,0"
+           id="path243" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6946,3380 51,0"
+           id="path245" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7048,3380 51,0"
+           id="path247" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7150,3380 51,0"
+           id="path249" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7252,3380 51,0"
+           id="path251" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7354,3380 51,0"
+           id="path253" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7456,3380 51,0"
+           id="path255" />
+        <path
+           inkscape:connector-curvature="0"
+           d="m 7558,3380 42,0 0,9"
+           id="path257"
+           style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7600,3440 0,51"
+           id="path259" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7600,3542 0,51"
+           id="path261" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7600,3644 0,51"
+           id="path263" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7600,3746 0,51"
+           id="path265" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7600,3848 0,51"
+           id="path267" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7600,3950 0,51"
+           id="path269" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7600,4052 0,51"
+           id="path271" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7576,4130 -51,0"
+           id="path273" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7474,4130 -51,0"
+           id="path275" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7372,4130 -51,0"
+           id="path277" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7270,4130 -51,0"
+           id="path279" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7168,4130 -51,0"
+           id="path281" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7066,4130 -51,0"
+           id="path283" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 6964,4130 -51,0"
+           id="path285" />
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="com.sun.star.drawing.CustomShape"
+       id="g287">
+      <g
+         id="id9">
+        <path
+           style="fill:#000000;stroke:none"
+           inkscape:connector-curvature="0"
+           d="m 7750,3700 c 28,0 50,22 50,50 0,28 -22,50 -50,50 -28,0 -50,-22 -50,-50 0,-28 22,-50 50,-50 z m -50,0 0,0 z m 101,101 0,0 z"
+           id="path290" />
+        <path
+           inkscape:connector-curvature="0"
+           d="m 7750,3700 c 28,0 50,22 50,50 0,28 -22,50 -50,50 -28,0 -50,-22 -50,-50 0,-28 22,-50 50,-50 z"
+           id="path292"
+           style="fill:none;stroke:#000000;stroke-width:10.00000095;stroke-miterlimit:4;stroke-dasharray:none" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7700,3700 0,0 z"
+           id="path294" />
+        <path
+           style="fill:none;stroke:#000000"
+           inkscape:connector-curvature="0"
+           d="m 7801,3801 0,0 z"
+           id="path296" />
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="com.sun.star.drawing.LineShape"
+       id="g298">
+      <g
+         id="id10">
+        <path
+           inkscape:connector-curvature="0"
+           d="m 7700,3750 -400,0"
+           id="path301"
+           style="fill:none;stroke:#000000;stroke-width:20.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="com.sun.star.drawing.CustomShape"
+       id="g303">
+      <g
+         id="id11">
+        <path
+           style="fill:#000000;stroke:none"
+           inkscape:connector-curvature="0"
+           d="m 7300,3850 -100,0 0,-200 200,0 0,200 -100,0 z"
+           id="path306" />
+        <path
+           inkscape:connector-curvature="0"
+           d="m 7300,3850 -100,0 0,-200 200,0 0,200 -100,0 z"
+           id="path308"
+           style="fill:none;stroke:#000000;stroke-width:10.00000095;stroke-miterlimit:4;stroke-dasharray:none" />
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="com.sun.star.drawing.TextShape"
+       id="g310">
+      <g
+         id="id12">
+        <text
+           class="TextShape"
+           id="text313">
+          <tspan
+             style="font-size:353px;font-weight:400;font-family:'Nimbus Roman No9 L, serif'"
+             class="TextParagraph"
+             font-size="353px"
+             font-weight="400"
+             id="tspan315">
+            <tspan
+               class="TextPosition"
+               x="8154"
+               y="1972"
+               id="tspan317">
+              <tspan
+                 style="fill:#000000;stroke:none"
+                 id="tspan319">Specimen</tspan>
+            </tspan>
+          </tspan>
+        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="com.sun.star.drawing.TextShape"
+       id="g321">
+      <g
+         id="id13">
+        <text
+           class="TextShape"
+           id="text324">
+          <tspan
+             style="font-size:353px;font-weight:400;font-family:'Nimbus Roman No9 L, serif'"
+             class="TextParagraph"
+             font-size="353px"
+             font-weight="400"
+             id="tspan326">
+            <tspan
+               class="TextPosition"
+               x="2588"
+               y="2351"
+               id="tspan328">
+              <tspan
+                 style="fill:#000000;stroke:none"
+                 id="tspan330">Dynamometer</tspan>
+            </tspan>
+          </tspan>
+        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="com.sun.star.drawing.TextShape"
+       id="g332">
+      <g
+         id="id14">
+        <text
+           class="TextShape"
+           id="text335">
+          <tspan
+             style="font-size:353px;font-weight:400;font-family:'Nimbus Roman No9 L, serif'"
+             class="TextParagraph"
+             font-size="353px"
+             font-weight="400"
+             id="tspan337">
+            <tspan
+               class="TextPosition"
+               x="671"
+               y="3862"
+               id="tspan339">
+              <tspan
+                 style="fill:#000000;stroke:none"
+                 id="tspan341">Tank walls</tspan>
+            </tspan>
+          </tspan>
+        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="com.sun.star.drawing.TextShape"
+       id="g343">
+      <g
+         id="id15">
+        <text
+           class="TextShape"
+           id="text346">
+          <tspan
+             style="font-size:353px;font-weight:400;font-family:'Nimbus Roman No9 L, serif'"
+             class="TextParagraph"
+             font-size="353px"
+             font-weight="400"
+             id="tspan348">
+            <tspan
+               class="TextPosition"
+               x="3100"
+               y="4544"
+               id="tspan350">
+              <tspan
+                 style="fill:#000000;stroke:none"
+                 id="tspan352">Towing</tspan>
+            </tspan>
+            <tspan
+               class="TextPosition"
+               x="3081"
+               y="4972"
+               id="tspan354">
+              <tspan
+                 style="fill:#000000;stroke:none"
+                 id="tspan356">carriage</tspan>
+            </tspan>
+          </tspan>
+        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="com.sun.star.drawing.TextShape"
+       id="g358">
+      <g
+         id="id16">
+        <text
+           class="TextShape"
+           id="text361">
+          <tspan
+             style="font-size:353px;font-weight:400;font-family:'Nimbus Roman No9 L, serif'"
+             class="TextParagraph"
+             font-size="353px"
+             font-weight="400"
+             id="tspan363">
+            <tspan
+               class="TextPosition"
+               x="8882"
+               y="5072"
+               id="tspan365">
+              <tspan
+                 style="fill:#000000;stroke:none"
+                 id="tspan367">Side camera</tspan>
+            </tspan>
+          </tspan>
+        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="com.sun.star.drawing.TextShape"
+       id="g369">
+      <g
+         id="id17">
+        <text
+           class="TextShape"
+           id="text372"
+           x="-550.03406"
+           y="26.105251"
+           style="font-size:12px">
+          <tspan
+             class="TextParagraph"
+             font-size="353px"
+             font-weight="400"
+             id="tspan374"
+             style="font-size:353px;font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-family:Nimbus Roman No9 L;-inkscape-font-specification:Nimbus Roman No9 L">
+            <tspan
+               class="TextPosition"
+               x="9412.9668"
+               y="3077.1052"
+               id="tspan376"
+               style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;fill:#000000;stroke:none;font-family:Nimbus Roman No9 L;-inkscape-font-specification:Nimbus Roman No9 L">Front / rear camera</tspan>
+          </tspan>
+        </text>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="com.sun.star.drawing.LineShape"
+       id="g380">
+      <g
+         id="id18">
+        <path
+           inkscape:connector-curvature="0"
+           d="M 4700,2500 6520,3683"
+           id="path383"
+           style="fill:none;stroke:#000000;stroke-width:5;stroke-miterlimit:4;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;stroke:none"
+           inkscape:connector-curvature="0"
+           d="m 6700,3800 -148,-186 -82,126 230,60 z"
+           id="path385" />
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="com.sun.star.drawing.LineShape"
+       id="g387">
+      <g
+         id="id19">
+        <path
+           inkscape:connector-curvature="0"
+           d="M 1400,4000 376,6699"
+           id="path390"
+           style="fill:none;stroke:#000000;stroke-width:5;stroke-miterlimit:4;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;stroke:none"
+           inkscape:connector-curvature="0"
+           d="m 300,6900 150,-184 -140,-53 -10,237 z"
+           id="path392" />
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="com.sun.star.drawing.LineShape"
+       id="g394">
+      <g
+         id="id20">
+        <path
+           inkscape:connector-curvature="0"
+           d="M 1400,3500 376,801"
+           id="path397"
+           style="fill:none;stroke:#000000;stroke-width:5;stroke-miterlimit:4;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;stroke:none"
+           inkscape:connector-curvature="0"
+           d="M 300,600 310,837 450,784 300,600 z"
+           id="path399" />
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="Group"
+       id="g401">
+      <g
+         class="Group"
+         id="g403">
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g405">
+          <g
+             id="id21">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 5250,250 0,7000"
+               id="path408"
+               style="fill:none;stroke:#000000;stroke-width:30.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g410">
+          <g
+             id="id22">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 7250,250 0,7000"
+               id="path413"
+               style="fill:none;stroke:#000000;stroke-width:30.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g415">
+          <g
+             id="id23">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 5500,250 0,7000"
+               id="path418"
+               style="fill:none;stroke:#000000;stroke-width:30.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g420">
+          <g
+             id="id24">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 7000,250 0,7000"
+               id="path423"
+               style="fill:none;stroke:#000000;stroke-width:30.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+      </g>
+      <g
+         class="Group"
+         id="g425">
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g427">
+          <g
+             id="id25">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 5500,6550 1500,0"
+               id="path430"
+               style="fill:none;stroke:#000000;stroke-width:20.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g432">
+          <g
+             id="id26">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 5500,6450 1500,0"
+               id="path435"
+               style="fill:none;stroke:#000000;stroke-width:20.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g437">
+          <g
+             id="id27">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 5500,5450 1500,0"
+               id="path440"
+               style="fill:none;stroke:#000000;stroke-width:20.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g442">
+          <g
+             id="id28">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 5500,4350 1500,0"
+               id="path445"
+               style="fill:none;stroke:#000000;stroke-width:20.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g447">
+          <g
+             id="id29">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 5500,4250 1500,0"
+               id="path450"
+               style="fill:none;stroke:#000000;stroke-width:20.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g452">
+          <g
+             id="id30">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 5500,3150 1500,0"
+               id="path455"
+               style="fill:none;stroke:#000000;stroke-width:20.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g457">
+          <g
+             id="id31">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 5500,5350 1500,0"
+               id="path460"
+               style="fill:none;stroke:#000000;stroke-width:20.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g462">
+          <g
+             id="id32">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 5500,3250 1500,0"
+               id="path465"
+               style="fill:none;stroke:#000000;stroke-width:20.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g467">
+          <g
+             id="id33">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 5500,2150 1500,0"
+               id="path470"
+               style="fill:none;stroke:#000000;stroke-width:20.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g472">
+          <g
+             id="id34">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 5500,2050 1500,0"
+               id="path475"
+               style="fill:none;stroke:#000000;stroke-width:20.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g477">
+          <g
+             id="id35">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 5500,950 1500,0"
+               id="path480"
+               style="fill:none;stroke:#000000;stroke-width:20.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g482">
+          <g
+             id="id36">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 5500,1050 1500,0"
+               id="path485"
+               style="fill:none;stroke:#000000;stroke-width:20.00000191;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="com.sun.star.drawing.LineShape"
+       id="g487">
+      <g
+         id="id37">
+        <path
+           inkscape:connector-curvature="0"
+           d="m 4400,4700 585,0"
+           id="path490"
+           style="fill:none;stroke:#000000;stroke-width:5;stroke-miterlimit:4;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;stroke:none"
+           inkscape:connector-curvature="0"
+           d="m 5200,4700 -225,-75 0,150 225,-75 z"
+           id="path492" />
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="Group"
+       id="g494">
+      <g
+         class="Group"
+         id="g496">
+        <g
+           class="com.sun.star.drawing.CustomShape"
+           id="g498">
+          <g
+             id="id38">
+            <path
+               style="fill:#000000;stroke:none"
+               inkscape:connector-curvature="0"
+               d="m 7750,5355 -50,0 0,-150 100,0 0,150 -50,0 z"
+               id="path501" />
+            <path
+               style="fill:none;stroke:#000000"
+               inkscape:connector-curvature="0"
+               d="m 7750,5355 -50,0 0,-150 100,0 0,150 -50,0 z"
+               id="path503" />
+          </g>
+        </g>
+        <g
+           class="com.sun.star.drawing.CustomShape"
+           id="g505">
+          <g
+             id="id39">
+            <path
+               style="fill:#000000;stroke:none"
+               inkscape:connector-curvature="0"
+               d="m 7710,5120 81,0 -21,81 -40,0 -20,-81 z m 0,0 0,0 z m 81,81 0,0 z"
+               id="path508" />
+            <path
+               style="fill:none;stroke:#000000"
+               inkscape:connector-curvature="0"
+               d="m 7710,5120 81,0 -21,81 -40,0 -20,-81 z"
+               id="path510" />
+            <path
+               style="fill:none;stroke:#000000"
+               inkscape:connector-curvature="0"
+               d="m 7710,5120 0,0 z"
+               id="path512" />
+            <path
+               style="fill:none;stroke:#000000"
+               inkscape:connector-curvature="0"
+               d="m 7791,5201 0,0 z"
+               id="path514" />
+          </g>
+        </g>
+      </g>
+      <g
+         class="Group"
+         id="g516">
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g518">
+          <g
+             id="id40">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 7700,5300 -450,0"
+               id="path521"
+               style="fill:none;stroke:#000000;stroke-width:10.00000095;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+        <g
+           class="com.sun.star.drawing.LineShape"
+           id="g523">
+          <g
+             id="id41">
+            <path
+               inkscape:connector-curvature="0"
+               d="m 7700,5270 -450,0"
+               id="path526"
+               style="fill:none;stroke:#000000;stroke-width:10.00000095;stroke-miterlimit:4;stroke-dasharray:none" />
+          </g>
+        </g>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="com.sun.star.drawing.LineShape"
+       id="g528">
+      <g
+         id="id42">
+        <path
+           inkscape:connector-curvature="0"
+           d="m 8800,5000 -591,148"
+           id="path531"
+           style="fill:none;stroke:#000000;stroke-width:5;stroke-miterlimit:4;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;stroke:none"
+           inkscape:connector-curvature="0"
+           d="m 8000,5200 236,18 -36,-145 -200,127 z"
+           id="path533" />
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="com.sun.star.drawing.LineShape"
+       id="g535">
+      <g
+         id="id43">
+        <path
+           inkscape:connector-curvature="0"
+           d="M 8800,2100 8119,3121"
+           id="path538"
+           style="fill:none;stroke:#000000;stroke-width:5;stroke-miterlimit:4;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;stroke:none"
+           inkscape:connector-curvature="0"
+           d="m 8000,3300 187,-146 -125,-83 -62,229 z"
+           id="path540" />
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="Group"
+       id="g542">
+      <g
+         class="com.sun.star.drawing.LineShape"
+         id="g544">
+        <g
+           id="id44">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 250,500 5000,0"
+             id="path547"
+             style="fill:none;stroke:#000000;stroke-width:40.00000381;stroke-miterlimit:4;stroke-dasharray:none" />
+        </g>
+      </g>
+      <g
+         class="com.sun.star.drawing.LineShape"
+         id="g549">
+        <g
+           id="id45">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 7250,500 5000,0"
+             id="path552"
+             style="fill:none;stroke:#000000;stroke-width:40.00000381;stroke-miterlimit:4;stroke-dasharray:none" />
+        </g>
+      </g>
+      <g
+         class="com.sun.star.drawing.LineShape"
+         id="g554">
+        <g
+           id="id46">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 5500,500 1500,0"
+             id="path557"
+             style="fill:none;stroke:#000000;stroke-width:40.00000381;stroke-miterlimit:4;stroke-dasharray:none" />
+        </g>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="Group"
+       id="g559">
+      <g
+         class="com.sun.star.drawing.LineShape"
+         id="g561">
+        <g
+           id="id47">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 250,7000 5000,0"
+             id="path564"
+             style="fill:none;stroke:#000000;stroke-width:40.00000381;stroke-miterlimit:4;stroke-dasharray:none" />
+        </g>
+      </g>
+      <g
+         class="com.sun.star.drawing.LineShape"
+         id="g566">
+        <g
+           id="id48">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 7250,7000 5000,0"
+             id="path569"
+             style="fill:none;stroke:#000000;stroke-width:40.00000381;stroke-miterlimit:4;stroke-dasharray:none" />
+        </g>
+      </g>
+      <g
+         class="com.sun.star.drawing.LineShape"
+         id="g571">
+        <g
+           id="id49">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 5500,7000 1500,0"
+             id="path574"
+             style="fill:none;stroke:#000000;stroke-width:40.00000381;stroke-miterlimit:4;stroke-dasharray:none" />
+        </g>
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="com.sun.star.drawing.LineShape"
+       id="g576">
+      <g
+         id="id50">
+        <path
+           inkscape:connector-curvature="0"
+           d="M 10700,3200 9698,3617"
+           id="path579"
+           style="fill:none;stroke:#000000;stroke-width:5;stroke-miterlimit:4;stroke-dasharray:none" />
+        <path
+           style="fill:#000000;stroke:none"
+           inkscape:connector-curvature="0"
+           d="m 9500,3700 237,-17 -58,-139 -179,156 z"
+           id="path581" />
+      </g>
+    </g>
+    <g
+       transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
+       class="Group"
+       id="g583">
+      <g
+         class="Group"
+         id="g585">
+        <g
+           class="com.sun.star.drawing.CustomShape"
+           id="g587">
+          <g
+             id="id51">
+            <path
+               style="fill:#000000;stroke:none"
+               inkscape:connector-curvature="0"
+               d="m 9368,3750 0,50 -150,0 0,-100 150,0 0,50 z"
+               id="path590" />
+            <path
+               style="fill:none;stroke:#000000"
+               inkscape:connector-curvature="0"
+               d="m 9368,3750 0,50 -150,0 0,-100 150,0 0,50 z"
+               id="path592" />
+          </g>
+        </g>
+        <g
+           class="com.sun.star.drawing.CustomShape"
+           id="g594">
+          <g
+             id="id52">
+            <path
+               style="fill:#000000;stroke:none"
+               inkscape:connector-curvature="0"
+               d="m 9133,3790 0,-81 81,21 0,40 -81,20 z m 0,0 0,0 z m 81,-81 0,0 z"
+               id="path597" />
+            <path
+               style="fill:none;stroke:#000000"
+               inkscape:connector-curvature="0"
+               d="m 9133,3790 0,-81 81,21 0,40 -81,20 z"
+               id="path599" />
+            <path
+               style="fill:none;stroke:#000000"
+               inkscape:connector-curvature="0"
+               d="m 9133,3790 0,0 z"
+               id="path601" />
+            <path
+               style="fill:none;stroke:#000000"
+               inkscape:connector-curvature="0"
+               d="m 9214,3709 0,0 z"
+               id="path603" />
+          </g>
+        </g>
+      </g>
+      <g
+         class="com.sun.star.drawing.LineShape"
+         id="g605">
+        <g
+           id="id53">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 9290,3600 -2040,0"
+             id="path608"
+             style="fill:none;stroke:#000000;stroke-width:10.00000095;stroke-miterlimit:4;stroke-dasharray:none" />
+        </g>
+      </g>
+      <g
+         class="com.sun.star.drawing.LineShape"
+         id="g610">
+        <g
+           id="id54">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 9320,3570 -2070,0"
+             id="path613"
+             style="fill:none;stroke:#000000;stroke-width:10.00000095;stroke-miterlimit:4;stroke-dasharray:none" />
+        </g>
+      </g>
+      <g
+         class="com.sun.star.drawing.LineShape"
+         id="g615">
+        <g
+           id="id55">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 9290,3700 0,-100"
+             id="path618"
+             style="fill:none;stroke:#000000;stroke-width:10.00000095;stroke-miterlimit:4;stroke-dasharray:none" />
+        </g>
+      </g>
+      <g
+         class="com.sun.star.drawing.LineShape"
+         id="g620">
+        <g
+           id="id56">
+          <path
+             inkscape:connector-curvature="0"
+             d="m 9320,3700 0,-130"
+             id="path623"
+             style="fill:none;stroke:#000000;stroke-width:10.00000095;stroke-miterlimit:4;stroke-dasharray:none" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
