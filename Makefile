@@ -45,7 +45,7 @@ $(SVG_PDF): %.pdf: %.svg
 
 # Remove intermediary latex files
 clean:
-	$(LATEXMK) -silent -C $(MAIN_SRC)
+	$(LATEXMK) -silent -c $(MAIN_SRC)
 	$(RM) $(MAIN_SRC:.tex=.bbl)
 
 # Remove all auto-generated files
