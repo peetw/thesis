@@ -235,6 +235,9 @@ FUNCTION {bbl.nr}
 FUNCTION {bbl.in}
 { "in" }
 
+FUNCTION {bbl.proc}
+{ "proc." }
+
 FUNCTION {bbl.pages}
 { "" }
 
@@ -646,6 +649,9 @@ FUNCTION {n.dashify}
 FUNCTION {word.in}
 { bbl.in capitalize
   " " * }
+FUNCTION {word.proc}
+{ bbl.proc capitalize
+  " " * }
 
 FUNCTION {format.date}
 { year "year" bibinfo.check duplicate$ empty$
@@ -863,6 +869,14 @@ FUNCTION {format.in.ed.booktitle}
           * }
       if$
       word.in swap$ *
+    }
+  if$
+}
+FUNCTION {format.in.proceedings}
+{
+  format.booktitle duplicate$ empty$ 'skip$
+    {
+      word.proc swap$ *
     }
   if$
 }
@@ -1090,7 +1104,7 @@ FUNCTION {inproceedings}
   format.title "title" output.check
   new.block
   crossref missing$
-    { format.in.booktitle "booktitle" output.check
+    { format.in.proceedings "booktitle" output.check
       format.address output
       format.volume output
       format.number.series output
