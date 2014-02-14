@@ -186,6 +186,9 @@ FUNCTION {emphasize}
     { "\emph{" swap$ * "}" * }
   if$
 }
+FUNCTION {space.prefix}
+{ " " swap$ }
+
 FUNCTION {tie.or.space.prefix}
 { duplicate$ text.length$ #3 <
     { "~" }
@@ -221,7 +224,7 @@ FUNCTION {bbl.edition}
 { "ed." }
 
 FUNCTION {bbl.volume}
-{ "volume" }
+{ "" }
 
 FUNCTION {bbl.of}
 { "of" }
@@ -236,7 +239,7 @@ FUNCTION {bbl.in}
 { "in" }
 
 FUNCTION {bbl.proc}
-{ "proc." }
+{ "{Proc. Int. Conf.}" }
 
 FUNCTION {bbl.pages}
 { "" }
@@ -690,14 +693,13 @@ FUNCTION {format.volume}
 FUNCTION {format.bvolume}
 { volume empty$
     { "" }
-    { bbl.volume volume tie.or.space.prefix
+    { bbl.volume volume space.prefix
       "volume" bibinfo.check * *
       series "series" bibinfo.check
       duplicate$ empty$ 'pop$
         { swap$ bbl.of space.word * swap$
           emphasize * }
       if$
-      "volume and number" number either.or.check
     }
   if$
 }
@@ -1001,13 +1003,13 @@ FUNCTION {book}
   format.btitle "title" output.check
   crossref missing$
     { format.bvolume output
-  new.block
-      format.number.series output
+      new.block
       format.edition output
+      new.sentence
       format.publisher.address output
     }
     {
-  new.sentence
+      new.block
       format.book.crossref output.nonnull
     }
   if$
@@ -1052,14 +1054,15 @@ FUNCTION {inbook}
     {
       format.bvolume output
       format.chapter.pages "chapter and pages" output.check
-  new.sentence
+      new.block
       format.number.series output
       format.edition output
+      new.sentence
       format.publisher.address output
     }
     {
       format.chapter.pages "chapter and pages" output.check
-  new.sentence
+      new.block
       format.book.crossref output.nonnull
     }
   if$
@@ -1079,12 +1082,11 @@ FUNCTION {incollection}
   new.block
   crossref missing$
     { format.in.booktitle "booktitle" output.check
-      format.bvolume output
-      format.number.series output
-      format.edition output
-      format.chapter.pages output
+      new.sentence
       format.editors.in.col output
+      new.sentence
       format.publisher.address output
+      format.chapter.pages output
     }
     { format.incoll.inproc.crossref output.nonnull
       format.chapter.pages output
@@ -1105,12 +1107,12 @@ FUNCTION {inproceedings}
   new.block
   crossref missing$
     { format.in.proceedings "booktitle" output.check
-      format.address output
-      format.volume output
-      format.number.series output
-      format.pages output
+      format.bvolume output
+      address "address" bibinfo.check output
       format.editors.in.col output
+      new.sentence
       format.publisher output
+      format.pages output
     }
     { format.incoll.inproc.crossref output.nonnull
       format.pages output
@@ -1145,13 +1147,11 @@ FUNCTION {mastersthesis}
   author format.key output
   format.date "year" output.check
   date.block
-  format.title
-  "title" output.check
+  format.title "title" output.check
   new.block
   bbl.mthesis format.thesis.type emphasize output.nonnull
   school "school" bibinfo.warn output
   address "address" bibinfo.check output
-  format.url output
   new.block
   format.note output
   fin.entry
@@ -1177,13 +1177,11 @@ FUNCTION {phdthesis}
   author format.key output
   format.date "year" output.check
   date.block
-  format.title
-  "title" output.check
+  format.title "title" output.check
   new.block
   bbl.phdthesis format.thesis.type emphasize output.nonnull
   school "school" bibinfo.warn output
   address "address" bibinfo.check output
-  format.url output
   new.block
   format.note output
   fin.entry
