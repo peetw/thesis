@@ -8,6 +8,9 @@ TEX_SRC := $(shell find . -type f -name "*.tex")
 MAIN_SRC = Thesis.tex
 MAIN_PDF := $(MAIN_SRC:.tex=.pdf)
 
+# BibTeX files
+BIB_SRC := $(MAIN_SRC:.tex=.bib) $(MAIN_SRC:.tex=.bst)
+
 # Gnuplot files
 GNU_SRC := $(shell find . -type f -name "*.plt")
 GNU_PDF := $(shell grep "set out" $(GNU_SRC) | sed 's/gnuplot\/.*\(images\/.*\.pdf\).*/\1/')
@@ -24,12 +27,12 @@ SVG_PDF := $(SVG_SRC:.svg=.pdf)
 all: $(MAIN_PDF)
 
 # Compile main PDF
-$(MAIN_PDF): $(TEX_SRC) $(GNU_PDF) $(SVG_PDF)
+$(MAIN_PDF): $(TEX_SRC) $(BIB_SRC) $(GNU_PDF) $(SVG_PDF)
 	$(LATEXMK) -f -silent -pdf -pdflatex="pdflatex --shell-escape %O %S" $(MAIN_SRC)
 
 # Determine gnuplot PDF dependencies
 $(GNU_DEP): $(GNU_SRC)
-	@echo Determining gnuplot PDF dependencies
+	@echo Determining gnuplot PDF dependencies...
 	@grep "set out" $^ > $(GNU_DEP)
 	@sed -i 's/\(.*\)\(gnuplot\/.*\.plt\).*\(images\/.*\.pdf\).*/\1\3: \1\2/' $(GNU_DEP)
 
