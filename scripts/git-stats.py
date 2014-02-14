@@ -76,7 +76,7 @@ data = pd.DataFrame(rows)
 
 # Plot data
 f, (ax1, ax2) = plt.subplots(2, sharex=True)
-f.suptitle("Thesis source code stats", fontsize=16)
+f.suptitle("Thesis LaTeX and gnuplot source code stats", fontsize=16)
 
 ax1.plot(data['Date_time'], data['Total_lines'], label='Total lines')
 ax1.plot(data['Date_time'], data['Total_insertions'], label='Total insertions')
