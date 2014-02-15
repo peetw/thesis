@@ -59,14 +59,18 @@ For example, the reconfiguration and hydrodynamic drag of flexible macro-algae w
 \subsubsection{Vogel Exponent}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The extent to which the vegetation reconfigures and the drag force deviates from the squared velocity relationship (Eq.~\ref{eq:drag-classical}), has often been expressed in terms of a Vogel exponent $\psi$. The idea was first introduced by \citet{Vogel-84} and later studied by, for example, \citet{Gaylord-94}, \citet{OHare-07}, and \citet{Gosselin-11}. The Vogel exponent was originally devised in order to investigate the drag force response of vegetation in regions of large deformation, \ie above a certain threshold velocity. In general terms and not considering the dependency of $C_d$ on $Re$, the Vogel exponent modifies the power to which the velocity is raised in the classical drag formula, so that:
+The extent to which the vegetation reconfigures and the drag force deviates from the squared velocity relationship (Eq.~\ref{eq:drag-classical}), has often been expressed in terms of a Vogel exponent $\psi$. The idea was first introduced by \citet{Vogel-84} and later studied by, for example, \citet{Gaylord-94}, \citet{OHare-07}, and \citet{Gosselin-11}. The Vogel exponent was originally devised in order to investigate the drag force response of vegetation in regions of large deformation, \ie above a certain threshold velocity.
+
+In general terms and not considering the dependency of $C_d$ on $Re$, the Vogel exponent modifies the power to which the velocity is raised in the classical drag formula, so that:
 %
 \begin{equation}
 F \propto U^{2+\psi}
 \label{eq:vogel-exponent}
 \end{equation}
 %
-with most reported values of $\psi$ ranging between $-0.2$ and $-1.2$ \citep{Langre-12}. For a rigid object or plant $\psi = 0$ and Eq.~\eqref{eq:vogel-exponent} returns to a classical squared relation, while a value of $\psi = -1$ would indicate a linear force-velocity relationship. \citet{Alben-02} and \citet{Langre-08} showed that for flexible fibres, scaling predicts an exponent of $\psi = -2/3$, with similar values reported for individual leaves \citep{Albayrak-12}.
+with most reported values of $\psi$ ranging between $-0.2$ and $-1.2$ \citep{Langre-12}.
+
+For a rigid object or plant $\psi = 0$ and Eq.~\eqref{eq:vogel-exponent} returns to a classical squared relation, while a value of $\psi = -1$ would indicate a linear force-velocity relationship. \citet{Alben-02} and \citet{Langre-08} showed that for flexible fibres, scaling predicts an exponent of $\psi = -2/3$, with similar values reported for individual leaves \citep{Albayrak-12}. The dependence of the Vogel exponent on the flexural rigidity of the object was highlighted by \citet{Oplatka-98}, who tested full-scale trees in a flume and found that for a fully stiff tree $\psi = 0$, for a partially stiffened tree $\psi = -0.36$ and for a fully flexible tree $\psi = -1$.
 
 The Vogel exponent concept is also represented in the work of \citet{Jarvela-04a}, who proposed that the form resistance factor $f''$ for just submerged vegetation is dependent on the leaf area index (LAI) and certain species-specific parameters:
 %
@@ -88,7 +92,7 @@ The impact of varying the LAI was investigated by \citet{Jalonen-13a}, where the
 \subsubsection{Flexural Rigidity}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-While the studies listed above have shown that Eq.~\eqref{eq:form-factor-chi} may be a useful model for predicting the flow resistance of leafy vegetation, it remains to be seen whether the approach can be applied to defoliated vegetation since in such cases the LAI will be equal to zero. Furthermore, such models do not explicitly include flexural rigidity, but rather incorporate it into the Vogel exponent. This can be seen from the results of \citet{Oplatka-98}, who found that for a fully stiff tree $\psi = 0$, for a partially stiffened tree $\psi = -0.36$ and for a fully flexible tree $\psi = -1$.
+While the studies listed above have shown that Eq.~\eqref{eq:form-factor-chi} may be a useful model for predicting the flow resistance of leafy vegetation, it remains to be seen whether the approach can be applied to defoliated vegetation since in such cases the LAI will be equal to zero. Additionally, Eq.~\eqref{eq:form-factor-chi} relies on an empirical scaling factor $U_\chi$ that must be determined experimentally and is not based on physical reasoning. Furthermore, such models do not explicitly include the vegetation's flexural rigidity, but rather incorporate it into the Vogel exponent.
 
 As a result, it is difficult to accurately predict the Vogel exponent (or $\chi$ value) \textit{a priori}. Therefore, various studies have sought to decouple the flexural rigidity from the Vogel exponent by including it explicitly in the proposed drag force model. This is typically achieved via the addition of a dimensionless `vegetative' Cauchy number, as discussed by \citet{Langre-08}.
 
@@ -96,7 +100,7 @@ One of the first studies to parameterize the relationship between reconfiguratio
 
 This work was extended by \citet{Gosselin-11}, who measured the drag force exerted on rigid and flexible poroelastic systems in a wind tunnel. A similar dimensional analysis was performed and the force-velocity measurements were observed to collapse onto a single curve when the reconfiguration was related to the Cauchy number and the surface density. The authors found that as the surface density increased, the Vogel exponent in regions of large deformation transitioned from $\psi = -2/3$ to a relatively constant value of $\psi = -1$.
 
-The Cauchy number approach was also applied to real, albeit simplified, aquatic vegetation by \citet{Luhar-11}. Although the model accurately predicted the reconfiguration and drag force of the specimens considered, it is unclear whether the definition of the Cauchy number would be applicable to full-scale vegetation, such as trees and other riparian vegetation, since it is based on an idealized slender beam.
+The Cauchy number approach was also applied to real, albeit simplified, aquatic vegetation by \citet{Luhar-11}. Although the model accurately predicted the reconfiguration and drag force of the specimens considered, it is unclear whether the definition of the Cauchy number would be applicable to full-scale vegetation, such as trees and other riparian vegetation, since it was based on an idealized slender beam.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
