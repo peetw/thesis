@@ -21,7 +21,7 @@ SVG_SRC := $(shell find . -type f -name "*.svg")
 SVG_PDF := $(SVG_SRC:.svg=.pdf)
 
 # Non-file targets
-.PHONY: all clean clean-all
+.PHONY: all clean clean-pdf clean-extra clean-all
 
 # Default target
 all: $(MAIN_PDF)
@@ -46,14 +46,20 @@ $(GNU_PDF):
 $(SVG_PDF): %.pdf: %.svg
 	$(INKSCAPE) -z -f $< -A $@
 
-# Remove intermediary latex files
-clean:
+# Remove intermediary LaTeX files
+clean: clean-extra
 	$(LATEXMK) -silent -c $(MAIN_SRC)
+
+# Remove all intermediary LaTeX files, including PDF, DVI and PS
+clean-pdf: clean-extra
+	$(LATEXMK) -silent -C $(MAIN_SRC)
+
+# Remove intermediary LaTeX files that latexmk misses
+clean-extra:
 	$(RM) $(MAIN_SRC:.tex=.bbl)
 
-# Remove all auto-generated files
-clean-all: clean
-	$(RM) $(MAIN_PDF)
+# Remove all generated files
+clean-all: clean-pdf
 	$(RM) $(GNU_PDF)
 	$(RM) $(SVG_PDF)
 	$(RM) $(GNU_DEP)
