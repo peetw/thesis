@@ -13,7 +13,7 @@ BIB_SRC := $(MAIN_SRC:.tex=.bib) $(MAIN_SRC:.tex=.bst)
 
 # Gnuplot files
 GNU_SRC := $(shell find . -type f -name "*.plt")
-GNU_PDF := $(shell grep "set out" $(GNU_SRC) | sed 's/gnuplot\/.*\(images\/.*\.pdf\).*/\1/')
+GNU_PDF := $(shell grep -H "set out" $(GNU_SRC) | sed 's/gnuplot\/.*\(images\/.*\.pdf\).*/\1/')
 GNU_DEP = .depend
 
 # SVG files
@@ -33,7 +33,7 @@ $(MAIN_PDF): $(TEX_SRC) $(BIB_SRC) $(GNU_PDF) $(SVG_PDF)
 # Determine gnuplot PDF dependencies
 $(GNU_DEP): $(GNU_SRC)
 	@echo Determining gnuplot PDF dependencies...
-	@grep "set out" $^ > $(GNU_DEP)
+	@grep -H "set out" $^ > $(GNU_DEP)
 	@sed -i 's/\(.*\)\(gnuplot\/.*\.plt\).*\(images\/.*\.pdf\).*/\1\3: \1\2/' $(GNU_DEP)
 
 -include $(GNU_DEP)
