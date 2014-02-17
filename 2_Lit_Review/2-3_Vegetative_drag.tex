@@ -94,7 +94,14 @@ The impact of varying the LAI was investigated by \citet{Jalonen-13a}, where the
 
 While the studies listed above have shown that Eq.~\eqref{eq:form-factor-chi} may be a useful model for predicting the flow resistance of leafy vegetation, it remains to be seen whether the approach can be applied to defoliated vegetation since in such cases the LAI will be equal to zero. Additionally, Eq.~\eqref{eq:form-factor-chi} relies on an empirical scaling factor $U_\chi$ that must be determined experimentally and is not based on physical reasoning. Furthermore, such models do not explicitly include the vegetation's flexural rigidity, but rather incorporate it into the Vogel exponent.
 
-As a result, it is difficult to accurately predict the Vogel exponent (or $\chi$ value) \textit{a priori}. Therefore, various studies have sought to decouple the flexural rigidity from the Vogel exponent by including it explicitly in the proposed drag force model. This is typically achieved via the addition of a dimensionless `vegetative' Cauchy number, as discussed by \citet{Langre-08}.
+As a result, it is difficult to accurately predict the Vogel exponent (or $\chi$ value) \textit{a priori}. Therefore, various studies have sought to decouple the flexural rigidity from the Vogel exponent by including it explicitly in the proposed drag force model. This is typically achieved via the addition of a dimensionless `vegetative' Cauchy number, as discussed by \citet{Langre-08}:
+%
+\begin{equation}
+Ca = \frac{\rho U^2 S^3}{E}
+\label{eq:cauchy-number-de-langre}
+\end{equation}
+%
+where $\rho$ is the density of the fluid; $U$ is the flow velocity; $S$ is a `slenderness' number, defined as the ratio of the minimum to maximum cross-sectional dimensions; and $E$ is the modulus of elasticity.
 
 One of the first studies to parameterize the relationship between reconfiguration and flexural rigidity in such a manner was undertaken by \citet{Gosselin-10b}, where the drag force for two simple geometries of flexible plates under aerodynamic loading was recorded. The authors performed a dimensional analysis and found that the force-velocity measurements collapsed onto a single curve when relating the magnitude of the reconfiguration to the scaled Cauchy number. In regions of large deformation the models accurately predicted that the flexible rectangular plate would have a Vogel exponent of $\psi = -2/3$ and that the flexible circular disk would have an exponent of $\psi = -4/3$.
 
