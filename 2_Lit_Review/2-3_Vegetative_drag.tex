@@ -114,23 +114,29 @@ The Cauchy number approach was also applied to real, albeit simplified, aquatic 
 \subsection{Numerical Modelling Studies}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-%Accompanying the experimental research into the flow resistance of vegetation, there have been numerous numerical modelling studies that have investigated the impact of vegetation on flow properties. These studies can be split into groups depending on how many dimensions are used to model the fluid flow.
+Accompanying the experimental research detailed above, there have been numerous numerical modelling studies that have investigated the impact of vegetation on key flow properties. These studies can typically be split into two categories based on the scales at which the models operate, namely: the stem scale, where the interactions between the flow and vegetation at the individual plant level are modelled (Fig.~\ref{fig:stem-scale-model}); and the reach scale, where only the overall impact of vegetation on flow resistance is taken into account (Fig.~\ref{fig:reach-scale-model}).
 
-%For example, one-dimensional (1D) computational fluid dynamics (CFD) models are typically calibrated using bulk friction coefficients, such as Manning's $n$, Chezy's $C$ or the Darcy-Weisbach factor $f$. However, the range of possible values for these coefficients is large (\eg \citealp{Chow-73, Acrement-89}) and choosing a correct value for non-trivial cases requires considerable experience and calibration. Furthermore, the longitudinal distances between the bathymetric cross-sections used to define the 1D model are often large, thus making it difficult to isolate the hydraulic effects of vegetation when the region includes both vegetated and non-vegetated flows. Consequently, 1D models are not discussed in detail here.
-
-%Accompanying the experimental research detailed above, there have been numerous numerical modelling studies that have investigated the impact of vegetation on key flow properties. Many of these studies have focused on developing closure schemes for the turbulence within vegetated areas. There are two main approaches to providing turbulence closure. One method uses the Reynolds averaged Navier-Stokes (RANS) equations which requires a model for Reynolds stresses to provide turbulence closure. The other method uses large eddy simulation (LES) turbulence models to solve the filtered Navier-Stokes equations.
-
-Accompanying the experimental research detailed above, there have been numerous numerical modelling studies that have investigated the impact of vegetation on key flow properties. These studies can typically be split into two categories based on the scales at which the models operate, namely: the stem scale, where the interactions between the flow and vegetation at the individual plant level are modelled; and the reach scale, where only the overall impact of vegetation on flow resistance is taken into account.
+\begin{figure}[htbp]
+\centering
+\setkeys{Gin}{width=0.45\textwidth}
+\subfloat[Stem-scale grid]{\label{fig:stem-scale-model}\includegraphics{model-stem-scale}}
+\hfill
+\subfloat[Reach-scale grid]{\label{fig:reach-scale-model}\includegraphics{model-reach-scale}}
+\caption{Comparison of the computational grid resolutions for: (a) stem-scale; and (b) reach-scale models. Individual plants or stems are represented as circles.}
+\label{fig:model-scales}
+\end{figure}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Stem-scale Modelling}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+% Many of these studies have focused on developing closure schemes for the turbulence within vegetated areas. There are two main approaches to providing turbulence closure. One method uses the Reynolds averaged Navier-Stokes (RANS) equations which requires a model for Reynolds stresses to provide turbulence closure. The other method uses large eddy simulation (LES) turbulence models to solve the filtered Navier-Stokes equations.
+
 For example, 
 
 
-% Numerical modelling studies can typically be split into two categories: plant-scale (tubulence, sediment transport, etc.) and reach-scale (bulk roughness coefficients)
+% Turbulence linked to sedimentation, etc
 
 % Folkard-11
 
