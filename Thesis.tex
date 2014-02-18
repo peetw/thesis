@@ -13,7 +13,6 @@
 \usepackage{siunitx}							% Better handling of numbers and units
 \setsecnumdepth{subsection}						% Assign numbers to subsections
 \settocdepth{subsection}						% Include subsections in toc
-\renewcommand{\bibname}{References}				% Change the title of the bibliography
 \makeoddhead{ruled}{}{}{\scshape\rightmark}		% Use smallcaps for page header
 \usepackage{pdflscape}							% Insert landscape pages
 
@@ -34,6 +33,7 @@
 }
 \usepackage[all]{hypcap}						% Force hyperlinks to point to start of floats
 \renewcommand{\chapterautorefname}{\S}			% Use section symbol for section referencing
+\renewcommand{\sectionautorefname}{\S}			% Use section symbol for section referencing
 
 % Graphics paths
 \graphicspath{
@@ -164,6 +164,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 % REFERENCES
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\renewcommand{\bibname}{References}
 \bibliographystyle{Thesis}
 \bibliography{Thesis}
 
