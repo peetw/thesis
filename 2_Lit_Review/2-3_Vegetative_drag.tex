@@ -114,4 +114,49 @@ The Cauchy number approach was also applied to real, albeit simplified, aquatic 
 \subsection{Numerical Modelling Studies}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+%Accompanying the experimental research into the flow resistance of vegetation, there have been numerous numerical modelling studies that have investigated the impact of vegetation on flow properties. These studies can be split into groups depending on how many dimensions are used to model the fluid flow.
 
+%For example, one-dimensional (1D) computational fluid dynamics (CFD) models are typically calibrated using bulk friction coefficients, such as Manning's $n$, Chezy's $C$ or the Darcy-Weisbach factor $f$. However, the range of possible values for these coefficients is large (\eg \citealp{Chow-73, Acrement-89}) and choosing a correct value for non-trivial cases requires considerable experience and calibration. Furthermore, the longitudinal distances between the bathymetric cross-sections used to define the 1D model are often large, thus making it difficult to isolate the hydraulic effects of vegetation when the region includes both vegetated and non-vegetated flows. Consequently, 1D models are not discussed in detail here.
+
+%Accompanying the experimental research detailed above, there have been numerous numerical modelling studies that have investigated the impact of vegetation on key flow properties. Many of these studies have focused on developing closure schemes for the turbulence within vegetated areas. There are two main approaches to providing turbulence closure. One method uses the Reynolds averaged Navier-Stokes (RANS) equations which requires a model for Reynolds stresses to provide turbulence closure. The other method uses large eddy simulation (LES) turbulence models to solve the filtered Navier-Stokes equations.
+
+Accompanying the experimental research detailed above, there have been numerous numerical modelling studies that have investigated the impact of vegetation on key flow properties. These studies can typically be split into two categories based on the scales at which the models operate, namely: the stem scale, where the interactions between the flow and vegetation at the individual plant level are modelled; and the reach scale, where only the overall impact of vegetation on flow resistance is taken into account.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Stem-scale Modelling}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+For example, 
+
+
+% Numerical modelling studies can typically be split into two categories: plant-scale (tubulence, sediment transport, etc.) and reach-scale (bulk roughness coefficients)
+
+% Folkard-11
+
+%\citet{Stoesser-04}
+
+\citet{Huai-11, Wang-11, Mattis-12}
+
+\citet{Zhang-13} % A 2D depth-averaged k-e model for flows in vegetated watercourses with complex geometries has been developed. The mass conservative finite volume method with curvilinear coordinates is used to discretize the equations. Hydraulic resistance due to submerged or emerged vegetation is represented by a Manning type expression. The model is applied to simulate the flows in curved open channels with or without vegetation, and the flow in a trapezoidal channel with submerged vegetation. The model predicts correctly the velocity field and the water level distribution for the flow in an open channel with curved bend. It reproduces accurately the vegetal resistant effect on the velocity profiles at various sections of a 60° bended channel, and predicts the occurrence of the peak turbulence kinetic energy and Reynolds stress at the interface of the vegetated and non-vegetated region. The newly derived expression of the equivalent Manning roughness estimates accurately the resistance due to submerged vegetation in the cases of flow in a trapezoidal channel. The model has been proven to be an efficient and accurate tool to study flows in watercourses with vegetation.
+
+
+\citet{Kim-09} % The present study proposes a finite element model for numerical simulations of vegetated open-channel flows. 2D Characteristic Dissipative-Galerkin (CDG) method is used to solve shallow water equations with vegetation drag terms numerically. This numerical method, which belongs to Streamline Upwind/Petrov-Galerkin (SU/PG) method, damps out numerical oscillations along the characteristic lines. In the numerical model, vegetation within the watercourse is simplified to rigid cylinders. The vegetation model accounts for the volume reduced by cylindrical arrays, which is very important when vegetation is densely-populated. The model is also capable of simulating the transition from emergent to submerged vegetation or vice versa. First, the proposed model is validated by comparing the simulated results with experimental data. It is found that the model properly simulates the rise in flow water level and the fall in flow mean velocity due to vegetation. Then, the model is applied to a short reach of the Han River, in Seoul, Korea. The landscaped floodplains of the reach are now being considered by the city officials as one of the most important items to enhance the aesthetic of the river environment. The numerical simulations yield very interesting results that densely-vegetated floodplain increases the mean velocity of the main channel by about 20 % and decreases the mean velocity of the floodplains at both sides by about maximum 80 % and 30--50 %.
+
+
+\citet{Wu-99, Stoesser-10, Kim-11}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Reach-scale Modelling}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+While the stem-scale models are capable of directly determining the drag on idealized vegetation without the need for empirical relationships, they are not easily applied to flexible vegetation and are too computationally expensive to run over the reach scale, as required for effective flood risk management analysis. Therefore, modelling vegetation at the reach scale has typically relied on bulk friction coefficients, such as Manning's $n$, Chezy's $C$ or the Darcy-Weisbach factor $f$. However, the range of possible values for these coefficients is large (\eg \citealp{Chow-73, Acrement-89}) and choosing a correct value for vegetated regions requires considerable experience and calibration.
+
+To overcome these limitations, the drag force is often included directly into the momentum equations that govern fluid flow (see \autoref{sec:governing-eqs}). This approach reduces calibration uncertainties and offers a more physically-based model for incorporating vegetation resistance than the traditional use of a bulk friction coefficient. For example, \citet{Fischer-Antze-01} modelled a number of partially vegetated channels with the addition of a drag force term and a $k$-$\epsilon$ turbulence model. Although the vegetation was idealized as rigid cylinders, the resulting velocity profiles were in good agreement with the experimental measurements.
+
+\citet{Stoesser-03} used the method validated by the experimental studies of \citet{Fischer-Antze-01} and \citet{Lopez-01} to model a 100~year flood event on a 3.5~km stretch of the River Rhine, Germany. The river floodplains contained a mix of riparian woodland which were idealized as arrays of rigid cylinders. Good agreement in the mean flow velocities on the floodplains was found between the measured values and the results of the 3D modelling. It should be noted that the $k$-$\epsilon$ turbulence closure model utilized in the study was not modified to take into account the presence of vegetation since the drag force term was previously found to be dominant over the diffusive turbulent terms within emergent and submerged vegetation \citep{Fischer-Antze-01, Stoesser-02}.
+
+The hydraulic resistance of two species of willow trees (\textit{Salix alba} and \textit{Salix fragilis}) was also investigated for a compound channel over a test reach of 170~m by \citet{Wilson-06b}. The authors directly included the drag force in the momentum equations and varied the parameterization of the trees' projected areas using uniform and non-uniform equivalent cylinder diameters and an empirical relationship with plant height. 3D modelling showed that the uniform parameterization resulted in relatively greater velocities in the region close to the bed and lower velocities in the upper region, compared to the non-uniform parameterization. This was particularly evident in the impact on bed shear stresses, where there was a 150\% relative difference between the two approaches.
+
+This work was further extended by \citet{Wilson-06a}, who included the effects of reconfiguration via a simple angle of deflection model. The study demonstrated the need to include reconfiguration in drag force models and accurately predicted velocity profiles for a flood event in the same compound channel as the previous study. However, the reconfiguration model was not based on the physical processes and did not included key biomechanical properties, such as flexural rigidity.
