@@ -14,7 +14,7 @@
    id="svg3324"
    version="1.1"
    inkscape:version="0.48.4 r9939"
-   sodipodi:docname="drawing.svg">
+   sodipodi:docname="camera-positions.svg">
   <defs
      id="defs3326">
     <pattern
@@ -102,8 +102,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="1.979899"
-     inkscape:cx="155.17216"
-     inkscape:cy="185.54322"
+     inkscape:cx="166.64804"
+     inkscape:cy="124.32696"
      inkscape:document-units="px"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -405,41 +405,43 @@
     <g
        transform="matrix(0.03543307,0,0,0.03543307,0.0433125,786.48816)"
        class="com.sun.star.drawing.CustomShape"
-       id="g196">
+       id="g196"
+       style="stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none">
       <g
-         id="id8">
+         id="id8"
+         style="stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none">
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6862,4130 -12,0 -51,0"
            id="path199" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6748,4130 -51,0"
            id="path201" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6646,4130 -51,0"
            id="path203" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6544,4130 -51,0"
            id="path205" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6442,4130 -51,0"
            id="path207" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6340,4130 -51,0"
            id="path209" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6238,4130 -51,0"
            id="path211" />
@@ -447,109 +449,109 @@
            inkscape:connector-curvature="0"
            d="m 6136,4130 -36,0 0,-15"
            id="path213"
-           style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-linejoin:miter" />
+           style="fill:none;stroke:#000000;stroke-linecap:butt;stroke-linejoin:miter;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6100,4064 0,-51"
            id="path215" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6100,3962 0,-51"
            id="path217" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6100,3860 0,-51"
            id="path219" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6100,3758 0,-51"
            id="path221" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6100,3656 0,-51"
            id="path223" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6100,3554 0,-51"
            id="path225" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6100,3452 0,-51"
            id="path227" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6130,3380 51,0"
            id="path229" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6232,3380 51,0"
            id="path231" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6334,3380 51,0"
            id="path233" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6436,3380 51,0"
            id="path235" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6538,3380 51,0"
            id="path237" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6640,3380 51,0"
            id="path239" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6742,3380 51,0"
            id="path241" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6844,3380 51,0"
            id="path243" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6946,3380 51,0"
            id="path245" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7048,3380 51,0"
            id="path247" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7150,3380 51,0"
            id="path249" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7252,3380 51,0"
            id="path251" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7354,3380 51,0"
            id="path253" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7456,3380 51,0"
            id="path255" />
@@ -557,74 +559,74 @@
            inkscape:connector-curvature="0"
            d="m 7558,3380 42,0 0,9"
            id="path257"
-           style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter" />
+           style="fill:none;stroke:#000000;stroke-linecap:square;stroke-linejoin:miter;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7600,3440 0,51"
            id="path259" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7600,3542 0,51"
            id="path261" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7600,3644 0,51"
            id="path263" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7600,3746 0,51"
            id="path265" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7600,3848 0,51"
            id="path267" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7600,3950 0,51"
            id="path269" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7600,4052 0,51"
            id="path271" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7576,4130 -51,0"
            id="path273" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7474,4130 -51,0"
            id="path275" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7372,4130 -51,0"
            id="path277" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7270,4130 -51,0"
            id="path279" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7168,4130 -51,0"
            id="path281" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 7066,4130 -51,0"
            id="path283" />
         <path
-           style="fill:none;stroke:#000000"
+           style="fill:none;stroke:#000000;stroke-width:14.11111146;stroke-miterlimit:4;stroke-dasharray:none"
            inkscape:connector-curvature="0"
            d="m 6964,4130 -51,0"
            id="path285" />
