@@ -119,6 +119,23 @@ where $l$ and $b$ were the length and breadth of the idealized beam, respectivel
 
 Although the model, in conjunction with a buoyancy term, accurately predicted the reconfiguration and drag force of the specimens considered, it is unclear whether the definition of the Cauchy number would be applicable to full-scale vegetation, such as trees and other riparian vegetation, since it was based on an idealized slender beam.
 
+Table~\ref{tab:drag-force-models} provides a summary of the drag force models currently available for flexible vegetation and their required parameters.
+
+\begin{table}[htbp]
+\caption{Summary of the currently available models for predicting the drag force exerted on flexible vegetation.}
+\centering
+\begin{footnotesize}
+\begin{tabular}{p{3cm}llp{4cm}}
+\toprule
+{Model} & {Coefficients} & {Physical Properties} & {Notes} \\ \midrule
+\citet{Kouwen-00} & $\alpha$, $\beta$ & $m$, $E$ & Applicable for non-submerged and foliated vegetation only \\
+\citet{Jarvela-04a} & $C_{d\chi}$, $U_\chi$, $\chi$ & LAI, $H$ & Scaling velocity $U_\chi$ may not be theoretically correct \\
+\citet{Xavier-09} & $C_d$, $U_t$, $\psi$ & $A_p$ & Assumes that drag force is linear above $U_t$ threshold velocity \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:drag-force-models}
+\end{table}
+
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{Numerical Modelling Studies}
