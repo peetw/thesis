@@ -21,7 +21,7 @@ SVG_SRC := $(shell find . -type f -name "*.svg")
 SVG_PDF := $(SVG_SRC:.svg=.pdf)
 
 # Non-file targets
-.PHONY: all clean clean-pdf clean-extra clean-all
+.PHONY: all clean clean-pdf clean-extra clean-imgs clean-all
 
 # Default target
 all: $(MAIN_PDF)
@@ -58,8 +58,11 @@ clean-pdf: clean-extra
 clean-extra:
 	$(RM) $(MAIN_SRC:.tex=.bbl)
 
-# Remove all generated files
-clean-all: clean-pdf
+# Remove gnuplot plots and converted images
+clean-imgs:
 	$(RM) $(GNU_PDF)
 	$(RM) $(SVG_PDF)
+
+# Remove all generated files
+clean-all: clean-pdf clean-imgs
 	$(RM) $(GNU_DEP)
