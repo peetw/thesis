@@ -12,8 +12,12 @@ MAIN_PDF := $(MAIN_SRC:.tex=.pdf)
 BIB_SRC := $(MAIN_SRC:.tex=.bib) $(MAIN_SRC:.tex=.bst)
 
 # Gnuplot files
-GNU_SRC := $(shell find . -type f -name "*.plt")
-GNU_PDF := $(shell grep -H "set out" $(GNU_SRC) | sed 's/gnuplot\/.*\(images\/.*\.pdf\).*/\1/')
+IMG_DIR = images
+GNU_SRC := $(shell find . -type f -name "*.plt" -o -name "*.gnu")
+ifdef GNU_SRC
+GNU_OUT := $(shell grep -H -e "set out" -e "RESULTS =" $(GNU_SRC) | sed 's/\(.*\/\).*\.[pltgnu]*.*"\(.*\)"/\1\2/')
+endif
+GNU_PDF := $(filter %.pdf,$(GNU_OUT))
 GNU_DEP = .depend
 
 # SVG files
@@ -30,16 +34,15 @@ all: $(MAIN_PDF)
 $(MAIN_PDF): $(TEX_SRC) $(BIB_SRC) $(GNU_PDF) $(SVG_PDF)
 	$(LATEXMK) -f -pdf -pdflatex="pdflatex --shell-escape %O %S" $(MAIN_SRC)
 
-# Determine gnuplot PDF dependencies
+# Determine gnuplot dependencies
 $(GNU_DEP): $(GNU_SRC)
-	@echo Determining gnuplot PDF dependencies...
-	@grep -H "set out" $^ > $(GNU_DEP)
-	@sed -i 's/\(.*\)\(gnuplot\/.*\.plt\).*\(images\/.*\.pdf\).*/\1\3: \1\2/' $(GNU_DEP)
+	@mkdir -p $(IMG_DIR)
+	./scripts/makegnudep.sh $^ > $(GNU_DEP)
 
 -include $(GNU_DEP)
 
 # Generate gnuplot PDFs
-$(GNU_PDF):
+$(GNU_OUT):
 	cd $(shell dirname $<) && $(GNUPLOT) $(shell basename $<) 2>/dev/null
 
 # Convert SVG to PDF

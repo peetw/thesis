@@ -1,8 +1,7 @@
-.depend
+# LaTeX files
 *.aux
 *.bbl
 *.blg
-*.fdb_latexmk
 *.fls
 *.lof
 *.log
@@ -11,5 +10,14 @@
 *.out
 *.pdf
 *.toc
+
+# latexmk files
+.depend
+*.fdb_latexmk
+
+# Auto-generated data files
+~*.csv
+
+# Directories
 submission/
 useful/
