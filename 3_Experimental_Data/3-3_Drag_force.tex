@@ -4,32 +4,296 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-
+In this section, the force-velocity data sets from the Hydralab (\autoref{sec:hydralab-data}) and LWI (\autoref{sec:LWI-data}) experiments are further analysed. The impact of the foliage on the total drag force is first investigated, although only for the Hydralab data as the LWI specimens were not tested in a defoliated condition. The reconfiguration of both sets of specimens as a result of hydrodynamic loading is then quantified and discussed with regards to an existing metric, namely the Vogel exponent $\psi$ (see Eq.~\ref{eq:vogel-exponent}).
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{Impact of Foliage} \label{sec:drag-force-analysis-foliage}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+The testing of foliated and defoliated specimens during the Hydralab experiments allows the impact of foliage on the overall drag force to be investigated by considering the ratio of the total foliated drag force to the defoliated drag force, \ie $F_\textnormal{fol} = (F_\textnormal{tot} - F_\textnormal{defol}) / F_\textnormal{tot}$. This analysis shows that as the velocity increases, the percentage of the drag force caused by foliage rapidly decreases until it becomes relatively constant with velocity for a given specimen (Fig.~\ref{fig:foliage-drag}). This suggests that the reconfiguration and streamlining of the foliage (but not necessarily the entire tree) mostly occurs below a certain threshold velocity (see also \citealp{Dittrich-12, Aberle-13}).
 
+\begin{figure}[htbp]
+\centering
+\subfloat{\label{fig:foliage-drag-alnus}\includegraphics{foliage-drag-alnus}}
+\hfill
+\subfloat{\label{fig:foliage-drag-populus}\includegraphics{foliage-drag-populus}}
+\\
+\hfill
+\subfloat{\label{fig:foliage-drag-salix}\includegraphics{foliage-drag-salix}}
+\hfill{}
+\caption{Proportion of total drag force caused by foliage for the: (a) \alnus; (b) \populus; and (c) \salix Hydralab specimens.}
+\label{fig:foliage-drag}
+\end{figure}
+
+From examination of where the effect of foliage begins to become constant with velocity in Fig.~\ref{fig:foliage-drag}, the threshold velocity appears to range from 0.35~\mps to 0.75~\mps. This is in agreement with the findings of \citet{Vastila-13}, who observed that the reconfiguration of foliated \textit{Populus nigra} branches was mostly complete at flow velocities of 0.6~\mps. At velocities below this threshold, the foliage of the specimens in this study is responsible for a significant proportion (40\% to 75\%) of the total drag force. At higher velocities, the contribution of foliage to the total drag force is reduced and ranges from 10\% to 50\%.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{Reconfiguration} \label{sec:drag-force-analysis-reconf}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+If the drag force is divided by the square of the towing velocity ($F / U^2$), the resulting `speed-specific' drag \citep{Vogel-84} may be plot against velocity on a log-log scale (Figs.~\ref{fig:specific-drag-alnus}--\ref{fig:specific-drag-LWI}). This will highlight any divergence in the drag force response from the classical, quadratic relationship (a horizontal line in this log-log plot) since the gradients of the lines will be equivalent to the Vogel exponent in Eq.~\eqref{eq:vogel-exponent}.
 
+\begin{figure}[htbp]
+\centering
+\includegraphics{specific-drag-alnus}
+\caption{Speed-specific drag variation with velocity for the: (a) foliated; and (b) defoliated \alnus specimens. The thick dashed lines illustrate schematically the slope of a linear force-velocity relationship (\ie $\psi = -1$).}
+\label{fig:specific-drag-alnus}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{specific-drag-populus}
+\caption{Speed-specific drag variation with velocity for the: (a) foliated; and (b) defoliated \populus specimens. The thick dashed lines illustrate schematically the slope of a linear force-velocity relationship (\ie $\psi = -1$).}
+\label{fig:specific-drag-populus}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{specific-drag-salix}
+\caption{Speed-specific drag variation with velocity for the: (a) foliated; and (b) defoliated \salix specimens. The thick dashed lines illustrate schematically the slope of a linear force-velocity relationship (\ie $\psi = -1$).}
+\label{fig:specific-drag-salix}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{specific-drag-LWI}
+\caption{Speed-specific drag variation with velocity for the: (a) partially; and (b) fully submerged LWI specimens. The thick dashed lines illustrate schematically the slope of a linear force-velocity relationship (\ie $\psi = -1$).}
+\label{fig:specific-drag-LWI}
+\end{figure}
+
+For the trees from the Hydralab study, it can be seen from Figs.~\ref{fig:specific-drag-alnus}--\ref{fig:specific-drag-salix} that the relationship between drag force and velocity does indeed deviate away from the quadratic law described by the classical drag equation (Eq.~\ref{eq:drag-classical}). Instead, the drag force response appears to exhibit a `stiff' regime at low velocities where for several specimens $\psi \approx 0$, and a `flexible' regime at higher velocities where $\psi \approx -1$. This confirms the unsuitability of representing flexible floodplain woodland as rigid cylinders with the unmodified classical drag equation.
+
+Comparing the initial speed-specific drag responses, it is observed that the transition to a flexible regime happens at a lower velocity when a specimen is foliated. This is because the extra surface area of the foliage creates a larger drag force for a given velocity, thus forcing the tree to start reconfiguring at a lower velocity than it would have if it was defoliated.
+
+In contrast to the Hydralab trees, the branches from the LWI experiments do not appear to exhibit a `stiff' regime at all (Fig.~\ref{fig:specific-drag-LWI}), with the drag force response for each of the specimens being almost linear across the full velocity range tested. This reflects the fact that the LWI branches are naturally more flexible than the full-scale trees and are thus unable to resist deformation due to the hydrodynamic loading, even at the lower velocities.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsubsection{Vogel Exponent Values}
+\subsubsection{Vogel Exponent Values: Hydralab Specimens}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+Although the Vogel exponent $\psi$ was originally formulated to investigate regions of high deformation \citep{Vogel-84}, it has since been determined from the full force-velocity range in many studies involving flexible vegetation \citep{Aberle-12, Jalonen-13a, Vastila-13}. This is mainly due to the subjectivity of specifying lower or upper cut-off velocities. In this study, therefore, Vogel exponents are calculated from a power-law regression analysis using the full force-velocity range.
 
+The resulting Vogel exponents and respective velocity ranges are presented in Tables~\ref{tab:vogel-exp-alnus}--\ref{tab:vogel-exp-salix}, with the species-averaged values for the Hydralab specimens given in Table~\ref{tab:vogel-exp-stats}. The coefficient of determination $R^2$ was greater than 0.99 for the foliated specimens, while for the defoliated specimens $R^2 > 0.97$, thus verifying the power law as a suitable approximation.
+
+\begin{table}[htbp]
+\caption{Vogel exponents obtained from a power-law regression on the full force-velocity data sets for the foliated and defoliated \alnus Hydralab specimens. The velocity ranges used in the regression analyses are also given.}
+\centering
+\sisetup{table-format=1.3}
+\begin{footnotesize}
+\begin{tabular}{lSSS[table-format=-1.3]SSS[table-format=-1.3]}
+\toprule
+ & \multicolumn{3}{c}{Foliated} & \multicolumn{3}{c}{Defoliated} \\ \cmidrule(lr){2-4} \cmidrule(lr){5-7}
+\multirow{2}{*}{Specimen} & {$U_\textnormal{min}$} & {$U_\textnormal{max}$} & {$\psi$} & {$U_\textnormal{min}$} & {$U_\textnormal{max}$} & {$\psi$} \\
+ & {(\mps)} & {(\mps)} & {(-)} & {(\mps)} & {(\mps)} & {(-)} \\ \midrule
+A1 & 0.125 & 1.25 & -0.677 & 0.125 & 2.5 & -0.774 \\
+A2 & 0.125 & 1.75 & -0.814 & {-} & {-} & {-} \\
+A3 & 0.125 & 1 & -0.758 & 0.125 & 1 & -0.501 \\
+A4 & 0.125 & 1.75 & -0.777 & 0.125 & 1.75 & -0.563 \\
+A5 & 0.125 & 1.75 & -0.614 & 0.125 & 1.75 & -0.456 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:vogel-exp-alnus}
+\end{table}
+
+\begin{table}[htbp]
+\caption{Vogel exponents obtained from a power-law regression on the full force-velocity data sets for the foliated and defoliated \populus Hydralab specimens. The velocity ranges used in the regression analyses are also given.}
+\centering
+\sisetup{table-format=1.3}
+\begin{footnotesize}
+\begin{tabular}{lSSS[table-format=-1.3]SSS[table-format=-1.3]}
+\toprule
+ & \multicolumn{3}{c}{Foliated} & \multicolumn{3}{c}{Defoliated} \\ \cmidrule(lr){2-4} \cmidrule(lr){5-7}
+\multirow{2}{*}{Specimen} & {$U_\textnormal{min}$} & {$U_\textnormal{max}$} & {$\psi$} & {$U_\textnormal{min}$} & {$U_\textnormal{max}$} & {$\psi$} \\
+ & {(\mps)} & {(\mps)} & {(-)} & {(\mps)} & {(\mps)} & {(-)} \\ \midrule
+P1 & {-} & {-} & {-} & 0.125 & 2 & -1.002 \\
+P2 & 0.125 & 1.5 & -0.826 & {-} & {-} & {-} \\
+P2B1 & 0.125 & 1.5 & -0.737 & 0.125 & 2 & -0.739 \\
+P2B2 & 0.125 & 1.5 & -0.693 & 0.125 & 1.75 & -0.655 \\
+P3 & 0.125 & 1.5 & -0.718 & 0.125 & 2 & -0.749 \\
+P4 & 0.125 & 2.5 & -0.885 & {-} & {-} & {-} \\
+P4B1 & 0.125 & 2.5 & -0.856 & 0.125 & 2.5 & -0.825 \\
+P4B2 & 0.125 & 1.55 & -0.881 & 0.125 & 1.75 & -0.908 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:vogel-exp-populus}
+\end{table}
+
+\begin{table}[htbp]
+\caption{Vogel exponents obtained from a power-law regression on the full force-velocity data sets for the foliated and defoliated \salix Hydralab specimens. The velocity ranges used in the regression analyses are also given.}
+\centering
+\sisetup{table-format=1.3}
+\begin{footnotesize}
+\begin{tabular}{lSSS[table-format=-1.3]SSS[table-format=-1.3]}
+\toprule
+ & \multicolumn{3}{c}{Foliated} & \multicolumn{3}{c}{Defoliated} \\ \cmidrule(lr){2-4} \cmidrule(lr){5-7}
+\multirow{2}{*}{Specimen} & {$U_\textnormal{min}$} & {$U_\textnormal{max}$} & {$\psi$} & {$U_\textnormal{min}$} & {$U_\textnormal{max}$} & {$\psi$} \\
+ & {(\mps)} & {(\mps)} & {(-)} & {(\mps)} & {(\mps)} & {(-)} \\ \midrule
+S1 & 0.125 & 2.5 & -0.8 & 0.25 & 3.5 & -0.866 \\
+S2 & 0.125 & 2 & -0.796 & 0.125 & 3 & -0.857 \\
+S3 & 0.125 & 0.75 & -0.509 & 0.125 & 2.25 & -0.835 \\
+S4 & 0.125 & 1.75 & -0.799 & 0.125 & 2.5 & -0.78 \\
+S5 & 0.125 & 1 & -0.97 & {-} & {-} & {-} \\
+S5B1 & 0.125 & 1 & -0.869 & 0.125 & 3 & -0.892 \\
+S5B2 & 0.125 & 1 & -0.92 & 0.125 & 2.25 & -0.894 \\
+S6 & 0.25 & 1.75 & -0.641 & {-} & {-} & {-} \\
+S6B1 & 0.125 & 1 & -0.849 & 0.125 & 1 & -0.808 \\
+S6B2 & 0.125 & 2 & -1.054 & 0.125 & 1.6 & -0.978 \\
+S7 & 0.125 & 1.25 & -0.757 & {-} & {-} & {-} \\
+S7B1 & 0.125 & 1.5 & -0.771 & 0.25 & 2 & -0.825 \\
+S7B2 & 0.125 & 1.5 & -0.857 & 0.31 & 1.25 & -0.76 \\
+S7B3 & 0.125 & 1.5 & -0.705 & 0.125 & 2 & -0.64 \\
+S8 & 0.125 & 3.5 & -0.837 & 0.125 & 3.5 & -0.895 \\
+S9 & 0.125 & 4 & -0.707 & 0.125 & 3 & -0.891 \\
+S10 & 0.125 & 1.25 & -0.787 & 0.125 & 2 & -0.862 \\
+S11 & 0.125 & 2 & -0.94 & 0.125 & 6 & -0.777 \\
+S12 & 0.125 & 2 & -0.797 & 0.125 & 6 & -0.843 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:vogel-exp-salix}
+\end{table}
+
+\begin{table}[htbp]
+\caption{Species-averaged Vogel exponents obtained from a power-law regression on the full force-velocity data sets for the foliated and defoliated Hydralab specimens (\ie not including the LWI specimens). The standard deviations around the averaged values are also given.}
+\centering
+\sisetup{table-format=-1.3}
+\begin{footnotesize}
+\begin{tabular}{lSS[table-format=1.3]SS[table-format=1.3]}
+\toprule
+ & \multicolumn{2}{c}{Foliated} & \multicolumn{2}{c}{Defoliated} \\ \cmidrule(lr){2-3} \cmidrule(lr){4-5}
+{Species} & {$\psi$} & {$\sigma$} & {$\psi$} & {$\sigma$} \\ \midrule
+\alnus & -0.728 & 0.081 & -0.573 & 0.141 \\
+\populus & -0.799 & 0.081 & -0.813 & 0.126 \\
+\salix & -0.809 & 0.122 & -0.838 & 0.076 \\
+All specimens & -0.794 & 0.11 & -0.791 & 0.135 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:vogel-exp-stats}
+\end{table}
+
+Before discussing the Vogel exponent, it is noted that the terms `greater' and `lesser' in this context refer to the magnitude of the exponent, rather than its absolute value, since a more negative exponent implies a greater degree of reconfiguration. For instance, an exponent of $\psi = -0.75$ is said to be greater than an exponent of $\psi = -0.50$. The Vogel exponents and the corresponding species-averaged values for the Hydralab specimens are also illustrated in Fig.~\ref{fig:vogel-exp}.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{vogel-exp}
+\caption{Individual and species-averaged Vogel exponents obtained from a power-law regression on the full force-velocity data sets for the \alnus (A), \populus (P) and \salix (S) Hydralab specimens.}
+\label{fig:vogel-exp}
+\end{figure}
+
+From Tables~\ref{tab:vogel-exp-alnus}--\ref{tab:vogel-exp-LWI}, it can be seen that the Vogel exponents obtained here are roughly similar in magnitude, with the minimum and maximum values being $-0.46$ and $-1.05$, respectively. It might be expected that the Vogel exponents for the foliated specimens would be greater than those for the defoliated specimens (\ie $\psi_\textnormal{fol}$ more negative than $\psi_\textnormal{defol}$) since the addition of foliage significantly increases the total drag force, and thus reconfiguration, for a given velocity (Fig.~\ref{fig:foliage-drag}). Indeed, this is found to be the case for the majority of the alder specimens (Table~\ref{tab:vogel-exp-alnus}). However, for the alder specimen A1 and the majority of the poplar and willow specimens, the opposite is found to be true ($\psi_\textnormal{fol}$ is less negative than $\psi_\textnormal{defol}$).
+
+The reason for this behaviour is that for the majority of the alder specimens, the maximum towing velocities were equal for the foliated and defoliated states (\ie $U_\textnormal{max,fol} = U_\textnormal{max,defol}$). On the other hand, the alder specimen A1 and the majority of the poplar and willow specimens were tested to higher velocities when in a defoliated state. Therefore, the regression analyses for those specimens included more points at higher velocities, where $\psi \approx -1$ (Figs.~\ref{fig:specific-drag-alnus}--\ref{fig:specific-drag-salix}), than the foliated analyses and the resulting Vogel exponents are correspondingly more negative.
+
+Considering the species individually, it can be seen from Table~\ref{tab:vogel-exp-stats} and Fig.~\ref{fig:vogel-exp} that the alder specimens tend to have a Vogel exponent that is less negative than the other two species. This behaviour is especially evident when the alder specimens are in a defoliated state, with the exponents of the trees A3, A4 and A5 accounting for three of the least negative exponents overall. The results thus suggest that the alder specimen are less flexible than the poplar and willow specimens currently tested. However, the alder specimens actually had the lowest (\ie most flexible) average $E_{25}$ and $E_{50}$ values (Table~\ref{tab:hydralab-stiffness}).
+
+This may seem contradictory, but, as previously discussed, is most likely a result of the generally lower $U_\textnormal{max}$ values obtained for the alder specimens compared to the poplar and willow species (Tables~\ref{tab:vogel-exp-alnus}--\ref{tab:vogel-exp-salix}). In addition, the variation could be due to branch morphology and the distribution of flexural rigidity over the entire tree. For example, while the alder specimens had more flexible main stems ($EI_{25}$ and $EI_{50}$ values), their outer branches may have been thicker and thus less flexible than those of the poplar and willow specimens. The mode of reconfiguration is also likely to differ between species, therefore further altering the Vogel exponent.
+
+Regardless of these issues, the Vogel values calculated here are consistent with those reported in the literature. For example, \citet{Vastila-13} tested arrays of foliated \populus branches in a tilting flume and evaluated an average Vogel exponent of $-1.03$ using the full velocity range (0.03~\mps to 0.61~\mps). This is close to the value of $\psi = -1.0$ for the foliated poplar specimen P1, although the average exponent for the foliated poplar specimens in the present study is lower at $-0.799$ (Table~\ref{tab:vogel-exp-stats}). The difference may be due to the fact that only one specimen at a time was tested in the current study, as opposed to the arrays of branches utilized in the aforementioned study. Further, the difference in scale (trees versus small branches) and range of testing velocities between the two studies could be responsible for some variation.
+
+\citet{Vastila-13} summarized additional exponent values from similar experiments \citep{Jarvela-04a, Jarvela-06b, Schoneboom-10} involving \textit{Salix caprea} ($\psi = -0.57$), \textit{Salix triandra x viminalis} ($\psi = -0.90$), and artificial branches ($\psi = -0.74$). These values are in good agreement with those presented here for the \salix (white willow) specimens.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Vogel Exponent Values: LWI Specimens}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The Vogel exponents from power-law regression analyses of the full force-velocity ranges for the LWI specimens are summarized in Table~\ref{tab:vogel-exp-LWI}, along with the upper and lower velocities. The coefficient of determination $R^2$ was greater than 0.98 for all specimens.
+
+\begin{table}[htbp]
+\caption{Vogel exponents obtained from a power-law regression on the LWI data sets for the partially and fully submerged specimens. Both the natural (N) and artificial (A) plants are included. The velocity ranges used in the regression analyses are also given.}
+\centering
+\sisetup{table-format=1.3}
+\begin{footnotesize}
+\begin{tabular}{lSSS[table-format=-1.3]SSS[table-format=-1.3]}
+\toprule
+ & \multicolumn{3}{c}{Partially sub.} & \multicolumn{3}{c}{Fully sub.} \\ \cmidrule(lr){2-4} \cmidrule(lr){5-7}
+ & {$U_\textnormal{min}$} & {$U_\textnormal{max}$} & {$\psi$} & {$U_\textnormal{min}$} & {$U_\textnormal{max}$} & {$\psi$} \\
+{Specimen} & {(\mps)} & {(\mps)} & {(-)} & {(\mps)} & {(\mps)} & {(-)} \\ \midrule
+Willow (N) & 0.218 & 0.888 & -1 & 0.198 & 0.957 & -0.677 \\
+Poplar (N) & 0.218 & 0.888 & -0.467 & 0.198 & 0.957 & -0.679 \\
+Poplar (A) & 0.218 & 0.888 & -0.51 & 0.198 & 0.957 & -0.883 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:vogel-exp-LWI}
+\end{table}
+
+It can be seen that, apart from the natural willow specimen, the Vogel exponent is greater (\ie more negative) when the specimens are fully submerged. This is consistent with the idea that the Vogel exponent is a measure of the rate of reconfiguration; a specimen will deform more for a given velocity when fully submerged than compared to when it is partially submerged, since the bending moment acting on the main stem will be greater due to the increased drag force and lever arm length. The reason that the Vogel exponent for the natural willow specimen is greater when partially submerged is perhaps due to experimental error. For example, there is a slight bump in the fully submerged drag force for this specimen at $U \approx 0.8$~\mps (see Fig.~\ref{fig:LWI-F-vs-U-h25}). The small number of specimens tested at the LWI facilities, however, makes it difficult to determine whether this exception is an error or an unknown physical phenomenon. 
+
+Examining the Vogel exponent values for the fully submerged natural poplar and willow LWI specimens (Table~\ref{tab:vogel-exp-LWI}), it can be seen that there is general agreement with the values determined for the foliated poplar and willow specimens from the Hydralab study (Tables~\ref{tab:vogel-exp-populus} and \ref{tab:vogel-exp-salix}, respectively). The Vogel exponent for the LWI poplar is closer to the Hydralab poplar species-average value in Table~\ref{tab:vogel-exp-stats} than the value for the LWI willow is to the Hydralab willow species-average. However, as previously discussed, the Vogel exponent for the fully submerged natural willow from the LWI experiments may have been affected by experimental error.
+
+It is also interesting to note that the Vogel exponents determined here for the LWI willow and poplar specimens differ slightly from those reported in \citet{Dittrich-12}. This is due to the authors using a linear least squares regression analysis after transforming the force-velocity data onto log-log space, whereas in this study a non-linear least squares regression analysis based on the Levenberg-Marquardt algorithm is utilized. The method used here is marginally more accurate, with $R^2 \ge 0.986$ compared to $R^2 \approx 0.98$ given in \citet{Dittrich-12}. This highlights the need for consistent and robust regression methodologies across studies when dealing with power laws \citep{Clauset-09}.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Physical Property Correlation}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+In order to investigate whether the Vogel exponent may be predicted \textit{a priori}, linear regression analyses were performed with respect to the Hydralab specimens' physical properties, including: height $H$; diameter of the main stem at each quartile height (\ie basal $d_0$, first-quartile $d_{25}$, mid-stem $d_{50}$, and third-quartile $d_{75}$); total wet $M_w$ and dry $M_d$ masses; wood-only wet $M_{Sw}$ and dry $M_{Sd}$ masses; total $V$ and wood-only $V_S$ volumes; main-stem modulus of elasticity $E$; and main-stem flexural rigidity $EI$.
 
+The resulting coefficients of determination are presented in Table~\ref{tab:vogel-exp-correlation} for all of the Hydralab specimens combined and in Table~\ref{tab:vogel-exp-correlation-species} for the individual species. Physical property correlations are not determined for the LWI specimens as there are an insufficient number of specimens.
+
+\begin{table}[htbp]
+\caption{Coefficients of determination obtained from linear regression analyses of the variation in Vogel exponent with the Hydralab specimens' physical properties. The number of data points $N$ used in each regression analysis is also given.}
+\centering
+\sisetup{table-format=1.2}
+\begin{footnotesize}
+\begin{tabular}{lSS[table-format=2]SS[table-format=2]}
+\toprule
+ & \multicolumn{2}{c}{Foliated} & \multicolumn{2}{c}{Defoliated} \\ \cmidrule(lr){2-3} \cmidrule(lr){4-5}
+{Property} & {$R^2$} & {$N$} & {$R^2$} & {$N$} \\ \midrule
+$H$ (m) & 0.01 & 31 & 0.11 & 26 \\
+$d_0$ (mm) & 0 & 29 & 0.01 & 24 \\
+$d_{25}$ (mm) & 0.21 & 30 & 0.01 & 25 \\
+$d_{50}$ (mm) & 0.14 & 31 & 0.02 & 26 \\
+$d_{75}$ (mm) & 0.01 & 30 & 0 & 25 \\
+$M_w$ (g) & 0.11 & 30 & 0.02 & 24 \\
+$M_d$ (g) & 0.03 & 19 & 0 & 14 \\
+$V$ (cm\sps{3}) & 0.07 & 24 & 0.08 & 20 \\
+$M_{Sw}$ (g) & 0.14 & 30 & 0.01 & 25 \\
+$M_{Sd}$ (g) & 0 & 25 & 0.01 & 20 \\
+$V_S$ (cm\sps{3}) & 0.09 & 27 & 0.01 & 23 \\
+$E_{25}$ (\stress) & 0.17 & 21 & 0.05 & 19 \\
+$E_{50}$ (\stress) & 0.02 & 21 & 0 & 19 \\
+$EI_{25}$ (\bstiff) & 0 & 24 & 0.07 & 22 \\
+$EI_{50}$ (\bstiff) & 0.09 & 24 & 0.01 & 22 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:vogel-exp-correlation}
+\end{table}
+
+\begin{table}[htbp]
+\caption{Coefficients of determination obtained from linear regression analyses of the variation in Vogel exponent with the Hydralab specimens' physical properties. The number of data points $N$ used in each regression analysis is also given.}
+\centering
+\sisetup{table-format=1.2}
+\begin{footnotesize}
+\begin{tabular}{lSS[table-format=1]SS[table-format=1]SS[table-format=1]SS[table-format=1]SS[table-format=2]SS[table-format=2]}
+\toprule
+ & \multicolumn{4}{c}{\alnus} & \multicolumn{4}{c}{\populus} & \multicolumn{4}{c}{\salix} \\ \cmidrule(lr){2-5} \cmidrule(lr){6-9} \cmidrule(lr){10-13}
+Property & {$R^2_\textnormal{fol}$} & {$N$} & {$R^2_\textnormal{defol}$} & {$N$} & {$R^2_\textnormal{fol}$} & {$N$} & {$R^2_\textnormal{defol}$} & {$N$} & {$R^2_\textnormal{fol}$} & {$N$} & {$R^2_\textnormal{defol}$} & {$N$} \\ \midrule
+$H$ (m) & 0.69 & 5 & 0.2 & 4 & 0 & 7 & 0.11 & 6 & 0 & 19 & 0.13 & 16 \\
+$d_0$ (mm) & 0.05 & 5 & 0.88 & 4 & 0.04 & 6 & 0 & 5 & 0.01 & 18 & 0.06 & 15 \\
+$d_{25}$ (mm) & 0.18 & 5 & 0.99 & 4 & 0.01 & 6 & 0.6 & 5 & 0.33 & 19 & 0 & 16 \\
+$d_{50}$ (mm) & 0.01 & 5 & 0.96 & 4 & 0.08 & 7 & 0.74 & 6 & 0.2 & 19 & 0 & 16 \\
+$d_{75}$ (mm) & 0.05 & 5 & 0.63 & 4 & 0.18 & 6 & 0.07 & 5 & 0.03 & 19 & 0 & 16 \\
+$M_w$ (g) & 0.26 & 4 & 0.88 & 3 & 0.23 & 7 & 0 & 5 & 0.28 & 19 & 0.03 & 16 \\
+$M_d$ (g) & {-} & 2 & {-} & 1 & 0.21 & 7 & 0 & 5 & 0.35 & 10 & 0.01 & 8 \\
+$V$ (cm\sps{3}) & 0.41 & 4 & 0.65 & 3 & 0.96 & 3 & 0.94 & 3 & 0.24 & 17 & 0.04 & 14 \\
+$M_{Sw}$ (g) & 0.24 & 4 & 0.85 & 3 & 0.21 & 7 & 0 & 6 & 0.3 & 19 & 0.02 & 16 \\
+$M_{Sd}$ (g) & {-} & 2 & {-} & 1 & 0.18 & 7 & 0 & 6 & 0.03 & 16 & 0.07 & 13 \\
+$V_S$ (cm\sps{3}) & 0.38 & 4 & 0.23 & 3 & 0.28 & 5 & 0.07 & 5 & 0.26 & 18 & 0.01 & 15 \\
+$E_{25}$ (\stress) & 0.72 & 5 & 0.21 & 4 & 0.45 & 4 & 0.27 & 3 & 0.04 & 12 & 0 & 12 \\
+$E_{50}$ (\stress) & 0.72 & 5 & 0.23 & 4 & 0.6 & 4 & 0.94 & 3 & 0.03 & 12 & 0 & 12 \\
+$EI_{25}$ (\bstiff) & 0.48 & 5 & 0.14 & 4 & 0.51 & 6 & 0.53 & 5 & 0.5 & 13 & 0 & 13 \\
+$EI_{50}$ (\bstiff) & 0.65 & 5 & 0.14 & 4 & 0.51 & 6 & 0.04 & 5 & 0.65 & 13 & 0 & 13 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:vogel-exp-correlation-species}
+\end{table}
+
+It can be seen that there is essentially no correlation between the Hydralab specimens' physical properties and the Vogel exponent when the specimens are considered as a whole (Table~\ref{tab:vogel-exp-correlation}). When the species are taken separately (Table~\ref{tab:vogel-exp-correlation-species}), there appear to be possible correlations for the alder and poplar specimens. However, on closer inspection, the higher $R^2$ values can be attributed to the small sample sizes ($N < 5$).
+
+The lack of correlation between the Vogel exponent and the physical properties recorded here for the specimens is somewhat unexpected, but is possibly related to the difficulty in classifying the reconfiguration of complex objects such as full-scale trees. For example, the differing flexural rigidities of the stem, branches and leaves are not recorded in the current study. Any relationship between the Vogel exponent and a specimen's physical properties may also not be linear, as assumed here.
+
+Therefore, it is recommended that the species-averaged Vogel exponents are used to classify the specimens. This is supported by the lower standard of deviations seen in Table~\ref{tab:vogel-exp-stats} for the species-averaged values as compared to the overall-averaged values. The use of species-specific Vogel exponents is also common in previous studies (\eg \citealp{Jarvela-04a, Aberle-12}) and provides a more practical metric for any reconfiguration models.
