@@ -11,9 +11,8 @@
 \begin{footnotesize}
 \begin{tabular}{lSSSSS[table-format=3]}
 \toprule
- & {Wet} & {Dry} & & {Wet} & {Dry} \\
- & {mass} & {mass} & {Volume} & {density} & {density} \\
-{Specimen} & {(g)} & {(g)} & {(cm\sps{3})} & {(\density)} & {(\density)} \\ \midrule
+ & {Wet mass} & {Dry mass} & {Volume} & {Wet density} & {Dry density} \\
+{Specimen} & {$M_{Sw}$ (g)} & {$M_{Sd}$ (g)} & {$V_S$ (cm\sps{3})} & {$\rho_{Sw}$ (\density)} & {$\rho_{Sd}$ (\density)} \\ \midrule
 A1 & 2110 & {-} & 1394 & 1514 & {-} \\
 A2 & 2772 & 1289 & 2866 & 967 & 450 \\
 A3 & {-} & {-} & {-} & {-} & {-} \\
@@ -62,9 +61,8 @@ Average & 1525 & 535 & 1698 & 894 & 367 \\ \bottomrule
 \begin{footnotesize}
 \begin{tabular}{lSSSS[table-format=4]S}
 \toprule
- & {Wet} & {Dry} & & {Wet} & {Dry} \\
- & {mass} & {mass} & {Volume} & {density} & {density} \\
-{Specimen} & {(g)} & {(g)} & {(cm\sps{3})} & {(\density)} & {(\density)} \\ \midrule
+ & {Wet mass} & {Dry mass} & {Volume} & {Wet density} & {Dry density} \\
+{Specimen} & {$M_{Lw}$ (g)} & {$M_{Ld}$ (g)} & {$V_L$ (cm\sps{3})} & {$\rho_{Lw}$ (\density)} & {$\rho_{Ld}$ (\density)} \\ \midrule
 A1 & 148 & 32 & 222 & 667 & 144 \\
 A2 & 220 & 48 & 290 & 759 & 166 \\
 A3 & 120 & 28 & {-} & {-} & {-} \\
@@ -113,9 +111,8 @@ Average & 245 & 63 & 337 & 771 & 225 \\ \bottomrule
 \begin{footnotesize}
 \begin{tabular}{lSSSSS[table-format=3]}
 \toprule
- & {Wet} & {Dry} & & {Wet} & {Dry} \\
- & {mass} & {mass} & {Volume} & {density} & {density} \\
-{Specimen} & {(g)} & {(g)} & {(cm\sps{3})} & {(\density)} & {(\density)} \\ \midrule
+ & {Wet mass} & {Dry mass} & {Volume} & {Wet density} & {Dry density} \\
+{Specimen} & {$M_w$ (g)} & {$M_d$ (g)} & {$V$ (cm\sps{3})} & {$\rho_w$ (\density)} & {$\rho_d$ (\density)} \\ \midrule
 A1 & 2258 & {-} & 1616 & 1397 & {-} \\
 A2 & 2992 & 1337 & 3156 & 948 & 424 \\
 A3 & {-} & {-} & {-} & {-} & {-} \\
@@ -166,94 +163,94 @@ Average & 1770 & 615 & 2089 & 867 & 323 \\ \bottomrule
 
 
 
-\begin{table}[htbp]
-\caption{Regression parameters for the proposed model describing the variation in quasi-stiff drag coefficient with Reynolds number for the defoliated specimens. The number of data points $N$ used in each regression analysis is also given.}
-\centering
-\sisetup{table-format=1.3, group-separator={,}, group-minimum-digits=3}
-\begin{footnotesize}
-\begin{tabular}{lS[table-format=1.1e1]SS[table-format=6]S[table-format=-1.3]SS[table-format=2]}
-\toprule
-{Species} & {$Re_t$} & {$C^{*}_{d0}$} & {$\alpha$} & {$p$} & {$R^2$} & {$N$} \\ \midrule
-\alnus & 9e4 & 0.752 & 903 & -0.605 & 0.981 & 10 \\
-\populus & 1.6e5 & 0.984 & 161091 & -0.989 & 0.982 & 8 \\
-\salix & 8e4 & 1.255 & 2189 & -0.66 & 0.926 & 23 \\ \bottomrule
-\end{tabular}
-\end{footnotesize}
-\label{tab:Cd0-vs-Re-params-defol}
-\end{table}
-
-
-\begin{table}[htbp]
-\caption{Coefficients of determination obtained from linear regression analyses of the variation in Vogel exponent with the specimens' physical properties. The number of data points $N$ used in each regression analysis is also given.}
-\centering
-\sisetup{table-format=1.2}
-\begin{footnotesize}
-\begin{tabular}{lSS[table-format=1]SS[table-format=1]SS[table-format=1]SS[table-format=1]SS[table-format=2]SS[table-format=2]}
-\toprule
- & \multicolumn{4}{c}{\alnus} & \multicolumn{4}{c}{\populus} & \multicolumn{4}{c}{\salix} \\ \cmidrule(lr){2-5} \cmidrule(lr){6-9} \cmidrule(lr){10-13}
-Property & {$R^2_\textnormal{fol}$} & {$N$} & {$R^2_\textnormal{defol}$} & {$N$} & {$R^2_\textnormal{fol}$} & {$N$} & {$R^2_\textnormal{defol}$} & {$N$} & {$R^2_\textnormal{fol}$} & {$N$} & {$R^2_\textnormal{defol}$} & {$N$} \\ \midrule
-$H$ (m) & 0.69 & 5 & 0.2 & 4 & 0 & 7 & 0.11 & 6 & 0 & 19 & 0.13 & 16 \\
-$d_0$ (mm) & 0.05 & 5 & 0.88 & 4 & 0.04 & 6 & 0 & 5 & 0.01 & 18 & 0.06 & 15 \\
-$d_{25}$ (mm) & 0.18 & 5 & 0.99 & 4 & 0.01 & 6 & 0.6 & 5 & 0.33 & 19 & 0 & 16 \\
-$d_{50}$ (mm) & 0.01 & 5 & 0.96 & 4 & 0.08 & 7 & 0.74 & 6 & 0.2 & 19 & 0 & 16 \\
-$d_{75}$ (mm) & 0.05 & 5 & 0.63 & 4 & 0.18 & 6 & 0.07 & 5 & 0.03 & 19 & 0 & 16 \\
-$M_\textnormal{total,wet}$ (g) & 0.26 & 4 & 0.88 & 3 & 0.23 & 7 & 0 & 5 & 0.28 & 19 & 0.03 & 16 \\
-$M_\textnormal{total,dry}$ (g) & {-} & 2 & {-} & 1 & 0.21 & 7 & 0 & 5 & 0.35 & 10 & 0.01 & 8 \\
-$V_\textnormal{total}$ (cm\sps{3}) & 0.41 & 4 & 0.65 & 3 & 0.96 & 3 & 0.94 & 3 & 0.24 & 17 & 0.04 & 14 \\
-$M_\textnormal{wood,wet}$ (g) & 0.24 & 4 & 0.85 & 3 & 0.21 & 7 & 0 & 6 & 0.3 & 19 & 0.02 & 16 \\
-$M_\textnormal{wood,dry}$ (g) & {-} & 2 & {-} & 1 & 0.18 & 7 & 0 & 6 & 0.03 & 16 & 0.07 & 13 \\
-$V_\textnormal{wood}$ (cm\sps{3}) & 0.38 & 4 & 0.23 & 3 & 0.28 & 5 & 0.07 & 5 & 0.26 & 18 & 0.01 & 15 \\
-$E_{25}$ (\stress) & 0.72 & 5 & 0.21 & 4 & 0.45 & 4 & 0.27 & 3 & 0.04 & 12 & 0 & 12 \\
-$E_{50}$ (\stress) & 0.72 & 5 & 0.23 & 4 & 0.6 & 4 & 0.94 & 3 & 0.03 & 12 & 0 & 12 \\
-$EI_{25}$ (\bstiff) & 0.48 & 5 & 0.14 & 4 & 0.51 & 6 & 0.53 & 5 & 0.5 & 13 & 0 & 13 \\
-$EI_{50}$ (\bstiff) & 0.65 & 5 & 0.14 & 4 & 0.51 & 6 & 0.04 & 5 & 0.65 & 13 & 0 & 13 \\ \bottomrule
-\end{tabular}
-\end{footnotesize}
-\label{tab:vogel-exp-correlation-species}
-\end{table}
-
-
-\begin{table}[htbp]
-\caption{Cauchy model parameters, determined from a regression analysis on the full force-velocity data sets for the foliated and defoliated specimens. The value for $EI_{50}$ was used as the flexural rigidity term. A dash indicates that not all the necessary physical properties were available in order to perform the regression analysis.}
-\centering
-\sisetup{table-format=1.3}
-\begin{footnotesize}
-\begin{tabular}{lSSS[table-format=-1.3]SSS[table-format=-1.3]}
-\toprule
- & \multicolumn{3}{c}{Foliated} & \multicolumn{3}{c}{Defoliated} \\ \cmidrule(lr){2-4} \cmidrule(lr){5-7}
- & {$U_t$} & {$C_{d\chi}$} & {$\psi_{Ca}$} & {$U_t$} & {$C_{d\chi}$} & {$\psi_{Ca}$} \\
-{Specimen} & {(\mps)} & {(-)} & {(-)} & {(\mps)} & {(-)} & {(-)} \\ \midrule
-A1 & 0.199 & 0.641 & -0.683 & 0.338 & 1.031 & -0.785 \\
-A2 & 0.19 & 1.016 & -0.818 & {-} & {-} & {-} \\
-A3 & 0.293 & 0.54 & -0.788 & {-} & {-} & {-} \\
-A4 & 0.234 & 0.876 & -0.781 & {-} & {-} & {-} \\
-A5 & 0.118 & 1.245 & -0.614 & {-} & {-} & {-} \\ \midrule
-Average & 0.207 & 0.864 & -0.737 & 0.338 & 1.031 & -0.785 \\ \midrule
-P1 & {-} & {-} & {-} & 0.267 & 2.291 & -1.029 \\
-P2 & 0.176 & 0.993 & -0.833 & {-} & {-} & {-} \\
-P3 & 0.178 & 0.717 & -0.722 & {-} & {-} & {-} \\
-P4 & 0.339 & 0.586 & -0.897 & {-} & {-} & {-} \\ \midrule
-Average & 0.231 & 0.765 & -0.817 & 0.267 & 2.291 & -1.029 \\ \midrule
-S2 & {-} & {-} & {-} & 0.379 & 1.312 & -0.867 \\
-S3 & 0.288 & 0.832 & -0.555 & {-} & {-} & {-} \\
-S4 & 0.23 & 1.01 & -0.805 & {-} & {-} & {-} \\
-S8 & 0.135 & 1.159 & -0.837 & {-} & {-} & {-} \\
-S10 & 0.362 & 0.704 & -0.834 & {-} & {-} & {-} \\
-S11 & 0.15 & 1.149 & -0.944 & {-} & {-} & {-} \\
-S12 & 0.283 & 0.646 & -0.805 & {-} & {-} & {-} \\ \midrule
-Average & 0.241 & 0.917 & -0.797 & 0.379 & 1.312 & -0.867 \\ \bottomrule
-\end{tabular}
-\end{footnotesize}
-\label{tab:cauchy-regr-EI50}
-\end{table}
-
-\clearpage
-
-\begin{figure}[htbp]
-\centering
-\subfloat{\label{fig:cauchy-pred-EI50-fol}\includegraphics{cauchy-pred-EI50-fol}}
-\\
-\subfloat{\label{fig:cauchy-pred-EI50-defol}\includegraphics{cauchy-pred-EI50-defol}}
-\caption{Drag force as predicted using the Cauchy model for the (a) foliated and (b) defoliated specimens. The value of $EI_{50}$ was used for the flexural rigidity term in the Cauchy number calculation.}
-\label{fig:cauchy-pred-EI50}
-\end{figure}
+%\begin{table}[htbp]
+%\caption{Regression parameters for the proposed model describing the variation in quasi-stiff drag coefficient with Reynolds number for the defoliated specimens. The number of data points $N$ used in each regression analysis is also given.}
+%\centering
+%\sisetup{table-format=1.3, group-separator={,}, group-minimum-digits=3}
+%\begin{footnotesize}
+%\begin{tabular}{lS[table-format=1.1e1]SS[table-format=6]S[table-format=-1.3]SS[table-format=2]}
+%\toprule
+%{Species} & {$Re_t$} & {$C^{*}_{d0}$} & {$\alpha$} & {$p$} & {$R^2$} & {$N$} \\ \midrule
+%\alnus & 9e4 & 0.752 & 903 & -0.605 & 0.981 & 10 \\
+%\populus & 1.6e5 & 0.984 & 161091 & -0.989 & 0.982 & 8 \\
+%\salix & 8e4 & 1.255 & 2189 & -0.66 & 0.926 & 23 \\ \bottomrule
+%\end{tabular}
+%\end{footnotesize}
+%\label{tab:Cd0-vs-Re-params-defol}
+%\end{table}
+%
+%
+%\begin{table}[htbp]
+%\caption{Coefficients of determination obtained from linear regression analyses of the variation in Vogel exponent with the specimens' physical properties. The number of data points $N$ used in each regression analysis is also given.}
+%\centering
+%\sisetup{table-format=1.2}
+%\begin{footnotesize}
+%\begin{tabular}{lSS[table-format=1]SS[table-format=1]SS[table-format=1]SS[table-format=1]SS[table-format=2]SS[table-format=2]}
+%\toprule
+% & \multicolumn{4}{c}{\alnus} & \multicolumn{4}{c}{\populus} & \multicolumn{4}{c}{\salix} \\ \cmidrule(lr){2-5} \cmidrule(lr){6-9} \cmidrule(lr){10-13}
+%Property & {$R^2_\textnormal{fol}$} & {$N$} & {$R^2_\textnormal{defol}$} & {$N$} & {$R^2_\textnormal{fol}$} & {$N$} & {$R^2_\textnormal{defol}$} & {$N$} & {$R^2_\textnormal{fol}$} & {$N$} & {$R^2_\textnormal{defol}$} & {$N$} \\ \midrule
+%$H$ (m) & 0.69 & 5 & 0.2 & 4 & 0 & 7 & 0.11 & 6 & 0 & 19 & 0.13 & 16 \\
+%$d_0$ (mm) & 0.05 & 5 & 0.88 & 4 & 0.04 & 6 & 0 & 5 & 0.01 & 18 & 0.06 & 15 \\
+%$d_{25}$ (mm) & 0.18 & 5 & 0.99 & 4 & 0.01 & 6 & 0.6 & 5 & 0.33 & 19 & 0 & 16 \\
+%$d_{50}$ (mm) & 0.01 & 5 & 0.96 & 4 & 0.08 & 7 & 0.74 & 6 & 0.2 & 19 & 0 & 16 \\
+%$d_{75}$ (mm) & 0.05 & 5 & 0.63 & 4 & 0.18 & 6 & 0.07 & 5 & 0.03 & 19 & 0 & 16 \\
+%$M_\textnormal{total,wet}$ (g) & 0.26 & 4 & 0.88 & 3 & 0.23 & 7 & 0 & 5 & 0.28 & 19 & 0.03 & 16 \\
+%$M_\textnormal{total,dry}$ (g) & {-} & 2 & {-} & 1 & 0.21 & 7 & 0 & 5 & 0.35 & 10 & 0.01 & 8 \\
+%$V_\textnormal{total}$ (cm\sps{3}) & 0.41 & 4 & 0.65 & 3 & 0.96 & 3 & 0.94 & 3 & 0.24 & 17 & 0.04 & 14 \\
+%$M_\textnormal{wood,wet}$ (g) & 0.24 & 4 & 0.85 & 3 & 0.21 & 7 & 0 & 6 & 0.3 & 19 & 0.02 & 16 \\
+%$M_\textnormal{wood,dry}$ (g) & {-} & 2 & {-} & 1 & 0.18 & 7 & 0 & 6 & 0.03 & 16 & 0.07 & 13 \\
+%$V_\textnormal{wood}$ (cm\sps{3}) & 0.38 & 4 & 0.23 & 3 & 0.28 & 5 & 0.07 & 5 & 0.26 & 18 & 0.01 & 15 \\
+%$E_{25}$ (\stress) & 0.72 & 5 & 0.21 & 4 & 0.45 & 4 & 0.27 & 3 & 0.04 & 12 & 0 & 12 \\
+%$E_{50}$ (\stress) & 0.72 & 5 & 0.23 & 4 & 0.6 & 4 & 0.94 & 3 & 0.03 & 12 & 0 & 12 \\
+%$EI_{25}$ (\bstiff) & 0.48 & 5 & 0.14 & 4 & 0.51 & 6 & 0.53 & 5 & 0.5 & 13 & 0 & 13 \\
+%$EI_{50}$ (\bstiff) & 0.65 & 5 & 0.14 & 4 & 0.51 & 6 & 0.04 & 5 & 0.65 & 13 & 0 & 13 \\ \bottomrule
+%\end{tabular}
+%\end{footnotesize}
+%\label{tab:vogel-exp-correlation-species}
+%\end{table}
+%
+%
+%\begin{table}[htbp]
+%\caption{Cauchy model parameters, determined from a regression analysis on the full force-velocity data sets for the foliated and defoliated specimens. The value for $EI_{50}$ was used as the flexural rigidity term. A dash indicates that not all the necessary physical properties were available in order to perform the regression analysis.}
+%\centering
+%\sisetup{table-format=1.3}
+%\begin{footnotesize}
+%\begin{tabular}{lSSS[table-format=-1.3]SSS[table-format=-1.3]}
+%\toprule
+% & \multicolumn{3}{c}{Foliated} & \multicolumn{3}{c}{Defoliated} \\ \cmidrule(lr){2-4} \cmidrule(lr){5-7}
+% & {$U_t$} & {$C_{d\chi}$} & {$\psi_{Ca}$} & {$U_t$} & {$C_{d\chi}$} & {$\psi_{Ca}$} \\
+%{Specimen} & {(\mps)} & {(-)} & {(-)} & {(\mps)} & {(-)} & {(-)} \\ \midrule
+%A1 & 0.199 & 0.641 & -0.683 & 0.338 & 1.031 & -0.785 \\
+%A2 & 0.19 & 1.016 & -0.818 & {-} & {-} & {-} \\
+%A3 & 0.293 & 0.54 & -0.788 & {-} & {-} & {-} \\
+%A4 & 0.234 & 0.876 & -0.781 & {-} & {-} & {-} \\
+%A5 & 0.118 & 1.245 & -0.614 & {-} & {-} & {-} \\ \midrule
+%Average & 0.207 & 0.864 & -0.737 & 0.338 & 1.031 & -0.785 \\ \midrule
+%P1 & {-} & {-} & {-} & 0.267 & 2.291 & -1.029 \\
+%P2 & 0.176 & 0.993 & -0.833 & {-} & {-} & {-} \\
+%P3 & 0.178 & 0.717 & -0.722 & {-} & {-} & {-} \\
+%P4 & 0.339 & 0.586 & -0.897 & {-} & {-} & {-} \\ \midrule
+%Average & 0.231 & 0.765 & -0.817 & 0.267 & 2.291 & -1.029 \\ \midrule
+%S2 & {-} & {-} & {-} & 0.379 & 1.312 & -0.867 \\
+%S3 & 0.288 & 0.832 & -0.555 & {-} & {-} & {-} \\
+%S4 & 0.23 & 1.01 & -0.805 & {-} & {-} & {-} \\
+%S8 & 0.135 & 1.159 & -0.837 & {-} & {-} & {-} \\
+%S10 & 0.362 & 0.704 & -0.834 & {-} & {-} & {-} \\
+%S11 & 0.15 & 1.149 & -0.944 & {-} & {-} & {-} \\
+%S12 & 0.283 & 0.646 & -0.805 & {-} & {-} & {-} \\ \midrule
+%Average & 0.241 & 0.917 & -0.797 & 0.379 & 1.312 & -0.867 \\ \bottomrule
+%\end{tabular}
+%\end{footnotesize}
+%\label{tab:cauchy-regr-EI50}
+%\end{table}
+%
+%\clearpage
+%
+%\begin{figure}[htbp]
+%\centering
+%\subfloat{\label{fig:cauchy-pred-EI50-fol}\includegraphics{cauchy-pred-EI50-fol}}
+%\\
+%\subfloat{\label{fig:cauchy-pred-EI50-defol}\includegraphics{cauchy-pred-EI50-defol}}
+%\caption{Drag force as predicted using the Cauchy model for the (a) foliated and (b) defoliated specimens. The value of $EI_{50}$ was used for the flexural rigidity term in the Cauchy number calculation.}
+%\label{fig:cauchy-pred-EI50}
+%\end{figure}
