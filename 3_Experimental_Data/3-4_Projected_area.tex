@@ -4,7 +4,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-
+In this section, the photographs and videos of the Hydralab specimens are analysed to determine the specimens' projected areas, both in still air and during drag force testing. Quantifying exactly how the projected area varies with flow velocity is important as it allows the rate of the specimens' reconfiguration in response to increasing flow velocity to be investigated.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -12,173 +12,216 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
-
-
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Specimen Stem Area}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-%As previously reported, the defoliated specimens were cut into sections so that they could be placed in an oven and the dry mass recorded. Before being dried, however, the stem and branch sections for a number of specimens were sorted into quartiles and photographed on a large white table using a high resolution digital camera (Canon EOS 400D). A sheet of coloured A4 paper and the red plastic ball from the projected area photographs were also included for scale.
+As previously reported (\autoref{sec:hydralab-data}), the defoliated specimens were cut into sections so that they could be placed in an oven and the dry mass recorded. Before being dried, however, the stem and branch sections for three specimens were sorted into quartiles and photographed on a large white table using a high resolution digital camera (Canon EOS 400D). A sheet of coloured A4 paper and a red plastic ball of known diameter ($d = 62$~mm) were also included for scale.
+
+In this thesis, the images are analysed to obtain the total one-sided stem and branch area $A_S$. The procedure can be summarized as:
 %
-%In this study the scanned images are analysed to obtain the total one-sided stem and branch area $A_s$. The procedure can be summarized as:
-%%
-%\begin{enumerate}
-%	\item Isolate the stem pieces from the background by selectively removing certain colours  using GIMP (v2.8).
-%	\item Isolate the red plastic ball and sheet of A4 paper, again using GIMP.
-%	\item Determine the area per pixel by using the known dimensions of the red ball and the sheet of A4 paper.
-%	\item Calculate the total stem area for each quartile by multiplying the number of stem pixels by the area per pixel.
-%\end{enumerate}
-%
-%The one-sided stem area per quartile for each of the selected specimens is shown in Fig.~\ref{fig:stem-area}. The error bars indicate the minimum and maximum values calculated by using either the ball or paper derived pixel area, rather than the average of the two. The total one-sided stem area for each specimen is also given in Table~\ref{tab:stem-area}. Note that the experimental time at the CEHIPAR facilities was limited so that it was not possible to scan the stems of every specimen.
-%
-%From Table~\ref{tab:stem-area}, it can be seen that the total one-sided stem area for the poplar specimen P1 is 0.191~m\sps{2}. This is 21.7\% greater than the defoliated projected area for the same specimen ($A_{p0} = 0.157$~m\sps{2}). The projected area is lower due to some of the branches overlapping when the tree is projected onto a 2D image. Although only derived from one specimen, this relative difference can be used to estimate the defoliated projected areas for the other two specimens. Assuming a decrease of 20\%, the defoliated projected areas based on total one-sided stem areas for the alder and willow specimens A1 and S1 are $A_{p0} = 0.187$~m\sps{2} and $A_{p0} = 0.461$~m\sps{2}, respectively.
-%
-%\begin{figure}[htbp]
-%\centering
-%\includegraphics{stem-area}
-%\caption{One-sided stem area per quartile for the \alnus (A), \populus (P) and \salix (S) Hydralab specimens. Error bars show minimum and maximum values depending on pixel area definition.}
-%\label{fig:hydralab-stem-area}
-%\end{figure}
-%
-%\begin{table}[htbp]
-%\caption{Total and per-quartile one-sided stem area for the \alnus (A), \populus (P) and \salix (S) Hydralab specimens.}
-%\centering
-%\sisetup{table-format=3}
-%\begin{footnotesize}
-%\begin{tabular}{lSSS[table-format=1.4]}
-%\toprule
-%{Specimen} & {$H_1$ (\%)} & {$H_2$ (\%)} & {$A_s$ (m\sps{2})} \\ \midrule
-%A1 & 0 & 25 & 0.0239 \\
-%A1 & 25 & 50 & 0.0301 \\
-%A1 & 50 & 75 & 0.0989 \\
-%A1 & 75 & 100 & 0.0809 \\ \midrule
-% & & Total & 0.234 \\ \midrule
-%P1 & 0 & 25 & 0.0353 \\
-%P1 & 25 & 50 & 0.0736 \\
-%P1 & 50 & 75 & 0.0594 \\
-%P1 & 75 & 100 & 0.0225 \\ \midrule
-% & & Total & 0.191 \\ \midrule
-%S1 & 0 & 25 & 0.0288 \\
-%S1 & 25 & 50 & 0.09 \\
-%S1 & 50 & 75 & 0.2744 \\
-%S1 & 75 & 100 & 0.1825 \\ \midrule
-% &  & Total & 0.576 \\ \bottomrule
-%\end{tabular}
-%\end{footnotesize}
-%\label{tab:hydralab-stem-area}
-%\end{table}
+\begin{enumerate}
+	\item Isolate the stem pieces from the background by selectively removing certain colours using GIMP (v2.8).
+	\item Isolate the red plastic ball and sheet of A4 paper, again using GIMP.
+	\item Determine the area per pixel by using the known dimensions of the red ball and the sheet of A4 paper.
+	\item Calculate the total stem area for each quartile by multiplying the number of stem pixels by the area per pixel.
+\end{enumerate}
+
+The one-sided stem area per quartile for each of the selected specimens is shown in Fig.~\ref{fig:hydralab-stem-area}. The error bars indicate the minimum and maximum values calculated by using either the ball or paper derived pixel area, rather than the average of the two. The total one-sided stem area for each specimen is also given in Table~\ref{tab:hydralab-stem-area}. Note that the experimental time at the CEHIPAR facilities was limited so that it was not possible to photograph the stems of every specimen.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{specimen-As}
+\caption{One-sided stem area per quartile for the \alnus (A), \populus (P) and \salix (S) Hydralab specimens. Error bars show minimum and maximum values depending on pixel area definition.}
+\label{fig:hydralab-stem-area}
+\end{figure}
+
+\begin{table}[htbp]
+\caption{Total and per-quartile one-sided stem area for the \alnus (A), \populus (P) and \salix (S) Hydralab specimens.}
+\centering
+\sisetup{table-format=3}
+\begin{footnotesize}
+\begin{tabular}{lSSS[table-format=1.4]}
+\toprule
+{Specimen} & {$H_1$ (\%)} & {$H_2$ (\%)} & {$A_S$ (m\sps{2})} \\ \midrule
+A1 & 0 & 25 & 0.0239 \\
+A1 & 25 & 50 & 0.0301 \\
+A1 & 50 & 75 & 0.0989 \\
+A1 & 75 & 100 & 0.0809 \\ \midrule
+ & & Total & 0.234 \\ \midrule
+P1 & 0 & 25 & 0.0353 \\
+P1 & 25 & 50 & 0.0736 \\
+P1 & 50 & 75 & 0.0594 \\
+P1 & 75 & 100 & 0.0225 \\ \midrule
+ & & Total & 0.191 \\ \midrule
+S1 & 0 & 25 & 0.0288 \\
+S1 & 25 & 50 & 0.09 \\
+S1 & 50 & 75 & 0.2744 \\
+S1 & 75 & 100 & 0.1825 \\ \midrule
+ &  & Total & 0.576 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:hydralab-stem-area}
+\end{table}
+
+It can be seen from Fig.~\ref{fig:hydralab-stem-area} that the variation in stem area as derived from using either the plastic ball, the A4 sheet of paper, or an average of the two is essentially negligible. This thus shows that image processing technique used here is valid and that there is minimal error in the reported $A_S$ values.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Specimen Total Area}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-%\begin{table}[htbp]
-%\caption{Projected area in still air for the foliated \alnus (A), \populus (P) and \salix (S)  Hydralab specimens. The directions correspond to projected areas for each `face' of the specimen, with north being the projected area while towing. A dash (-) indicates data not recorded. Note that the specimens P1 and S2 are defoliated and are not included in their respective species' average.}
-%\centering
-%\sisetup{table-format=1.3}
-%\begin{footnotesize}
-%\begin{tabular}{lSSSSS}
-%\toprule
-%\multirow{2}{*}{Specimen} & {North} & {East} & {South} & {West} & {Top} \\
-% & {(m\sps{2})} & {(m\sps{2})} & {(m\sps{2})} & {(m\sps{2})} & {(m\sps{2})} \\ \midrule
-%A1 & 0.523 & 0.421 & 0.552 & 0.439 & 0.331 \\
-%A2 & 0.664 & 0.617 & 0.783 & 0.568 & 0.947 \\
-%A3 & 0.398 & {-} & 0.4 & 0.392 & 0.307 \\
-%A4 & 0.387 & 0.422 & 0.44 & 0.429 & 0.299 \\
-%A5 & 0.333 & 0.356 & 0.358 & 0.382 & 0.241 \\ \midrule
-%Average & 0.46 & 0.45 & 0.51 & 0.44 & 0.42 \\ \midrule
-%P1 & 0.159 & 0.163 & 0.155 & 0.137 & 0.068 \\
-%P2 & 0.567 & 0.721 & 0.835 & 0.63 & 1.024 \\
-%P3 & 0.269 & 0.312 & 0.382 & 0.304 & 0.185 \\
-%P4 & 0.709 & 0.703 & 0.659 & 0.681 & 0.542 \\ \midrule
-%Average & 0.52 & 0.58 & 0.63 & 0.54 & 0.58 \\ \midrule
-%S1 & 0.5 & 0.469 & 0.544 & 0.521 & 0.494 \\
-%S2 & 0.235 & 0.201 & 0.208 & 0.189 & 0.215 \\
-%S3 & 1.025 & 0.848 & 0.931 & 0.765 & 0.912 \\
-%S4 & 0.304 & 0.287 & 0.33 & 0.304 & 0.316 \\
-%S5 & 1.559 & 1.219 & 0.747 & 0.883 & 0.5 \\
-%S6 & 0.636 & 0.804 & 0.831 & 0.689 & 0.524 \\
-%S7 & 0.539 & 0.569 & 0.502 & 0.541 & 0.35 \\
-%S8 & 0.393 & 0.348 & 0.333 & 0.261 & 0.22 \\
-%S9 & 0.506 & 0.575 & 0.697 & 0.601 & 0.481 \\
-%S10 & 0.601 & 0.688 & 0.708 & 0.68 & 0.505 \\
-%S11 & 0.41 & 0.265 & 0.277 & 0.278 & 0.223 \\
-%S12 & 0.28 & 0.459 & 0.374 & 0.45 & 0.282 \\ \midrule
-%Average & 0.61 & 0.59 & 0.57 & 0.54 & 0.44 \\ \bottomrule
-%\end{tabular}
-%\end{footnotesize}
-%\label{tab:hydralab-Ap}
-%\end{table}
+In addition to the photographs of the stems, the trees were photographed in still air before drag force testing. The procedure can be summarized as:
 %
-%
-%
-%In addition to the measurement of dimensions, the specimens were photographed so that their projected area in still air could be determined. The procedure can be summarized as:
-%%
-%\begin{enumerate}
-%	\item The specimen's stem was securely tied to a metal stand, with the tree orientated such that a red arrow on one of the stand's four bases corresponded to the direction in which the specimen was later towed.
-%	\item The stand was then placed directly in front of a large white sheet in order to obscure any background items.
-%	\item A red plastic ball of known diameter (62~mm) was then attached to the top of a tripod and positioned next to the specimen.
-%	\item The specimen was then photographed using a high resolution digital camera (Canon EOS 400D) and the stand rotated by 90 degrees until each `face' and the plan view had been photographed.
-%\end{enumerate}
-%
-%This was carried out for all of the foliated trees, except for the poplar specimen P1 and the willow specimen S2 which were photographed in a defoliated state. The procedure used here to calculate the projected area of the specimens from the images is as follows:
-%%
-%\begin{enumerate}
-%	\item Isolate the specimen from the background / foreground by selectively removing certain colours and regions using GIMP (v2.8).
-%	\item Isolate the red plastic ball from the rest of the image, again using GIMP.
-%	\item Determine area per pixel using the known diameter of the red ball.
-%	\item Count the number of tree pixels using ImageMagick (v6.8) and multiply by the area per pixel to generate the total projected area in still air.
-%\end{enumerate}
-%
-%The projected areas for each of the four `faces' (here termed north, east, south, and west, with north being the projected area while towing) and the plan view are presented in Table~\ref{tab:hydralab-Ap}. In order to minimize any uncertainty introduced during the image analysis, the average of the north and south projected areas is used hereafter as the reference projected area, denoted $A_{p0}$. The values for $A_{p0}$ are shown in Fig.~\ref{fig:hydralab-Ap0}, along with the north and south projected areas.
-%
-%\begin{figure}[htbp]
-%\centering
-%\includegraphics{specimen-Ap}
-%\caption{Minimum, maximum, and average of the north and south projected areas in still air for the foliated \alnus (A), \populus (P) and \salix (S) Hydralab specimens. Note that the specimens P1 and S2 are defoliated and are not included in their species average.}
-%\label{fig:hydralab-Ap0}
-%\end{figure}
-%
-%The cumulative vertical distribution of the projected area over the specimens' height can also be calculated. This is achieved by splitting the processed image of each specimen into sub-images of equal height and counting the number of tree pixels within each segment. In this case the images are split into 20 sections to provide projected areas at 5\% increments of the total height. The resulting distributions are illustrated in Fig.~\ref{fig:Ap-vs-height} for each of the species.
-%
-%\begin{figure}[htbp]
-%\centering
-%\subfloat{\label{fig:Ap-vs-height-alnus}\includegraphics{Ap-vs-height-alnus}}
-%\hfill
-%\subfloat{\label{fig:Ap-vs-height-populus}\includegraphics{Ap-vs-height-populus}}
-%\\
-%\hfill
-%\subfloat{\label{fig:Ap-vs-height-salix}\includegraphics{Ap-vs-height-salix}}
-%\hfill{}
-%\caption{Cumulative vertical distribution of foliated projected area in still air for the: (a) alder; (b) poplar; and (c) willow specimens. The defoliated specimens P1 and S2 are denoted using squares and are not included in the lines of best fit calculations.}
-%\label{fig:Ap-vs-height}
-%\end{figure}
-%
-%As might be expected, the cumulative projected areas do not follow a linear trend with increasing percentage height due to the roughly oval profile of the specimens. The lines of best fit shown in Figs.~\ref{fig:Ap-vs-height-alnus}--\ref{fig:Ap-vs-height-salix} are based on a sigmoid function of the form:
-%%
-%\begin{equation}
-%f(x) = A + \frac{B - A}{1 + \exp\left[(x-C)/D\right]}
-%\end{equation}
-%%
-%where $A$, $B$, $C$, and $D$ are coefficients to be found via regression. The values for these regression coefficients, along with the coefficients of determination, are presented in Table~\ref{tab:Ap-vs-height-params} for each of the species.
-%
-%\begin{table}[htbp]
-%\caption{Regression parameters for the lines of best fit describing the cumulative vertical distribution of projected area for the foliated specimens in each species. The specimens varied in height from 1.8~m to 4.1~m, with an average of 2.9~m.}
-%\centering
-%\sisetup{table-format=2.1}
-%\begin{footnotesize}
-%\begin{tabular}{lS[table-format=3.1]S[table-format=-2.1]SSS[table-format=1.3]}
-%\toprule
-%{Species} & {A} & {B} & {C} & {D} & {$R^2$} \\ \midrule
-%\alnus & 101.1 & -12.4 & 32.7 & 15.6 & 0.933 \\
-%\populus & 101.2 & -6.5 & 38.3 & 13.9 & 0.991 \\
-%\salix & 100.3 & -4.6 & 36.2 & 11.7 & 0.957 \\ \bottomrule
-%\end{tabular}
-%\end{footnotesize}
-%\label{tab:Ap-vs-height-params}
-%\end{table}
+\begin{enumerate}
+	\item The specimen's stem was securely tied to a metal stand, with the tree orientated such that a red arrow on one of the stand's four bases corresponded to the direction in which the specimen was later towed.
+	\item The stand was then placed directly in front of a large white sheet in order to obscure any background items.
+	\item A red plastic ball of known diameter (62~mm) was then attached to the top of a tripod and positioned next to the specimen.
+	\item The specimen was then photographed using a high resolution digital camera (Canon EOS 400D) and the stand rotated by 90 degrees until each `face' and the plan view had been photographed.
+\end{enumerate}
 
+This was carried out for all of the foliated trees, except for the poplar specimen P1 and the willow specimen S2 which were photographed in a defoliated state. The procedure used here to calculate the projected area of the specimens from the images is as follows:
+%
+\begin{enumerate}
+	\item Isolate the specimen from the background / foreground by selectively removing certain colours and regions using GIMP (v2.8).
+	\item Isolate the red plastic ball from the rest of the image, again using GIMP.
+	\item Determine area per pixel using the known diameter of the red ball.
+	\item Count the number of tree pixels using ImageMagick (v6.8) and multiply by the area per pixel to generate the total projected area in still air.
+\end{enumerate}
+
+The projected areas for each of the four `faces' (here termed north, east, south, and west, with north being the projected area while towing) and the plan view are presented in Table~\ref{tab:hydralab-Ap}.
+
+\begin{table}[htbp]
+\caption{Projected area in still air for the foliated \alnus (A), \populus (P) and \salix (S) Hydralab specimens. The directions correspond to projected areas for each `face' of the specimen, with north being the projected area while towing. A dash (-) indicates data not recorded. Note that the specimens P1 and S2 are defoliated and are not included in their respective species' average.}
+\centering
+\sisetup{table-format=1.3}
+\begin{footnotesize}
+\begin{tabular}{lSSSSS}
+\toprule
+ & {North} & {East} & {South} & {West} & {Top} \\
+{Specimen} & {(m\sps{2})} & {(m\sps{2})} & {(m\sps{2})} & {(m\sps{2})} & {(m\sps{2})} \\ \midrule
+A1 & 0.523 & 0.421 & 0.552 & 0.439 & 0.331 \\
+A2 & 0.664 & 0.617 & 0.783 & 0.568 & 0.947 \\
+A3 & 0.398 & {-} & 0.4 & 0.392 & 0.307 \\
+A4 & 0.387 & 0.422 & 0.44 & 0.429 & 0.299 \\
+A5 & 0.333 & 0.356 & 0.358 & 0.382 & 0.241 \\ \midrule
+Average & 0.46 & 0.45 & 0.51 & 0.44 & 0.42 \\ \midrule
+P1~\textsuperscript{a} & 0.159 & 0.163 & 0.155 & 0.137 & 0.068 \\
+P2 & 0.567 & 0.721 & 0.835 & 0.63 & 1.024 \\
+P3 & 0.269 & 0.312 & 0.382 & 0.304 & 0.185 \\
+P4 & 0.709 & 0.703 & 0.659 & 0.681 & 0.542 \\ \midrule
+Average & 0.52 & 0.58 & 0.63 & 0.54 & 0.58 \\ \midrule
+S1 & 0.5 & 0.469 & 0.544 & 0.521 & 0.494 \\
+S2~\textsuperscript{a} & 0.235 & 0.201 & 0.208 & 0.189 & 0.215 \\
+S3 & 1.025 & 0.848 & 0.931 & 0.765 & 0.912 \\
+S4 & 0.304 & 0.287 & 0.33 & 0.304 & 0.316 \\
+S5 & 1.559 & 1.219 & 0.747 & 0.883 & 0.5 \\
+S6 & 0.636 & 0.804 & 0.831 & 0.689 & 0.524 \\
+S7 & 0.539 & 0.569 & 0.502 & 0.541 & 0.35 \\
+S8 & 0.393 & 0.348 & 0.333 & 0.261 & 0.22 \\
+S9 & 0.506 & 0.575 & 0.697 & 0.601 & 0.481 \\
+S10 & 0.601 & 0.688 & 0.708 & 0.68 & 0.505 \\
+S11 & 0.41 & 0.265 & 0.277 & 0.278 & 0.223 \\
+S12 & 0.28 & 0.459 & 0.374 & 0.45 & 0.282 \\ \midrule
+Average & 0.61 & 0.59 & 0.57 & 0.54 & 0.44 \\ \bottomrule \addlinespace
+\multicolumn{6}{l}{\textsuperscript{a} Defoliated specimens (not included in species-average).}
+\end{tabular}
+\end{footnotesize}
+\label{tab:hydralab-Ap}
+\end{table}
+
+Theoretically, the north and south projected areas should be equal; however, errors may be introduced in the programmatic isolation of the tree pixels from the foreground / background image. This is visualized in Fig.~\ref{fig:hydralab-Ap0}, where the projected areas for the north, south and an average of the two are presented for each Hydralab specimen.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{specimen-Ap}
+\caption{Minimum, maximum, and average of the north and south projected areas in still air for the foliated \alnus (A), \populus (P) and \salix (S) Hydralab specimens. Note that the specimens P1 and S2 are defoliated.}
+\label{fig:hydralab-Ap0}
+\end{figure}
+
+It can be seen from Fig.~\ref{fig:hydralab-Ap0} that, for most specimens, the north and south projected areas are in good agreement. However, for a couple of the specimens, namely the poplar P2 and the willows S5, S6 and S9, there is more significant divergence. Therefore, in order to minimize any uncertainty introduced during the image analysis, the average of the north and south projected areas, denoted $A_{p0}$, is used hereafter as the reference projected area in still air.
+
+Before presenting the values for $A_{p0}$, it is interesting to note that the total one-sided stem area for the poplar specimen P1 ($A_S = 0.191$~m\sps{2}; see Table~\ref{tab:hydralab-stem-area}) is 21.7\% greater than the defoliated projected area for the same specimen ($A_{p0} = 0.157$~m\sps{2}). The projected area is lower due to some of the branches overlapping when the tree is projected onto a 2D image. Although only derived from one specimen, this relative difference can be used to estimate the defoliated projected areas for the other two specimens for which stem areas were measured: the alder and willow specimens A1 and S1, respectively. The values for $A_{p0}$ are presented in Table~\ref{tab:hydralab-Ap0} for the foliated and defoliated specimens.
+
+\begin{table}[htbp]
+\caption{Foliated and defoliated projected areas in still air for the \alnus (A), \populus (P) and \salix (S) Hydralab specimens. A dash (-) indicates data not recorded.}
+\centering
+\sisetup{table-format=1.3}
+\begin{footnotesize}
+\begin{tabular}{lSS}
+\toprule
+ & {Foliated} & {Defoliated} \\
+{Specimen} & {$A_{p0}$ (m\sps{2})} & {$A_{p0}$ (m\sps{2})} \\ \midrule
+A1 & 0.538 & 0.187~\textsuperscript{a} \\
+A2 & 0.723 & {-} \\
+A3 & 0.399 & {-} \\
+A4 & 0.414 & {-} \\
+A5 & 0.346 & {-} \\ \midrule
+Average & 0.484 & 0.187 \\ \midrule
+P1 & {-} & 0.157 \\
+P2 & 0.701 & {-} \\
+P3 & 0.325 & {-} \\
+P4 & 0.684 & {-} \\ \midrule
+Average & 0.57 & 0.157 \\ \midrule
+S1 & 0.522 & 0.461~\textsuperscript{a} \\
+S2 & {-} & 0.221 \\
+S3 & 0.978 & {-} \\
+S4 & 0.317 & {-} \\
+S5 & 1.153 & {-} \\
+S6 & 0.734 & {-} \\
+S7 & 0.52 & {-} \\
+S8 & 0.363 & {-} \\
+S9 & 0.601 & {-} \\
+S10 & 0.654 & {-} \\
+S11 & 0.343 & {-} \\
+S12 & 0.327 & {-} \\ \midrule
+Average & 0.592 & 0.341 \\ \bottomrule \addlinespace
+\multicolumn{3}{p{5cm}}{\textsuperscript{a} Projected area estimated from total one-sided stem area.}
+\end{tabular}
+\end{footnotesize}
+\label{tab:hydralab-Ap0}
+\end{table}
+
+While it is informative to know the total projected area in still air, it is often important when modelling vegetation to know how the projected area is distributed over the specimens' height so that non-submerged cases may also be modelled. In previous studies where the exact distribution is unknown, it has been assumed that this variation is linear \citep{Jarvela-04a, Aberle-13}.
+
+In this study, the exact distribution of the projected area over the specimens' height can be calculated directly. This is achieved by splitting the processed image of each specimen into sub-images of equal height and counting the number of tree pixels within each segment. In this case the images are split into 20 sections to provide projected areas at 5\% increments of the total height. The resulting distributions are illustrated in Fig.~\ref{fig:Ap-vs-height} for each of the species.
+
+\begin{figure}[htbp]
+\centering
+\subfloat{\label{fig:Ap-vs-height-alnus}\includegraphics{Ap-vs-height-alnus}}
+\hfill
+\subfloat{\label{fig:Ap-vs-height-populus}\includegraphics{Ap-vs-height-populus}}
+\\
+\hfill
+\subfloat{\label{fig:Ap-vs-height-salix}\includegraphics{Ap-vs-height-salix}}
+\hfill{}
+\caption{Cumulative vertical distribution of foliated projected area in still air for the: (a) \alnus; (b) \populus; and (c) \salix Hydralab specimens. The defoliated specimens P1 and S2 are denoted using squares and are not included in the lines of best fit calculations.}
+\label{fig:Ap-vs-height}
+\end{figure}
+
+As might be expected, the cumulative projected areas do not follow a linear trend with increasing percentage height due to the roughly oval profile of the specimens. The lines of best fit shown in Figs.~\ref{fig:Ap-vs-height-alnus}--\ref{fig:Ap-vs-height-salix} are based on a sigmoid function of the form:
+%
+\begin{equation}
+f(x) = A + \frac{B - A}{1 + \exp\left[(x-C)/D\right]}
+\end{equation}
+%
+where $A$, $B$, $C$, and $D$ are coefficients to be found via regression. The values for these regression coefficients, along with the coefficients of determination, are presented in Table~\ref{tab:Ap-vs-height-params} for each of the species.
+
+\begin{table}[htbp]
+\caption{Regression parameters for the lines of best fit describing the cumulative vertical distribution of projected area for the foliated specimens in each species.}
+\centering
+\sisetup{table-format=2.1}
+\begin{footnotesize}
+\begin{tabular}{lS[table-format=3.1]S[table-format=-2.1]SSS[table-format=1.3]}
+\toprule
+{Species} & {A} & {B} & {C} & {D} & {$R^2$} \\ \midrule
+\alnus & 101.1 & -12.4 & 32.7 & 15.6 & 0.933 \\
+\populus & 101.2 & -6.5 & 38.3 & 13.9 & 0.991 \\
+\salix & 100.3 & -4.6 & 36.2 & 11.7 & 0.957 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:Ap-vs-height-params}
+\end{table}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
