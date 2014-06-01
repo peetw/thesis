@@ -15,6 +15,9 @@
 .depend
 *.fdb_latexmk
 
+# LibreOffice backup files
+.~lock.*
+
 # Auto-generated data files
 ~*.csv
 
