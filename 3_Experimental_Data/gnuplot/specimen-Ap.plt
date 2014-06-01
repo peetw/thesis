@@ -17,7 +17,7 @@ set xrange [0:24]
 set xtics rotate by -45 scale 0.5 font ",18"
 set ytics 0.4 scale 0.5
 set key left Left reverse box lw 0.5 height 0.25 width -1 noautotitle
-set pointsize 0.7
+set pointsize 0.6
 
 ##################################################################################################################
 # PLOT
