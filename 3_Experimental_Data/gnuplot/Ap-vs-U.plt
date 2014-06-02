@@ -16,8 +16,8 @@ set macro
 set terminal pdfcairo monochrome enhanced dashed size 5.2,2.5 font "NimbusRomNo9L-Regu,22" fontscale 0.4
 set xlabel "{/NimbusRomNo9L-ReguItal U} (m s^{-1})" offset 0,0.5
 set xrange [0:3]
-set xtics 1 scale 0.5 font ",20"
-set ytics scale 0.5 font ",20"
+set xtics 1 scale 0.5 font ",18"
+set ytics scale 0.5 font ",18"
 set bmargin 3
 set rmargin 2
 
