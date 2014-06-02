@@ -4,7 +4,7 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-In this section, the photographs and videos of the Hydralab specimens are analysed to determine the specimens' projected areas, both in still air and during drag force testing. Quantifying exactly how the projected area varies with flow velocity is important as it allows the rate of the specimens' reconfiguration in response to increasing flow velocity to be investigated.
+In this section, the photographs and videos of the Hydralab trees are analysed to determine the specimens' projected areas, both in still air and during drag force testing. Quantifying exactly how the projected area varies with flow velocity is important as it allows the rate of the specimens' reconfiguration in response to increasing flow velocity to be investigated.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -225,28 +225,106 @@ where $A$, $B$, $C$, and $D$ are coefficients to be found via regression. The va
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Variation with Towing Velocity} %(merge front and rear camera subsections)
+\subsection{Variation with Towing Velocity}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+In conjunction with the photographs of the Hydralab specimens in still air, video footage of the trees during the drag force towing tests was also recorded. Underwater cameras were mounted to the towing carriage, such that one was positioned 3~m perpendicular to the specimens, while the other was attached 5~m ahead of the towing carriage (see Fig.~\ref{fig:towing-tank-schematic}). This provides side and front / rear facing footage of the specimens under hydrodynamic loading at varying towing velocities.
 
+In this section, the front- and rear-facing towing tank videos are analysed to obtain the variation in projected area with towing velocity. The procedure used here for processing the videos can be summarized as:
+%
+\begin{enumerate}
+	\item For each test run video, a frame is taken at the start of the run when the carriage is stationary and then further separate frames are taken at each tested velocity. The frames are only taken once the specimen is observed to have finished reconfiguring due to the towing velocity increase.
+	\item The video frames are then cropped to a rectangle, enclosing only the specimen as bounded by the water surface.
+	\item To reduce pixel noise caused by the low resolution and sensitivity of the underwater camera, an anisotropic bilateral filter is applied using G'MIC (v1.5.5).
+	\item High frequency `contours' are then obtained by splitting the images into low and high frequencies based on a smoothness parameter, again using G'MIC.
+	\item The outline of the specimen at each velocity is then determined by running an edge detection algorithm with a Sobel operator on the high frequency contours using GIMP (v2.8).
+	\item The resulting outlines are then converted to binary images based on a brightness threshold, again using GIMP.
+	\item An `erode' and `dilate' pass is next applied using G'MIC in order to fill any discontinuities in the specimen areas.
+	\item Finally, a particle analysis is performed using ImageJ (v1.47) and any regions not contiguous with the main specimen are removed.
+\end{enumerate}
+
+The fully automated method described above produces binary (\ie black and white) images where the black pixels represent the pixels occupied by the tree. As an example, the cropped raw and processed stills for each velocity from the footage for a single backwards-travelling run are presented in Fig.~\ref{fig:vid-front-S1}.
+
+\begin{figure}[htbp]
+\centering
+\setkeys{Gin}{height=0.15\textheight}
+\subfloat[$U = 0$~\mps]{\label{fig:vid-front-S1-0-000}\includegraphics{vid-front-S1-0-000}}
+\hfill
+\subfloat[$U = 0.25$~\mps]{\label{fig:vid-front-S1-0-250}\includegraphics{vid-front-S1-0-250}}
+\\
+\subfloat[$U = 0.5$~\mps]{\label{fig:vid-front-S1-0-500}\includegraphics{vid-front-S1-0-500}}
+\hfill
+\subfloat[$U = 0.75$~\mps]{\label{fig:vid-front-S1-0-750}\includegraphics{vid-front-S1-0-750}}
+\\
+\subfloat[$U = 1$~\mps]{\label{fig:vid-front-S1-1-000}\includegraphics{vid-front-S1-1-000}}
+\hfill
+\subfloat[$U = 1.25$~\mps]{\label{fig:vid-front-S1-1-250}\includegraphics{vid-front-S1-1-250}}
+\\
+\subfloat[$U = 1.5$~\mps]{\label{fig:vid-front-S1-1-500}\includegraphics{vid-front-S1-1-500}}
+\hfill
+\subfloat[$U = 1.75$~\mps]{\label{fig:vid-front-S1-1-750}\includegraphics{vid-front-S1-1-750}}
+\caption{Raw and processed frames at each velocity for a single test run of the foliated willow specimen S1. The camera was positioned in front of the specimen as it was towed.}
+\label{fig:vid-front-S1}
+\end{figure}
+
+As opposed to the image analysis in the previous section, where the area per pixel could be determined, there was no object to provide dimensional scale in the video footage. Therefore, the sum of black (tree) pixels in each binary image is compared to the pixel sum for the still condition to provide the percentage reduction in projected area at each velocity. Combined with the initial projected area in still air $A_{p0}$ (Table~\ref{tab:hydralab-Ap0}), the projected area $A_p$ at each velocity can also be calculated.
+
+It should be noted that during initial testing on the foliated willow specimen S1, it was observed that there was a variation of up to 2.66\% in the measured drag force due to wake effects caused by the front-facing camera \citep{Xavier-09}. Therefore, the camera was removed from its mounting in all other tests where the carriage travelled in a backwards direction. In this study, however, the front-facing footage for the S1 specimen is analysed regardless as the observed variation of up to 2.66\% is deemed to be within acceptable limits.
+
+The majority of the video footage obtained during the drag force towing tests at the CEHIPAR facilities was recorded from behind, \ie the deformation of the rear face of the specimen was captured. Theoretically, two projections (separated by 180\degrees) of a 3D object onto a 2D plane should provide identical areas. However, during video processing, it was noticed that some specimens were deforming and deflecting to such a degree that their proximity to the camera was causing them to either be exaggerated in size or to move out of shot. Unfortunately the focal length of the underwater camera is not known and therefore no allowance can be made for the distortion effects caused by those specimens that move particularly close to the camera. The following analysis focuses on those specimens where the whole specimen is visible and the camera-distance distortion is minimal.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Foliated}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+Following the procedure detailed above, the variation in projected area with towing velocity is determined for the foliated specimens. A number of artefacts in the video stills, such as patches of bright light from overhead windows, had to be removed manually. The resulting variations are presented in Fig.~\ref{fig:Ap-vs-U-fol}.
 
+\begin{figure}[htbp]
+\centering
+\includegraphics{Ap-vs-U-fol}
+\caption{Variation in: (a) percentage; and (b) absolute projected area with velocity for the foliated specimens.}
+\label{fig:Ap-vs-U-fol}
+\end{figure}
+
+From inspection of Fig.~\ref{fig:Ap-vs-U-fol}, it appears that the specimens' responses can be split into three regions based on the rate of reduction in the projected area. At the lowest velocities ($U < 0.25$~\mps), there is minimal reduction and the specimens may be thought of as `rigid'. As the velocity and thus drag force increases, the specimens undergoes significant reconfiguration and by $U = 1$~\mps the projected area is around 50\% to 70\% its original value. Above this velocity, the rate of reduction slows again as the majority of the specimens' reconfiguration is complete, with the projected area only decreasing by around a further 20\% from $U = 1$~\mps to $U = 2$~\mps.
+
+To the author's knowledge, this is the first time that the variation in projected area with flow velocity has been determined for fully submerged full-scale trees. However, \citet{Vollsinger-05} were able to determine such variation for full-scale trees in a wind tunnel. The authors tested foliated specimens of \textit{Populus trichocarpa} (black cottonwood), \textit{Alnus rubra} (red alder) and \textit{Betula papyrifera} (paper birch) for velocities of 4~\mps to 20~\mps and recorded the projected area at each velocity. A similar `three region' pattern to that shown in Fig.~\ref{fig:Ap-vs-U-fol} was observed for the alder and cottonwood trees, with minimal reduction in $A_p$ for $U < 5$~\mps, a rapid reduction in $A_p$ for $5 < U < 12$~\mps, and then a less rapid reduction in $A_p$ for $U > 12$~\mps. However, by a wind velocity of $U = 20$~\mps the trees had reached a greater level of reconfiguration (20\% to 38\%) than those tested in this thesis (Fig.~\ref{fig:Ap-vs-U-fol}). It is also interesting to note that the projected area for the paper birch trees decreased rapidly, even at the lowest velocity tested, perhaps suggesting that the birch specimens were more flexible.
+
+The variation in $A_p$ with towing velocity was also measured by \citet{Vastila-13} for stands of foliated \textit{Populus nigra} (black poplar) branches. The branches were tested in fully submerged conditions at velocities of 0.1~\mps to 0.61~\mps. Although the velocities are much lower than those tested for the Hydralab specimens in this thesis, the variation follows a similar pattern to that in Fig.~\ref{fig:Ap-vs-U-fol} due to the branches being more flexible.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Defoliated}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+The analysis of the video footage for the defoliated specimens posed a greater challenge, as the poor resolution ($340 \times 570$ pixels) and contrast of the video made it difficult to detect the edges of the specimens using the algorithm described above. Therefore, the outlines for those specimens where the defoliated projected area is known (P1 and S2) or can be estimated (A1 and S1; see Table~\ref{tab:hydralab-Ap0}) were manually traced using image processing software. Other specimens were not processed in this manner due to time constraints. The resulting variations in projected area with towing velocity for the aforementioned defoliated specimens are presented in Fig.~\ref{fig:Ap-vs-U-defol}.
 
+\begin{figure}[htbp]
+\centering
+\includegraphics{Ap-vs-U-defol}
+\caption{Variation in: (a) percentage; and (b) absolute projected area with velocity for the defoliated specimens.}
+\label{fig:Ap-vs-U-defol}
+\end{figure}
+
+It can be seen from Fig.~\ref{fig:Ap-vs-U-defol} that the general trend in the reduction in projected area can be characterized in a similar manner to the three regions discussed for the foliated specimens (Fig.~\ref{fig:Ap-vs-U-fol}). The poplar specimen P1, however, exhibits slightly different behaviour in that it remains less deformed at lower velocities and only starts to significantly reduce in projected area at $U \approx 0.5$~\mps. It also deforms less overall, with the magnitude of the reduction in projected area at each velocity being lower than the other defoliated specimens. This is most likely due to the specimen being stiffer and more resistant to deformation, as seen in the higher flexural rigidity values recorded for the poplar specimens compared to the alder and willow specimens (see Table~\ref{tab:hydralab-stiffness}).
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Impact of Foliage}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+The impact of foliage on the reconfiguration of the trees can be examined by comparing the rate of reduction in the projected area for the two specimens for which there is both foliated and defoliated data (A1 and S1). The foliated and defoliated variations are presented simultaneously in Fig.~\ref{fig:Ap-vs-U-fol-defol}.
 
+\begin{figure}[htbp]
+\centering
+\includegraphics{Ap-vs-U-fol-defol}
+\caption{Impact of foliage on the variation in: (a) percentage; and (b) absolute projected area with velocity for the selected specimens.}
+\label{fig:Ap-vs-U-fol-defol}
+\end{figure}
+
+It can be seen from Fig.~\ref{fig:Ap-vs-U-fol-defol} that, for the alder specimen A1, the rate of reduction in projected area with towing velocity is greater when it is foliated. This is to be expected since the foliage will increase in total drag force at a given velocity (see Fig.~\ref{fig:foliage-drag}) and thus cause greater reconfiguration.
+
+In the case of the willow specimen S1, however, the rate of reduction in projected area appears to be more similar between the foliated and defoliated states. This may seem contradictory, but is most likely due to the fact that the S1 specimen was tested during the early stages of the Hydralab experimental study and was thus not as foliated. This can be quantified by calculating the leaf to wood volume ratio $V_L / V_S$ for the two specimens (see Tables~\ref{tab:hydralab-mass-leaf} and \ref{tab:hydralab-mass-wood} for $V_L$ and $V_S$, respectively). For the alder specimen A1 this ratio is 15.9\%, while for the willow specimen S1 it is just 4.4\%, thus confirming that it had a substantially lower level of foliation.
+
+It is also interesting to note that, for both foliage states, the rate of reduction in projected area with towing velocity is greater for the alder specimen A1 (Fig.~\ref{fig:Ap-vs-U-fol-defol}). This suggests that it is more flexible and prone to deformation than the willow specimen S1. Although bending stiffness data is not available for the S1 specimen, the flexural rigidity value for the A1 specimen is indeed roughly two-thirds the willows' overall average (Table~\ref{tab:hydralab-stiffness}).
