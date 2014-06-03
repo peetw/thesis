@@ -13,6 +13,48 @@ In this section, the photographs and videos of the Hydralab trees are analysed t
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Specimen Leaf Area}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+Once the specimens had been drag force tested in a foliated state, the leaves and buds were removed so that the specimens could be tested in a defoliated state (\autoref{sec:hydralab-data}). During this defoliating process, the leaves and buds were collected so that their physical properties, such as wet and dry mass, volume and density, could be recorded (Table~\ref{tab:hydralab-mass-leaf}). In addition to these properties, the leaves from a selection of specimens were scanned using an A4 digital scanner, with the leaves pressed flat and not overlapping \citep{Weissteiner-09}. Not all specimens were chosen to have their leaves scanned due to time constraints at the experimental facilities.
+
+Due to the large sizes of the trees, only 100 leaves were scanned for each selected tree. The dry masses $M^{100}_{L,d}$ were also recorded for those 100 leaves. This enables the specific leaf area (SLA) to be calculated as the ratio of the one-sided area per 100 leaves to their dry mass, \ie $A^{100}_L / M^{100}_{L,d}$. Combining the SLA values with the measurements for the total dry leaf masses $M_{L,d}$ (Table~\ref{tab:hydralab-mass-leaf}) thus allows the total one-sided leaf areas $A_L$ to be estimated. In this study, the procedure used to analyse the scanned images and calculate $A_L$ can be summarized as:
+%
+\begin{enumerate}
+	\item Isolate the leaf pixels from the background by selectively removing certain colours using GIMP (v2.8).
+	\item Determine the area per pixel by using the known dimensions of the scanned image (A4).
+	\item Calculate $A^{100}_L$ by multiplying the number of leaf pixels by the area per pixel.
+	\item Calculate the specific leaf area as the ratio of the one-sided area to the dry mass for each set of 100 leaves, \ie $\textnormal{SLA} = A^{100}_L / M^{100}_{L,d}$.
+	\item Calculate the total one-sided leaf area by multiplying the SLA by the total dry leaf mass, \ie $A_L = \textnormal{SLA} \times M_{L,d}$.
+\end{enumerate}
+
+The resulting one-sided leaf areas for the selected specimens are presented in Table~\ref{tab:hydralab-leaf-area}. Unfortunately the dry mass of the 100 leaves for the alder specimen A3 was not recorded and therefore an equivalent total one-sided leaf area cannot be computed.
+
+\begin{table}[htbp]
+\caption{Total one-sided leaf area for the \alnus (A), \populus (P) and \salix (S) Hydralab specimens. The one-sided area and dry mass per 100 leaves are also given.}
+\centering
+\sisetup{table-format=1.3}
+\begin{footnotesize}
+\begin{tabular}{lSS[table-format=1.2]S}
+\toprule
+Specimen & {$A^{100}_L$ (m\sps{2})} & {$M^{100}_{L,d}$ (g)} & {$A_L$ (m\sps{2})} \\ \midrule
+A1 & 0.065 & 2.59 & 0.797 \\
+A2 & 0.1 & 4.8 & 0.998 \\
+A3 & 0.118 & {-} & {-} \\
+A4 & 0.082 & 3.33 & 0.735 \\
+A5 & 0.09 & 3.45 & 0.576 \\ \addlinespace
+P2 & 0.048 & 1.6 & 1.086 \\
+P3 & 0.052 & 2.05 & 0.408 \\
+P4 & 0.066 & 3.7 & 1.201 \\ \addlinespace
+S4 & 0.01 & 0.48 & 0.692 \\
+S7 & 0.014 & 0.45 & 1.29 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:hydralab-leaf-area}
+\end{table}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Specimen Stem Area}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
