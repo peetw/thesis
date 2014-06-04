@@ -63,7 +63,7 @@ clean-extra:
 
 # Remove gnuplot plots and converted images
 clean-imgs:
-	$(RM) $(GNU_PDF)
+	$(RM) $(GNU_OUT)
 	$(RM) $(SVG_PDF)
 
 # Remove all generated files
