@@ -4,12 +4,23 @@
 # SETTINGS
 ######################################################################################################################################
 
-set terminal pdfcairo monochrome enhanced dashed size 5,7.5 font "NimbusRomNo9L-Regu,22" fontscale 0.4
-
+# Datafiles
 DATA = "../data/F-vs-U.csv"
-set datafile separator ","
 
+# CSV input and macros
+set datafile separator comma
 set macro
+
+# Plot options
+set terminal pdfcairo monochrome enhanced dashed size 5,7.5 font "NimbusRomNo9L-Regu,22" fontscale 0.4
+set linetype 1 pt 1
+set linetype 2 pt 2
+set linetype 3 pt 3
+set linetype 4 pt 4
+set linetype 5 pt 6
+set linetype 6 pt 8
+set linetype 7 pt 10
+set linetype 8 pt 12
 
 RESET = 'set xlabel "{/NimbusRomNo9L-ReguItal U} (m s^{-1})"; \
 	set ylabel "{/NimbusRomNo9L-ReguItal F} (N)"; \
@@ -34,15 +45,6 @@ SET_KEY = 'set origin 0,0.9; \
 	unset ytics; \
 	unset border; \
 	unset label 1'
-
-set linetype 1 pt 1
-set linetype 2 pt 2
-set linetype 3 pt 3
-set linetype 4 pt 4
-set linetype 5 pt 6
-set linetype 6 pt 8
-set linetype 7 pt 10
-set linetype 8 pt 12
 
 
 ######################################################################################################################################

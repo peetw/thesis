@@ -6,7 +6,7 @@
 
 # Filenames and variables
 DATA = "../data/F-vs-U.csv"
-DATA_LWI = "../data/LWI-F-vs-U.csv"
+LWI_DATA = "../data/LWI-F-vs-U.csv"
 
 # CSV input and macro
 set datafile separator comma
@@ -47,7 +47,7 @@ SET_DEFOL = 'unset ylabel; \
 	set key horizontal Left reverse box lw 0.5 height 0.75 width 1 samplen 3 maxcols 2 noautotitle font ",16"'
 
 # Functions
-RHO = 1000
+RHO = 1000.0
 CdAp(U,F) = 2 * F / (RHO * U**2)
 
 
@@ -142,14 +142,14 @@ set ytics 0.01
 # Partially submerged
 @SET_FOL
 
-plot	DATA_LWI u 1:(CdAp($1,$2)) lt 1 pt 1, \
-		DATA_LWI u 5:(CdAp($5,$6)) lt 3 pt 4, \
-		DATA_LWI u 9:(CdAp($9,$10)) lt 4 pt 6
+plot	LWI_DATA u 1:(CdAp($1,$2)) lt 1 pt 1, \
+		LWI_DATA u 5:(CdAp($5,$6)) lt 3 pt 4, \
+		LWI_DATA u 9:(CdAp($9,$10)) lt 4 pt 6
 
 # Fully submerged
 @SET_DEFOL
 set key maxcols 1 width 2
 
-plot	DATA_LWI u 3:(CdAp($3,$4)) lt 1 pt 1 t "WN", \
-		DATA_LWI u 7:(CdAp($7,$8)) lt 3 pt 4 t "PN", \
-		DATA_LWI u 11:(CdAp($11,$12)) lt 4 pt 6 t "PA"
+plot	LWI_DATA u 3:(CdAp($3,$4)) lt 1 pt 1 t "WN", \
+		LWI_DATA u 7:(CdAp($7,$8)) lt 3 pt 4 t "PN", \
+		LWI_DATA u 11:(CdAp($11,$12)) lt 4 pt 6 t "PA"

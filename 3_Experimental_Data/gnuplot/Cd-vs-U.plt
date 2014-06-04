@@ -5,8 +5,8 @@
 ##################################################################################################################
 
 # Filenames and variables
-DATA_FOL = "../data/Ap-Cd-fol.csv"
-DATA_DEFOL = "../data/Ap-Cd-defol.csv"
+FOL_DATA = "../data/Ap-Cd-fol.csv"
+DEFOL_DATA = "../data/Ap-Cd-defol.csv"
 
 # CSV input
 set datafile separator comma
@@ -40,7 +40,7 @@ set pointsize 0.6
 set output "../images/Cd-vs-U-fol.pdf"
 set key maxrows 3
 
-plot for [idx in "A1 A3 A5 S1 S4 S6"] DATA_FOL index idx u 1:4 t idx
+plot for [idx in "A1 A3 A5 S1 S4 S6"] FOL_DATA index idx u 1:4 t idx
 
 
 ##################################################################################################################
@@ -50,7 +50,7 @@ plot for [idx in "A1 A3 A5 S1 S4 S6"] DATA_FOL index idx u 1:4 t idx
 set output "../images/Cd-vs-U-defol.pdf"
 set key maxrows 4
 
-plot for [idx in "A1 P1 S1 S2"] DATA_DEFOL index idx u 1:4 t idx
+plot for [idx in "A1 P1 S1 S2"] DEFOL_DATA index idx u 1:4 t idx
 
 
 ##################################################################################################################
@@ -60,7 +60,7 @@ plot for [idx in "A1 P1 S1 S2"] DATA_DEFOL index idx u 1:4 t idx
 set output "../images/Cd-vs-U-fol-defol.pdf"
 set key width -0.5
 
-plot	DATA_FOL index "A1" u 1:4 lt 1 pt 1 t "A1 fol.", \
-		DATA_DEFOL index "A1" u 1:4 lt 1 pt 2 t "A1 defol.", \
-		DATA_FOL index "S1" u 1:4 lt 2 pt 4 t "S1 fol.", \
-		DATA_DEFOL index "S1" u 1:4 lt 2 pt 6 t "S1 defol."
+plot	FOL_DATA index "A1" u 1:4 lt 1 pt 1 t "A1 fol.", \
+		DEFOL_DATA index "A1" u 1:4 lt 1 pt 2 t "A1 defol.", \
+		FOL_DATA index "S1" u 1:4 lt 2 pt 4 t "S1 fol.", \
+		DEFOL_DATA index "S1" u 1:4 lt 2 pt 6 t "S1 defol."

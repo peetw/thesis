@@ -4,11 +4,14 @@
 # SETTINGS
 ##################################################################################################################
 
-set terminal pdfcairo monochrome enhanced dashed size 2.6,2.3 font "NimbusRomNo9L-Regu,22" fontscale 0.4
-
+# Datafiles
 DATA = "../data/F-vs-U.csv"
-set datafile separator ","
 
+# CSV input
+set datafile separator comma
+
+# Plot options
+set terminal pdfcairo monochrome enhanced dashed size 2.6,2.3 font "NimbusRomNo9L-Regu,22" fontscale 0.4
 set xlabel "{/NimbusRomNo9L-ReguItal U} (m s^{-1})" offset 0,0.5
 set ylabel "{/NimbusRomNo9L-ReguItal F}_{fol} (%)" offset 1.5,0
 set xrange [0:4]
@@ -90,3 +93,4 @@ plot	for [i=69:84:5] DATA u (column(i-3)):i ls style(i), \
 		for [i=94:99:5] DATA u (column(i-3)):i ls style(i), \
 		for [i=109:114:5] DATA u (column(i-3)):i ls style(i), \
 		for [i=124:159:5] DATA u (column(i-3)):i ls style(i)
+

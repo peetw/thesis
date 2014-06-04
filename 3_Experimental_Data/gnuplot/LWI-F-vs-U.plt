@@ -4,11 +4,14 @@
 # SETTINGS
 ##################################################################################################################
 
-set terminal pdfcairo monochrome enhanced dashed size 2.6,2.3 font "NimbusRomNo9L-Regu,22" fontscale 0.4
-
+# Datafiles
 DATA = "../data/LWI-F-vs-U.csv"
+
+# CSV input
 set datafile separator comma
 
+# Plot options
+set terminal pdfcairo monochrome enhanced dashed size 2.6,2.3 font "NimbusRomNo9L-Regu,22" fontscale 0.4
 set xlabel "{/NimbusRomNo9L-ReguItal U} (m s^{-1})" offset 0,0.5
 set ylabel "{/NimbusRomNo9L-ReguItal F} (N)" offset 1.5,0
 set xrange [0:1]

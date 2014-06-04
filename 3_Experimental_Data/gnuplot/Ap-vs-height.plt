@@ -4,12 +4,15 @@
 # SETTINGS
 ##################################################################################################################
 
-set terminal pdfcairo monochrome enhanced dashed size 2.6,2.3 font "NimbusRomNo9L-Regu,22" fontscale 0.4
-
+# Data files
 DATA = "../data/Ap-vs-height.csv"
 TMP = "tmp.dat"
 
+# Macros
 set macro
+
+# Plot options
+set terminal pdfcairo monochrome enhanced dashed size 2.6,2.3 font "NimbusRomNo9L-Regu,22" fontscale 0.4
 set xlabel "{/NimbusRomNo9L-ReguItal h / H} (%)" offset 0,0.5
 set ylabel "{/NimbusRomNo9L-ReguItal A_p / A_p}_0 (%)" offset 0.75,0
 set xrange [0:100]

@@ -5,8 +5,8 @@
 ##################################################################################################################
 
 # Filenames and variables
-DATA_FOL = "../data/Ap-Cd-fol.csv"
-DATA_DEFOL = "../data/Ap-Cd-defol.csv"
+FOL_DATA = "../data/Ap-Cd-fol.csv"
+DEFOL_DATA = "../data/Ap-Cd-defol.csv"
 
 # CSV input and macro
 set datafile separator comma
@@ -52,10 +52,10 @@ set output "../images/Ap-vs-U-fol.pdf"
 set multiplot layout 1,2
 
 @SETTINGS_PERCENTAGE
-plot for [idx in "A1 A3 A5 S1 S4 S6"] DATA_FOL index idx u 1:2 t idx
+plot for [idx in "A1 A3 A5 S1 S4 S6"] FOL_DATA index idx u 1:2 t idx
 
 @SETTINGS_ABSOLUTE
-plot for [idx in "A1 A3 A5 S1 S4 S6"] DATA_FOL index idx u 1:3
+plot for [idx in "A1 A3 A5 S1 S4 S6"] FOL_DATA index idx u 1:3
 
 unset multiplot
 
@@ -68,10 +68,10 @@ set output "../images/Ap-vs-U-defol.pdf"
 set multiplot layout 1,2
 
 @SETTINGS_PERCENTAGE
-plot for [idx in "A1 P1 S1 S2"] DATA_DEFOL index idx u 1:2 t idx
+plot for [idx in "A1 P1 S1 S2"] DEFOL_DATA index idx u 1:2 t idx
 
 @SETTINGS_ABSOLUTE
-plot for [idx in "A1 P1 S1 S2"] DATA_DEFOL index idx u 1:3
+plot for [idx in "A1 P1 S1 S2"] DEFOL_DATA index idx u 1:3
 
 unset multiplot
 
@@ -86,13 +86,13 @@ set multiplot layout 1,2
 @SETTINGS_PERCENTAGE
 set key top right maxrows 4 width -0.25
 
-plot	DATA_FOL index "A1" u 1:2 lt 1 pt 1 t "A1 fol.", \
-		DATA_DEFOL index "A1" u 1:2 lt 1 pt 2 t "A1 defol.", \
-		DATA_FOL index "S1" u 1:2 lt 2 pt 4 t "S1 fol.", \
-		DATA_DEFOL index "S1" u 1:2 lt 2 pt 6 t "S1 defol."
+plot	FOL_DATA index "A1" u 1:2 lt 1 pt 1 t "A1 fol.", \
+		DEFOL_DATA index "A1" u 1:2 lt 1 pt 2 t "A1 defol.", \
+		FOL_DATA index "S1" u 1:2 lt 2 pt 4 t "S1 fol.", \
+		DEFOL_DATA index "S1" u 1:2 lt 2 pt 6 t "S1 defol."
 
 @SETTINGS_ABSOLUTE
-plot	DATA_FOL index "A1" u 1:3 lt 1 pt 1, \
-		DATA_DEFOL index "A1" u 1:3 lt 1 pt 2, \
-		DATA_FOL index "S1" u 1:3 lt 2 pt 4, \
-		DATA_DEFOL index "S1" u 1:3 lt 2 pt 6
+plot	FOL_DATA index "A1" u 1:3 lt 1 pt 1, \
+		DEFOL_DATA index "A1" u 1:3 lt 1 pt 2, \
+		FOL_DATA index "S1" u 1:3 lt 2 pt 4, \
+		DEFOL_DATA index "S1" u 1:3 lt 2 pt 6
