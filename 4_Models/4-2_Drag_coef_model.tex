@@ -31,22 +31,20 @@ where $\nu$ is the kinematic viscosity of the fluid; $U$ is the flow velocity; a
 
 The use of the projected area in still air as the characteristic length scale differs from the typical Reynolds number definition for vegetation, where either the flow depth or stem diameter are utilized \citep[\eg][]{Shames-03}. However, it is proposed here since the flow depth or stem diameter provide little information on the portion of the plant or tree that the flow is acting on. Further, the use of the projected area in still air minimizes the number of model parameters as it is already required to calculate the rigid drag coefficient.
 
-The variation in rigid drag coefficient is plot against the Reynolds number in Figs.~\ref{fig:Cd-rigid-vs-Re-fol} and \ref{fig:Cd-rigid-vs-Re-defol} for the foliated and defoliated Hydralab specimens, respectively.
+The variation in rigid drag coefficient with Reynolds number is plot in Fig.~\ref{fig:Cd-rigid-vs-Re} for the foliated and defoliated Hydralab specimens.
 
 \begin{figure}[htbp]
 \centering
-\subfloat{\label{fig:Cd-rigid-vs-Re-fol}\includegraphics{Cd-rigid-vs-Re-fol}}
-\hfill
-\subfloat{\label{fig:Cd-rigid-vs-Re-defol}\includegraphics{Cd-rigid-vs-Re-defol}}
+\includegraphics{Cd-rigid-vs-Re}
 \caption{Variation in rigid drag coefficient with Reynolds number for the: (a) foliated; and (b) defoliated Hydralab specimens. The projected area in still air was used as the characteristic length scale when calculating the Reynolds number.}
 \label{fig:Cd-rigid-vs-Re}
 \end{figure}
 
 It can be seen that the foliated alder and poplar specimens collapse onto almost a single line for their respective species, implying that the current definition of the Reynolds number is a useful metric. However, the willow specimens are not quite as tightly grouped and there appears to be less of a singular relationship between the rigid drag coefficient and the Reynolds number.
 
-Although there are a limited number of specimens for which the defoliated projected area in still air is available, it can be seen that they mostly collapse onto a single curve (Fig.~\ref{fig:Cd-rigid-vs-Re-defol}). However, as previously discussed (\autoref{sec:projected-area-variation}), the projected areas in still air for the specimens A1 and S1 may have been slightly overestimated from their one-sided stem areas. If the initial projected areas for these specimens were reduced, the rigid drag coefficient would increase while the Reynolds number would decrease, for a given velocity. This would then move the curves for the specimens A1 and S1 closer to those for the specimens where the defoliated projected area was directly measured (P1 and S2).
+Although there are a limited number of specimens for which the defoliated projected area in still air is available, it can be seen that they mostly collapse onto a single curve (Fig.~\ref{fig:Cd-rigid-vs-Re}). However, as previously discussed (\autoref{sec:projected-area-variation}), the projected areas in still air for the specimens A1 and S1 may have been slightly overestimated from their one-sided stem areas. If the initial projected areas for these specimens were reduced, the rigid drag coefficient would increase while the Reynolds number would decrease, for a given velocity. This would then move the curves for the specimens A1 and S1 closer to those for the specimens where the defoliated projected area was directly measured (P1 and S2).
 
-For an empirical model, the curves in Figs.~\ref{fig:Cd-rigid-vs-Re-fol} and \ref{fig:Cd-rigid-vs-Re-defol} suggest that a power-law relationship between the rigid drag coefficient and Reynolds number would be appropriate. However, negative-power laws are unbounded at the lower end (\ie asymptotic with the $y$ axis), which would result in non-physical drag coefficients at low velocities. The use of an exponential law would remedy this problem, since they are bounded at the lower end, although they tend to decay much faster than power-law relationships.
+For an empirical model, the curves in Fig.~\ref{fig:Cd-rigid-vs-Re} suggest that a power-law relationship between the rigid drag coefficient and Reynolds number would be appropriate. However, negative-power laws are unbounded at the lower end (\ie asymptotic with the $y$ axis), which would result in non-physical drag coefficients at low velocities. The use of an exponential law would remedy this problem, since they are bounded at the lower end, although they tend to decay much faster than power-law relationships.
 
 A possible solution would be to combine the two relationships; however, the exponential law can be approximated with a constant value at lower Reynolds numbers, thus reducing the complexity of any empirical relationship. Therefore, the following piecewise model is proposed:
 %
@@ -113,9 +111,7 @@ The model defined above in Eq.~\eqref{eq:Cd-rigid-Re-model} for the rigid drag c
 
 \begin{figure}[htbp]
 \centering
-\subfloat{\label{fig:Cd-rigid-Re-model-fol}\includegraphics{Cd-rigid-Re-model-fol}}
-\hfill
-\subfloat{\label{fig:Cd-rigid-Re-model-defol}\includegraphics{Cd-rigid-Re-model-defol}}
+\includegraphics{Cd-rigid-Re-model}
 \caption{Drag force as predicted using the rigid drag coefficient model (Eqs.~\ref{eq:Cd-rigid} and \ref{eq:Cd-rigid-Re-model}) for the: (a) foliated; and (b) defoliated Hydralab specimens.}
 \label{fig:Cd-rigid-Re-model}
 \end{figure}
@@ -150,9 +146,7 @@ Now that the rigid drag coefficient model has been shown to be effective at pred
 
 \begin{figure}[htbp]
 \centering
-\subfloat{\label{fig:LWI-Cd-rigid-Re-model-h12}\includegraphics{LWI-Cd-rigid-Re-model-h12}}
-\hfill
-\subfloat{\label{fig:LWI-Cd-rigid-Re-model-h25}\includegraphics{LWI-Cd-rigid-Re-model-h25}}
+\includegraphics{LWI-Cd-rigid-Re-model}
 \caption{Drag force as predicted using the rigid drag coefficient model (Eqs.~\ref{eq:Cd-rigid} and \ref{eq:Cd-rigid-Re-model}) for the: (a) partially; and (b) fully submerged LWI specimens.}
 \label{fig:LWI-Cd-rigid-Re-model}
 \end{figure}

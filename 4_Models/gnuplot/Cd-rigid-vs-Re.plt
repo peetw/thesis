@@ -1,8 +1,8 @@
 #!/usr/bin/env gnuplot
 
-##################################################################################################################
+###############################################################################
 # SETTINGS
-##################################################################################################################
+###############################################################################
 
 # Datafiles
 FOL_DATA = "../data/~Cd-rigid-vs-Re-fol.csv"
@@ -12,42 +12,40 @@ DEFOL_DATA = "../data/~Cd-rigid-vs-Re-defol.csv"
 set datafile separator comma
 
 # Plot options
-set terminal pdfcairo monochrome enhanced dashed size 2.6,2.3 font "NimbusRomNo9L-Regu,22" fontscale 0.4
-set xlabel "{/NimbusRomNo9L-ReguItal Re} (-)" offset 0,0.6
-set ylabel "{/NimbusRomNo9L-ReguItal C@^{*}_{d}} (-)" offset 1,0
+set terminal pdfcairo monochrome enhanced dashed size 5.2,2.3 font "NimbusRomNo9L-Regu,18" fontscale 0.4
+set xlabel "{/NimbusRomNo9L-ReguItal Re} (-)" offset 0,0.3 font ",20"
+set ylabel "{/NimbusRomNo9L-ReguItal C@^{*}_{d}} (-)" offset -0.5,0 font ",20"
 set xrange [1E4:1E7]
-set yrange [1E-2:1E1]
+set yrange [1E-2:2]
+set xtics scale 0.5
+set ytics scale 0.5
 set logscale xy
 set format xy "10^{%L}"
-set xtics scale 0.5 font ",18"
-set ytics scale 0.5 font ",18"
-set key Left reverse box lw 0.5 height 0.3 width -1.5 samplen 3 noautotitle font ",16"
-
+set key bottom Left reverse box lw 0.5 height 0.3 width -1 samplen 3 font ",16"
 set bmargin 2.75
+
 set style data linespoints
-set pointsize 0.5
+set pointsize 0.6
+
+set output "../images/Cd-rigid-vs-Re.pdf"
+set multiplot layout 1,2
 
 
-##################################################################################################################
-# PLOT FOLIATED
-##################################################################################################################
+###############################################################################
+# FOLIATED
+###############################################################################
 
-set output "../images/Cd-rigid-vs-Re-fol.pdf"
-set label 1 "(a)" at graph 0.05,0.91 font ",18"
+set label 1 "(a)" at graph 0.09,0.91 center
 
-plot	FOL_DATA index 0:4 u 1:2 lt 1 pt 1, \
-		1/0 w linespoints lt 1 pt 1 t "{/NimbusRomNo9L-ReguItal A. glutinosa}", \
-		FOL_DATA index 5:7 u 1:2 lt 2 pt 4, \
-		1/0 w linespoints lt 2 pt 4 t "{/NimbusRomNo9L-ReguItal P. nigra}", \
-		FOL_DATA index 8::1 u 1:2 lt 3 pt 6, \
-		1/0 w linespoints lt 3 pt 6 t "{/NimbusRomNo9L-ReguItal S. alba}"
+plot	FOL_DATA index 0:4 u 1:2 pt 1 t "{/NimbusRomNo9L-ReguItal A. glutinosa}", \
+		FOL_DATA index 5:7 u 1:2 pt 4 t "{/NimbusRomNo9L-ReguItal P. nigra}", \
+		FOL_DATA index 8::1 u 1:2 pt 6 t "{/NimbusRomNo9L-ReguItal S. alba}"
 
 
-##################################################################################################################
-# PLOT DEFOLIATED
-##################################################################################################################
+###############################################################################
+# DEFOLIATED
+###############################################################################
 
-set output "../images/Cd-rigid-vs-Re-defol.pdf"
 set key width 1.5
 set label 1 "(b)"
 
