@@ -22,6 +22,7 @@ except OSError as exception:
 # Initialize counts
 total_insertions = 0
 total_deletions = 0
+timeseries = []
 rows = []
 
 # Get list of commits that modify either tex or plt files
@@ -39,7 +40,7 @@ for line in git_log:
 		words = line.split()
 		date = words[1]
 		time = words[2]
-		date_time = pd.to_datetime(date + ' ' + time)
+		date_time = datetime.datetime.strptime(date + ' ' + time, '%Y-%m-%d %H:%M:%S')
 	# Get number of lines added or deleted and also total words in commit
 	elif re.match(' (\d+) files changed', line):
 		insertions = re.findall('(\d+) insertions?\(\+\)', line)
@@ -63,8 +64,8 @@ for line in git_log:
 		word_count = int(subprocess.check_output(cmd.split(), stdin=tararchive.stdout))
 
 		# Add data to rows
-		row = {'Date_time': date_time,
-			'Total_lines': total_insertions - total_deletions,
+		timeseries.append(date_time)
+		row = {'Total_lines': total_insertions - total_deletions,
 			'Total_insertions': total_insertions,
 			'Total_deletions': total_deletions,
 			'Total_words': word_count}
@@ -78,14 +79,13 @@ data = pd.DataFrame(rows)
 f, (ax1, ax2) = plt.subplots(2, sharex=True)
 f.suptitle("Thesis LaTeX and gnuplot source code stats", fontsize=16)
 
-ax1.plot(data['Date_time'], data['Total_lines'], label='Total lines')
-ax1.plot(data['Date_time'], data['Total_insertions'], label='Total insertions')
-ax1.plot(data['Date_time'], data['Total_deletions'], label='Total deletions')
-ax1.set_xlim(left=datetime.date(2012,10,1).toordinal())
+ax1.plot(timeseries, data['Total_lines'], label='Total lines')
+ax1.plot(timeseries, data['Total_insertions'], label='Total insertions')
+ax1.plot(timeseries, data['Total_deletions'], label='Total deletions')
 ax1.set_ylabel("Lines of code")
 ax1.legend(loc='upper left', fontsize=12)
 
-ax2.plot(data['Date_time'], data['Total_words'], label='Total words')
+ax2.plot(timeseries, data['Total_words'], label='Total words')
 ax2.set_ylim(bottom=0)
 ax2.set_ylabel("No. of words")
 ax2.legend(loc='upper left', fontsize=12)
