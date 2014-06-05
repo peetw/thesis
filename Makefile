@@ -24,6 +24,9 @@ GNU_DEP = .depend
 SVG_SRC := $(shell find . -type f -name "*.svg")
 SVG_PDF := $(SVG_SRC:.svg=.pdf)
 
+# Ensure make runs in serial (parallel build breaks gnuplot dependencies)
+.NOTPARALLEL:
+
 # Non-file targets
 .PHONY: all clean clean-pdf clean-extra clean-imgs clean-all
 
