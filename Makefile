@@ -39,13 +39,13 @@ $(MAIN_PDF): $(TEX_SRC) $(BIB_SRC) $(GNU_PDF) $(SVG_PDF)
 
 # Determine gnuplot dependencies
 $(GNU_DEP): $(GNU_SRC)
-	@mkdir -p $(IMG_DIR)
 	./scripts/makegnudep.sh $^ > $(GNU_DEP)
 
 -include $(GNU_DEP)
 
 # Generate gnuplot PDFs
 $(GNU_OUT):
+	@mkdir -p $(shell dirname $(shell dirname $<))/$(IMG_DIR)
 	cd $(shell dirname $<) && $(GNUPLOT) $(shell basename $<) 2>/dev/null
 
 # Convert SVG to PDF
