@@ -108,7 +108,7 @@ One of the first studies to parameterize the relationship between reconfiguratio
 
 This work was extended by \citet{Gosselin-11}, who measured the drag force exerted on rigid and flexible poroelastic systems in a wind tunnel. A similar dimensional analysis was performed and the force-velocity measurements were observed to collapse onto a single curve when the reconfiguration was related to the Cauchy number and the surface density. The authors found that as the surface density increased, the Vogel exponent in regions of large deformation transitioned from $\psi = -2/3$ to a relatively constant value of $\psi = -1$.
 
-The Cauchy number approach was also applied to real, albeit simplified, aquatic vegetation by \citet{Luhar-11}, where it was defined as:
+The Cauchy number approach was applied to real, albeit simplified, aquatic vegetation by \citet{Luhar-11}, where it was defined as:
 %
 \begin{equation}
 Ca = \frac{\rho C_D U^2 l^3 b}{2 EI}
@@ -118,6 +118,17 @@ Ca = \frac{\rho C_D U^2 l^3 b}{2 EI}
 where $l$ and $b$ were the length and breadth of the idealized beam, respectively.
 
 Although the model, in conjunction with a buoyancy term, accurately predicted the reconfiguration and drag force of the specimens considered, it is unclear whether the definition of the Cauchy number would be applicable to full-scale vegetation, such as trees and other riparian vegetation, since it was based on an idealized slender beam.
+
+In order to model the drag force exerted on vegetation with more complex morphology, \citet{Whittaker-13} replaced the length and breadth terms in Eq.~\eqref{eq:cauchy-number-luhar} by the vegetation's volume and height. The redefined Cauchy number was then incorporated into the classical drag equation (Eq.~\ref{eq:drag-classical}) via dimensional analysis to produce the following drag force model:
+%
+\begin{equation}
+F = \frac{1}{2} \rho K \left(U\sqrt{\frac{\rho V H}{EI}}\right)^\psi U^2
+\label{eq:cauchy-drag-old}
+\end{equation}
+%
+where $K$ corresponds to an initial $C_d A_p$ value; $V$, $H$, and $EI$ are the vegetation's volume, height and flexural rigidity, respectively; $\psi$ is a species-specific Vogel exponent; and the terms within the parentheses represent the vegetative Cauchy number.
+
+The model (Eq.~\ref{eq:cauchy-drag-old}) was able to predict the drag force exerted on submerged full-scale riparian woodland trees (in both foliated and defoliated states) with fairly good accuracy once species-specific values for the Vogel exponent $\psi$ and linear relationships between $K$ and the tree's volume were determined. However, limited data availability meant that the model was unable to be validated against an independent data set so it remains to be seen whether such a model would be applicable to vegetation of a different scale or relative level of submergence.
 
 Table~\ref{tab:drag-force-models} provides a summary of the drag force models currently available for flexible vegetation and their required parameters.
 
@@ -130,7 +141,8 @@ Table~\ref{tab:drag-force-models} provides a summary of the drag force models cu
 {Model} & {Coefficients} & {Physical Properties} & {Notes} \\ \midrule
 \citet{Kouwen-00} & $\alpha$, $\beta$ & $m$, $E$ & Applicable for non-submerged and foliated vegetation only \\
 \citet{Jarvela-04a} & $C_{d\chi}$, $U_\chi$, $\chi$ & LAI, $H$ & Scaling velocity $U_\chi$ may not be theoretically correct \\
-\citet{Xavier-09} & $C_d$, $U_t$, $\psi$ & $A_p$ & Assumes that drag force is linear above $U_t$ threshold velocity \\ \bottomrule
+\citet{Xavier-09} & $C_d$, $U_t$, $\psi$ & $A_p$ & Assumes that drag force is linear above $U_t$ threshold velocity \\ 
+\citet{Whittaker-13} & $K$, $\psi$ & $H$, $V$ & Replaces $C_d A_p$ term with $K$, which is determined via a linear relationship with volume \\ \bottomrule
 \end{tabular}
 \end{footnotesize}
 \label{tab:drag-force-models}
