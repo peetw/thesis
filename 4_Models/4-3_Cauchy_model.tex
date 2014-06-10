@@ -12,6 +12,19 @@
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 
+\begin{figure}[htbp]
+\centering
+\includegraphics{cauchy-reconf-EI25}
+\caption{Variation in reconfiguration number with the Cauchy number for the: (a) foliated; and (b) defoliated specimens. The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
+\label{fig:cauchy-reconf-EI25}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{cauchy-schematic}
+\caption{Proposed variation in characteristic drag coefficient with velocity for a flexible object (\ie assuming that $\psi < 0$).}
+\label{fig:cauchy-schematic}
+\end{figure}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -22,14 +35,164 @@
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsubsection{Calibration} %(Apply to Hydralab data and compare to LAI and whittaker-13 approaches)
+\subsubsection{Validation}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+\begin{figure}[htbp]
+\centering
+\includegraphics{cauchy-model-EI25}
+\caption{Drag force as predicted using the Cauchy reconfiguration model (Eqs.~\ref{eq:} and \ref{eq:}) for the: (a) foliated; and (b) defoliated Hydralab specimens. The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
+\label{fig:cauchy-model-EI25}
+\end{figure}
 
+\begin{figure}[htbp]
+\centering
+\includegraphics{cauchy-model-EI50}
+\caption{Drag force as predicted using the Cauchy reconfiguration model (Eqs.~\ref{eq:} and \ref{eq:}) for the: (a) foliated; and (b) defoliated Hydralab specimens. The value of $EI_{50}$ was used for the flexural rigidity term in the Cauchy number calculation.}
+\label{fig:cauchy-model-EI50}
+\end{figure}
+
+\begin{table}[htbp]
+\caption{Average percentage errors $\epsilon_{\%}$ for predictions of the foliated and defoliated Hydralab specimens' drag forces based on the Cauchy reconfiguration model (Eqs.~\ref{eq:} and \ref{eq:}). The subscripts `25' and `50' for $\epsilon_{\%}$ denote whether $EI_{25}$ or $EI_{50}$, respectively, was used to calculate the Cauchy number. The number of data points $N$ used to calculate the average errors is also given.}
+\centering
+\sisetup{table-format=2.1}
+\begin{footnotesize}
+\begin{tabular}{lSSS[table-format=2]SSS[table-format=2]}
+\toprule
+ & \multicolumn{3}{c}{Foliated} & \multicolumn{3}{c}{Defoliated} \\ \cmidrule(lr){2-4} \cmidrule(lr){5-7}
+Species & {$\epsilon_{\%25}$} & {$\epsilon_{\%50}$} & {$N$} & {$\epsilon_{\%25}$} & {$\epsilon_{\%50}$} & {$N$} \\ \midrule
+\alnus & 17.4 & 22.1 & 39 & 10.1 & 6.6 & 10 \\
+\populus & 22.9 & 17.3 & 28 & 17.6 & 40.5 & 8 \\
+\salix & 24.3 & 20.2 & 54 & 32.9 & 29 & 11 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:cauchy-model-errors}
+\end{table}
+
+
+
+% More accurate than old whittaker-13 approach
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsubsection{Application} %(Apply to LWI data)
+\subsubsection{Application}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+%In order to test whether the Cauchy model proposed in Eq.~\eqref{eq:cauchy-drag} is valid for specimens of differing scale and relative submergence, the model is used to predict the drag force for the partially and fully submerged specimens from the LWI experiments (Figs.~\ref{fig:LWI-F-vs-U-h12} and \ref{fig:LWI-F-vs-U-h25}). Unfortunately, only one specimen had sufficient physical property data recorded to enable the use of the Cauchy model, namely the artificial poplar branch (Table~\ref{tab:LWI-specimen-params}). The results from this single specimen should none-the-less provide a useful insight into the applicability of the model.
 
+%The height $H$, width $W$, projected area in still water $A_{p0}$, main-stem modulus of elasticity $E$ and second moment of area $I$ for the artificial poplar are all taken from Table~\ref{tab:LWI-specimen-params}. For the partially submerged condition, the water depth is used as the height (\ie $H = 12$~cm) and the projected area in still water was $94.8$~cm\sps{2}, with the other parameters remaining constant. The initial drag coefficient $C_{d\chi} = 0.756$ and Vogel exponent $\psi = -0.799$ are taken from the species-averaged values for the foliated poplar specimens in Tables~\ref{tab:Cd0-vs-Re-params-fol} and \ref{tab:vogel-exp-stats}, respectively. The resulting drag force predictions from the Cauchy model are presented in Figs.~\ref{fig:LWI-cauchy-pred-h12} and \ref{fig:LWI-cauchy-pred-h25} for the partially and fully submerged conditions, respectively. For comparison, drag force predictions using only the initial drag coefficient $C_{d\chi}$ and projected area $A_{p0}$ in the classical drag equation (Eq.~\ref{eq:drag-classical}) are also shown.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{LWI-cauchy-model}
+\caption{Drag force as predicted using the Cauchy reconfiguration model (Eqs.~\ref{eq:} and \ref{eq:}) for the: (a) partially; and (b) fully submerged LWI specimens.}
+\label{fig:LWI-cauchy-model}
+\end{figure}
+
+%The average errors for the drag force predictions from the Cauchy model and the classical approach are summarized in Table~\ref{tab:LWI-cauchy-error}. The average errors for the predictions made using the Cauchy model where the Vogel exponent was taken from the power-law regression analysis ($\psi = -0.883$; Table~\ref{tab:LWI-vogel-exp}) are also provided.
+
+\begin{table}[htbp]
+\caption{Average percentage errors $\epsilon_{\%}$ for predictions of the partially and fully submerged LWI specimens' drag forces based on the Cauchy reconfiguration model (Eqs.~\ref{eq:} and \ref{eq:}). The number of data points $N$ used to calculate the average errors is also given.}
+\centering
+\sisetup{table-format=2.1}
+\begin{footnotesize}
+\begin{tabular}{lSS[table-format=3]SS[table-format=2]}
+\toprule
+ & \multicolumn{2}{c}{Partial sub.} & \multicolumn{2}{c}{Fully sub.} \\ \cmidrule(lr){2-3} \cmidrule(lr){4-5}
+Specimen & {$\epsilon_{\%}$} & {$N$} & {$\epsilon_{\%}$} & {$N$} \\ \midrule
+WN & 20 & 8 & 12 & 9 \\
+PN & 17.9 & 8 & 8.5 & 9 \\
+PA & 18 & 8 & 6.8 & 9 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:LWI-cauchy-model-errors}
+\end{table}
+
+%From Figs.~\ref{fig:LWI-cauchy-pred-h12} and \ref{fig:LWI-cauchy-pred-h25} it can be seen that the Cauchy model predicts the drag force with good accuracy, for both the partially and fully submerged conditions. This is especially true when compared to a classical approach, where the drag force is many times greater than measured at the higher velocities. This is reflected in the average errors for each model (Table~\ref{tab:LWI-cauchy-error}); when the specimens are partially submerged, the Cauchy model represents an order of magnitude improvement over the classical approach, while when the specimens are fully submerged, the accuracy of the Cauchy model increases and represents almost two orders of magnitude improvement over a rigid cylinder approach.
+
+%The reason for the greater accuracy of the Cauchy model compared to a classical, rigid cylinder approach is that the latter does not take into account the reconfiguration of the specimen due to aero- or hydro-dynamic loading. This reconfiguration is explicitly included in the Cauchy model via the  vegetative Cauchy number (Eq.~\ref{eq:cauchy-number}), which is combined with the species-averaged Vogel exponent to reproduce the observed reduction in the characteristic drag coefficient term with increasing velocity.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Comparison to Existing Models}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% Use same specimens so that bias not introduced through larger sample sizes
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{whittaker13-model-EI25}
+\caption{Drag force as predicted using the Cauchy reconfiguration model (Eq.~\ref{eq:}) of \citet{Whittaker-13} for the: (a) foliated; and (b) defoliated Hydralab specimens. The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
+\label{fig:whittaker13-model-EI25}
+\end{figure}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{equation}
+F = \frac{1}{2} \rho C_{d\chi} A_{L} \left(\frac{U}{U_\chi}\right)^\chi U^2
+\label{eq:friction-factor-drag}
+\end{equation}
+%
+where
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{jarvela04-model}
+\caption{Drag force as predicted using the friction factor model (Eq.~\ref{eq:friction-factor-drag}) of \citet{Jarvela-04a} for the foliated Hydralab specimens.}
+\label{fig:jarvela04-model}
+\end{figure}
+
+
+
+
+\begin{table}[htbp]
+\caption{Average percentage errors $\epsilon_{\%}$ for predictions of the foliated Hydralab specimens' drag forces based on the current (Eq.~\ref{eq:}) and two existing models, namely Eq.~\eqref{eq:friction-factor-drag} \citep{Jarvela-04a} and Eq.~\eqref{eq:} \citep{Whittaker-13}. The number of data points $N$ used to calculate the average errors is also given. The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
+\centering
+\sisetup{table-format=2.1}
+\begin{footnotesize}
+\begin{tabular}{lSS[table-format=2]SS[table-format=2]SS[table-format=2]}
+\toprule
+ & \multicolumn{2}{c}{\citet{Jarvela-04a}} & \multicolumn{2}{c}{\citet{Whittaker-13}} & \multicolumn{2}{c}{Current} \\ \cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+Species & {$\epsilon_{\%}$} & {$N$} & {$\epsilon_{\%}$} & {$N$} & {$\epsilon_{\%}$} & {$N$} \\ \midrule
+\alnus & 31.3 & 33 & 26.6 & 33 & 17.4 & 39 \\
+\populus & 19.2 & 28 & 29 & 28 & 22.9 & 28 \\
+\salix & 28.7 & 16 & 38.2 & 80 & 24.3 & 54 \\ \bottomrule
+\end{tabular}
+\end{footnotesize}
+\label{tab:model-error-comparison}
+\end{table}
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Model Parameter Sensitivity Analysis}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{cauchy-sensitivity-EI25-alnus}
+\caption{Sensitivity analysis for the Cauchy reconfiguration model parameters $C^*_{d0}$ and $\psi$. Contour isolines show average errors in the predicted drag force (obtained from Eqs.~\ref{eq:} and \ref{eq:}) for the: (a) foliated; and (b) defoliated \alnus Hydralab specimens. The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
+\label{fig:cauchy-sensitivity-EI25-alnus}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{cauchy-sensitivity-EI25-populus}
+\caption{Sensitivity analysis for the Cauchy reconfiguration model parameters $C^*_{d0}$ and $\psi$. Contour isolines show average errors in the predicted drag force (obtained from Eqs.~\ref{eq:} and \ref{eq:}) for the: (a) foliated; and (b) defoliated \populus Hydralab specimens. The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
+\label{fig:cauchy-sensitivity-EI25-populus}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{cauchy-sensitivity-EI25-salix}
+\caption{Sensitivity analysis for the Cauchy reconfiguration model parameters $C^*_{d0}$ and $\psi$. Contour isolines show average errors in the predicted drag force (obtained from Eqs.~\ref{eq:} and \ref{eq:}) for the: (a) foliated; and (b) defoliated \salix Hydralab specimens. The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
+\label{fig:cauchy-sensitivity-EI25-salix}
+\end{figure}
+
+% Cd0 = 1, psi = -0.75 looks reasonable for both foliated and defoliated specimens. However, values may change if only limited velocity range used, for example 0 to 1 m/s. Contradicts species-specific assumption slightly
