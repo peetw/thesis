@@ -87,12 +87,16 @@ F = \frac{1}{2} \rho C^*_{d0} A_{p0} Ca^{\psi/2} U^2
 \subsection{Results and Discussion}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-
+Now that the theoretical model has been developed, it can be applied to both the Hydralab and independent LWI data sets.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Validation}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+In order to validate the model's approach, it is first used to predict the drag forces of the trees from the Hydralab experiments. The physical properties that Eq.~\eqref{eq:drag-cauchy} requires, namely the height $H$, main-stem flexural rigidity $EI$, and projected area in still air $A_{p0}$, are taken from Tables~\ref{tab:hydralab-dimensions}, \ref{tab:hydralab-stiffness}, and \ref{tab:hydralab-Ap0}, respectively. In addition to the trees' physical properties, the model also requires two species-specific coefficients: the rigid drag coefficient $C^*_{d0}$ (Table~\ref{tab:Cd-rigid-Re-params}) and the Vogel exponent $\psi$ (Table~\ref{tab:vogel-exp-stats}).
+
+During the experimental procedure at the CEHIPAR facilities, two values were obtained for the main-stem flexural rigidity of each tree (\autoref{sec:hydralab-data}). For this validation, both the first quartile $EI_{25}$ and mid-stem $EI_{50}$ flexural rigidities are employed in determining the Cauchy number (Eq.~\ref{eq:cauchy-number}). The resulting drag force predictions for the foliated and defoliated Hydralab trees are presented in Figs.~\ref{fig:cauchy-model-EI25} and \ref{fig:cauchy-model-EI50} for the $EI_{25}$ and $EI_{50}$ cases, respectively.
 
 \begin{figure}[htbp]
 \centering
@@ -107,6 +111,8 @@ F = \frac{1}{2} \rho C^*_{d0} A_{p0} Ca^{\psi/2} U^2
 \caption{Drag force as predicted using the Cauchy reconfiguration model (Eq.~\ref{eq:drag-cauchy}) for the: (a) foliated; and (b) defoliated Hydralab specimens. The value of $EI_{50}$ was used for the flexural rigidity term in the Cauchy number calculation.}
 \label{fig:cauchy-model-EI50}
 \end{figure}
+
+From Figs.~\ref{fig:cauchy-model-EI25} and \ref{fig:cauchy-model-EI50}, it can be seen that there is generally good agreement between the predicted and measured drag forces, although the model tends to somewhat underestimate the drag forces when the trees are defoliated. When comparing the $EI_{25}$ and $EI_{50}$ cases, the predicted drag forces are fairly similar. This is reflected in the average errors presented in Table~\ref{tab:cauchy-model-errors}.
 
 \begin{table}[htbp]
 \caption{Average percentage errors $\epsilon_{\%}$ for predictions of the foliated and defoliated Hydralab specimens' drag forces based on the Cauchy reconfiguration model (Eq.~\ref{eq:drag-cauchy}). The subscripts `25' and `50' for $\epsilon_{\%}$ denote whether $EI_{25}$ or $EI_{50}$, respectively, was used to calculate the Cauchy number. The number of data points $N$ used to calculate the average errors is also given.}
@@ -125,16 +131,16 @@ Species & {$\epsilon_{\%25}$} & {$\epsilon_{\%50}$} & {$N$} & {$\epsilon_{\%25}$
 \label{tab:cauchy-model-errors}
 \end{table}
 
+The difference in accuracy between the $EI_{25}$ and $EI_{50}$ cases is relatively minor, with $EI_{25}$ producing lower errors for some species or foliation states and vice versa (Table~\ref{tab:cauchy-model-errors}). This suggests that the height at which the main-stem flexural rigidity is determined is not crucial, as long as both the second moment of area $I$ and modulus of elasticity $E$ are measured at the same location.
 
-
-% More accurate than old whittaker-13 approach
+It is interesting to note that the predictions for the defoliated \alnus trees appear to be significantly more accurate than those for the foliated \alnus trees (Table~\ref{tab:cauchy-model-errors}). This is most likely due to the small sample sizes used to determine the species-specific drag coefficient values for the defoliated \alnus trees and thus the species-averaged values better reflect the individual specimens. Overall, the low average errors given in Table~\ref{tab:cauchy-model-errors} represent roughly an order of magnitude improvement over a classical, constant characteristic drag coefficient approach that neglects the effects of reconfiguration (Eq.~\ref{eq:drag-classical}).
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{Application}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-%In order to test whether the Cauchy model proposed in Eq.~\eqref{eq:drag-cauchy} is valid for specimens of differing scale and relative submergence, the model is used to predict the drag force for the partially and fully submerged specimens from the LWI experiments (Figs.~\ref{fig:LWI-F-vs-U-h12} and \ref{fig:LWI-F-vs-U-h25}). Unfortunately, only one specimen had sufficient physical property data recorded to enable the use of the Cauchy model, namely the artificial poplar branch (Table~\ref{tab:LWI-specimen-params}). The results from this single specimen should none-the-less provide a useful insight into the applicability of the model.
+%In order to test whether the Cauchy reconfiguration model proposed in Eq.~\eqref{eq:drag-cauchy} is valid for vegetation of differing scale and relative submergence, the model is used to predict the drag force for the partially and fully submerged specimens from the LWI experiments (Figs.~\ref{fig:LWI-F-vs-U-h12} and \ref{fig:LWI-F-vs-U-h25}). Unfortunately, only one specimen had sufficient physical property data recorded to enable the use of the Cauchy model, namely the artificial poplar branch (Table~\ref{tab:LWI-specimen-params}). The results from this single specimen should none-the-less provide a useful insight into the applicability of the model.
 
 %The height $H$, width $W$, projected area in still water $A_{p0}$, main-stem modulus of elasticity $E$ and second moment of area $I$ for the artificial poplar are all taken from Table~\ref{tab:LWI-specimen-params}. For the partially submerged condition, the water depth is used as the height (\ie $H = 12$~cm) and the projected area in still water was $94.8$~cm\sps{2}, with the other parameters remaining constant. The initial drag coefficient $C_{d\chi} = 0.756$ and Vogel exponent $\psi = -0.799$ are taken from the species-averaged values for the foliated poplar specimens in Tables~\ref{tab:Cd0-vs-Re-params-fol} and \ref{tab:vogel-exp-stats}, respectively. The resulting drag force predictions from the Cauchy model are presented in Figs.~\ref{fig:LWI-cauchy-pred-h12} and \ref{fig:LWI-cauchy-pred-h25} for the partially and fully submerged conditions, respectively. For comparison, drag force predictions using only the initial drag coefficient $C_{d\chi}$ and projected area $A_{p0}$ in the classical drag equation (Eq.~\ref{eq:drag-classical}) are also shown.
 
