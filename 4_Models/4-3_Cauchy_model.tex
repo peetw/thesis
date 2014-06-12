@@ -140,9 +140,9 @@ It is interesting to note that the predictions for the defoliated \alnus trees a
 \subsubsection{Application}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-%In order to test whether the Cauchy reconfiguration model proposed in Eq.~\eqref{eq:drag-cauchy} is valid for vegetation of differing scale and relative submergence, the model is used to predict the drag force for the partially and fully submerged specimens from the LWI experiments (Figs.~\ref{fig:LWI-F-vs-U-h12} and \ref{fig:LWI-F-vs-U-h25}). Unfortunately, only one specimen had sufficient physical property data recorded to enable the use of the Cauchy model, namely the artificial poplar branch (Table~\ref{tab:LWI-specimen-params}). The results from this single specimen should none-the-less provide a useful insight into the applicability of the model.
+In order to test whether the Cauchy reconfiguration model proposed in Eq.~\eqref{eq:drag-cauchy} is valid for vegetation of differing scale and relative submergence, the model is used to predict the drag force for the partially and fully submerged branches from the LWI experiments (see \autoref{sec:LWI-data}). The artificial poplar branch is included here as it has been shown that its force-velocity response is similar to that of its natural counterparts \citep{Dittrich-12}.
 
-%The height $H$, width $W$, projected area in still water $A_{p0}$, main-stem modulus of elasticity $E$ and second moment of area $I$ for the artificial poplar are all taken from Table~\ref{tab:LWI-specimen-params}. For the partially submerged condition, the water depth is used as the height (\ie $H = 12$~cm) and the projected area in still water was $94.8$~cm\sps{2}, with the other parameters remaining constant. The initial drag coefficient $C_{d\chi} = 0.756$ and Vogel exponent $\psi = -0.799$ are taken from the species-averaged values for the foliated poplar specimens in Tables~\ref{tab:Cd0-vs-Re-params-fol} and \ref{tab:vogel-exp-stats}, respectively. The resulting drag force predictions from the Cauchy model are presented in Figs.~\ref{fig:LWI-cauchy-pred-h12} and \ref{fig:LWI-cauchy-pred-h25} for the partially and fully submerged conditions, respectively. For comparison, drag force predictions using only the initial drag coefficient $C_{d\chi}$ and projected area $A_{p0}$ in the classical drag equation (Eq.~\ref{eq:drag-classical}) are also shown.
+The natural willow and natural and artificial poplar branches' height $H$, main-stem flexural rigidity $EI$, and projected area in still air $A_{p0}$, are taken from Table~\ref{tab:LWI-specimens}. For the partially submerged condition, the water depth is used as the height (\ie $H = 12$~cm). The rigid drag coefficients $C^*_{d0}$ and Vogel exponents $\psi$ are taken from the species-averaged values for the foliated \populus and \salix specimens in Tables~\ref{tab:Cd-rigid-Re-params} and \ref{tab:vogel-exp-stats}, respectively. The resulting drag force predictions from the Cauchy reconfiguration model (Eq.~\ref{eq:drag-cauchy}) are presented in Fig.~\ref{fig:LWI-cauchy-model} for the partially and fully submerged LWI branches.
 
 \begin{figure}[htbp]
 \centering
@@ -151,7 +151,7 @@ It is interesting to note that the predictions for the defoliated \alnus trees a
 \label{fig:LWI-cauchy-model}
 \end{figure}
 
-%The average errors for the drag force predictions from the Cauchy model and the classical approach are summarized in Table~\ref{tab:LWI-cauchy-error}. The average errors for the predictions made using the Cauchy model where the Vogel exponent was taken from the power-law regression analysis ($\psi = -0.883$; Table~\ref{tab:LWI-vogel-exp}) are also provided.
+From Fig.~\ref{fig:LWI-cauchy-model} it can be seen that the model generally predicts the drag force with good accuracy, for both the partially and fully submerged conditions. For the partially submerged branches, however, the model tends to overestimate the drag force at the lower velocities. This is reflected in the average errors presented in Table~\ref{tab:LWI-cauchy-model-errors}, where the average errors for the partially submerged condition are roughly double those for the fully submerged condition.
 
 \begin{table}[htbp]
 \caption{Average percentage errors $\epsilon_{\%}$ for predictions of the partially and fully submerged LWI specimens' drag forces based on the Cauchy reconfiguration model (Eq.~\ref{eq:drag-cauchy}). The number of data points $N$ used to calculate the average errors is also given.}
@@ -170,9 +170,7 @@ PA & 18 & 8 & 6.8 & 9 \\ \bottomrule
 \label{tab:LWI-cauchy-model-errors}
 \end{table}
 
-%From Figs.~\ref{fig:LWI-cauchy-pred-h12} and \ref{fig:LWI-cauchy-pred-h25} it can be seen that the Cauchy model predicts the drag force with good accuracy, for both the partially and fully submerged conditions. This is especially true when compared to a classical approach, where the drag force is many times greater than measured at the higher velocities. This is reflected in the average errors for each model (Table~\ref{tab:LWI-cauchy-error}); when the specimens are partially submerged, the Cauchy model represents an order of magnitude improvement over the classical approach, while when the specimens are fully submerged, the accuracy of the Cauchy model increases and represents almost two orders of magnitude improvement over a rigid cylinder approach.
-
-%The reason for the greater accuracy of the Cauchy model compared to a classical, rigid cylinder approach is that the latter does not take into account the reconfiguration of the specimen due to aero- or hydro-dynamic loading. This reconfiguration is explicitly included in the Cauchy model via the  vegetative Cauchy number (Eq.~\ref{eq:cauchy-number}), which is combined with the species-averaged Vogel exponent to reproduce the observed reduction in the characteristic drag coefficient term with increasing velocity.
+Regardless of the difference between the partially and fully submerged branches, the low average errors presented in Table~\ref{tab:LWI-cauchy-model-errors} suggest that the Cauchy reconfiguration model is independent of both vegetation scale and level of relative submergence.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
