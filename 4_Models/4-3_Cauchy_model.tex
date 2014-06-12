@@ -177,11 +177,47 @@ Regardless of the difference between the partially and fully submerged branches,
 \subsection{Comparison to Existing Models}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-% Use same specimens so that bias not introduced through larger sample sizes
+In the second chapter, a number of existing models for predicting the drag force of flexible riparian vegetation were discussed (\autoref{sec:flexible-veg-drag}). In this study, two of the most recent will be used to provide a benchmark against which the Cauchy reconfiguration model proposed in Eq.~\eqref{eq:drag-cauchy} can be measured.
+
+The first is the friction factor model of \citet{Jarvela-04a}, where the leaf area index (LAI) is used as the characteristic reference area (Eq.~\ref{eq:form-factor-chi}). The second is the Cauchy reconfiguration model of \citet{Whittaker-13}, which differs from that proposed here in the definition of the characteristic drag coefficient and Cauchy number terms (Eq.~\ref{eq:drag-cauchy-old}). The drag force predictions from each model are first presented, before the average errors from both models are summarized and compared to those of the Cauchy reconfiguration model developed in this thesis (Eq.~\ref{eq:drag-cauchy}).
+
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsubsection{}
+\subsubsection{\citet{Jarvela-04a}}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+For this approach, the form factor according to Eq.~\eqref{eq:form-factor-chi} is combined with the relationship between the form factor and the spatially-averaged drag force (Eq.~\ref{eq:form-factor}), in order to provide a relationship for the drag force on a single plant:
+%
+\begin{equation}
+F = \frac{1}{2} \rho C_{d\chi} A_L \left(\frac{U}{U_\chi}\right)^\chi U^2
+\label{eq:drag-jarvela}
+\end{equation}
+%
+where $C_{d\chi}$ is a species-specific drag coefficient; $A_L$ is the total one-sided leaf area; $\chi$ is equivalent to the Vogel exponent $\psi$; and $U_\chi$ is the lowest velocity used to determine $\chi$.
+
+Although recent work has expanded Eq.~\eqref{eq:drag-jarvela} to be applicable to both foliated and defoliated specimens by splitting the total drag into its constituent leaf and stem parts \citep{Vastila-14}, the defoliated Hydralab trees are not modelled here as there are only three trees for which one-sided stem areas were recorded (see Table~\ref{tab:hydralab-stem-area}). For the foliated Hydralab trees, the total one-sided leaf areas are taken from Table~\ref{tab:hydralab-leaf-area}, species-specific Vogel exponents $\psi$ are taken from Table~\ref{tab:vogel-exp-stats}, and it is assumed that $C_{d\chi}$ is equivalent to $C^*_{d0}$ (Table~\ref{tab:Cd-rigid-Re-params}). The lowest towing velocity of 0.125~\mps is used as the scaling velocity $U_\chi$ for each tree.
+
+The drag forces exerted on the fully submerged LWI branches can also be modelled using Eq.~\eqref{eq:drag-jarvela}. The total one-sided leaf area is taken from Table~\ref{tab:LWI-specimens}, while the scaling velocity $U_\chi$ is equal to 0.198~\mps for each of the fully submerged branches. The species-specific Vogel exponents $\psi$ and drag coefficients $C_{d\chi}$ are taken from the \populus and \salix values in Tables~\ref{tab:vogel-exp-stats} and \ref{tab:Cd-rigid-Re-params}, respectively. Unfortunately, the partially submerged branches cannot be modelled since the total one-sided leaf area is unknown for these specimens.
+
+The resulting drag force predictions for the foliated Hydralab trees and fully submerged LWI branches are shown in Fig.~\ref{fig:jarvela04-model}. It can be seen that the model (Eq.~\ref{eq:drag-jarvela}) predicts the trees' drag forces with good accuracy, although there is some overestimation at the lower velocities. However, for the LWI branches, the model consistently overestimates the drag force by a relatively significant margin.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{jarvela04-model}
+\caption{Drag force as predicted using the friction factor model (Eq.~\ref{eq:drag-jarvela}) of \citet{Jarvela-04a} for the: (a) foliated Hydralab trees; and (b) fully submerged LWI branches.}
+\label{fig:jarvela04-model}
+\end{figure}
+
+The fact that the drag forces for the LWI branches are overestimated by a relatively constant amount (Fig.~\ref{fig:jarvela04-model}a) suggests that the curve of the force-velocity response, and thus the Vogel exponent, is correct. However, it also indicates that the drag coefficient $C^*_{d0}$ may not be a suitable replacement for $C_{d\chi}$. Indeed, the values for $C_{d\chi}$ determined in previous studies are typically much less than those found for $C^*_{d0}$ in this study (Table~\ref{tab:Cd-rigid-Re-params}). For example, \cite{Aberle-13} summarized $C_{d\chi}$ values from a number of previous studies, which included branches of \textit{Populus nigra} ($C_{d\chi} = 0.33$), \textit{Salix caprea} ($C_{d\chi} = 0.43$) and \textit{Salix triandra x viminalis} ($C_{d\chi} = 0.53$).
+
+Given that the model (Eq.~\ref{eq:drag-jarvela}) was able to predict the drag forces of the Hydralab trees with good accuracy using the same $C_{d\chi}$ values as used for the LWI branches, this might suggest that the model is not truly scale independent since separate $C_{d\chi}$ values may be required for each scale of vegetation.
+
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{\citet{Whittaker-13}}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+.
 
 \begin{figure}[htbp]
 \centering
@@ -191,39 +227,22 @@ Regardless of the difference between the partially and fully submerged branches,
 \end{figure}
 
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsubsection{}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-\begin{equation}
-F = \frac{1}{2} \rho C_{d\chi} A_{L} \left(\frac{U}{U_\chi}\right)^\chi U^2
-\label{eq:drag-jarvela}
-\end{equation}
-%
-where
-
-\begin{figure}[htbp]
-\centering
-\includegraphics{jarvela04-model}
-\caption{Drag force as predicted using the friction factor model (Eq.~\ref{eq:drag-jarvela}) of \citet{Jarvela-04a} for the foliated Hydralab specimens.}
-\label{fig:jarvela04-model}
-\end{figure}
-
-
-
 
 \begin{table}[htbp]
-\caption{Average percentage errors $\epsilon_{\%}$ for predictions of the foliated Hydralab specimens' drag forces based on the current (Eq.~\ref{eq:drag-cauchy}) and two existing models, namely Eq.~\eqref{eq:drag-jarvela} \citep{Jarvela-04a} and Eq.~\eqref{eq:drag-cauchy-old} \citep{Whittaker-13}. The number of data points $N$ used to calculate the average errors is also given. The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
+\caption{Average percentage errors $\epsilon_{\%}$ for predictions of the foliated Hydralab trees' and fully submerged LWI branches' drag forces based on the current (Eq.~\ref{eq:drag-cauchy}) and two existing models, namely Eq.~\eqref{eq:drag-jarvela} \citep{Jarvela-04a} and Eq.~\eqref{eq:drag-cauchy-old} \citep{Whittaker-13}. The number of data points $N$ used to calculate the average errors is also given. The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
 \centering
 \sisetup{table-format=2.1}
 \begin{footnotesize}
-\begin{tabular}{lSS[table-format=2]SS[table-format=2]SS[table-format=2]}
+\begin{tabular}{lS[table-format=3.1]S[table-format=2]SS[table-format=2]SS[table-format=2]}
 \toprule
- & \multicolumn{2}{c}{\citet{Jarvela-04a}} & \multicolumn{2}{c}{\citet{Whittaker-13}} & \multicolumn{2}{c}{Current} \\ \cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
-Species & {$\epsilon_{\%}$} & {$N$} & {$\epsilon_{\%}$} & {$N$} & {$\epsilon_{\%}$} & {$N$} \\ \midrule
+Species / & \multicolumn{2}{c}{\citet{Jarvela-04a}} & \multicolumn{2}{c}{\citet{Whittaker-13}} & \multicolumn{2}{c}{Current} \\ \cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
+specimen & {$\epsilon_{\%}$} & {$N$} & {$\epsilon_{\%}$} & {$N$} & {$\epsilon_{\%}$} & {$N$} \\ \midrule
 \alnus & 31.3 & 33 & 26.6 & 33 & 17.4 & 39 \\
 \populus & 19.2 & 28 & 29 & 28 & 22.9 & 28 \\
-\salix & 28.7 & 16 & 38.2 & 80 & 24.3 & 54 \\ \bottomrule
+\salix & 28.7 & 16 & 38.2 & 80 & 24.3 & 54 \\
+WN & 121.4 & 9 & {-} & {-} & 12 & 9 \\
+PN & 176.4 & 9 & {-} & {-} & 8.5 & 9 \\
+PA & 149.9 & 9 & {-} & {-} & 6.8 & 9 \\ \bottomrule
 \end{tabular}
 \end{footnotesize}
 \label{tab:model-error-comparison}
