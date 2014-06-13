@@ -20,7 +20,7 @@ set datafile separator comma
 
 # Functions for data fitting
 RHO = 1000
-Umin = 0.198
+Umin = 0.125
 
 F(U) = 0.5 * RHO * CD * AL * (U/Umin)**E * U**2
 

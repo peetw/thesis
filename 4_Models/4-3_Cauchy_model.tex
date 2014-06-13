@@ -195,9 +195,9 @@ F = \frac{1}{2} \rho C_{d\chi} A_L \left(\frac{U}{U_\chi}\right)^\chi U^2
 %
 where $C_{d\chi}$ is a species-specific drag coefficient; $A_L$ is the total one-sided leaf area; $\chi$ is equivalent to the Vogel exponent $\psi$; and $U_\chi$ is the lowest velocity used to determine $\chi$.
 
-Although recent work has expanded Eq.~\eqref{eq:drag-jarvela} to be applicable to both foliated and defoliated vegetation by splitting the total drag into its constituent leaf and stem parts \citep{Vastila-14}, the defoliated Hydralab trees are not modelled here as there are only three trees for which one-sided stem areas were recorded (see Table~\ref{tab:hydralab-stem-area}). For the foliated Hydralab trees, the total one-sided leaf areas are taken from Table~\ref{tab:hydralab-leaf-area}, species-specific Vogel exponents $\psi$ are taken from Table~\ref{tab:vogel-exp-stats}, and it is assumed that $C_{d\chi}$ is equivalent to $C^*_{d0}$ (Table~\ref{tab:Cd-rigid-Re-params}). The lowest towing velocity of 0.125~\mps is used as the scaling velocity $U_\chi$ for each tree.
+Although recent work has expanded Eq.~\eqref{eq:drag-jarvela} to be applicable to both foliated and defoliated vegetation by splitting the total drag into its constituent leaf and stem parts \citep{Vastila-14}, the defoliated Hydralab trees are not modelled here as there are only three trees for which one-sided stem areas were recorded (see Table~\ref{tab:hydralab-stem-area}). For the foliated Hydralab trees, the total one-sided leaf areas are taken from Table~\ref{tab:hydralab-leaf-area}, species-specific Vogel exponents $\psi$ are taken from Table~\ref{tab:vogel-exp-stats}, and it is assumed that $C_{d\chi}$ is equivalent to $C^*_{d0}$ (Table~\ref{tab:Cd-rigid-Re-params}). The lowest towing velocity of 0.125~\mps is used as the scaling velocity $U_\chi$.
 
-The drag forces exerted on the fully submerged LWI branches can also be modelled using Eq.~\eqref{eq:drag-jarvela}. The total one-sided leaf area is taken from Table~\ref{tab:LWI-specimens}, while the scaling velocity $U_\chi$ is equal to 0.198~\mps for each of the fully submerged branches. The species-specific Vogel exponents $\psi$ and drag coefficients $C_{d\chi}$ are taken from the \populus and \salix values in Tables~\ref{tab:vogel-exp-stats} and \ref{tab:Cd-rigid-Re-params}, respectively. Unfortunately, the partially submerged branches cannot be modelled since the total one-sided leaf area is unknown for these specimens.
+The drag forces exerted on the fully submerged LWI branches can also be modelled using Eq.~\eqref{eq:drag-jarvela}. The species-specific Vogel exponents $\psi$ and drag coefficients $C_{d\chi}$ are taken from the \populus and \salix values in Tables~\ref{tab:vogel-exp-stats} and \ref{tab:Cd-rigid-Re-params}, respectively. The total one-sided leaf area $A_L$ is taken from Table~\ref{tab:LWI-specimens}, while the scaling velocity $U_\chi$ is equal to the lowest velocity tested for the Hydralab trees (0.125~\mps) as this was the lowest velocity used to determine the Vogel exponents. Unfortunately, the partially submerged branches cannot be modelled since the total one-sided leaf area is unknown for these specimens.
 
 The resulting drag force predictions for the foliated Hydralab trees and fully submerged LWI branches are shown in Fig.~\ref{fig:jarvela04-model}. It can be seen that the model (Eq.~\ref{eq:drag-jarvela}) predicts the trees' drag forces with good accuracy, although there is some overestimation at the lower velocities. However, for the LWI branches, the model consistently overestimates the drag force by a relatively significant margin.
 
@@ -208,7 +208,7 @@ The resulting drag force predictions for the foliated Hydralab trees and fully s
 \label{fig:jarvela04-model}
 \end{figure}
 
-The fact that the drag forces for the LWI branches are overestimated by a relatively constant amount (Fig.~\ref{fig:jarvela04-model}a) suggests that the curve of the force-velocity response, and thus the Vogel exponent, is correct. However, it also indicates that the drag coefficient $C^*_{d0}$ may not be a suitable replacement for $C_{d\chi}$. Indeed, the values for $C_{d\chi}$ determined in previous studies are typically much less than those found for $C^*_{d0}$ in this study (Table~\ref{tab:Cd-rigid-Re-params}). For example, \cite{Aberle-13} summarized $C_{d\chi}$ values from a number of previous studies, which included branches of \textit{Populus nigra} ($C_{d\chi} = 0.33$), \textit{Salix caprea} ($C_{d\chi} = 0.43$) and \textit{Salix triandra x viminalis} ($C_{d\chi} = 0.53$).
+The fact that the drag forces for the LWI branches are overestimated by a relatively constant amount (Fig.~\ref{fig:jarvela04-model}b) suggests that the curve of the force-velocity response, and thus the Vogel exponent, is correct. However, it also indicates that the 'rigid' drag coefficient $C^*_{d0}$ may not be a suitable replacement for $C_{d\chi}$. Indeed, the values for $C_{d\chi}$ determined in previous studies are typically much less than those found for $C^*_{d0}$ in this study (Table~\ref{tab:Cd-rigid-Re-params}). For example, \cite{Aberle-13} summarized $C_{d\chi}$ values from a number of previous studies, which included branches of \textit{Populus nigra} ($C_{d\chi} = 0.33$), \textit{Salix caprea} ($C_{d\chi} = 0.43$) and \textit{Salix triandra x viminalis} ($C_{d\chi} = 0.53$).
 
 Given that the model (Eq.~\ref{eq:drag-jarvela}) was able to predict the drag forces of the Hydralab trees with good accuracy using the same $C_{d\chi}$ values as used for the LWI branches, this might suggest that the model is not truly scale independent since separate $C_{d\chi}$ values may be required for each scale of vegetation.
 
@@ -233,16 +233,16 @@ Given that the model (Eq.~\ref{eq:drag-jarvela}) was able to predict the drag fo
 \centering
 \sisetup{table-format=2.1}
 \begin{footnotesize}
-\begin{tabular}{lS[table-format=3.1]S[table-format=2]SS[table-format=2]SS[table-format=2]}
+\begin{tabular}{lSS[table-format=2]SS[table-format=2]SS[table-format=2]}
 \toprule
 Species / & \multicolumn{2}{c}{\citet{Jarvela-04a}} & \multicolumn{2}{c}{\citet{Whittaker-13}} & \multicolumn{2}{c}{Current} \\ \cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7}
 specimen & {$\epsilon_{\%}$} & {$N$} & {$\epsilon_{\%}$} & {$N$} & {$\epsilon_{\%}$} & {$N$} \\ \midrule
 \alnus & 31.3 & 33 & 26.6 & 33 & 17.4 & 39 \\
 \populus & 19.2 & 28 & 29 & 28 & 22.9 & 28 \\
 \salix & 28.7 & 16 & 38.2 & 80 & 24.3 & 54 \\
-WN & 121.4 & 9 & {-} & {-} & 12 & 9 \\
-PN & 176.4 & 9 & {-} & {-} & 8.5 & 9 \\
-PA & 149.9 & 9 & {-} & {-} & 6.8 & 9 \\ \bottomrule
+WN & 52.6 & 9 & {-} & {-} & 12 & 9 \\
+PN & 91.4 & 9 & {-} & {-} & 8.5 & 9 \\
+PA & 73 & 9 & {-} & {-} & 6.8 & 9 \\ \bottomrule
 \end{tabular}
 \end{footnotesize}
 \label{tab:model-error-comparison}
