@@ -84,7 +84,7 @@ F = \frac{1}{2} \rho C^*_{d0} A_{p0} Ca^{\psi/2} U^2
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Results and Discussion}
+\subsection{Results and Discussion} \label{sec:cauchy-model-results}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 Now that the theoretical model has been developed, it can be applied to both the Hydralab and independent LWI data sets.
@@ -253,25 +253,13 @@ PA & 73 & 9 & {-} & {-} & 6.8 & 9 \\ \bottomrule
 \subsection{Model Parameter Sensitivity Analysis}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-\begin{figure}[htbp]
-\centering
-\includegraphics{cauchy-sensitivity-EI25-alnus}
-\caption{Sensitivity analysis for the Cauchy reconfiguration model parameters $C^*_{d0}$ and $\psi$. Contour isolines show average errors in the predicted drag force (obtained from Eq.~\ref{eq:drag-cauchy}) for the: (a) foliated; and (b) defoliated \alnus Hydralab trees. The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
-\label{fig:cauchy-sensitivity-EI25-alnus}
-\end{figure}
+Although the current (Eq.~\ref{eq:drag-cauchy}) and previous drag force models (\eg Eqs.~\ref{eq:drag-cauchy-old} and \ref{eq:drag-jarvela}) rely on only a couple of non-physical properties, typically a drag coefficient and a Vogel exponent, it is unclear how varying the values for these parameters affects the models' accuracy. Therefore, a sensitivity analysis for these parameters is undertaken for the Cauchy reconfiguration model developed in this thesis.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics{cauchy-sensitivity-EI25-populus}
-\caption{Sensitivity analysis for the Cauchy reconfiguration model parameters $C^*_{d0}$ and $\psi$. Contour isolines show average errors in the predicted drag force (obtained from Eq.~\ref{eq:drag-cauchy}) for the: (a) foliated; and (b) defoliated \populus Hydralab trees. The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
-\label{fig:cauchy-sensitivity-EI25-populus}
-\end{figure}
-
-\begin{figure}[htbp]
-\centering
-\includegraphics{cauchy-sensitivity-EI25-salix}
-\caption{Sensitivity analysis for the Cauchy reconfiguration model parameters $C^*_{d0}$ and $\psi$. Contour isolines show average errors in the predicted drag force (obtained from Eq.~\ref{eq:drag-cauchy}) for the: (a) foliated; and (b) defoliated \salix Hydralab trees. The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
-\label{fig:cauchy-sensitivity-EI25-salix}
+\includegraphics{cauchy-sensitivity-EI25}
+\caption{Sensitivity analysis for the Cauchy reconfiguration model parameters $C^*_{d0}$ and $\psi$. Contour isolines show average errors in the predicted drag force (obtained from Eq.~\ref{eq:drag-cauchy}) for the: (a,b) \alnus; (c,d) \populus; and (e,f) \salix Hydralab trees. The foliated and defoliated trees are in the left and right columns, respectively. The black dot indicates the values used in the model validation (\autoref{sec:cauchy-model-results}). The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
+\label{fig:cauchy-sensitivity-EI25}
 \end{figure}
 
 % Cd0 = 1, psi = -0.75 looks reasonable for both foliated and defoliated trees. However, values may change if only limited velocity range used, for example 0 to 1 m/s. Contradicts species-specific assumption slightly

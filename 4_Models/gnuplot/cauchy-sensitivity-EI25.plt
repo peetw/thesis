@@ -15,7 +15,7 @@ CNTRS = "contours.dat"
 set macro
 
 # Plot options
-set terminal pdfcairo monochrome enhanced dashed size 5.2,2.3 font "NimbusRomNo9L-Regu,18" fontscale 0.4
+set terminal pdfcairo monochrome enhanced dashed size 5.2,6.6 font "NimbusRomNo9L-Regu,18" fontscale 0.4
 set xlabel "{/NimbusRomNo9L-ReguItal C@^{*}_{d}}_0 (-)" offset 0,0.5 font ",20"
 set ylabel "{/rtxmi ψ} (-)" offset 1,0 font ",20"
 set xrange [0.25:1.5]
@@ -31,6 +31,10 @@ set cntrparam levels 50
 
 set label 1 at graph 0.09,0.91 center front
 set object 1 circle size 0.015 fs solid fc rgb 'black' front
+
+set output "../images/cauchy-sensitivity-EI25.pdf"
+set multiplot layout 3,2
+
 
 # Contour variables
 xi = 0.25; xa = 1.5; yi = -1.25; ya = 0;
@@ -53,9 +57,6 @@ LABEL = "\"CNTRS index %i u 1:2:(lab($1,$2)) w labels tc rgb 'grey50' font ',16'
 ###############################################################################
 # ALNUS
 ###############################################################################
-
-set output "../images/cauchy-sensitivity-EI25-alnus.pdf"
-set multiplot layout 1,2
 
 ########################################
 # FOLIATED
@@ -134,15 +135,10 @@ do for [i = 0:num_blocks] {
 }
 plot @PLOT_STR
 
-unset multiplot
-
 
 ###############################################################################
 # POPULUS
 ###############################################################################
-
-set output "../images/cauchy-sensitivity-EI25-populus.pdf"
-set multiplot layout 1,2
 
 ########################################
 # FOLIATED
@@ -165,7 +161,7 @@ stats CNTRS nooutput
 num_blocks = STATS_blocks - 1
 
 # Add label
-set label 1 "(a)"
+set label 1 "(c)"
 
 # Plot contours with labels
 PLOT_STR = ""
@@ -204,7 +200,7 @@ stats CNTRS nooutput
 num_blocks = STATS_blocks - 1
 
 # Add label
-set label 1 "(b)"
+set label 1 "(d)"
 
 # Plot contours with labels
 PLOT_STR = ""
@@ -219,15 +215,10 @@ do for [i = 0:num_blocks] {
 }
 plot @PLOT_STR
 
-unset multiplot
-
 
 ###############################################################################
 # SALIX
 ###############################################################################
-
-set output "../images/cauchy-sensitivity-EI25-salix.pdf"
-set multiplot layout 1,2
 
 ########################################
 # FOLIATED
@@ -250,7 +241,7 @@ stats CNTRS nooutput
 num_blocks = STATS_blocks - 1
 
 # Add label
-set label 1 "(a)"
+set label 1 "(e)"
 
 # Plot contours with labels
 PLOT_STR = ""
@@ -289,7 +280,7 @@ stats CNTRS nooutput
 num_blocks = STATS_blocks - 1
 
 # Add label
-set label 1 "(b)"
+set label 1 "(f)"
 
 # Plot contours with labels
 PLOT_STR = ""
