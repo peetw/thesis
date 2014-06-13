@@ -208,7 +208,7 @@ The resulting drag force predictions for the foliated Hydralab trees and fully s
 \label{fig:jarvela04-model}
 \end{figure}
 
-The fact that the drag forces for the LWI branches are overestimated by a relatively constant amount (Fig.~\ref{fig:jarvela04-model}b) suggests that the curve of the force-velocity response, and thus the Vogel exponent, is correct. However, it also indicates that the 'rigid' drag coefficient $C^*_{d0}$ may not be a suitable replacement for $C_{d\chi}$. Indeed, the values for $C_{d\chi}$ determined in previous studies are typically much less than those found for $C^*_{d0}$ in this study (Table~\ref{tab:Cd-rigid-Re-params}). For example, \cite{Aberle-13} summarized $C_{d\chi}$ values from a number of previous studies, which included branches of \textit{Populus nigra} ($C_{d\chi} = 0.33$), \textit{Salix caprea} ($C_{d\chi} = 0.43$) and \textit{Salix triandra x viminalis} ($C_{d\chi} = 0.53$).
+The fact that the drag forces for the LWI branches are overestimated by a relatively constant percentage (Fig.~\ref{fig:jarvela04-model}b) suggests that the curve of the force-velocity response, and thus the Vogel exponent, is correct. However, it also indicates that the 'rigid' drag coefficient $C^*_{d0}$ may not be a suitable replacement for $C_{d\chi}$. Indeed, the values for $C_{d\chi}$ determined in previous studies are typically much less than those found for $C^*_{d0}$ in this study (Table~\ref{tab:Cd-rigid-Re-params}). For example, \cite{Aberle-13} summarized $C_{d\chi}$ values from a number of previous studies, which included branches of \textit{Populus nigra} ($C_{d\chi} = 0.33$), \textit{Salix caprea} ($C_{d\chi} = 0.43$) and \textit{Salix triandra x viminalis} ($C_{d\chi} = 0.53$).
 
 Given that the model (Eq.~\ref{eq:drag-jarvela}) was able to predict the drag forces of the Hydralab trees with good accuracy using the same $C_{d\chi}$ values as used for the LWI branches, this might suggest that the model is not truly scale independent since separate $C_{d\chi}$ values may be required for each scale of vegetation.
 
@@ -217,7 +217,13 @@ Given that the model (Eq.~\ref{eq:drag-jarvela}) was able to predict the drag fo
 \subsubsection{\citet{Whittaker-13}}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-.
+In this second approach, the previous Cauchy reconfiguration model (Eq.~\ref{eq:drag-cauchy-old}) developed by \citet{Whittaker-13} is used to predict the Hydralab trees' drag forces. The drag forces for the LWI branches cannot be modelled here as their volumes were not recorded.
+
+For the Hydralab trees, the model requires the height $H$ (Table~\ref{tab:hydralab-dimensions}), main-stem flexural rigidity $EI$ (Table~\ref{tab:hydralab-stiffness}), and total volume $V$ (see Tables~\ref{tab:hydralab-mass-total} and \ref{tab:hydralab-mass-wood} for the foliated and defoliated trees, respectively). The species-specific Vogel exponents $\psi$ are taken from Table~\ref{tab:vogel-exp-stats}. Species-specific linear relationships between the coefficient $K$ and the trees' volumes are taken from \citet{Whittaker-13}.
+
+The resulting drag force predictions for the foliated and defoliated Hydralab trees are presented in Fig.~\ref{fig:whittaker13-model-EI25}. For the foliated alder and poplar trees, there is reasonable agreement between the measured and predicted drag forces. However, for the foliated willow trees, there appears to be significant deviation for a number of specimens. This is most likely a result of the linear $K$--$V$ relationship not accurately describing the $K$ values for those specimens.
+
+When the trees are defoliated, the model tends to overestimate the drag force, particularly at the lower velocities (Fig.~\ref{fig:whittaker13-model-EI25}b). This is could possibly be due to an incorrect parameterization of the Cauchy number in Eq.~\eqref{eq:drag-cauchy-old}, since if the Cauchy number is less than unity there will be no reduction in the characteristic drag coefficient, thus leading to higher predicted drag forces.
 
 \begin{figure}[htbp]
 \centering
