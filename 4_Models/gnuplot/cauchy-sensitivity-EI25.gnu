@@ -36,6 +36,9 @@ E_INT = -5
 N = (CD_MAX-CD_MIN) / CD_INT + 1
 count = 0
 
+# Output progress to STDOUT rather than STDERR
+set print "-"
+
 # Iterate over CD-E space (cannot iterate using float values)
 do for [cd = CD_MIN:CD_MAX:CD_INT] {
 	CD = cd / 100.0
