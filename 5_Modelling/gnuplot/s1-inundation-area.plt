@@ -27,5 +27,5 @@ set key left Left reverse box lw 0.5 height 0.5 width 2 samplen 2.5
 ##################################################################################################################
 
 plot	DATA u 1:($2 / 100.**2) w points pt 1 t "{/NimbusRomNo9L-ReguItal C_{Re}}", \
-		DATA u 1:($3 / 100.**2) w points pt 2 t "{/NimbusRomNo9L-ReguItal C_H}", \
+		DATA u 1:($3 / 100.**2) w points pt 2 t "{/NimbusRomNo9L-ReguItal C_ζ}", \
 		DATA u 1:($3 / 100.**2 - 0.75):4 w labels notitle font ",18"

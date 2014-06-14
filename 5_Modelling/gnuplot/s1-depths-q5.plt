@@ -18,7 +18,7 @@ DPMAX = 2.5
 set macro
 set xlabel "{/NimbusRomNo9L-ReguItal x} (m)" offset 0,1
 set ylabel "{/NimbusRomNo9L-ReguItal y} (m)" offset -0.5,0
-set cblabel "{/NimbusRomNo9L-ReguItal H} (m)" offset -0.5,0
+set cblabel "{/NimbusRomNo9L-ReguItal ζ} (m)" offset -0.5,0
 set xrange [0:XMAX]
 set yrange [0:YMAX]
 set cbrange [0:DPMAX]

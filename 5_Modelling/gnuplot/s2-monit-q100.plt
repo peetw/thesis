@@ -41,7 +41,7 @@ LSTYLE="lines lw 1"
 # PLOT DEPTH
 ##################################################################################################################
 
-set ylabel "{/NimbusRomNo9L-ReguItal H} (m)" offset 2,0
+set ylabel "{/NimbusRomNo9L-ReguItal ζ} (m)" offset 2,0
 set yrange [-0.25:2.25]
 set ytics 0,0.5,2
 set format x ""

@@ -30,10 +30,10 @@ g = 9.81
 visc = 1.3*10**-6
 tau_b(dp, re, c) = rho * g * (re * visc)**2 / (16 * dp**2 * c**2)
 
-set label 1 "H = 0.1 m" at 30000,tau_b(0.1, 30000, c(0.1))+0.3 font ",18" rotate by 20
-set label 2 "H = 0.5 m" at 33000,tau_b(0.5, 33000, c(0.5))-0.002 font ",18" rotate by 20
+set label 1 "ζ = 0.1 m" at 30000,tau_b(0.1, 30000, c(0.1))+0.3 font ",18" rotate by 20
+set label 2 "ζ = 0.5 m" at 33000,tau_b(0.5, 33000, c(0.5))-0.002 font ",18" rotate by 20
 
 plot	NaN w lines lt 2 t "{/NimbusRomNo9L-ReguItal C_{Re}}", \
 		for [i=1:5] tau_b(i/10., x, c_iter(i/10., x, c(i/10.))) w lines lt 2 notitle, \
-		NaN w lines lt 1 t "{/NimbusRomNo9L-ReguItal C_H}", \
+		NaN w lines lt 1 t "{/NimbusRomNo9L-ReguItal C_ζ}", \
 		for [i=1:5] tau_b(i/10., x, c(i/10.)) w lines lt 1 notitle

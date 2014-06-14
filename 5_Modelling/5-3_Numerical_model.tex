@@ -35,7 +35,7 @@ The choice of DIVAST-TVD over a more traditional solution scheme, such as the Al
 The bed shear stress within DIVAST-TVD is represented in the form of a quadratic friction law. In the $x$ direction it is given by:
 %
 \begin{equation}
-\tau_{bx} = \frac{\rho g q_x \sqrt{q_x^2 + q_y^2}}{H^2 C^2}
+\tau_{bx} = \frac{\rho g q_x \sqrt{q_x^2 + q_y^2}}{\zeta^2 C^2}
 \label{eq:bed-shear-x}
 \end{equation}
 %
@@ -48,12 +48,12 @@ C = \frac{R_h^{1/6}}{n}
 \label{eq:chezy-mannings}
 \end{equation}
 %
-where $R_h$ is the hydraulic radius and is taken as the flow depth $H$ in wide, open channel flow.
+where $R_h$ is the hydraulic radius and is taken as the flow depth $\zeta$ in wide, open channel flow.
 
 For fully rough, turbulent flows (\ie $Re \gg 1000$), the Chezy coefficient can also be related to the local bed roughness using a modified version of the Colebrook-White equation:
 %
 \begin{equation}
-C = -2 \sqrt{8g} \log_{10} \left(\frac{k_s}{12 H}\right)
+C = -2 \sqrt{8g} \log_{10} \left(\frac{k_s}{12 \zeta}\right)
 \label{eq:cw-rough}
 \end{equation}
 %
@@ -62,7 +62,7 @@ where $k_s$ is the equivalent sand grain size, or roughness length \citep{Chow-7
 The advantage of using Eq.~\eqref{eq:cw-rough} is that the Chezy coefficient can be more closely related to the physical properties of the bed surface, such as dunes, ripples or boulders. However, for transitional flows ($500 < Re < 2000$) the Chezy coefficient is also dependent on the Reynolds number, \ie:
 %
 \begin{equation}
-C = -2 \sqrt{8g} \log_{10} \left(\frac{k_s}{12 H} + \frac{2.5}{\sqrt{8g} Re} C\right)
+C = -2 \sqrt{8g} \log_{10} \left(\frac{k_s}{12 \zeta} + \frac{2.5}{\sqrt{8g} Re} C\right)
 \label{eq:cw-transitional}
 \end{equation}
 %
@@ -80,11 +80,11 @@ Decoupling the bed friction and drag force, instead of artificially increasing t
 \begin{subequations}
 \label{eq:veg-drag}
 \begin{equation}
-F_x = \frac{1}{2} N C_d A_p \frac{q_x \sqrt{q_x^2 + q_y^2}}{H^2}
+F_x = \frac{1}{2} N C_d A_p \frac{q_x \sqrt{q_x^2 + q_y^2}}{\zeta^2}
 \label{eq:veg-drag-x}
 \end{equation}
 \begin{equation}
-F_y = \frac{1}{2} N C_d A_p \frac{q_y \sqrt{q_x^2 + q_y^2}}{H^2}
+F_y = \frac{1}{2} N C_d A_p \frac{q_y \sqrt{q_x^2 + q_y^2}}{\zeta^2}
 \label{eq:veg-drag-y}
 \end{equation}
 \end{subequations}
@@ -99,7 +99,7 @@ C_d A_p = C_{d\chi} A_{p0} Ca^{\psi / 2}
 %
 where $C_{d\chi}$ is the species-specific drag coefficient; $A_{p0}$ is the projected area in still air; $Ca$ is the vegetative Cauchy number (Eq.~\ref{eq:cauchy-number}); and $\psi$ is the species-specific Vogel exponent.
 
-The implementation within DIVAST-TVD allows the user to specify a relationship between the flow depth $H$ and projected area $A_{p0}$ for each vegetation type, thus allowing the model to be applied to vegetation in both submerged and non-submerged conditions.
+The implementation within DIVAST-TVD allows the user to specify a relationship between the flow depth $\zeta$ and projected area $A_{p0}$ for each vegetation type, thus allowing the model to be applied to vegetation in both submerged and non-submerged conditions.
 
 The blockage effect of the vegetation is accounted for via a porosity term:
 %
@@ -119,7 +119,7 @@ Considering the blockage effect in the SWEs, the conservation of mass equation (
 while the bed shear stress equation (Eq.~\ref{eq:bed-shear-x}) is similarly modified to account for the bed area occupied by the vegetation, \ie in the $x$ direction:
 %
 \begin{equation}
-\tau_{bx} = \phi \frac{\rho g q_x \sqrt{q_x^2 + q_y^2}}{H^2 C^2}
+\tau_{bx} = \phi \frac{\rho g q_x \sqrt{q_x^2 + q_y^2}}{\zeta^2 C^2}
 \end{equation}
 
 
@@ -131,11 +131,11 @@ while the bed shear stress equation (Eq.~\ref{eq:bed-shear-x}) is similarly modi
 In order to include the turbulent diffusion terms within DIVAST-TVD, a model for the eddy viscosity is developed as these terms were originally neglected. Assuming that the turbulent shear stress is dominated by the bottom friction, \citet{Fischer-79} proposed the following model for the depth-averaged eddy viscosity:
 %
 \begin{equation}
-\nu_t = C_e u_* H
+\nu_t = C_e u_* \zeta
 \label{eq:fischer-vt}
 \end{equation}
 %
-where $C_e$ is an empirical coefficient; $u_* = \sqrt{\tau_b / \rho}$ is the shear velocity; and $H$ is the flow depth \citep{Fischer-79}.
+where $C_e$ is an empirical coefficient; $u_* = \sqrt{\tau_b / \rho}$ is the shear velocity; and $\zeta$ is the flow depth \citep{Fischer-79}.
 
 Theoretically, $C_e$ should be equal to $\kappa / 6$, where $\kappa$ is the von Karman's constant. However, it is commonly accepted that $C_e$ may take values ranging from 0.15 in flumes to 1.5 in coastal and estuarine areas \citep{Elder-59,Fischer-79}. In the absence of calibration data, a value of $C_e = 1.2$ is recommended \citep{Falconer-91}. Referring to Eq.~\eqref{eq:bed-shear-x} and rearranging, the final depth-averaged eddy viscosity model can thus be written:
 %
@@ -147,7 +147,7 @@ Theoretically, $C_e$ should be equal to $\kappa / 6$, where $\kappa$ is the von 
 Although Eq.~\eqref{eq:depth-averaged-vt} is applicable in regions of open flow, significant errors may be introduced near rigid walls since it cannot account for horizontal velocity gradients. To address this issue, \citet{Wu-04} introduced a modified mixing length model by combining the depth-averaged approach with Prandtl's mixing length theory:
 %
 \begin{equation}
-\nu_t = \sqrt{\left(\alpha u_* H\right)^2 + \left(l_h^2 |\overline{S}|\right)^2}
+\nu_t = \sqrt{\left(\alpha u_* \zeta\right)^2 + \left(l_h^2 |\overline{S}|\right)^2}
 \end{equation}
 %
 where $\alpha$ is an empirical coefficient, analogous to $C_e$; $l_h$ is the horizontal mixing length; and $|\overline{S}| = \left[2\left(\partial u / \partial x\right)^2 + 2\left(\partial v / \partial y\right)^2 + \left(\partial u / \partial y + \partial v / \partial x\right)^2\right]^{1/2}$.
@@ -155,9 +155,9 @@ where $\alpha$ is an empirical coefficient, analogous to $C_e$; $l_h$ is the hor
 The horizontal mixing length is a function of the distance to the nearest surface, \ie:
 %
 \begin{equation}
-l_h = \kappa \min \left(c_m H, y\right)
+l_h = \kappa \min \left(c_m \zeta, y\right)
 \end{equation}
 %
-where $c_m$ is an empirical constant set to 1.2; $H$ is the flow depth; and $y$ is the distance to the nearest wall. In the case of river and floodplain modelling, a dry cell is counted as a wall when determining $y$.
+where $c_m$ is an empirical constant set to 1.2; $\zeta$ is the flow depth; and $y$ is the distance to the nearest wall. In the case of river and floodplain modelling, a dry cell is counted as a wall when determining $y$.
 
 More advanced turbulence models, such as the `one-equation' SA or `two-equation' depth-averaged $k$-$\epsilon$ model proposed by \citet{Rastogi-78}, are not implemented in this study due to their higher computational cost. Furthermore, it has been shown that the velocity distributions predicted by the depth-averaged and mixing length models are very similar to those predicted by the $k$-$\epsilon$ model and its variants for simple river channels \citep{Wu-04}.

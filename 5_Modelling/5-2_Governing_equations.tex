@@ -207,17 +207,17 @@ The depth-averaged continuity and momentum components of the SWEs can be written
 \begin{align}
 \begin{split}
 \label{eq:swe-momentum-x}
-\frac{\partial q_x}{\partial t} + \frac{\partial \left(\beta q_x^2 / H\right)}{\partial x}  + \frac{\partial \left(\beta q_x q_y / H\right)}{\partial y} = X - \frac{H}{\rho}\frac{\partial P_a}{\partial x} - gH\frac{\partial \eta}{\partial x} \\- \frac{\tau_{bx}}{\rho} + \frac{\tau_{wx}}{\rho} + \nu_t \left(2\frac{\partial^2 q_x}{\partial x^2} + \frac{\partial^2 q_x}{\partial y^2} + \frac{\partial^2 q_y}{\partial x \partial y}\right)
+\frac{\partial q_x}{\partial t} + \frac{\partial \left(\beta q_x^2 / \zeta\right)}{\partial x}  + \frac{\partial \left(\beta q_x q_y / ζ\right)}{\partial y} = X - \frac{\zeta}{\rho}\frac{\partial P_a}{\partial x} - g\zeta\frac{\partial \eta}{\partial x} \\- \frac{\tau_{bx}}{\rho} + \frac{\tau_{wx}}{\rho} + \nu_t \left(2\frac{\partial^2 q_x}{\partial x^2} + \frac{\partial^2 q_x}{\partial y^2} + \frac{\partial^2 q_y}{\partial x \partial y}\right)
 \end{split}
 \end{align}
 \begin{align}
 \begin{split}
 \label{eq:swe-momentum-y}
-\frac{\partial q_y}{\partial t} + \frac{\partial \left(\beta q_x q_y / H\right)}{\partial x}  + \frac{\partial \left(\beta q_y^2 / H\right)}{\partial y} = Y - \frac{H}{\rho}\frac{\partial P_a}{\partial y} - gH\frac{\partial \eta}{\partial y} \\- \frac{\tau_{by}}{\rho} + \frac{\tau_{wy}}{\rho} + \nu_t \left(\frac{\partial^2 q_y}{\partial x^2} + 2\frac{\partial^2 q_y}{\partial y^2} + \frac{\partial^2 q_x}{\partial x \partial y}\right)
+\frac{\partial q_y}{\partial t} + \frac{\partial \left(\beta q_x q_y / \zeta\right)}{\partial x}  + \frac{\partial \left(\beta q_y^2 / \zeta\right)}{\partial y} = Y - \frac{\zeta}{\rho}\frac{\partial P_a}{\partial y} - g\zeta\frac{\partial \eta}{\partial y} \\- \frac{\tau_{by}}{\rho} + \frac{\tau_{wy}}{\rho} + \nu_t \left(\frac{\partial^2 q_y}{\partial x^2} + 2\frac{\partial^2 q_y}{\partial y^2} + \frac{\partial^2 q_x}{\partial x \partial y}\right)
 \end{split}
 \end{align}
 \end{subequations}
 %
-where $t$ is time; $\eta$ is the water surface elevation; $q_x$ and $q_y$ are the discharges per unit width in the $x$ and $y$ directions, respectively; $\beta$ is the correction factor for non-uniform vertical velocity profiles, where $\beta = 1.016$ for a seventh power-law velocity distribution; $H$ is the total water depth; $X$ and $Y$ are the depth-averaged body forces, such as Coriolis or vegetative drag, in the $x$ and $y$ directions, respectively; $P_a$ is the atmospheric pressure; $g$ is the acceleration due to gravity; $\tau_b$ and $\tau_w$ are the bed and wind shear stresses, respectively; and $\nu_t$ is the kinematic eddy viscosity (assuming that the kinematic viscosity of water is negligible in comparison).
+where $t$ is time; $\eta$ is the water surface elevation; $q_x$ and $q_y$ are the discharges per unit width in the $x$ and $y$ directions, respectively; $\beta$ is the correction factor for non-uniform vertical velocity profiles, where $\beta = 1.016$ for a seventh power-law velocity distribution; $\zeta$ is the total water depth; $X$ and $Y$ are the depth-averaged body forces, such as Coriolis or vegetative drag, in the $x$ and $y$ directions, respectively; $P_a$ is the atmospheric pressure; $g$ is the acceleration due to gravity; $\tau_b$ and $\tau_w$ are the bed and wind shear stresses, respectively; and $\nu_t$ is the kinematic eddy viscosity (assuming that the kinematic viscosity of water is negligible in comparison).
 
 It should be noted that although a vertical velocity term is not explicitly included in the shallow water equations, the vertical velocity is not necessarily zero. Once the horizontal velocities and free surface level have been solved for, the vertical velocity can be recovered via the continuity equation. This is important since the vertical velocity cannot be zero where there is a change in the bed depth.
