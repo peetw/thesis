@@ -223,8 +223,6 @@ For the Hydralab trees, the model requires the height $H$ (Table~\ref{tab:hydral
 
 The resulting drag force predictions for the foliated and defoliated Hydralab trees are presented in Fig.~\ref{fig:whittaker13-model-EI25}. For the foliated alder and poplar trees, there is reasonable agreement between the measured and predicted drag forces. However, for the foliated willow trees, there appears to be significant deviation for a number of specimens. This is most likely a result of the linear $K$--$V$ relationship not accurately describing the $K$ values for those specimens.
 
-When the trees are defoliated, the model tends to overestimate the drag force, particularly at the lower velocities (Fig.~\ref{fig:whittaker13-model-EI25}b). This is could possibly be due to an incorrect parameterization of the Cauchy number in Eq.~\eqref{eq:drag-cauchy-old}, since if the Cauchy number is less than unity there will be no reduction in the characteristic drag coefficient, thus leading to higher predicted drag forces.
-
 \begin{figure}[htbp]
 \centering
 \includegraphics{whittaker13-model-EI25}
@@ -232,7 +230,14 @@ When the trees are defoliated, the model tends to overestimate the drag force, p
 \label{fig:whittaker13-model-EI25}
 \end{figure}
 
+When the trees are defoliated, the model tends to overestimate the drag force, particularly at the lower velocities (Fig.~\ref{fig:whittaker13-model-EI25}b). This is could possibly be due to an incorrect parameterization of the Cauchy number in Eq.~\eqref{eq:drag-cauchy-old}, since if the Cauchy number is less than unity there will be no reduction in the characteristic drag coefficient, thus leading to higher predicted drag forces.
 
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Comparison}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The average errors in the drag force predictions for each of the three models are summarized in Table~\ref{tab:model-error-comparison} for the foliated Hydralab trees and the fully submerged LWI branches. The defoliated Hydralab trees and partially submerged LWI branches are not included as the two existing models (Eqs.~\ref{eq:drag-jarvela} and \ref{eq:drag-cauchy-old}) could not be applied to those data sets.
 
 \begin{table}[htbp]
 \caption{Average percentage errors $\epsilon_{\%}$ for predictions of the foliated Hydralab trees' and fully submerged LWI branches' drag forces based on the current (Eq.~\ref{eq:drag-cauchy}) and two existing models, namely Eq.~\eqref{eq:drag-jarvela} \citep{Jarvela-04a} and Eq.~\eqref{eq:drag-cauchy-old} \citep{Whittaker-13}. The number of data points $N$ used to calculate the average errors is also given. The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
@@ -254,6 +259,14 @@ PA & 73 & 9 & {-} & {-} & 6.8 & 9 \\ \bottomrule
 \label{tab:model-error-comparison}
 \end{table}
 
+It can be seen from Table~\ref{tab:model-error-comparison} that the Cauchy reconfiguration model developed here (Eq.~\ref{eq:drag-cauchy}) has the lowest average errors in all cases, apart from for the poplar trees from the Hydralab experiments, where the model developed by \citet{Jarvela-04a} is more accurate. However, the difference of 3\% in overall average error between the two models for those trees is relatively small.
+
+For the independent LWI branch data, the difference in accuracy between the two models is much more pronounced, with the current model being almost 5--10 times more accurate. This may highlight scale dependency problems for the \citet{Jarvela-04a} approach. However, recent work by \citet{Jalonen-13a} found that the total one-sided area $A_T = A_S + A_L$ might be a better characteristic reference area than the one-side leaf area $A_L$ for Eq.~\eqref{eq:drag-jarvela}. Unfortunately $A_T$ is only available here for one specimen, namely the alder tree A1, and therefore this approach was not tested.
+
+The model of \citet{Jarvela-04a} is also dependent on an empirical scaling velocity $U_\chi$ (Eq.~\ref{eq:drag-jarvela}), which has to be determined experimentally and is not based on physical reasoning. Additionally, it is unclear how sensitive the model is to larger values of $U_\chi$, since large errors may be introduced for velocities below this value.
+
+While the Cauchy reconfiguration model proposed here has been found to be an improvement over existing drag force models (Table~\ref{tab:model-error-comparison}), it is noted that the projected area in still air $A_{p0}$ may be more difficult to obtain in practice than the one-sided leaf area $A_L$. This is because $A_L$ can be measured remotely \citep[\eg][]{Rautiainen-03, Zheng-09, Antonarakis-10, Forzieri-11}, while no such method currently exists for $A_{p0}$, which must be determined through photographic analysis.
+
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{Model Parameter Sensitivity Analysis}
@@ -267,5 +280,7 @@ Although the current (Eq.~\ref{eq:drag-cauchy}) and previous drag force models (
 \caption{Sensitivity analysis for the Cauchy reconfiguration model parameters $C^*_{d0}$ and $\psi$. Contour isolines show average errors in the predicted drag force (obtained from Eq.~\ref{eq:drag-cauchy}) for the: (a,b) \alnus; (c,d) \populus; and (e,f) \salix Hydralab trees. The foliated and defoliated trees are in the left and right columns, respectively. The black dot indicates the values used in the model validation (\autoref{sec:cauchy-model-results}). The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
 \label{fig:cauchy-sensitivity-EI25}
 \end{figure}
+
+\clearpage
 
 % Cd0 = 1, psi = -0.75 looks reasonable for both foliated and defoliated trees. However, values may change if only limited velocity range used, for example 0 to 1 m/s. Contradicts species-specific assumption slightly
