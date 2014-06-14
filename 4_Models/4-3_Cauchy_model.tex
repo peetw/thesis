@@ -274,13 +274,26 @@ While the Cauchy reconfiguration model proposed here has been found to be an imp
 
 Although the current (Eq.~\ref{eq:drag-cauchy}) and previous drag force models (\eg Eqs.~\ref{eq:drag-cauchy-old} and \ref{eq:drag-jarvela}) rely on only a couple of non-physical properties, typically a drag coefficient and a Vogel exponent, it is unclear how varying the values for these parameters affects the models' accuracy. Therefore, a sensitivity analysis for these parameters is undertaken for the Cauchy reconfiguration model developed in this thesis.
 
+The resulting average errors for the model's drag force predictions for the Hydralab trees and LWI branches are presented in Figs.~\ref{fig:cauchy-sensitivity-EI25} and \ref{fig:LWI-cauchy-sensitivity}, respectively. The errors were obtained by varying the rigid drag coefficient $C^*_{d0}$ from 0.25 to 1.5 in increments of 0.05, while the Vogel exponent $\psi$ was varied with the same increment between 0 and $-1.25$. For the Hydralab trees, only the results from using the first quartile stem flexural rigidity $EI_{25}$ in the Cauchy number calculation (Eq.~\ref{eq:cauchy-number}) are presented here as the mid-stem flexural rigidity $EI_{50}$ produced very similar patterns.
+
 \begin{figure}[htbp]
 \centering
 \includegraphics{cauchy-sensitivity-EI25}
-\caption{Sensitivity analysis for the Cauchy reconfiguration model parameters $C^*_{d0}$ and $\psi$. Contour isolines show average errors in the predicted drag force (obtained from Eq.~\ref{eq:drag-cauchy}) for the: (a,b) \alnus; (c,d) \populus; and (e,f) \salix Hydralab trees. The foliated and defoliated trees are in the left and right columns, respectively. The black dot indicates the values used in the model validation (\autoref{sec:cauchy-model-results}). The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
+\caption{Sensitivity analysis for the Cauchy reconfiguration model parameters $C^*_{d0}$ and $\psi$. Contour isolines show average percentage errors in the predicted drag force (obtained from Eq.~\ref{eq:drag-cauchy}) for the: (a,b) \alnus; (c,d) \populus; and (e,f) \salix Hydralab trees. The foliated and defoliated trees are in the left and right columns, respectively. The black dot indicates the values used in the model validation (\autoref{sec:cauchy-model-results}). The value of $EI_{25}$ was used for the flexural rigidity term in the Cauchy number calculation.}
 \label{fig:cauchy-sensitivity-EI25}
 \end{figure}
 
-\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics{LWI-cauchy-sensitivity}
+\caption{Sensitivity analysis for the Cauchy reconfiguration model parameters $C^*_{d0}$ and $\psi$. Contour isolines show average percentage errors in the predicted drag force (obtained from Eq.~\ref{eq:drag-cauchy}) for the: (a,b) natural willow (WN); (c,d) natural poplar (PN); and (e,f) artificial poplar (PA) LWI branches. The partially and fully submerged branches are in the left and right columns, respectively. The black dot indicates the values used in the model validation (\autoref{sec:cauchy-model-results}).}
+\label{fig:LWI-cauchy-sensitivity}
+\end{figure}
 
-% Cd0 = 1, psi = -0.75 looks reasonable for both foliated and defoliated trees. However, values may change if only limited velocity range used, for example 0 to 1 m/s. Contradicts species-specific assumption slightly
+From Figs.~\ref{fig:cauchy-sensitivity-EI25} and \ref{fig:LWI-cauchy-sensitivity} it can be seen that, for both the Hydralab trees and the LWI branches, there is a relatively large `parameter space' for which the Cauchy reconfiguration model's average error is less than 30\%. However, outside those regions, the average errors quickly increase, as can be seen by the steep `gradient' of the contour lines towards the upper right and lower left of each sub-plot.
+
+Considering the impact of foliage on the average errors for the Hydralab trees, the parameter space for which the model is reasonably accurate appears to shift towards the upper right corner (Fig.~\ref{fig:cauchy-sensitivity-EI25}). This is consistent with the analyses in the previous chapter (\autoref{sec:experimental-data}), where the defoliated drag coefficients (Fig~\ref{fig:Cd-vs-U-fol-defol}) and Vogel exponents (Table~\ref{tab:vogel-exp-stats}) were found to be greater than those of the foliated trees.
+
+For the partially and fully submerged LWI branches, the parameter spaces for which the model is accurate are relatively similar (Fig.~\ref{fig:LWI-cauchy-sensitivity}). This thus suggests that the Cauchy reconfiguration model is indeed independent of the relative level of submergence as the values for $C^*_{d0}$ and $\psi$ do not need to be altered depending on the flow depth.
+
+In absence of experimental data, inspection of Figs.~\ref{fig:cauchy-sensitivity-EI25} and \ref{fig:LWI-cauchy-sensitivity} indicates that values of $C^*_{d0} \approx 0.8$ and $\psi \approx -0.75$ would be reasonable estimates for foliated trees, while values of $C^*_{d0} \approx 1$ and $\psi \approx -0.7$ would be more suitable for defoliated trees. It is interesting to note that this would appear to contradict the species-specific assumption, since reasonably accurate predictions can be made using the same parameter values across species. However, species-specific values still result in more accurate predictions, at least for the sample sizes presented here.
