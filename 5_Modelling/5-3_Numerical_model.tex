@@ -21,9 +21,43 @@ In this chapter, an existing finite differencing scheme is employed as the basis
 \subsection{DIVAST-TVD}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-An existing in-house hydrodynamic modelling code was chosen as the basis for further development. The Depth-Integrated Velocity and Solute Transport Total Variation Decreasing (DIVAST-TVD) model solves the SWEs~\eqref{eq:swe} using a second-order accurate explicit scheme on a cell-centered grid \citep{Liang-06a}. The model uses the well-known MacCormack `predictor-corrector' scheme to solve the two one-dimensional hyperbolic equations gained from applying the operator-splitting technique to the SWEs~\eqref{eq:swe}. An additional TVD step is then performed at the corrector stage so that spurious numerical oscillations are avoided in regions of sharp-gradients, or shocks. This allows the model to accurately capture trans- and super-critical flow conditions. The full details of the numerical solution scheme can be found in \cite{Liang-06a}.
+An existing in-house hydrodynamic modelling code was chosen as the basis for further development. The Depth-Integrated Velocity and Solute Transport Total Variation Decreasing (DIVAST-TVD) model solves the SWEs~\eqref{eq:swe} using a second-order accurate explicit scheme on a cell-centered grid \citep{Liang-06a}.
 
-In this study, the barometric pressure and wind shear stress terms in Eq.~\eqref{eq:swe} were neglected. Two further modules were added so that the drag force and turbulent diffusion terms could be included into the SWEs. The drag force term required no special treatment, while the second-order turbulent diffusion terms were discretized using a standard central differencing scheme. The cross-derivative turbulent diffusion terms were assumed to be negligible. The drag force and turbulent eddy viscosity models are detailed below.
+The model first applies the operator-splitting technique to the SWEs~\eqref{eq:swe}:
+%
+\begin{subequations}
+\begin{equation}
+\frac{\partial \mathbf{X}}{\partial t} + \frac{\partial \mathbf{F}}{\partial x} = \mathbf{S}
+\label{eq:operator-splitting-x}
+\end{equation}
+\begin{equation}
+\frac{\partial \mathbf{X}}{\partial t} + \frac{\partial \mathbf{G}}{\partial x} = \mathbf{T}
+\label{eq:operator-splitting-y}
+\end{equation}
+\label{eq:operator-splitting}
+\end{subequations}
+%
+where $\mathbf{X}$ represents the independent variables $\eta$, $q_x$, and $q_y$; $\mathbf{F}$ and $\mathbf{G}$ represent the flux terms; and $\mathbf{S}$ and $\mathbf{T}$ represent the source terms.
+
+The MacCormack `predictor-corrector' scheme \citep[\eg][]{Wendt-09} is then used to solve the two one-dimensional hyperbolic equations, \ie for Eq.~\eqref{eq:operator-splitting-x}:
+%
+\begin{subequations}
+\begin{equation}
+\mathbf{X}^p_i = \mathbf{X}_i - \left(\mathbf{F}_i - \mathbf{F}_{i-1}\right) \cdot \Delta t / \Delta x + \mathbf{S} \cdot \Delta t
+\label{eq:maccormack-predictor}
+\end{equation}
+\begin{equation}
+\mathbf{X}^c_i = \mathbf{X}_i - \left(\mathbf{F}^p_{i+1} - \mathbf{F}^p\right) \cdot \Delta t / \Delta x + \mathbf{S}^p \cdot \Delta t
+\label{eq:maccormack-corrector}
+\end{equation}
+\label{eq:maccormack}
+\end{subequations}
+%
+where the superscripts $p$ and $c$ indicate the predictor and corrector steps, respectively; the subscripts denote the spatial grid cell; and $\Delta t$ and $\Delta x$ are the temporal and spatial intervals, respectively.
+
+An additional TVD step is then performed at the corrector stage so that spurious numerical oscillations are avoided in regions of sharp-gradients, or shocks. This allows the model to accurately capture trans- and super-critical flow conditions. The full details of the numerical solution scheme can be found in \cite{Liang-06a}.
+
+In this study, the barometric pressure and wind shear stress terms in Eq.~\eqref{eq:swe} are neglected. The vegetative drag force term requires no special treatment, while the second-order turbulent diffusion terms are discretized using a standard central differencing scheme. The cross-derivative turbulent diffusion terms are assumed to be negligible. The drag force and turbulent eddy viscosity models are detailed below.
 
 The choice of a TVD scheme over a more traditional solution scheme, such as the Alternating Direction Implicit (ADI) method, was originally motivated by the need for a shock-capturing model in order to model steep, upper-river catchments where super-critical flows are likely to occur during large flood events. While the final site chosen for modelling in this study is situated towards the upper-catchment, the surrounding floodplain is relatively flat. This suggests that a shock-capturing scheme is less crucial and that a side-centered, ADI approach may also be suitable; however, considerable program development had been undertaken on DIVAST-TVD prior to the finalization of the site location.
 
