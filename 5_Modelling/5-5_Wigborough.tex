@@ -129,57 +129,14 @@ The depth-velocity measurements and resulting flow rate calculations are present
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsubsection{1D Calibration}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-Initially, a one-dimensional (1D) calibration was performed so that the channel bathymetry and bed roughness could be quickly checked and set to appropriate values, before being more precisely configured in the two-dimensional (2D) DIVAST-TVD model. The software used was HEC-RAS (v4.1.0), which enables one-dimensional steady flow, unsteady flow, sediment transport / mobile bed computations and water temperature modelling of river systems. It is developed by the United States Army Corps of Engineers (USACE) and is freely distributed.
-
-The 62 cross-sections from the channel bathymetry surveying were used to create the HEC-RAS model of Lopen Brook. Extension of the left and right banks to represent the floodplain was not necessary since the flow was contained within the channel during the calibration. To represent bed roughness, HEC-RAS uses three Manning's $n$ values: one for in-channel flow and one each for the left and right banks. An initial in-channel bed roughness of $n = 0.03$ was chosen based on the observed channel properties \citep{Chow-73}.
-
-The model was then run as a steady state analysis, with the upstream boundary specified as a flow rate of 0.12~\cumecs and the downstream boundary set to a normal depth with a slope of 1:549 (\ie the measured water surface slope, see Fig.~\ref{fig:long-profile-survey}). After each run the water levels at each of the five cross-sections was inspected and compared with the data in Tables~\ref{tab:WB-flow-upstream-bnd}--\ref{tab:WB-flow-downstream-bnd} respectively. The in-channel roughness was then modified accordingly and the model run again as iterative procedure until the depths were in agreement with the measured stage-discharge data.
-
-\begin{table}[htbp]
-\caption{In-channel bed roughness 1D calibration for Lopen Brook using HEC-RAS. The total errors $\epsilon$ were calculated as the sum of the errors between the predicted and measured water levels at each of the five cross-sections.}
-\centering
-\sisetup{table-format=2.2}
-\begin{footnotesize}
-\begin{tabular}{S[table-format=0.3]SSSSSS[table-format=1.2]S[table-format=1.2]}
-\toprule
-{Manning's $n$} & \multicolumn{5}{c}{Cross-section WL (m AOD)} & \multicolumn{2}{c}{Total error} \\ \cmidrule(lr){2-6} \cmidrule(lr){7-8}
-{(\mannings)} & {A} & {B} & {C} & {D} & {E} & {$\epsilon_\textnormal{abs}$ (m)} & {$\epsilon_{\%}$ (\%)} \\ \midrule
-0.01 & 21.16 & 20.81 & 20.6 & 20.33 & 19.17 & 0.31 & 1.54 \\
-0.02 & 21.16 & 20.85 & 20.61 & 20.36 & 19.23 & 0.25 & 1.23 \\
-0.03 & 21.17 & 20.89 & 20.63 & 20.39 & 19.28 & 0.22 & 1.07 \\
-0.033 & 21.17 & 20.89 & 20.64 & 20.39 & 19.29 & 0.22 & 1.07 \\
-0.035 & 21.17 & 20.9 & 20.65 & 20.4 & 19.3 & 0.22 & 1.07 \\
-0.037 & 21.18 & 20.91 & 20.66 & 20.41 & 19.31 & 0.27 & 1.31 \\
-0.04 & 21.18 & 20.92 & 20.67 & 20.42 & 19.32 & 0.31 & 1.51 \\
-0.05 & 21.19 & 20.94 & 20.7 & 20.44 & 19.36 & 0.43 & 2.10 \\ \midrule
-{Measured} & 21.1 & 20.9 & 20.6 & 20.3 & 19.3 & {-} & {-} \\ \bottomrule
-\end{tabular}
-\end{footnotesize}
-\label{tab:1d-calibration}
-\end{table}
-
-The results of the 1D calibration are presented in Table~\ref{tab:1d-calibration}. As expected, an increase in the bed roughness was accompanied by a rise in the predicted water levels due to the decreased velocities. The total errors $\epsilon$ were calculated as the sum of the errors between the predicted and measured water levels at each of the five cross-sections. The most accurate water level predictions occurred when the in-channel bed roughness was set between $n = 0.03$ and $n = 0.035$, where the total percentage error over the five cross-sections was 1.07\%. As the accuracy of the model decreased either side of these limits, an in-channel bed roughness of $n = 0.033$ was chosen for the basis of the 2D calibration.
-
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsubsection{2D Calibration}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-During the creation of the Lopen Brook DEM, some cross-section profile accuracy was lost as it was incorporated into the 1~m resolution LiDAR data. Therefore, a second 2D calibration was undertaken to ensure that the channel still represented the physical site.
+The bed friction module within DIVAST-TVD can represent bed roughness using either Manning's $n$ or roughness height $k_s$ (see Eqs.~\ref{eq:chezy-mannings}--\ref{eq:cw-transitional}). Whilst the use of Manning's $n$ is common in hydrodynamic modelling, the bed roughness height $k_s$ allows a more complex and physically correct analysis of bed friction to be performed \citep{Ferguson-10}.
 
-The bed friction module within DIVAST-TVD can represent bed roughness using either Manning's $n$ or roughness height $k_s$. Whilst the use of HEC-RAS in the previous 1D calibration prescribed the use of Manning's $n$ values, the bed roughness height $k_s$ allows a more complex and accurate analysis of bed friction to be performed. Therefore, the Manning's $n$ values from the HEC-RAS analysis are converted to bed roughness heights by equating the Manning's Chezy Eq.~\eqref{eq:chezy-mannings} and Colebrook-White Chezy Eq.~\eqref{eq:cw-rough}:
-%
-\begin{equation}
-k_s = \frac{12 \zeta}{10^{\left(\zeta^{1/6} / 2 \sqrt{8g} n\right)}}
-\label{eq:ks-mannings}
-\end{equation}
+In order to calibrate the value of $k_s$ for the in-channel bed roughness, the DIVAST-TVD model for Lopen Brook was run multiple times as a steady state analysis. The upstream boundary was specified as a flow rate of 0.12~\cumecs and the downstream boundary was set to a normal depth with a slope of 1:549 (\ie the measured water surface slope; see Fig.~\ref{fig:long-profile-survey}). The channel was initially dry so each model variation was run for 12~hrs before taking water level readings. This gave the model time to achieve a steady flow state.
 
-Substituting the value of $n = 0.033$ from the 1D calibration into Eq.~\eqref{eq:ks-mannings} and using an average in-channel flow depth of 0.2~m, produces an equivalent in-channel roughness height of 0.124~m. However, this value is non-physically high compared to the flow depth, and thus the starting roughness length for the calibration is limited to 0.1~m.
-
-The model was then run using differing bed roughness values and a steady input flow of 0.12~\cumecs with an open boundary at the downstream end, similarly to the 1D calibration. The channel was initially dry so each model variation was run for 12~hrs before taking water level readings. This gave the model time to achieve a steady flow state.
+After each run the water levels at each of the five cross-sections was inspected and compared with the data in Tables~\ref{tab:WB-flow-upstream-bnd}--\ref{tab:WB-flow-downstream-bnd} respectively. The in-channel roughness was then modified accordingly and the model run again as iterative procedure until the depths were in agreement with the measured stage-discharge data.
 
 The results of the 2D calibration are presented in Table~\ref{tab:2d-calibration}. It can be seen that a roughness length of $k_s = 0.025$~m resulted in the closest match between the measured and predicted water levels at each of the five cross-sections and is therefore used in the following modelling. The bed elevation and water level long profiles for the calibration where $k_s = 0.025$~m are shown in Fig.~\ref{fig:long-profile-calib}.
 
@@ -210,7 +167,9 @@ The results of the 2D calibration are presented in Table~\ref{tab:2d-calibration
 \label{fig:long-profile-calib}
 \end{figure}
 
-Unfortunately there is no data available to calibrate the roughness length of the floodplain. However, a value of $k_s = 0.075$~m is assumed to be applicable given the long grass and occasional underbrush at the site (see Figs.~\ref{fig:photo-river} and \ref{fig:photo-woodland}). The maximum value for $k_s$ is constrained by the Colebrook-White equation \eqref{eq:cw-rough} and is limited to $k_s < 12 \zeta_\textnormal{min}$, where $\zeta_\textnormal{min}$ is the minimum depth allowed during the simulation. In this study, $\zeta_\textnormal{min} = 0.01$~m and thus both the in-channel and floodplain roughness lengths satisfy the restriction of $k_s \le 0.12$~m.
+Unfortunately there is no data available to calibrate the roughness length of the floodplain. However, a value of $k_s = 0.075$~m is assumed to be applicable given the long grass and occasional underbrush at the site (\citealp{Chow-73}; see Figs.~\ref{fig:photo-river} and \ref{fig:photo-woodland}). This is consistent with field measurements of the roughness lengths for similar land cover types \citep{Medeiros-12}.
+
+The maximum value for $k_s$ is constrained by the Colebrook-White equation \eqref{eq:cw-rough} and is limited to $k_s < 12 \zeta_\textnormal{min}$, where $\zeta_\textnormal{min}$ is the minimum depth allowed during the simulation. In this study, $\zeta_\textnormal{min} = 0.01$~m and thus both the in-channel and floodplain roughness lengths satisfy the restriction of $k_s \le 0.12$~m.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
