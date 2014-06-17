@@ -11,7 +11,7 @@ DATA = "../data/specimen-Ap.csv"
 set datafile separator comma
 
 # Plot options
-set terminal pdfcairo monochrome enhanced dashed font "NimbusRomNo9L-Regu,22" fontscale 0.4
+set terminal pdfcairo monochrome enhanced dashed size 5,2.7 font "NimbusRomNo9L-Regu,22" fontscale 0.4
 set xlabel "Specimen" offset 0,0.5
 set ylabel "{/NimbusRomNo9L-ReguItal A_p}_0 (m^2)" offset 1,0
 set xrange [0:24]
