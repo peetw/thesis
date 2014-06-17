@@ -15,6 +15,9 @@
 \settocdepth{subsection}						% Include subsections in toc
 \makeoddhead{ruled}{}{}{\scshape\rightmark}		% Use smallcaps for page header
 \usepackage{pdflscape}							% Insert landscape pages
+\usepackage[intoc,noprefix]{nomencl}			% Add nomenclatuure list
+\makenomenclature
+\renewcommand{\nomname}{List of Symbols}
 
 % Floats
 \usepackage{graphicx}							% Insert graphics
@@ -72,7 +75,7 @@
 \newcommand{\salix}{\textit{S. alba}\xspace}
 
 % Specify which chapters to include
-\includeonly{}
+%\includeonly{6_Conclusions/6-0_Conclusions}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -97,10 +100,12 @@
 \pagestyle{ruled}
 
 \tableofcontents
-\clearpage
+\cleardoublepage
 \listoffigures
-\clearpage
+\cleardoublepage
 \listoftables
+\markboth{\nomname}{\nomname}
+\printnomenclature
 
 \mainmatter
 \include{1_Intro/1-0_Intro}

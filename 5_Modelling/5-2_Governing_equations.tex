@@ -32,19 +32,23 @@ The velocity field of a fluid can generally be described by the Navier-Stokes eq
 \sigma_{ii} = \mu \frac{\partial u_i}{\partial x_i} - \rho \overline{u'_i u'_i}; \qquad \tau_{ij} = \mu \frac{\partial u_j}{\partial x_i} - \rho \overline{u'_i u'_j}
 \label{eq:RANS-shear}
 \end{equation}
+\nomenclature[zzzm]{$\mu$}{Dynamic viscosity}
 
 The variables $X$, $Y$, and $Z$ represent external body forces and typically take the following values when considering gravity and the Coriolis effect:
 %
 \begin{subequations}
 \begin{align}
-X &= 2 \omega v \sin \phi \\
-Y &= - 2 \omega u \sin \phi \\
+X &=  2 \omega v \sin \phi \\
+Y &= -2 \omega u \sin \phi \\
 Z &= -g
 \end{align}
 \label{eq:RANS-body-forces}
 \end{subequations}
 %
 where $\omega$ is the angular frequency of Earth ($\num{7.27e-5}$~\radians); $\phi$ is the latitude; and $g$ is the acceleration due to gravity ($9.81$~\acc).
+\nomenclature[zzzo]{$\omega$}{Angular frequency of Earth's rotation}
+\nomenclature[zzzf]{$\phi$}{Latitude}
+\nomenclature[g]{$g$}{Acceleration due to gravity}
 
 While the equations of \eqref{eq:RANS} describe the motion or momentum of a fluid, a fourth relationship is required to maintain the conservation of mass within a control volume \citep{Douglas-05}. This is known as the continuity equation:
 %
@@ -129,5 +133,12 @@ Integrating the Reynolds-averaged Navier-Stokes and continuity equations (Eqs.~\
 \end{subequations}
 %
 where $t$ is time; $\eta$ is the water surface elevation; $\zeta = h + \eta$ is the total water depth; $q_x$ and $q_y$ are the discharges per unit width in the $x$ and $y$ directions, respectively; $\beta$ is the correction factor for non-uniform vertical velocity profiles, where $\beta = 1.016$ for a seventh power-law velocity distribution \citep[\eg][]{Shames-03}; $X$ and $Y$ are the depth-averaged body forces, such as the Coriolis force (see Eqs.~\ref{eq:RANS-body-forces}a and \ref{eq:RANS-body-forces}b); $P_a$ is the atmospheric pressure; $g$ is the acceleration due to gravity; $\tau_b$ and $\tau_w$ are the bed and wind shear stresses, respectively; and $\nu_t$ is the kinematic eddy viscosity (assuming that the kinematic viscosity of water is negligible in comparison).
+\nomenclature[zzzi]{$\eta$}{Water surface elevation}
+\nomenclature[zzzz]{$\zeta$}{Water depth}
+\nomenclature[h]{$h$}{Bed elevation}
+\nomenclature[q]{$q$}{Discharge per unit width}
+\nomenclature[zzzb]{$\beta$}{Momentum correction factor}
+\nomenclature[zzzt]{$\tau_b$}{Bed shear stress}
+\nomenclature[zzzn]{$\nu_t$}{Kinematic eddy viscosity}
 
 It should be noted that although a vertical velocity term is not explicitly included in the shallow water equations, the vertical velocity is not necessarily zero. Once the horizontal velocities and free surface level have been solved for, the vertical velocity can be recovered via the continuity equation. This is important since the vertical velocity cannot be zero where there is a change in the bed depth \citep{Liang-07c}.

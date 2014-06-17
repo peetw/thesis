@@ -63,6 +63,9 @@ clean-pdf: clean-extra
 # Remove intermediary LaTeX files that latexmk misses
 clean-extra:
 	$(RM) $(MAIN_SRC:.tex=.bbl)
+	$(RM) $(MAIN_SRC:.tex=.nlg)
+	$(RM) $(MAIN_SRC:.tex=.nlo)
+	$(RM) $(MAIN_SRC:.tex=.nls)
 
 # Remove gnuplot plots and converted images
 clean-imgs:

@@ -74,6 +74,7 @@ The bed shear stress within DIVAST-TVD is represented in the form of a quadratic
 \end{equation}
 %
 where $C$ is the Chezy coefficient, which typically varies between 20~\chezy and 70~\chezy in rivers and floodplains \citep{Weiyan-92}.
+\nomenclature[cc]{$C$}{Chezy roughness coefficient}
 
 The Chezy coefficient can be calculated in a number of different ways within DIVAST-TVD. The simplest is to specify a constant value for each grid point at the start of the simulation. However, this approach obviously prevents any variation with flow depth or Reynolds number. A more common approach relates the Chezy coefficient to the local flow depth and Manning's $n$ via:
 %
@@ -83,6 +84,7 @@ C = \frac{R_h^{1/6}}{n}
 \end{equation}
 %
 where $R_h$ is the hydraulic radius and is taken as the flow depth $\zeta$ in wide, open channel flow.
+\nomenclature[rr]{$R_h$}{Hydraulic radius}
 
 For fully rough, turbulent flows (\ie $Re \gg 1000$), the Chezy coefficient can also be related to the local bed roughness using a modified version of the Colebrook-White equation:
 %
@@ -92,6 +94,7 @@ C = -2 \sqrt{8g} \log_{10} \left(\frac{k_s}{12 \zeta}\right)
 \end{equation}
 %
 where $k_s$ is the equivalent sand grain size, or roughness length \citep{Chow-73}.
+\nomenclature[k]{$k_s$}{Bed roughness height}
 
 The advantage of using Eq.~\eqref{eq:cw-rough} is that the Chezy coefficient can be more closely related to the physical properties of the bed surface, such as dunes, ripples or boulders. However, for transitional flows ($500 < Re < 2000$) the Chezy coefficient is also dependent on the Reynolds number, \ie:
 %
@@ -124,6 +127,7 @@ F_y = \frac{1}{2} N C_d A_p \frac{q_y \sqrt{q_x^2 + q_y^2}}{\zeta^2}
 \end{subequations}
 %
 where $N$ is the number of trees per m\sps{2}.
+\nomenclature[nn]{$N$}{Number of trees per m\sps{2}}
 
 In the new Cauchy drag force model (Eq.~\ref{eq:drag-cauchy}; see \autoref{sec:cauchy-model-theory}), the characteristic drag coefficient $C_d A_p$ varies with velocity to mimic the effects of flexible vegetation's reconfiguration (Eq.~\ref{eq:cauchy-CdAp}) and is determined as a function of the vegetative Cauchy number (Eq.~\ref{eq:cauchy-number}).
 

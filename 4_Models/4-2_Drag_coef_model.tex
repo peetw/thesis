@@ -19,6 +19,8 @@ C^*_d = \frac{2 F}{\rho A_{p0} U^2}
 \end{equation}
 %
 where $F$ is the drag force; $\rho$ is the fluid density; $U$ is the flow velocity; and $A_{p0}$ is the projected area in still air for a particular specimen (see Table.~\ref{tab:hydralab-Ap0}). Since the projected area in still air is constant, the `rigid' drag coefficient $C^*_d$ will also incorporate any reduction in the projected area $A_p$ due to the specimen reconfiguring (see Figs.~\ref{fig:Ap-vs-U-fol} and \ref{fig:Ap-vs-U-defol}).
+\nomenclature[ccdr]{$C^*_d$}{Rigid drag coefficient}
+\nomenclature[ccdri]{$C^*_{d0}$}{Initial rigid drag coefficient}
 
 When deriving empirical relationships for the drag coefficient of rigid objects, such as cylinders, it has been common to normalize the flow velocity using the dimensionless Reynolds number $Re$ (see Fig.~\ref{fig:Cd-vs-Re}). In this study, the Reynolds number is defined so that the projected area in still air is used as the characteristic length scale:
 %
@@ -28,6 +30,7 @@ Re = \frac{U A^{1/2}_{p0}}{\nu}
 \end{equation}
 %
 where $\nu$ is the kinematic viscosity of the fluid; $U$ is the flow velocity; and $A_{p0}$ is the projected area in still air.
+\nomenclature[zzzn]{$\nu$}{Kinematic viscosity}
 
 The use of the projected area in still air as the characteristic length scale differs from the typical Reynolds number definition for vegetation, where either the flow depth or stem diameter are utilized \citep[\eg][]{Shames-03}. However, it is proposed here since the flow depth or stem diameter provide little information on the portion of the plant or tree that the flow is acting on. Further, the use of the projected area in still air minimizes the number of model parameters as it is already required to calculate the rigid drag coefficient.
 
@@ -117,6 +120,7 @@ The model defined above in Eq.~\eqref{eq:Cd-rigid-Re-model} for the rigid drag c
 \end{figure}
 
 As can be seen from Fig.~\ref{fig:Cd-rigid-Re-model}, the drag force predictions are in good agreement with the measured values, even over the broad range of towing velocities tested in this study ($0.125 \le U \le 6$~\mps). The average errors $\epsilon_{\%}$ between the predicted and measured drag forces are presented in Table~\ref{tab:Cd-rigid-Re-model-errors}.
+\nomenclature[zzze]{$\epsilon_{\%}$}{Average percentage error}
 
 \begin{table}[htbp]
 \caption{Average percentage errors $\epsilon_{\%}$ for predictions of the foliated and defoliated Hydralab trees' drag forces based on the rigid drag coefficient model (Eqs.~\ref{eq:Cd-rigid} and \ref{eq:Cd-rigid-Re-model}). The number of data points $N$ used to calculate the average errors is also given.}

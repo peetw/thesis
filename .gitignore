@@ -7,6 +7,9 @@
 *.log
 *.lot
 *.md
+*.nlg
+*.nlo
+*.nls
 *.out
 *.pdf
 *.toc

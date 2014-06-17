@@ -12,6 +12,9 @@ F = F_S + F_P
 \end{equation}
 %
 where $F_S$ is the drag due to skin friction and $F_P$ is the drag due to pressure.
+\nomenclature[ff]{$F_S$}{Skin friction drag}
+\nomenclature[ff]{$F_P$}{Pressure drag}
+\nomenclature[ff]{$F$}{Total drag force}
 
 The relative proportion of friction and pressure drag that accounts for the total drag is dependent on the shape of the object and its orientation in the fluid stream. For example, a thin flat plate held parallel to the flow, as shown in Fig.~\ref{fig:streamlined-vs-bluff}a, will experience a drag force that is almost entirely due to skin friction. On the other hand, if the same plate is rotated so that its surface is perpendicular to the flow, as shown in Fig.~\ref{fig:streamlined-vs-bluff}b, the skin friction will become negligible and the pressure drag will dominate.
 
@@ -30,6 +33,10 @@ F = \frac{1}{2} \rho C_d A u^2
 \end{equation}
 %
 where $\rho$ is the density of the fluid; $C_d$ is the dimensionless drag coefficient; $A$ is the reference area of the body; and $u$ is the reference velocity.
+\nomenclature[zzzr]{$\rho$}{Density}
+\nomenclature[ccd]{$C_d$}{Drag coefficient}
+\nomenclature[aap]{$A_p$}{Projected area}
+\nomenclature[uu]{$U$}{Mean flow velocity}
 
 In experiments with cylinders and investigations into plant drag, the reference area is usually taken as the projected area $A_p$ of the body perpendicular to the flow, while the reference velocity corresponds to the free stream velocity, typically denoted as $u_m$ or $U$. It can be seen that for cases where the reference area and drag coefficient are constant, such as a bluff inflexible body in a flow of relatively constant Reynolds number, the drag force follows a quadratic relationship with velocity.
 
@@ -57,7 +64,8 @@ C_d = \frac{F}{\frac{1}{2} \rho A_p U^2}
 \label{eq:Cd-classical}
 \end{equation}
 
-Since the drag coefficient is the ratio of two forces, it is the same for two dynamically similar flows and is, therefore, independent of the size of the object (although not of its shape) and is a function of the Reynolds number. Fig.~\ref{fig:Cd-vs-Re} illustrates how the value of the drag coefficient varies with the Reynolds number for a selection of two-dimensional bodies; the thick line represents an infinitely long, smooth circular cylinder held with its long axis perpendicular to the flow.
+Since the drag coefficient is the ratio of two forces, it is the same for two dynamically similar flows and is, therefore, independent of the size of the object (although not of its shape) and is a function of the Reynolds number $Re$. Fig.~\ref{fig:Cd-vs-Re} illustrates how the value of the drag coefficient varies with the Reynolds number for a selection of two-dimensional bodies; the thick line represents an infinitely long, smooth circular cylinder held with its long axis perpendicular to the flow.
+\nomenclature[rr]{$Re$}{Reynolds number}
 
 \begin{figure}[htbp]
 \centering

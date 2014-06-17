@@ -14,6 +14,8 @@ f'' = \frac{8 \langle F \rangle}{s_x s_y \rho U^2}
 \end{equation}
 %
 where $s_x$ and $s_y$ are the longitudinal and lateral spacing of the roughness elements; $\rho$ is the density of the fluid; and $U$ is the reference velocity, typically taken as the free stream velocity.
+\nomenclature[f]{$f'$}{Bed roughness factor}
+\nomenclature[f]{$f''$}{Form factor}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -69,6 +71,7 @@ F \propto U^{2+\psi}
 \end{equation}
 %
 with most reported values of $\psi$ ranging between $-0.2$ and $-1.2$ \citep{Langre-12}.
+\nomenclature[zzzps]{$\psi$}{Vogel exponent}
 
 For a rigid object or plant $\psi = 0$ and Eq.~\eqref{eq:vogel-exponent} returns to a classical squared relation, while a value of $\psi = -1$ would indicate a linear force-velocity relationship. \citet{Alben-02} and \citet{Langre-08} showed that for flexible fibres, scaling predicts an exponent of $\psi = -2/3$, with similar values reported for individual leaves \citep{Albayrak-12}. The dependence of the Vogel exponent on the flexural rigidity of the object was highlighted by \citet{Oplatka-98}, who tested full-scale trees in a flume and found that for a fully stiff tree $\psi = 0$, for a partially stiffened tree $\psi = -0.36$ and for a fully flexible tree $\psi = -1$.
 
@@ -80,6 +83,9 @@ f'' = 4 C_{d\chi} LAI \left(\frac{U}{U_\chi}\right)^\chi
 \end{equation}
 %
 where $C_{d\chi}$ is a species-specific drag coefficient; $\chi$ is also unique to a particular species and accounts for the reconfiguration of flexible vegetation; and $U_\chi$ is a scaling value included to ensure dimensional homogeneity, equal to the lowest velocity used in determining $\chi$.
+\nomenclature[ccdx]{$C_{d\chi}$}{Species-specific drag coefficient}
+\nomenclature[zzzx]{$\chi$}{Power equivalent to the Vogel exponent}
+\nomenclature[uu]{$U_\chi$}{Scaling velocity}
 
 Under the assumption that the LAI varies linearly with vegetation height, Eq.~\eqref{eq:form-factor-chi} can be extended to emergent vegetation by scaling the LAI term by the relative depth (\ie $h / H \le 1$ where $h$ is the vegetation height and $H$ is the water depth). It can also be found from rearranging Eqs.~\eqref{eq:form-factor} and \eqref{eq:form-factor-chi} that the $\chi$ value is equivalent to the Vogel exponent, \ie $F \propto U^{2+\chi}$ \citep{Aberle-13}.
 
@@ -102,6 +108,8 @@ Ca = \frac{\rho U^2 S^3}{E}
 \end{equation}
 %
 where $\rho$ is the density of the fluid; $U$ is the flow velocity; $S$ is a `slenderness' number, defined as the ratio of the minimum to maximum cross-sectional dimensions; and $E$ is the modulus of elasticity.
+\nomenclature[ccx]{$Ca$}{Cauchy number}
+\nomenclature[ee]{$E$}{Modulus of elasticity}
 
 One of the first studies to parameterize the relationship between reconfiguration and flexural rigidity in such a manner was undertaken by \citet{Gosselin-10b}, where the drag force for two simple geometries of flexible plates under aerodynamic loading was recorded. The authors performed a dimensional analysis and found that the force-velocity measurements collapsed onto a single curve when relating the magnitude of the reconfiguration to the scaled Cauchy number. In regions of large deformation the models accurately predicted that the flexible rectangular plate would have a Vogel exponent of $\psi = -2/3$ and that the flexible circular disk would have an exponent of $\psi = -4/3$.
 
@@ -126,6 +134,8 @@ F = \frac{1}{2} \rho K \left(U\sqrt{\frac{\rho V H}{EI}}\right)^\psi U^2
 \end{equation}
 %
 where $K$ corresponds to an initial $C_d A_p$ value; $V$, $H$, and $EI$ are the vegetation's volume, height and flexural rigidity, respectively; $\psi$ is a species-specific Vogel exponent; and the terms within the parentheses represent the vegetative Cauchy number.
+\nomenclature[hh]{$H$}{Vegetation height}
+\nomenclature[ee]{$EI$}{Flexural rigidity}
 
 The model (Eq.~\ref{eq:drag-cauchy-old}) was able to predict the drag force exerted on submerged full-scale riparian woodland trees (in both foliated and defoliated states) with fairly good accuracy once species-specific values for the Vogel exponent $\psi$ and linear relationships between $K$ and the tree's volume were determined. However, limited data availability meant that the model was unable to be validated against an independent data set so it remains to be seen whether such a model would be applicable to vegetation of a different scale or relative level of submergence.
 
