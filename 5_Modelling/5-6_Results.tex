@@ -8,7 +8,7 @@ The data from the previous section are now used to perform a number of modelling
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Scenario 1: No Woodland}
+\subsection{Scenario 1: No Woodland} \label{sec:scenario-1}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 To run the first scenario, the woodland areas are removed and the cells set to open floodplain. The model is then run twice for each input flood hydrograph (Q1 to Q100), with the Chezy coefficient switching from including (Eq.~\ref{eq:cw-transitional}) or excluding (Eq.~\ref{eq:cw-rough}) Reynolds number effects. Each model is run for a total simulated time of 48~hrs, which allows the whole domain to reach a steady state after the flood peak has passed. Hereafter, the models utilizing Chezy numbers that include or exclude Reynolds number effects shall be denoted $C_{Re}$ and $C_\zeta$, respectively.
@@ -64,7 +64,7 @@ Therefore, it is recommended that Reynolds number effects be neglected in the de
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Scenario 2: Existing Woodland}
+\subsection{Scenario 2: Existing Woodland} \label{sec:scenario-2}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 The second scenario introduces the woodland planted by the Forestry Commission in 2005, which is modelled using the vegetative drag force and porosity terms described in Eqs.~\eqref{eq:veg-drag} and \eqref{eq:veg-porosity} respectively. The woodland area is shown in Fig.~\ref{fig:map-monit-points} and covers a region of roughly 5~ha at a planting density of 3~m by 2~m (equivalent to 1,666 trees \perhectare or $N = 0.1667$~m$^{-2}$).
@@ -137,7 +137,7 @@ F3 & -0.02 & 0 & -0.02 & -0.24 & -0.04 & -0.36 \\ \bottomrule
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Scenario 3: Short Rotation Coppice}
+\subsection{Scenario 3: Short Rotation Coppice} \label{sec:scenario-3}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 Although the results from the second scenario suggest that increasing the resistance of the upstream floodplain has little effect on the downstream flood hydrograph, the woodland none-the-less reduced local flow velocities and bed shear stresses. To further investigate this phenomenon, the native woodland is replaced by short rotation coppice (SRC), which is typically planted at much greater densities and therefore imposes more resistance to the flood flow.
@@ -182,7 +182,7 @@ The lower velocities in the floodplain woodland areas result in greatly reduced 
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Scenario 4: Woodland Expansion}
+\subsection{Scenario 4: Woodland Expansion} \label{sec:scenario-4}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 The previous scenarios have shown that the addition of riparian woodland at Lopen Brook can have a significant impact on local flow properties, namely velocity and bed shear stress. However, these effects remain localized and the downstream flow is essentially unaffected. Therefore, the current scenario expands the SRC from the previous scenario so that the entire floodplain is covered (Fig.~\ref{fig:map-wood-expansion}). This assumes that the full area is suitable for planting, but will none-the-less provide a model for the maximum impact that SRC can achieve at this site.
@@ -245,7 +245,7 @@ It can also be seen from Table~\ref{tab:s4-monit-q100} that the expansion of the
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsection{Scenario 5: Floodplain Storage}
+\subsection{Scenario 5: Floodplain Storage} \label{sec:scenario-5}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
 In the final scenario, the potential of floodplain storage to reduce the flood peak at Lopen Brook is investigated. This is achieved by restoring two floodplain bunds that were created by the Forestry Commission in 2005. Originally, the bunds ran perpendicular to the main channel near the downstream boundary and were approximately 0.5~m high (see Fig.~\ref{fig:photo-bund}). However, they have since subsided somewhat, which has been further exacerbated by the movement of livestock (cattle, horses, \etc) and are now barely visible.
