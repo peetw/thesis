@@ -13,7 +13,7 @@ The drag force and physical property data sets analysed in this thesis are sourc
 
 In this study, full-scale riparian trees (heights ranged from 1.8~m to 4.1~m, with an average of 2.9~m) were sampled from a local floodplain site and towed under fully-submerged conditions in a ship towing tank. In total, twenty-one full-scale trees were tested, including five \textit{Alnus glutinosa} (common alder; A1--A5), four \textit{Populus nigra} (black poplar; P1--P4), and twelve \textit{Salix alba} (white willow; S1--S12) specimens. As the trees were collected during the spring months of mid March to mid April, a range of stages of leaf development were captured, from emerging leaf buds to more fully developed foliage.
 
-The data were collected over a four week period during the spring of 2008 by members of Cardiff University in collaboration with Technische Universit\"{a}t Braunschweig, Germany, the University of Natural Resources and Life Sciences, Austria, and Forest Research UK (see Table~\ref{tab:hydralab-participants}). This section provides the relevant data and an overview of the experimental procedure; full details can be found in \citet{Weissteiner-09, Xavier-09} and \citet{Xavier-10}.
+The data were collected over a four week period during the spring of 2008 by members of Cardiff University (CU) in collaboration with Technische Universit\"{a}t Braunschweig (UB), Germany, the University of Natural Resources and Life Sciences (BOKU), Austria, and Forest Research UK (see Table~\ref{tab:hydralab-participants}). This section provides the relevant data and an overview of the experimental procedure; full details can be found in \citet{Weissteiner-09, Xavier-09} and \citet{Xavier-10}.
 
 \begin{table}[htbp]
 \caption{List of participants in the Hydralab experiments. Reproduced from \citet{Xavier-10}.}
@@ -34,62 +34,6 @@ Huw Thomas & FR & Experimental work \\ \bottomrule
 \end{footnotesize}
 \label{tab:hydralab-participants}
 \end{table}
-
-
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\subsubsection{Drag Forces}
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
-The facilities at CEHIPAR included a calm water ship towing tank, with the following dimensions: 320~m long, 12.5~m wide and 6.5~m deep. A towing carriage was mounted on rails running the length of the canal (Fig.~\ref{fig:towing-tank-schematic}) and the speed at which it travelled in either direction could be set with an accuracy of 1~\mmps. The towing carriage had a maximum velocity of 10~\mps and a maximum acceleration of 1~\acc. A dynamometer, consisting of five separate load cells, was suspended underneath the carriage in order to measure the forces and moments in the three Cartesian axes at a rate of 10~Hz and with an accuracy of \num{9.8e-3}~N.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics{towing-tank-schematic}
-\caption{Plan view schematic of the towing carriage at the CEHIPAR facilities.}
-\label{fig:towing-tank-schematic}
-\end{figure}
-
-The tree specimens were attached upside down to the dynamometer so that they were fully submerged and were towed with velocities ranging from 0.125~\mps to 6~\mps. Although flood flows rarely reach such high velocities in practice, the large range provides important test cases for any proposed models. The use of fully submerged conditions was necessary due to the experimental facilities, but provides insight into the nature of the deformation of full-scale trees in extreme flow conditions.
-
-To ensure repeatability of results each experiment was carried out twice, \ie specimens were towed in both directions along the towing tank by the carriage. After each run the trees were rotated through 180 degrees in the dynamometer so that the direction of bending was consistent. Sufficient time (5--10 minutes) was also reserved between runs to allow any surface waves or eddies to dissipate before towing again.
-
-The majority of trees were tested first in a foliated and then in a defoliated state. However, during preliminary tests it was observed that the trees exhibited apparent signs of inelastic deformation. It was therefore decided that the trees would be exposed to lower towing velocities while in their foliated state in order to minimize the impact on the subsequent defoliated tests. 
-
-Additionally, a number of trees were selected for further testing based on their branch morphology. These trees were only tested in a foliated state and then cut into their constituent stems, which were then tested separately in foliated and defoliated states. This allowed the contribution of the tree's branches to its overall drag force to be investigated. However, it also meant that the original main specimen could not be tested in a defoliated state since it was no longer whole. The sub-branches of the trees that contained multiple main stems are hereafter denoted using the suffix `B' combined with the number of the respective sub-branch. For example, the first branch of the S5 tree is labelled S5B1, with the second branch being S5B2, and so on.
-
-When undertaking the drag force testing, the length of the towing tank enabled multiple velocity readings to taken during a single run. However, the transition between velocities caused a small peak in the measured force which then subsided, as can be seen in Figure \ref{fig:F-vs-time}. This was due to the acceleration of the carriage as it increased its velocity to the next testing velocity.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics[width=\textwidth]{F-vs-time}
-\caption{Component forces against time for a single run incorporating a number of velocities. Reproduced from \cite{Xavier-09}.}
-\label{fig:F-vs-time}
-\end{figure}
-
-In order to account for the peak at the start of each velocity time series and obtain representative values, a statistical analysis was carried out by Thomas Schoneboom of Technische Universit\"{a}t Braunschweig, Germany. On the basis of his analysis, the force and moment values were averaged over the 20~s period prior to the end of each velocity measurement where the recorded variation was minimal \citep{Xavier-09}. The resulting variation in drag force with towing velocity for each of the Hydralab trees is presented in Figs.~\ref{fig:F-vs-U-alnus}--\ref{fig:F-vs-U-salix}.
-
-\begin{figure}[htbp]
-\centering
-\includegraphics{F-vs-U-alnus}
-\caption{Variation in drag force with towing velocity for the: (a) foliated; and (b) defoliated \alnus trees from the Hydralab experiments.}
-\label{fig:F-vs-U-alnus}
-\end{figure}
-
-\begin{figure}[htbp]
-\centering
-\includegraphics{F-vs-U-populus}
-\caption{Variation in drag force with towing velocity for the: (a) foliated; and (b) defoliated \populus trees from the Hydralab experiments.}
-\label{fig:F-vs-U-populus}
-\end{figure}
-
-\begin{figure}[htbp]
-\centering
-\includegraphics{F-vs-U-salix}
-\caption{Variation in drag force with towing velocity for the: (a) foliated; and (b) defoliated \salix trees from the Hydralab experiments.}
-\label{fig:F-vs-U-salix}
-\end{figure}
-
-\clearpage
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -233,11 +177,67 @@ Average & 113 & 125 & 4.55e9 & 8.62e9 \\ \bottomrule
 \clearpage
 
 
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsubsection{Drag Forces}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+The facilities at CEHIPAR included a calm water ship towing tank, with the following dimensions: 320~m long, 12.5~m wide and 6.5~m deep. A towing carriage was mounted on rails running the length of the canal (Fig.~\ref{fig:towing-tank-schematic}) and the speed at which it travelled in either direction could be set with an accuracy of 1~\mmps. The towing carriage had a maximum velocity of 10~\mps and a maximum acceleration of 1~\acc. A dynamometer, consisting of five separate load cells, was suspended underneath the carriage in order to measure the forces and moments in the three Cartesian axes at a rate of 10~Hz and with an accuracy of \num{9.8e-3}~N.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{towing-tank-schematic}
+\caption{Plan view schematic of the towing carriage at the CEHIPAR facilities.}
+\label{fig:towing-tank-schematic}
+\end{figure}
+
+The tree specimens were attached upside down to the dynamometer so that they were fully submerged and were towed with velocities ranging from 0.125~\mps to 6~\mps. Although flood flows rarely reach such high velocities in practice, the large range provides important test cases for any proposed models. The use of fully submerged conditions was necessary due to the experimental facilities, but provides insight into the nature of the deformation of full-scale trees in extreme flow conditions.
+
+To ensure repeatability of results each experiment was carried out twice, \ie specimens were towed in both directions along the towing tank by the carriage. After each run the trees were rotated through 180 degrees in the dynamometer so that the direction of bending was consistent. Sufficient time (5--10 minutes) was also reserved between runs to allow any surface waves or eddies to dissipate before towing again.
+
+The majority of trees were tested first in a foliated and then in a defoliated state. However, during preliminary tests it was observed that the trees exhibited apparent signs of inelastic deformation. It was therefore decided that the trees would be exposed to lower towing velocities while in their foliated state in order to minimize the impact on the subsequent defoliated tests. 
+
+Additionally, a number of trees were selected for further testing based on their branch morphology. These trees were only tested in a foliated state and then cut into their constituent stems, which were then tested separately in foliated and defoliated states. This allowed the contribution of the tree's branches to its overall drag force to be investigated. However, it also meant that the original main specimen could not be tested in a defoliated state since it was no longer whole. The sub-branches of the trees that contained multiple main stems are hereafter denoted using the suffix `B' combined with the number of the respective sub-branch. For example, the first branch of the S5 tree is labelled S5B1, with the second branch being S5B2, and so on.
+
+When undertaking the drag force testing, the length of the towing tank enabled multiple velocity readings to taken during a single run. However, the transition between velocities caused a small peak in the measured force which then subsided, as can be seen in Figure \ref{fig:F-vs-time}. This was due to the acceleration of the carriage as it increased its velocity to the next testing velocity.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{F-vs-time}
+\caption{Component forces against time for a single run incorporating a number of velocities. Reproduced from \cite{Xavier-09}.}
+\label{fig:F-vs-time}
+\end{figure}
+
+In order to account for the peak at the start of each velocity time series and obtain representative values, a statistical analysis was carried out by Thomas Schoneboom of Technische Universit\"{a}t Braunschweig, Germany. On the basis of his analysis, the force and moment values were averaged over the 20~s period prior to the end of each velocity measurement where the recorded variation was minimal \citep{Xavier-09}. The resulting variation in drag force with towing velocity for each of the Hydralab trees is presented in Figs.~\ref{fig:F-vs-U-alnus}--\ref{fig:F-vs-U-salix}.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{F-vs-U-alnus}
+\caption{Variation in drag force with towing velocity for the: (a) foliated; and (b) defoliated \alnus trees from the Hydralab experiments.}
+\label{fig:F-vs-U-alnus}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{F-vs-U-populus}
+\caption{Variation in drag force with towing velocity for the: (a) foliated; and (b) defoliated \populus trees from the Hydralab experiments.}
+\label{fig:F-vs-U-populus}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics{F-vs-U-salix}
+\caption{Variation in drag force with towing velocity for the: (a) foliated; and (b) defoliated \salix trees from the Hydralab experiments.}
+\label{fig:F-vs-U-salix}
+\end{figure}
+
+\clearpage
+
+
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{LWI Experiments} \label{sec:LWI-data}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
-The independent data used here are taken from flume experiments conducted at the Leichtwei\ss-Institut f\"{u}r Wasserbau (LWI), Technische Universit\"{a}t Braunschweig. The experimental set-up is described in detail in \citet{Schoneboom-09,Schoneboom-11} and \citet{Dittrich-12}. The data from this study consist of drag force and physical property measurements for isolated foliated branches of natural willow, natural poplar, and artificial poplar, tested in partially ($h = 0.12$~m) and fully ($h = 0.25$~m) submerged conditions (Fig.~\ref{fig:LWI-specimens}). The artificial poplar is included here as it has been found to show similar resistance behaviour to its natural counterparts \citep{Dittrich-12}.
+The independent data used here are taken from flume experiments conducted at the Leichtwei\ss-Institut f\"{u}r Wasserbau (LWI), Technische Universit\"{a}t Braunschweig. The experimental set-up is described in detail in \citet{Schoneboom-09,Schoneboom-11} and \citet{Dittrich-12}. The data from this study consist of drag force and physical property measurements for isolated foliated branches of natural willow, natural poplar, and artificial poplar, tested in partially ($\zeta = 0.12$~m) and fully ($\zeta = 0.25$~m) submerged conditions (Fig.~\ref{fig:LWI-specimens}). The artificial poplar is included here as it has been found to show similar resistance behaviour to its natural counterparts \citep{Dittrich-12}.
 
 \begin{figure}[htbp]
 \centering
@@ -260,7 +260,7 @@ The independent data used here are taken from flume experiments conducted at the
 
 Drag forces were recorded using a custom strain gauge setup (described in detail in \citealp{Schoneboom-08}) that had a temporal resolution of 1613~Hz and an accuracy of 0.02~N. The drag force measurement system (DFS) was installed underneath a tilting flume measuring 32~m long, 0.6~m wide and 0.4~m deep. The flume bed was covered with a rubber mat with a pyramidal roughness height of 3~mm.
 
-The individual branches were placed into the flume one at a time and secured to the DFS. Steady uniform flow was then obtained and the drag force on the individual branches measured at a rate of 200~Hz for a duration of 60~s. The measurements were carried out for a range of velocities ($0.198 \le U \le 0.957$~\mps) at two different water depths: partially submerged conditions ($h = 12$~cm) and fully submerged conditions ($h = 25$~cm). The resulting time-averaged drag forces at each velocity are presented in Fig.~\ref{fig:LWI-F-vs-U}.
+The individual branches were placed into the flume one at a time and secured to the DFS. Steady uniform flow was then obtained and the drag force on the individual branches measured at a rate of 200~Hz for a duration of 60~s. The measurements were carried out for a range of velocities ($0.198 \le U \le 0.957$~\mps) at two different water depths: partially submerged conditions ($\zeta = 12$~cm) and fully submerged conditions ($\zeta = 25$~cm). The resulting time-averaged drag forces at each velocity are presented in Fig.~\ref{fig:LWI-F-vs-U}.
 
 \begin{figure}[htbp]
 \centering
